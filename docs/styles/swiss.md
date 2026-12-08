@@ -1,10 +1,90 @@
 # Swiss Style
 
 **Classification:** Historical movement · 1950s–1960s
+**Family:** Modernism · **Collections:** Foundations
+**Specimens:** `showroom/pulse-swiss.html` · `showroom/daily-swiss.html` · `showroom/archive-swiss.html` · `showroom/system-swiss.html` (all twelve component categories on one page) · `showroom/component-swiss.html?component=<category>`
+**Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.swiss`; canonical composition profile `base specimen layout` (`assets/study-profiles.js`).
 
-**Typography:** specimens use self-hosted Inter, display Archivo (latin subset; see docs/fonts.md).
+## Overview
+
+Modular grids, asymmetric composition, sans-serif typography and strong alignment.
 
 A rational visual language in which the grid, typography and alignment make complex information legible. Often called the International Typographic Style, it is not a recipe for neutral-looking software: its expressive force comes from the deliberate arrangement of information.
+
+## Design tokens
+
+Single source of truth: the custom-property block `.swiss` in `assets/specimen.css`. Components must consume these variables, not hardcoded values.
+
+| Token | Value | Role |
+|---|---|---|
+| `--accent` | `#b62920` | Accent: selection, primary actions, emphasis |
+| `--bg` | `#f3f1e8` | Page background |
+| `--edge` | `#aaa79e` | Borders, rules, separators |
+| `--fg` | `#171717` | Primary text and foreground |
+| `--focus` | `#b62920` | Keyboard focus ring colour |
+| `--font` | `'Inter', Arial, Helvetica, sans-serif` | Body font stack |
+| `--font-display` | `'Archivo', Arial, Helvetica, sans-serif` | Display / heading font stack |
+| `--on-accent` | `#fff` | Text/icon colour on accent fills |
+| `--surface` | `#f3f1e8` | Panel / raised surface |
+
+**Palette:** `#f3f1e8`, `#171717`, `#b62920`, `#d6d3c8`
+
+## Typography
+
+- **Body:** `--font` = `'Inter', Arial, Helvetica, sans-serif`
+- **Display/headings:** `--font-display` = `'Archivo', Arial, Helvetica, sans-serif`
+- Base sizes: specimen body `15px/1.5`; study display text `1.1rem/1.7` (see `assets/specimen.css` / `assets/studies.css` `body` rules).
+- Faces are self-hosted WOFF2 (latin subset) under `assets/fonts/`, declared in `assets/fonts/fonts.css`; licences and provenance are in each family directory and `docs/fonts.md`. No font is fetched from the network at runtime.
+
+## Layout and composition
+
+- Composition profile: `base specimen layout` — the original six styles use the base specimen layout in `assets/specimen.css`.
+- Base container: `.study .wrap` — `max-width:1180px;padding:clamp(16px,3vw,40px)` (mobile `padding:16px` under 520px).
+- No style-specific container override; use the base `.wrap`.
+- Style-specific grids: `.swiss .pulse-layout{display:grid;grid-template-columns:1.5fr 1fr;gap:1.5rem}`; `.swiss .archive-layout{display:grid;grid-template-columns:2fr 1fr;gap:1.5rem}`; `.swiss .article-list{display:grid;grid-template-columns:1.4fr 1fr;gap:1rem}`
+- Breakpoints: 520px and 850px media queries in the stylesheets; narrow layouts collapse grids to one column.
+
+## Components
+
+All specimens implement the same twelve component categories (shared markup in `componentHTML`, `assets/apps.js`):
+
+- **Actions** (`button`)
+- **Form validation** (`input`)
+- **Selection** (`select`)
+- **Binary state** (`toggle`)
+- **Navigation** (`navigation`)
+- **Data table** (`table`)
+- **Notification** (`alert`)
+- **Modal dialog** (`dialog`)
+- **Progress** (`progress`)
+- **Status indicators** (`badge`)
+- **Disclosure** (`accordion`)
+- **Search** (`search`)
+
+- Per-component styling lives in `assets/specimen.css` / `assets/studies.css` under the `.swiss` scope.
+- Verify any component visually on the Design System page: `showroom/system-swiss.html`.
+
+
+## States and feedback
+
+- Base focus rule: `:focus-visible{outline:3px solid var(--focus);outline-offset:3px}` (`assets/specimen.css`).
+- Required states: hover, keyboard focus, active/selected, disabled (not focusable, visibly muted) and error (textual message, never colour alone).
+- Selection/active markers must remain visible without hover and be announced by accessible names or status text.
+
+## Colour variants (dark/light)
+
+This style defines a **single light colour scheme** (tokens above). No `prefers-color-scheme` switching is implemented in the specimens; do not add a dark/light variant without an explicit project decision. The publication shell around specimens stays monochrome and is not themed per style.
+
+## Motion
+
+- No style-specific transitions or animations. The global `@media (prefers-reduced-motion: reduce)` rule disables animation and smooth scrolling; every state change must also be observable through text or a status region, not motion alone.
+
+## Accessibility
+
+- All controls are native elements, keyboard-operable, with visible focus (`--focus` ring).
+- Every input has a visible label; dynamic changes use a `role="status"` region.
+- Do not claim WCAG conformance: contrast, focus and keyboard behaviour are test requirements, not audited guarantees.
+- Respect reduced motion (see above) and keep touch targets at least 44px where the layout allows.
 
 ## Principles
 
@@ -18,10 +98,6 @@ Use a disciplined modular grid, flush-left typography, strong differences of sca
 
 Use visible text labels, simple rules, predictable focus order and direct selection. An active item can be indicated by a red mark and a textual state. Make errors specific; use structure rather than decorative animation to explain a transition.
 
-## Translation
-
-Pulse places its lead temperature in a large typographic block and aligns readings on a common axis. Archive uses an index-like list with a separate metadata column. The Daily prioritises a lead story without imitating a printed broadsheet.
-
 ## Do and do not
 
 | Do | Do not |
@@ -30,17 +106,27 @@ Pulse places its lead temperature in a large typographic block and aligns readin
 | Use type scale and spacing before adding surfaces. | Treat red and Helvetica as sufficient evidence of Swiss design. |
 | Let an accent communicate a specific hierarchy. | Suppress focus or error states in the name of neutrality. |
 
-## Palette
-`#f3f1e8`, `#171717`, `#b62920`, `#d6d3c8`
+## Application translations
 
-## Sources
-- [Poster House — The Swiss Grid](https://swissgrid.posterhouse.org/)
-- [About Switzerland — Swiss Style forever](https://www.aboutswitzerland.eda.admin.ch/en/swiss-style-forever-the-story-of-a-graphic-design-tradition)
-- [Wikipedia — International Typographic Style](https://en.wikipedia.org/wiki/International_Typographic_Style)
+Pulse places its lead temperature in a large typographic block and aligns readings on a common axis. Archive uses an index-like list with a separate metadata column. The Daily prioritises a lead story without imitating a printed broadsheet.
+
+The Design System page (`showroom/system-swiss.html`) renders all twelve component categories together in this style; use it as the component-level reference.
+
+## Limitations
+
+This is an original contemporary interpretation for a fictional collection, not a historical reconstruction or emulator; see the monograph for scope caveats.
+
+## Implementation acceptance
+
+- All four application pages (`pulse-`, `daily-`, `archive-`, `system-swiss.html`) render and reset without errors.
+- Every control is keyboard-operable with a visible focus ring (`--focus`).
+- State changes are announced through text or a status region, never colour alone.
+- The twelve component categories on the Design System page match the tokens above.
+- Layout holds at 390px, 768px and 1440px without horizontal overflow.
 
 ## Visual DNA
 
-Subjective editorial assessments (0–100), not objective measurements.
+Subjective editorial assessments of these software interpretations (0–100), not objective measurements of the historical movement.
 
 | Dimension | Assessment |
 |---|---|
@@ -51,3 +137,9 @@ Subjective editorial assessments (0–100), not objective measurements.
 | Visual expressiveness | 40 |
 | Geometric abstraction | 90 |
 | Chromatic richness | 30 |
+
+## Sources
+
+- [Poster House — The Swiss Grid](https://swissgrid.posterhouse.org/)
+- [About Switzerland — Swiss Style forever](https://www.aboutswitzerland.eda.admin.ch/en/swiss-style-forever-the-story-of-a-graphic-design-tradition)
+- [Wikipedia — International Typographic Style](https://en.wikipedia.org/wiki/International_Typographic_Style)

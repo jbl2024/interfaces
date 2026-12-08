@@ -12,6 +12,10 @@
 
 Define fictional fixtures, supported tasks, state transitions and reset. Add renderer branches for each supported style. The Design System app (`showroom/system-<style>.html`, `data-app="system"`) reuses the twelve `componentHTML` categories in `assets/apps.js` stacked on one page; keep component demos scoped per `.component-demo` block. Record unsupported combinations explicitly; do not add dead links. Expand the matrix, metadata, contact sheet and local search. Test parity across style implementations.
 
+## Style implementation guides
+
+`docs/styles/<id>.md` is the complete implementation guide for one style (tokens, typography, layout, components, states, colour variants, motion, accessibility, plus the editorial chapters). All 83 guides follow the same 18-chapter pattern; regenerate them with `python3 tools/build_style_docs.py` after changing catalog metadata, per-style CSS tokens or study profiles. Prose chapters are preserved from the existing guide; the test suite asserts the chapter pattern.
+
 ## Add an article
 
 Create a static HTML article in `journal/`. Write a concrete argument linked to working examples. Add journal index and search entries. Update the homepage only if selected for editorial promotion. Keep the editorial shell unchanged.

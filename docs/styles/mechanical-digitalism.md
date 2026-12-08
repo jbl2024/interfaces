@@ -1,16 +1,94 @@
 # Mechanical Digitalism
 
 **Classification:** Original study · Original Interfaces study
+**Family:** Original Studies · **Collections:** Original Studies
+**Specimens:** `showroom/pulse-mechanical-digitalism.html` · `showroom/daily-mechanical-digitalism.html` · `showroom/archive-mechanical-digitalism.html` · `showroom/system-mechanical-digitalism.html` (all twelve component categories on one page) · `showroom/component-mechanical-digitalism.html?component=<category>`
+**Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.mechanical-digitalism`; canonical composition profile `workstation` (`assets/study-profiles.js`).
 
-**Typography:** specimens use self-hosted Barlow Condensed, data IBM Plex Mono (latin subset; see docs/fonts.md).
+## Overview
 
-**Collection:** Original Studies
+Original study applying instrument-like controls and readouts to digital tasks.
 
 An original Interfaces study. Software as a precision instrument. A machined dark enclosure separates labelled key banks from cream measurement wells.
 
-## Context
-
 Mechanical Digitalism makes the interface a precision control surface. Measurement wells and key banks occupy different material regions. The apparatus is legible through grouping, not through an accumulation of decorative screws and knobs.
+
+## Design tokens
+
+Single source of truth: the custom-property block `.mechanical-digitalism` in `assets/studies.css`. Components must consume these variables, not hardcoded values.
+
+| Token | Value | Role |
+|---|---|---|
+| `--accent` | `#e6b16a` | Accent: selection, primary actions, emphasis |
+| `--bg` | `#3b4240` | Page background |
+| `--edge` | `#939f8d` | Borders, rules, separators |
+| `--fg` | `#efe4c5` | Primary text and foreground |
+| `--focus` | `#e5c779` | Keyboard focus ring colour |
+| `--font` | `'Barlow Condensed', Arial, Helvetica, sans-serif` | Body font stack |
+| `--font-mono` | `'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace` | Monospace stack |
+| `--on-accent` | `#111820` | Text/icon colour on accent fills |
+| `--surface` | `#4c5550` | Panel / raised surface |
+
+**Palette:** `#3b4240`, `#efe4c5`, `#e6b16a`, `#4c5550`
+
+## Typography
+
+- **Body:** `--font` = `'Barlow Condensed', Arial, Helvetica, sans-serif`
+- **Display/headings:** `--font-display` = `None`
+- **Monospace:** `'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace`
+- Base sizes: specimen body `15px/1.5`; study display text `1.1rem/1.7` (see `assets/specimen.css` / `assets/studies.css` `body` rules).
+- Faces are self-hosted WOFF2 (latin subset) under `assets/fonts/`, declared in `assets/fonts/fonts.css`; licences and provenance are in each family directory and `docs/fonts.md`. No font is fetched from the network at runtime.
+
+## Layout and composition
+
+- Composition profile: `workstation` (entry `mechanical-digitalism` in `assets/study-profiles.js`).
+- Base container: `.study .wrap` — `max-width:1180px;padding:clamp(16px,3vw,40px)` (mobile `padding:16px` under 520px).
+- Style-specific container rules: `.mechanical-digitalism .wrap{border:8px ridge #939f8d;max-width:calc(100% - 24px);margin:12px auto}`
+- No style-specific grid-template rules; use the base single-column flow.
+- Breakpoints: 520px and 850px media queries in the stylesheets; narrow layouts collapse grids to one column.
+
+## Components
+
+All specimens implement the same twelve component categories (shared markup in `componentHTML`, `assets/apps.js`):
+
+- **Actions** (`button`)
+- **Form validation** (`input`)
+- **Selection** (`select`)
+- **Binary state** (`toggle`)
+- **Navigation** (`navigation`)
+- **Data table** (`table`)
+- **Notification** (`alert`)
+- **Modal dialog** (`dialog`)
+- **Progress** (`progress`)
+- **Status indicators** (`badge`)
+- **Disclosure** (`accordion`)
+- **Search** (`search`)
+
+- Per-component styling lives in `assets/specimen.css` / `assets/studies.css` under the `.mechanical-digitalism` scope.
+- Verify any component visually on the Design System page: `showroom/system-mechanical-digitalism.html`.
+
+Use the same native control contracts as the other specimens: labelled inputs, explicit pressed states, a real dialog, observable progress, sortable rows and resettable notices. The composition class `composition-instrument` describes a layout vocabulary, not a required DOM template. Canonical styling is in `assets/studies.css`; application composition is in `assets/apps.js`.
+
+## States and feedback
+
+- Base focus rule: `:focus-visible{outline:3px solid var(--focus);outline-offset:3px}` (`assets/specimen.css`).
+- Required states: hover, keyboard focus, active/selected, disabled (not focusable, visibly muted) and error (textual message, never colour alone).
+- Selection/active markers must remain visible without hover and be announced by accessible names or status text.
+
+## Colour variants (dark/light)
+
+This style defines a **single dark colour scheme** (tokens above). No `prefers-color-scheme` switching is implemented in the specimens; do not add a dark/light variant without an explicit project decision. The publication shell around specimens stays monochrome and is not themed per style.
+
+## Motion
+
+- No style-specific transitions or animations. The global `@media (prefers-reduced-motion: reduce)` rule disables animation and smooth scrolling; every state change must also be observable through text or a status region, not motion alone.
+
+## Accessibility
+
+- All controls are native elements, keyboard-operable, with visible focus (`--focus` ring).
+- Every input has a visible label; dynamic changes use a `role="status"` region.
+- Do not claim WCAG conformance: contrast, focus and keyboard behaviour are test requirements, not audited guarantees.
+- Respect reduced motion (see above) and keep touch targets at least 44px where the layout allows.
 
 ## Principles
 
@@ -24,14 +102,6 @@ A machined dark enclosure separates labelled key banks from cream measurement we
 
 Never draw a knob that suggests dragging when no such action exists. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
 
-## Translation
-
-Pulse separates an instrument readout from a measurement and status bank. Archive places query keys beside a recessed results well. The Daily separates selection controls from its reading display.
-
-## Limitations
-
-A precision-machine appearance must not imply capabilities beyond the shared fixtures.
-
 ## Do and do not
 
 | Do | Do not |
@@ -40,9 +110,27 @@ A precision-machine appearance must not imply capabilities beyond the shared fix
 | Never draw a knob that suggests dragging when no such action exists. | Override native reading or focus behaviour for a decorative effect. |
 | Keep supplied fixtures and the complete task contract. | Present this software translation as a historical reconstruction or an emulation. |
 
+## Application translations
+
+Pulse separates an instrument readout from a measurement and status bank. Archive places query keys beside a recessed results well. The Daily separates selection controls from its reading display.
+
+The Design System page (`showroom/system-mechanical-digitalism.html`) renders all twelve component categories together in this style; use it as the component-level reference.
+
+## Limitations
+
+A precision-machine appearance must not imply capabilities beyond the shared fixtures.
+
+## Implementation acceptance
+
+- All four application pages (`pulse-`, `daily-`, `archive-`, `system-mechanical-digitalism.html`) render and reset without errors.
+- Every control is keyboard-operable with a visible focus ring (`--focus`).
+- State changes are announced through text or a status region, never colour alone.
+- The twelve component categories on the Design System page match the tokens above.
+- Layout holds at 390px, 768px and 1440px without horizontal overflow.
+
 ## Visual DNA
 
-Subjective editorial assessment of these software implementations, not objective measurements or historical claims. Scale: 0–100.
+Subjective editorial assessments of these software interpretations (0–100), not objective measurements of the historical movement.
 
 | Dimension | Assessment |
 |---|---|
@@ -53,14 +141,6 @@ Subjective editorial assessment of these software implementations, not objective
 | Visual expressiveness | 50 |
 | Geometric abstraction | 70 |
 | Chromatic richness | 15 |
-
-## Palette
-
-`#3b4240`, `#efe4c5`, `#e6b16a`, `#4c5550`
-
-## Component guidance
-
-Use the same native control contracts as the other specimens: labelled inputs, explicit pressed states, a real dialog, observable progress, sortable rows and resettable notices. The composition class `composition-instrument` describes a layout vocabulary, not a required DOM template. Canonical styling is in `assets/studies.css`; application composition is in `assets/apps.js`.
 
 ## Sources
 

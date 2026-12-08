@@ -37,7 +37,14 @@ class CollectionTests(unittest.TestCase):
                 self.assertTrue(style['collections'])
                 for app in ['pulse', 'daily', 'archive', 'system', 'component']:
                     self.assertTrue((ROOT / f'showroom/{app}-{ident}.html').is_file())
-                self.assertTrue((ROOT / f'docs/styles/{ident}.md').is_file())
+                doc = (ROOT / f'docs/styles/{ident}.md').read_text()
+                heads = re.findall(r'^## (.+)$', doc, re.M)
+                self.assertEqual(heads, ['Overview', 'Design tokens', 'Typography',
+                    'Layout and composition', 'Components', 'States and feedback',
+                    'Colour variants (dark/light)', 'Motion', 'Accessibility',
+                    'Principles', 'Visual grammar', 'Interaction', 'Do and do not',
+                    'Application translations', 'Limitations', 'Implementation acceptance',
+                    'Visual DNA', 'Sources'], ident)
                 ET.parse(ROOT / f'assets/{ident}.svg')
                 source = (ROOT / f'styles/{ident}.html').read_text()
                 for _, url in style['sources']:
