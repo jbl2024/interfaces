@@ -50,6 +50,12 @@ Inspect typography, hierarchy, alignment, density, material cues and coherence. 
 - Technical chapters are derived from the real assets: per-style CSS custom properties (`.<id>` token blocks in specimen.css/studies.css/retro.css), catalog font metadata, study-profile layout names and per-style grid/focus rules. Dark/light chapter states the single-scheme rule (no `prefers-color-scheme` in specimens); Motion chapter states the reduced-motion rule. Verified idempotent (re-run produces identical output) and uniform: all 83 files have exactly the 18 chapters (asserted by the test suite).
 - 7 unit tests pass with the new chapter-pattern assertion.
 
+### Atompunk reference implementation (8 December 2026)
+
+- `showroom/pulse-atompunk.html` now uses the supplied reference implementation verbatim (fictional 1957 appliance console: chrome bezel, teal enamel shell, SVG thermometer dial, drum counter, chart, lamps, bakelite keys), adapted only for site plumbing: specimen prev/next nav + app tabs, no-JavaScript fallback with preview, and the standard `interfaces:action/height/ready` postMessage contract (`units`, `range`, `alerts`, `reset`) so the showroom stage grows scroll-free and the laboratory can sync/scenario it.
+- Atompunk tokens in `assets/studies.css` moved to the reference palette (dark teal `#153a38`, cream `#f1e5c7`, enamel `#397f7d`, coral `#b84631`, amber `#f3be65`); catalog colors/fonts/DNA updated (system font stack, DNA rescored, `dnaMeta.review.atompunk` v4); monograph palette swatches and DNA meters, guide prose and the four recaptured previews updated; stale font preloads removed from the other atompunk pages.
+- Headless Chromium: all controls work locally (12°C→53.6°F, day→week 003.24→023.62, ACK/SHOW, RESET) and remotely via postMessage; 0px overflow at 390/320; showroom stage height follows content (scroll-free); laboratory reports "Both ready · actions synchronised" with atompunk as left specimen; axe-core reports zero violations; 7 unit tests pass.
+
 ### Accessibility audit artifact (8 December 2026, review §10.3)
 
 - axe-core 4.10.2 run over all 430 HTML routes (main frame + same-origin iframes) in Chromium; full artifact in `docs/audit-2026-12-08.md` with per-style computed font stacks and palettes.

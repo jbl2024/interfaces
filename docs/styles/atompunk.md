@@ -9,9 +9,7 @@
 
 Atomic-age industrial forms, analogue instrumentation and mid-century futurism.
 
-A contemporary software interpretation. Atomic optimism meets everyday controls. Cream instrument pods, small orbit marks and orange functional accents recall retro-science.
-
-Retro-scientific optimism is translated through cream pods, warm control accents and a small set of explicit readings. Atomic-age associations provide a framing vocabulary rather than a source of invented technical data. No game-specific assets or equipment are reproduced.
+A contemporary software interpretation of a fictional 1957 appliance console: a chrome bezel around a teal enamel shell, an analogue thermometer dial, a drum counter, indicator lamps and bakelite keys.
 
 ## Design tokens
 
@@ -19,24 +17,24 @@ Single source of truth: the custom-property block `.atompunk` in `assets/studies
 
 | Token | Value | Role |
 |---|---|---|
-| `--accent` | `#a34d1c` | Accent: selection, primary actions, emphasis |
-| `--bg` | `#dce5d2` | Page background |
-| `--edge` | `#81937e` | Borders, rules, separators |
-| `--fg` | `#274735` | Primary text and foreground |
-| `--focus` | `#902f20` | Keyboard focus ring colour |
-| `--font` | `'Barlow Condensed', Arial, Helvetica, sans-serif` | Body font stack |
-| `--font-display` | `'Righteous', Arial, Helvetica, sans-serif` | Display / heading font stack |
-| `--font-mono` | `'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace` | Monospace stack |
-| `--on-accent` | `#ffffff` | Text/icon colour on accent fills |
-| `--surface` | `#f6efdb` | Panel / raised surface |
+| `--accent` | `#b84631` | Accent: selection, primary actions, emphasis |
+| `--bg` | `#153a38` | Page background |
+| `--edge` | `#52645b` | Borders, rules, separators |
+| `--fg` | `#f1e5c7` | Primary text and foreground |
+| `--focus` | `#f3be65` | Keyboard focus ring colour |
+| `--font` | `'Arial Narrow','Helvetica Neue',Arial,sans-serif` | Body font stack |
+| `--font-display` | `'Arial Narrow','Helvetica Neue',Arial,sans-serif` | Display / heading font stack |
+| `--font-mono` | `ui-monospace,Menlo,Consolas,monospace` | Monospace stack |
+| `--on-accent` | `#f1e5c7` | Text/icon colour on accent fills |
+| `--surface` | `#397f7d` | Panel / raised surface |
 
-**Palette:** `#dce5d2`, `#274735`, `#a34d1c`, `#f6efdb`
+**Palette:** `#153a38`, `#f1e5c7`, `#397f7d`, `#b84631`, `#f3be65`, `#233d3a`
 
 ## Typography
 
-- **Body:** `--font` = `'Barlow Condensed', Arial, Helvetica, sans-serif`
-- **Display/headings:** `--font-display` = `'Righteous', Arial, Helvetica, sans-serif`
-- **Monospace:** `'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace`
+- **Body:** `--font` = `'Arial Narrow','Helvetica Neue',Arial,sans-serif`
+- **Display/headings:** `--font-display` = `'Arial Narrow','Helvetica Neue',Arial,sans-serif`
+- **Monospace:** `ui-monospace,Menlo,Consolas,monospace`
 - Base sizes: specimen body `15px/1.5`; study display text `1.1rem/1.7` (see `assets/specimen.css` / `assets/studies.css` `body` rules).
 - Faces are self-hosted WOFF2 (latin subset) under `assets/fonts/`, declared in `assets/fonts/fonts.css`; licences and provenance are in each family directory and `docs/fonts.md`. No font is fetched from the network at runtime.
 
@@ -68,7 +66,6 @@ All specimens implement the same twelve component categories (shared markup in `
 - Per-component styling lives in `assets/specimen.css` / `assets/studies.css` under the `.atompunk` scope.
 - Verify any component visually on the Design System page: `showroom/system-atompunk.html`.
 
-Use the same native control contracts as the other specimens: labelled inputs, explicit pressed states, a real dialog, observable progress, sortable rows and resettable notices. The composition class `composition-orbital` describes a layout vocabulary, not a required DOM template. Canonical styling is in `assets/studies.css`; application composition is in `assets/apps.js`.
 
 ## States and feedback
 
@@ -78,7 +75,7 @@ Use the same native control contracts as the other specimens: labelled inputs, e
 
 ## Colour variants (dark/light)
 
-This style defines a **single light colour scheme** (tokens above). No `prefers-color-scheme` switching is implemented in the specimens; do not add a dark/light variant without an explicit project decision. The publication shell around specimens stays monochrome and is not themed per style.
+This style defines a **single dark colour scheme** (tokens above). No `prefers-color-scheme` switching is implemented in the specimens; do not add a dark/light variant without an explicit project decision. The publication shell around specimens stays monochrome and is not themed per style.
 
 ## Motion
 
@@ -97,7 +94,7 @@ Atomic optimism meets everyday controls. Use atomic motifs as framing, never fab
 
 ## Visual grammar
 
-Cream instrument pods, small orbit marks and orange functional accents recall retro-science.
+A fictional 1957 appliance console: chrome bezel, teal enamel shell, analogue dial, drum counter, lamps and bakelite keys.
 
 ## Interaction
 
@@ -135,13 +132,13 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 | Dimension | Assessment |
 |---|---|
-| Structural rigidity | 85 |
-| Ornamentation | 45 |
+| Structural rigidity | 80 |
+| Ornamentation | 55 |
 | Information density | 45 |
-| Physical materiality | 70 |
-| Visual expressiveness | 70 |
-| Geometric abstraction | 95 |
-| Chromatic richness | 35 |
+| Physical materiality | 95 |
+| Visual expressiveness | 75 |
+| Geometric abstraction | 85 |
+| Chromatic richness | 50 |
 
 ## Sources
 

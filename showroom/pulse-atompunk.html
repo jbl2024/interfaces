@@ -1,1 +1,199 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pulse / Atompunk — Interfaces</title><link rel="preload" href="../assets/fonts/barlowcondensed/barlowcondensed-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../assets/fonts/righteous/righteous-400.woff2" as="font" type="font/woff2" crossorigin><link rel="icon" href="../assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../assets/fonts/fonts.css"><link rel="stylesheet" href="../assets/specimen.css"><link rel="stylesheet" href="../assets/studies.css"><script defer src="../assets/study-profiles.js"></script><script defer src="../assets/catalog.js"></script><script defer src="../assets/apps.js"></script></head><body class="study atompunk composition-orbital" data-style="atompunk" data-app="pulse"><main id="app" class="wrap"><noscript><div class="noscript-fallback"><img src="../assets/previews/pulse-atompunk.png" alt="Static preview of Pulse rendered in Atompunk" width="800" height="500"><h1>Pulse — Atompunk</h1><p>This interactive specimen requires JavaScript. Pulse is a fictional personal information dashboard: a weather reading for the fictional city of Northbank, twelve energy samples and three system statuses. Its working controls switch temperature units and reporting period, show or hide a travel notice, and reset the scenario.</p><p>All data are fictional. <a href="../styles/atompunk.html">Read the Atompunk monograph</a> · <a href="../showroom.html">Return to the showroom</a> · <a href="../specimens.html">Component specimens</a></p><p class="spec-nav-static">Browse: <a href="pulse-lcars.html" rel="prev">← previous style</a> · <a href="pulse-clinical-futurism.html" rel="next">next style →</a></p></div></noscript></main></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pulse / Atompunk — Interfaces</title>
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/fonts/fonts.css">
+<script defer src="../assets/catalog.js"></script>
+<style>
+/* A fictional 1957 appliance. All materials are procedural CSS/SVG.
+   No image files, web fonts, libraries or network requests. */
+:root {
+  color-scheme: light;
+  --ink:#233d3a; --muted:#52645b; --cream:#f1e5c7;
+  --enamel:#397f7d; --coral:#b84631; --amber:#f3be65;
+  --noise:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath fill='%23808080' filter='url(%23n)' d='M0 0h180v180H0z'/%3E%3C/svg%3E");
+  --chrome:linear-gradient(180deg,#f8f6e8 0%,#a7ada9 8%,#f8f8ee 19%,#d1d1c5 36%,#777f7b 48%,#e0e0d5 51%,#afb2a9 67%,#f8f3df 88%,#81877d 100%);
+  font-family:'Arial Narrow','Helvetica Neue',Arial,sans-serif;
+  font-synthesis:none;
+}
+*{box-sizing:border-box} body{margin:0;min-height:100vh;background:#153a38;background-image:radial-gradient(ellipse at 50% 5%,#5c7970 0,transparent 58%),linear-gradient(140deg,#2c4a43,#142e2d);color:var(--ink);padding:30px 24px 24px;display:grid;align-content:center;justify-items:center;gap:14px}
+body::before{content:"";position:fixed;inset:0;background-image:var(--noise);opacity:.11;mix-blend-mode:soft-light;pointer-events:none}
+button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}button:focus-visible{outline:3px solid #183f83;outline-offset:5px}button:disabled{cursor:default}
+.console{width:min(1180px,100%);position:relative;isolation:isolate;border-radius:49px 49px 36px 36px;padding:13px;background:var(--chrome);box-shadow:0 3px 1px #e3e1cc inset,0 -3px 2px #565e56 inset,0 12px 0 -3px #162c28,0 26px 52px #071c1bb3,0 50px 90px -24px #061a19;}
+.shell{position:relative;isolation:isolate;overflow:hidden;border-radius:38px 38px 25px 25px;padding:24px 28px 20px;background:radial-gradient(ellipse at 24% 0%,#b1d0b1aa,transparent 44%),linear-gradient(168deg,#6eaca1 0%,#397f7d 27%,#397f7d 61%,#1e5352 100%);border:1px solid #28534f;box-shadow:inset 0 2px 3px #dce5c5b0,inset 0 -3px 8px #183e3c,inset 2px 0 2px #c5debf88}
+.shell::before,.face::before,.paper::before,.bakelite::before{content:"";position:absolute;inset:0;border-radius:inherit;background-image:var(--noise);mix-blend-mode:multiply;pointer-events:none;z-index:2;opacity:.13}
+.shell::after{content:"";pointer-events:none;position:absolute;inset:0;border-radius:inherit;background:linear-gradient(125deg,#fff3d928,transparent 24%,transparent 80%,#091e1d28);z-index:3}
+.brand{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:0 5px 20px;color:#fff4d9;text-shadow:0 1px 1px #154a47}
+.brandmark{display:flex;align-items:center;gap:17px}.atom{width:78px;height:63px;flex-shrink:0;filter:drop-shadow(0 2px 1px #183e3c88)}
+.wordmark{margin:0;font:italic 900 clamp(42px,6.1vw,76px)/.8 'Arial Black','Helvetica Neue',Arial,sans-serif;letter-spacing:-.08em;transform:skewX(-7deg);text-shadow:0 1px 0 #fef9e5,1px 3px 0 #295754,2px 4px 1px #143b39;white-space:nowrap}.brand small{display:block;font-size:10px;font-weight:700;letter-spacing:.23em;margin:12px 0 0 4px}.model{text-align:right;font-size:11px;letter-spacing:.15em;font-weight:700;line-height:1.55}.model strong{display:block;font:800 24px/1.1 'Arial Narrow',Arial,sans-serif;letter-spacing:.12em}.model .serial{font:10px/1.6 monospace;letter-spacing:.07em;color:#e3e7d2}
+.face{position:relative;isolation:isolate;background:radial-gradient(ellipse at 25% 0%,#fff5d8 0,transparent 70%),linear-gradient(160deg,#e9dfc4,#ded0ad);border:1px solid #807b63;border-radius:17px 17px 11px 11px;padding:20px;box-shadow:0 0 0 3px #163f3c,0 0 0 5px #a5b7a4,inset 0 2px 3px #ffffed,inset 0 -3px 6px #b29e79;}
+.face::before{opacity:.16;mix-blend-mode:multiply;z-index:-1}
+.toprail{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 14px;padding:0 24px 11px;border-bottom:1px solid #9a9e85;box-shadow:0 1px 0 #fff4d4;font-size:10px;letter-spacing:.13em;font-weight:800;text-transform:uppercase;position:relative}.toprail .date{font:11px monospace;letter-spacing:.06em;color:#4f6259;text-align:right}.screw{width:13px;height:13px;position:absolute;border-radius:50%;background:var(--chrome);border:1px solid #818b7d;box-shadow:0 1px 2px #3e554580,inset 0 0 1px #fff}.screw::after{content:"";position:absolute;left:2px;right:2px;top:5px;height:2px;background:#627269;transform:rotate(-30deg);box-shadow:0 1px 0 #edf0db}.toprail .screw:first-child{left:1px;top:0}.toprail .screw:last-child{right:1px;top:0}
+.instruments{display:grid;grid-template-columns:1fr 1.16fr;gap:17px;align-items:stretch}
+.module{min-width:0;position:relative;border-radius:13px;padding:12px;background:linear-gradient(155deg,#dbdfcd,#a7b3a5 42%,#cbd0bd 75%,#9ba79a);border:1px solid #829284;box-shadow:0 2px 3px #56695366,inset 0 1px 2px #fffce5,inset 0 -2px 3px #7f9285;}
+.module-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 1px 11px;text-transform:uppercase;letter-spacing:.11em;font-weight:900;font-size:12px;text-shadow:0 1px #eef0d7}.module-head .number{font:11px monospace;color:#4a6257;letter-spacing:.08em}.module-head h2{font:inherit;margin:0}.module-head .modelcode{font:9px monospace;letter-spacing:0;color:#51665a}
+.bezel{position:relative;background:var(--chrome);padding:7px;border-radius:14px;border:1px solid #7d8b7d;box-shadow:0 3px 4px #203b3650,inset 0 1px 1px #fffff2}.glass{position:relative;border-radius:8px;background:#dedac0;border:2px solid #445b52;overflow:hidden;box-shadow:inset 0 3px 10px #283f3a5c;}.glass::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(125deg,#fffdf12b 0%,#fffdf10e 27%,transparent 28%,transparent 65%,#fffdf10d 66%,transparent 82%);box-shadow:inset 0 0 18px #3c493c44;border-radius:inherit;z-index:3}
+.gauge{display:block;width:100%;height:auto;max-height:270px;aspect-ratio:430/258}.gauge text{fill:#283e39}.gauge .dial-label{font-size:10px;letter-spacing:1.2px;font-weight:bold}.gauge .dial-value{font-size:29px;font-weight:900;letter-spacing:-1px;font-variant-numeric:tabular-nums}.gauge .dial-unit{font-size:11px;font-weight:700;letter-spacing:2px}.needle{transform-origin:215px 192px;transition:transform .32s cubic-bezier(.15,.85,.25,1.1);filter:drop-shadow(1px 2px 1px #423b3266)}
+.weather-foot{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:12px 2px 2px}.condition{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.06em}.humidity{display:block;font:10px/1.8 monospace;color:#4b6158;letter-spacing:.02em}
+.keyset{display:flex;gap:5px}.key{min-width:43px;min-height:39px;padding:7px 12px;border:1px solid #6f7868;border-radius:6px;background:linear-gradient(#fff3d5,#e8d9b2 53%,#c4b38c);box-shadow:inset 0 1px 1px #fffcea,inset 0 -1px 1px #b1a17f,0 3px 0 #807d69,0 4px 4px #30453c44;font-weight:900;font-size:12px;letter-spacing:.05em;text-shadow:0 1px #fffae4;position:relative;transition:transform .08s,box-shadow .08s;}.key:hover{filter:brightness(1.045)}.key:active,.key[aria-pressed=true]{transform:translateY(2px);box-shadow:inset 0 2px 4px #4e291c55,0 1px 0 #7f6550}.key[aria-pressed=true],.key.primary{color:#fff3d1;background:linear-gradient(#d67a56,#b64c33 57%,#953b29);border-color:#873d29;text-shadow:0 1px #793421;box-shadow:inset 0 1px 1px #f4ae81,0 2px 0 #764b37,0 3px 4px #30453c44}.key[aria-pressed=true]{box-shadow:inset 0 2px 4px #5e291e88,0 1px 0 #704333}
+.energy-top{display:grid;grid-template-columns:1fr auto;align-items:center;gap:16px;margin-bottom:12px}.counter-frame{border-radius:8px;padding:5px;background:var(--chrome);border:1px solid #73857a;box-shadow:0 2px 2px #354a3c55}.counter{position:relative;background:linear-gradient(#1b302c,#314139 47%,#162c29 49%,#243a31 70%,#1c302c);border:1px solid #172e2a;border-radius:5px;min-height:63px;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 11px;box-shadow:inset 0 4px 8px #091a17a0;color:#f5d399}.counter::after{content:"";position:absolute;inset:0;background:linear-gradient(160deg,#fff9d91b,transparent 40%);border-radius:inherit;pointer-events:none}.counter-output{display:flex;gap:2px;align-items:center;font:700 clamp(22px,3.8vw,40px)/1 'Courier New',monospace;letter-spacing:-.06em;white-space:nowrap;font-variant-numeric:tabular-nums;text-shadow:0 0 8px #f5c66740}.counter-unit{font-size:11px;font-weight:bold;letter-spacing:.08em;align-self:end;margin-bottom:4px}.range-control{display:flex;align-items:center;gap:5px}.selector{border:0;background:transparent;padding:0;display:grid;justify-items:center;gap:4px;min-width:88px}.selector .knob-ring{position:relative;display:grid;place-items:center;width:66px;height:66px;border-radius:50%;background:var(--chrome);box-shadow:0 2px 3px #354c425e;border:1px solid #72857a}.knob{position:relative;width:55px;height:55px;border-radius:50%;display:block;background:repeating-conic-gradient(from 2deg,#27332e 0deg 4deg,#4c5344 4deg 8deg);box-shadow:inset 0 2px 3px #737669,inset 0 -2px 5px #121e1a,0 2px 3px #233e36;transition:transform .2s ease;transform:rotate(-42deg)}.knob::before{content:"";position:absolute;inset:6px;border-radius:50%;background:radial-gradient(circle at 30% 15%,#7b8070,#414b3f 45%,#202e29 100%);border:1px solid #28372f;box-shadow:0 0 0 1px #73796a}.knob::after{content:"";position:absolute;top:5px;left:calc(50% - 2px);width:4px;height:18px;background:#eee3c5;border-radius:1px;box-shadow:0 1px 2px #142b27}.selector[aria-pressed=true] .knob{transform:rotate(42deg)}.selector-label{font-size:9px;font-weight:bold;letter-spacing:.1em;white-space:nowrap}.selector .period{color:#b84631;text-decoration:underline;text-underline-offset:2px}
+.paper{position:relative;isolation:isolate;background:radial-gradient(ellipse at 40% 0%,#fff5d8,#eee2be);border:1px solid #959c83;box-shadow:inset 0 2px 7px #60705930;border-radius:4px;padding:8px 8px 5px}.paper::before{opacity:.19;z-index:-1}.chart{display:block;width:100%;height:auto;aspect-ratio:440/176;max-height:220px}.chart text{font:10px 'Courier New',monospace;fill:#3d5c53}.chart .gridline{stroke:#8a9e8a;stroke-width:.7;opacity:.65}.chart .bar{fill:#347776;stroke:#2c625e;stroke-width:.8;transition:y .25s,height .25s}.chart .peak{fill:#be563c;stroke:#9c452f}.energy-foot{display:flex;align-items:center;justify-content:space-between;gap:5px;margin:11px 1px 2px;font:10px monospace;color:#405b52;letter-spacing:.04em}.energy-foot strong{color:#293e37;letter-spacing:.07em}
+.lower{display:grid;grid-template-columns:1fr 1.16fr;gap:17px;margin-top:18px;align-items:stretch}.service{border-top:1px solid #aeb19a;padding:10px 0 0;min-width:0}.lower h2{font-size:10px;letter-spacing:.16em;margin:0 0 9px;text-transform:uppercase;font-weight:900}.lamps{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.station{text-align:center;border-right:1px solid #b1ae92;padding:4px 4px 0}.station:last-child{border:0}.lamp-ring{width:40px;height:40px;margin:auto auto 7px;display:grid;place-items:center;border-radius:50%;background:var(--chrome);border:1px solid #788779;box-shadow:0 2px 3px #53675955,inset 0 1px #fff}.lamp{width:29px;height:29px;border-radius:50%;position:relative;background:radial-gradient(circle at 36% 27%,#eff0b3 0%,#a6cb86 18%,#679b60 50%,#315f40 83%,#243f2b 100%);border:1px solid #375b40;box-shadow:inset 0 2px 2px #def2bf66,0 0 10px #8abe7340}.lamp::after{content:"";position:absolute;inset:3px;border-radius:50%;background:repeating-linear-gradient(45deg,transparent 0 2px,#1b351f22 2px 3px),repeating-linear-gradient(-45deg,transparent 0 2px,#e6f4c51f 2px 3px);pointer-events:none}.lamp.warning{background:radial-gradient(circle at 35% 25%,#fff5b4 0%,#f4c35d 22%,#e28e30 55%,#8d451a 88%);border-color:#8c4c27;box-shadow:0 0 11px #e4a24775}.lamp.dim{background:radial-gradient(circle at 35% 25%,#ad9d68,#8a6c38 55%,#514129);box-shadow:none}.station-name{display:block;font-size:11px;font-weight:900;letter-spacing:.06em}.station-status{display:block;font:9px/1.6 monospace;letter-spacing:.01em;color:#4a6253}.station-status.warning-text{color:#943b23;font-weight:bold}
+.notice{position:relative;display:flex;align-items:center;gap:13px;min-width:0;border:1px solid #934c37;background:radial-gradient(ellipse at 0% 0%,#dc8962,transparent 65%),linear-gradient(150deg,#ba563d,#a53d2b);color:#fff4d4;border-radius:9px 24px 9px 9px;padding:13px 15px;box-shadow:inset 0 1px 2px #f4b184,inset 0 -2px 4px #6f2e2470,0 2px 3px #6f462b33}.notice::before{content:"";position:absolute;inset:0;background:var(--noise);mix-blend-mode:multiply;opacity:.11;border-radius:inherit;pointer-events:none}.burst{width:42px;height:42px;flex-shrink:0}.notice-text{min-width:0;flex:1}.notice h2{font-size:10px;letter-spacing:.17em;margin:0 0 5px}.notice p{font-size:clamp(16px,2.1vw,25px);font-weight:800;line-height:1.08;letter-spacing:-.025em;margin:0}.notice small{display:block;margin-top:6px;font-size:10px;line-height:1.3;letter-spacing:.03em;color:#fff0ce}.notice .key{white-space:nowrap;min-width:50px;padding:9px;color:#3b4e42;font-size:10px;text-shadow:0 1px #fffae4}.notice.acknowledged{background:linear-gradient(150deg,#d9d3b3,#c7c7a6);border-color:#929a7c;color:#304d41;box-shadow:inset 0 1px #f5edcf,0 2px 3px #53634b33}.notice.acknowledged small{color:#486156}.notice.acknowledged .burst{opacity:.6}
+.bottomrail{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:18px;padding:10px 0 0;border-top:1px solid #aaa88e;box-shadow:0 -1px #f7ebcd}.grille{width:114px;height:21px;flex-shrink:0;border-radius:5px;background:radial-gradient(circle at 2px 2px,#2e4a42 0 1.1px,#738375 1.3px,transparent 1.9px) 0 0/5px 5px;background-color:#a1ac94;box-shadow:inset 0 2px 4px #4e665f88;border:1px solid #8e9a80}.plate{text-align:center;color:#4c6154;font:9px/1.5 monospace;letter-spacing:.09em}.plate b{color:#2e493e}.reset{font-size:10px;min-height:35px;padding:6px 12px}.bottom-label{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:17px 4px 0;font:10px monospace;color:#f3e8cd;letter-spacing:.06em;text-shadow:0 1px #153d3a}.power{display:flex;align-items:center;gap:7px}.power i{width:8px;height:8px;background:#d6e5a0;border-radius:50%;box-shadow:0 0 7px #c8e798,0 0 0 2px #173f3b}.outside{font:11px/1.5 'Courier New',monospace;letter-spacing:.055em;text-align:center;color:#d9e3ce;max-width:100%;margin:0}
+.sr-only{position:absolute;width:1px;height:1px;clip:rect(0,0,0,0);white-space:nowrap;overflow:hidden}
+@media (max-width:800px){body{padding:18px 12px}.console{padding:9px;border-radius:31px}.shell{padding:20px 17px 15px;border-radius:23px}.face{padding:15px}.brand{padding-bottom:17px}.atom{width:54px;height:48px}.brandmark{gap:9px}.brand small{font-size:8px;letter-spacing:.11em}.model{font-size:9px}.model strong{font-size:18px}.instruments,.lower{gap:11px}.module{padding:9px}.module-head{font-size:10px;letter-spacing:.07em}.module-head .modelcode{display:none}.energy-top{gap:7px}.range-control{gap:2px}.selector{min-width:58px}.selector .knob-ring{width:50px;height:50px}.knob{width:41px;height:41px}.knob::after{height:13px;top:4px}.knob::before{inset:5px}.counter{min-height:51px;padding:6px}.counter-unit{font-size:9px}.notice{gap:8px;padding:10px}.burst{width:30px;height:30px}}
+@media (max-width:620px){body{align-content:start;padding:12px 8px 20px}.console{border-radius:25px;padding:7px}.shell{border-radius:19px;padding:15px 12px 12px}.face{padding:12px;border-radius:10px}.brandmark{gap:7px}.atom{width:40px;height:38px}.wordmark{font-size:44px}.brand small{font-size:6.5px;letter-spacing:.09em;margin-top:8px}.model{font-size:8px;letter-spacing:.06em}.model strong{font-size:15px}.model .serial{display:none}.toprail{padding:0 16px 9px;font-size:8px;letter-spacing:.05em}.toprail .date{font-size:8px}.toprail .screw{width:10px;height:10px}.screw::after{top:3px}.instruments,.lower{grid-template-columns:1fr;gap:12px}.module-head{font-size:11px}.gauge{max-height:none}.counter-output{font-size:35px}.counter{min-height:57px}.range-control{gap:4px}.selector{min-width:70px}.selector .knob-ring{width:60px;height:60px}.knob{width:49px;height:49px}.lower{margin-top:13px}.notice p{font-size:21px}.bottomrail{margin-top:14px;gap:8px}.grille{width:51px;height:18px}.plate{font-size:8px;letter-spacing:.02em}.reset{padding:6px 9px}.bottom-label{font-size:8px;letter-spacing:0}.outside{font-size:9px}.key{min-height:44px}.reset{min-height:36px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}
+
+/* Site specimen navigation (matches assets/specimen.css .spec-nav, themed to this console). */
+.spec-nav{display:flex;align-items:center;gap:.45rem;flex-wrap:wrap;padding:.55rem 0;border-bottom:1px solid #f1e5c74d;margin-bottom:1rem;font-size:.78rem;width:min(1180px,100%)}
+.spec-nav a{text-decoration:none;border:1px solid #f1e5c766;padding:.32rem .6rem;background:#f1e5c714;color:#f1e5c7;border-radius:3px}
+.spec-nav a:hover{text-decoration:underline;text-underline-offset:.2em}
+.spec-nav a[aria-current=page]{background:#f3be65;color:#233d3a;border-color:#f3be65;text-decoration:none}
+.spec-nav .pos{margin-left:auto;font-size:.66rem;letter-spacing:.08em;text-transform:uppercase;color:#f1e5c7aa}
+
+</style>
+</head>
+<body class="atompunk" data-style="atompunk" data-app="pulse">
+<nav class="spec-nav" aria-label="Specimen navigation"><a href="pulse-lcars.html" rel="prev">← LCARS-inspired Interfaces</a><a href="pulse-clinical-futurism.html" rel="next">Clinical Futurism →</a><a href="pulse-atompunk.html" aria-current="page">Pulse</a><a href="daily-atompunk.html">The Daily</a><a href="archive-atompunk.html">Archive</a><a href="system-atompunk.html">Design System</a><span class="pos">Atompunk · 40/83</span></nav>
+<main class="console" aria-label="Pulse Atomic Home Monitor, fictional instrument">
+  <div class="shell">
+    <header class="brand">
+      <div class="brandmark">
+        <svg class="atom" viewBox="0 0 90 72" aria-hidden="true"><g transform="translate(45 36)" fill="none" stroke="#fff0c9" stroke-width="2.4"><ellipse rx="38" ry="13" transform="rotate(-25)"/><ellipse rx="38" ry="13" transform="rotate(35)"/><ellipse rx="31" ry="12" transform="rotate(95)"/><circle r="5" fill="#ffd898" stroke="none"/><circle cx="31" cy="-20" r="3.5" fill="#fff0c9" stroke="none"/></g></svg>
+        <div><h1 class="wordmark">PULSE</h1><small>ATOMIC HOME MONITOR</small></div>
+      </div>
+      <div class="model">All-electric <strong>MODEL A-57</strong><span class="serial">SERIES 01 · DOMESTIC INSTRUMENTS</span></div>
+    </header>
+    <div class="face">
+      <div class="toprail"><span class="screw" aria-hidden="true"></span><span>Household information service</span><time class="date" datetime="2026-12-08">08 DEC 2026 / DEMO</time><span class="screw" aria-hidden="true"></span></div>
+      <div class="instruments">
+        <section class="module" aria-labelledby="weather-heading">
+          <div class="module-head"><span class="number">01</span><h2 id="weather-heading">Atmospheric conditions</h2><span class="modelcode">THERMO / A</span></div>
+          <div class="bezel"><div class="glass">
+            <svg id="gauge" class="gauge" viewBox="0 0 430 258" role="img" aria-label="Outside temperature: 12 degrees Celsius">
+              <defs>
+                <radialGradient id="dialPaper" cx="45%" cy="34%" r="78%"><stop offset="0" stop-color="#faf2d5"/><stop offset=".8" stop-color="#e5dfbf"/><stop offset="1" stop-color="#b8bca0"/></radialGradient>
+                <linearGradient id="pin" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3efd6"/><stop offset=".4" stop-color="#75877c"/><stop offset=".7" stop-color="#c6c8b3"/><stop offset="1" stop-color="#485a51"/></linearGradient>
+                <filter id="dialGrain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".55" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+              </defs>
+              <rect width="430" height="258" fill="url(#dialPaper)"/><rect width="430" height="258" filter="url(#dialGrain)" opacity=".105" style="mix-blend-mode:multiply"/>
+              <text class="dial-label" x="215" y="23" text-anchor="middle">PRECISION THERMOMETER</text>
+              <path d="M91 237 A132 132 0 1 1 339 237" fill="none" stroke="#657d70" stroke-width="1"/>
+              <path d="M96.6 235.1 A126 126 0 1 1 333.4 235.1" fill="none" stroke="#314d43" stroke-width="2"/>
+              <path d="M152 82.9 A126 126 0 0 1 278 82.9" fill="none" stroke="#559185" stroke-width="4" opacity=".8"/>
+              <path d="M311.5 111 A126 126 0 0 1 333.4 235.1" fill="none" stroke="#b6533c" stroke-width="4"/>
+              <g id="dialTicks"></g>
+              <text id="dialScale" class="dial-unit" x="215" y="146" text-anchor="middle">°C</text>
+              <g id="needle" class="needle" style="transform:rotate(10deg)"><path d="M211 204 L214 72 Q215 69 216 72 L219 204 Z" fill="#bc4a33" stroke="#843b2d" stroke-width=".6"/><path d="M215 79V199" stroke="#ed9260" stroke-width=".9" opacity=".7"/></g>
+              <circle cx="215" cy="192" r="10" fill="url(#pin)" stroke="#3c554b"/><circle cx="215" cy="192" r="3" fill="#40594e"/>
+              <rect x="161" y="218" width="108" height="31" rx="4" fill="#f7edcb" stroke="#a3ad92"/>
+              <text id="temperature" class="dial-value" x="215" y="242" text-anchor="middle">12°C</text>
+            </svg>
+          </div></div>
+          <div class="weather-foot"><div><span class="condition">Light rain</span><span class="humidity">REL. HUMIDITY 82%</span></div><div class="keyset" role="group" aria-label="Temperature unit"><button type="button" class="key" id="celsius" aria-pressed="true">°C</button><button type="button" class="key" id="fahrenheit" aria-pressed="false">°F</button></div></div>
+        </section>
+        <section class="module" aria-labelledby="energy-heading">
+          <div class="module-head"><span class="number">02</span><h2 id="energy-heading">Electrical consumption</h2><span class="modelcode">WATTMETER / B</span></div>
+          <div class="energy-top">
+            <div class="counter-frame"><div class="counter"><output class="counter-output" id="energyValue" aria-live="polite">003.24</output><span class="counter-unit">kWh</span></div></div>
+            <div class="range-control"><button type="button" id="range" class="selector" aria-label="Show weekly energy consumption" aria-pressed="false"><span class="knob-ring"><span class="knob"></span></span><span class="selector-label"><span id="dayLabel" class="period">DAY</span> / <span id="weekLabel">WEEK</span></span></button></div>
+          </div>
+          <div class="paper"><svg id="chart" class="chart" viewBox="0 0 440 176" role="img" aria-label="Daily energy consumption by two-hour interval, 3.24 kilowatt-hours total"><g id="chartContent"></g></svg></div>
+          <div class="energy-foot"><strong id="periodText">DAILY RECORD</strong><span id="chartUnit">kWh / 2-hour interval</span></div>
+        </section>
+      </div>
+      <div class="lower">
+        <section class="service" aria-labelledby="service-heading"><h2 id="service-heading">03 / Domestic services</h2><div class="lamps">
+          <div class="station"><span class="lamp-ring" aria-hidden="true"><span class="lamp"></span></span><span class="station-name">NETWORK</span><span class="station-status">OPERATIONAL</span></div>
+          <div class="station"><span class="lamp-ring" aria-hidden="true"><span class="lamp"></span></span><span class="station-name">HEATING</span><span class="station-status">OPERATIONAL</span></div>
+          <div class="station"><span class="lamp-ring" aria-hidden="true"><span class="lamp warning" id="transitLamp"></span></span><span class="station-name">TRANSIT</span><span class="station-status warning-text" id="transitStatus">DELAY +15 MIN</span></div>
+        </div></section>
+        <section class="notice" id="notice" aria-labelledby="notice-heading">
+          <svg class="burst" viewBox="0 0 50 50" aria-hidden="true"><g stroke="currentColor" stroke-width="1.6"><path d="M25 1V49M1 25H49M8 8L42 42M8 42L42 8"/><path d="M25 6L29 21L44 25L29 29L25 44L21 29L6 25L21 21Z" fill="currentColor" stroke="none"/></g></svg>
+          <div class="notice-text"><h2 id="notice-heading">04 / Travel bulletin</h2><p id="noticeText" aria-live="polite">Rail delay: 15 min.</p><small id="noticeDetail">Attention required · simulated disruption</small></div>
+          <button type="button" class="key" id="ack" aria-pressed="false" aria-label="Acknowledge travel bulletin">ACK</button>
+        </section>
+      </div>
+      <footer class="bottomrail"><span class="grille" aria-hidden="true"></span><div class="plate"><b>PULSE ELECTRONICS CORPORATION</b><br>INSTRUMENT NO. A57-0048 · PATENT PENDING</div><button class="key reset" type="button" id="reset">RESET</button></footer>
+    </div>
+    <div class="bottom-label"><span class="power"><i aria-hidden="true"></i> POWER / ON</span><span>AC 110–120 V · 60 CYCLES</span><span>MADE FOR TOMORROW · A57</span></div>
+  </div>
+  <p class="outside">INTERFACES / ATOMPUNK STUDY — FICTIONAL DATA, FUNCTIONAL CONTROLS</p>
+</main>
+<noscript><div class="noscript-fallback" style="width:min(1180px,100%);color:#f1e5c7"><img src="../assets/previews/pulse-atompunk.png" alt="Static preview of Pulse rendered in Atompunk" width="800" height="500"><h1 style="font-size:1.4rem">Pulse — Atompunk</h1><p>Enable JavaScript to change units, switch periods and acknowledge the bulletin. Pulse is a fictional personal information dashboard: a weather reading for the fictional city of Northbank, twelve energy samples and three system statuses.</p><p>All data are fictional. <a href="../styles/atompunk.html" style="color:#f3be65">Read the Atompunk monograph</a> · <a href="../showroom.html" style="color:#f3be65">Return to the showroom</a> · <a href="../specimens.html?style=atompunk" style="color:#f3be65">Component specimens</a></p></div></noscript>
+<script>
+/* All data are deterministic fixtures. Presentation stays independent. */
+(()=>{
+  const $=id=>document.getElementById(id);
+  const NS='http://www.w3.org/2000/svg';
+  const day=[.12,.10,.08,.14,.25,.38,.29,.26,.35,.47,.46,.34]; // sum 3.24
+  const week=[3.04,3.67,2.81,4.12,3.46,3.28,3.24];
+  const state={unit:'C',weekly:false,ack:false};
+  function svg(tag,attrs={},text){const n=document.createElementNS(NS,tag);for(const [k,v] of Object.entries(attrs))n.setAttribute(k,v);if(text!==undefined)n.textContent=text;return n;}
+  function renderGauge(){
+    const ticks=$('dialTicks');ticks.replaceChildren();
+    // Scale -10°C to 30°C; Fahrenheit labels represent the same physical positions.
+    for(let i=0;i<=40;i++){
+      const a=(-110+i*5.5)*Math.PI/180, major=i%10===0, medium=i%5===0, r=120, inner=major?104:medium?109:114;
+      ticks.append(svg('line',{x1:215+Math.sin(a)*r,y1:192-Math.cos(a)*r,x2:215+Math.sin(a)*inner,y2:192-Math.cos(a)*inner,stroke:'#304d43','stroke-width':major?2.3:medium?1.4:.8}));
+      if(major){const n=i-10,v=state.unit==='C'?n:n*9/5+32;ticks.append(svg('text',{x:215+Math.sin(a)*92,y:192-Math.cos(a)*92+4,'text-anchor':'middle','font-size':13,'font-weight':700},String(v).replace('-', '−')));}
+    }
+    const v=state.unit==='C'?'12°C':'53.6°F';
+    $('temperature').textContent=v;$('temperature').setAttribute('font-size',state.unit==='C'?29:23);$('temperature').style.fontSize=state.unit==='C'?'29px':'23px';
+    $('dialScale').textContent='°'+state.unit;$('needle').style.transform='rotate(11deg)';
+    $('gauge').setAttribute('aria-label','Outside temperature: '+(state.unit==='C'?'12 degrees Celsius':'53.6 degrees Fahrenheit'));
+    $('celsius').setAttribute('aria-pressed',String(state.unit==='C'));$('fahrenheit').setAttribute('aria-pressed',String(state.unit==='F'));
+  }
+  function renderEnergy(){
+    const values=state.weekly?week:day, max=state.weekly?5:.5, total=values.reduce((a,b)=>a+b,0), g=$('chartContent');g.replaceChildren();
+    const left=34,right=430,top=15,bottom=145, h=bottom-top,w=right-left;
+    for(let i=0;i<=5;i++){const y=bottom-i*h/5;g.append(svg('line',{x1:left,x2:right,y1:y,y2:y,class:'gridline'}),svg('text',{x:left-6,y:y+3,'text-anchor':'end'},state.weekly?String(i):(i/10).toFixed(1)));}
+    const step=w/values.length;
+    for(let i=0;i<=values.length;i++)g.append(svg('line',{x1:left+i*step,x2:left+i*step,y1:top,y2:bottom,class:'gridline',opacity:'.45'}));
+    values.forEach((v,i)=>{const bh=v/max*h;const rect=svg('rect',{x:left+i*step+step*.16,y:bottom-bh,width:step*.68,height:bh,rx:.5,class:'bar'+(v===Math.max(...values)?' peak':'')});rect.append(svg('title',{},v.toFixed(2)+' kWh'));g.append(rect);});
+    g.append(svg('line',{x1:left,x2:right,y1:bottom,y2:bottom,stroke:'#375d53','stroke-width':1.4}));
+    if(state.weekly){['WED','THU','FRI','SAT','SUN','MON','TUE'].forEach((v,i)=>g.append(svg('text',{x:left+step*(i+.5),y:163,'text-anchor':'middle'},v)));}else{['00','04','08','12','16','20','24'].forEach((v,i)=>g.append(svg('text',{x:left+w*i/6,y:163,'text-anchor':i===0?'start':i===6?'end':'middle'},v)));}
+    $('energyValue').textContent=total.toFixed(2).padStart(6,'0');$('periodText').textContent=state.weekly?'WEEKLY RECORD':'DAILY RECORD';$('chartUnit').textContent=state.weekly?'kWh / day':'kWh / 2-hour interval';
+    $('chart').setAttribute('aria-label',(state.weekly?'Weekly':'Daily')+' energy consumption, '+total.toFixed(2)+' kilowatt-hours total.');
+    $('range').setAttribute('aria-pressed',String(state.weekly));$('range').setAttribute('aria-label',state.weekly?'Show daily energy consumption':'Show weekly energy consumption');$('dayLabel').classList.toggle('period',!state.weekly);$('weekLabel').classList.toggle('period',state.weekly);
+  }
+  function renderNotice(){
+    $('notice').classList.toggle('acknowledged',state.ack);$('transitLamp').classList.toggle('dim',state.ack);$('noticeText').textContent=state.ack?'Bulletin acknowledged.':'Rail delay: 15 min.';$('noticeDetail').textContent=state.ack?'Rail delay remains active (+15 min).':'Attention required · simulated disruption';$('ack').textContent=state.ack?'SHOW':'ACK';$('ack').setAttribute('aria-pressed',String(state.ack));$('ack').setAttribute('aria-label',state.ack?'Show travel bulletin again':'Acknowledge travel bulletin');
+  }
+  $('celsius').addEventListener('click',()=>{state.unit='C';renderGauge()});$('fahrenheit').addEventListener('click',()=>{state.unit='F';renderGauge()});$('range').addEventListener('click',()=>{state.weekly=!state.weekly;renderEnergy()});$('ack').addEventListener('click',()=>{state.ack=!state.ack;renderNotice()});$('reset').addEventListener('click',()=>{Object.assign(state,{unit:'C',weekly:false,ack:false});renderGauge();renderEnergy();renderNotice()});
+  // Same semantic action contract as the apps.js specimens (laboratory sync / scenarios).
+  window.__atompunkDispatch=function(action,value){
+    if(action==='units'&&(value==='c'||value==='C')){state.unit='C';renderGauge()}
+    else if(action==='units'&&(value==='f'||value==='F')){state.unit='F';renderGauge()}
+    else if(action==='range'){state.weekly=(value==='week');renderEnergy()}
+    else if(action==='alerts'){state.ack=!state.ack;renderNotice()}
+    else if(action==='reset'){Object.assign(state,{unit:'C',weekly:false,ack:false});renderGauge();renderEnergy();renderNotice()}
+  };
+  renderGauge();renderEnergy();renderNotice();
+})();
+</script>
+
+<script>
+/* Site integration: same postMessage contract as the apps.js specimens
+   (laboratory synchronisation, scenarios, showroom stage height). */
+(()=>{
+  const origin=location.origin==='null'?'*':location.origin;
+  const post=(type,data)=>{if(parent!==window)parent.postMessage(Object.assign({type},data),origin)};
+  const report=()=>post('interfaces:height',{value:Math.ceil(Math.max(document.documentElement.scrollHeight,document.body?document.body.scrollHeight:0))});
+  window.addEventListener('message',e=>{
+    const m=e.data;if(!m||typeof m!=='object')return;
+    if(m.type==='interfaces:action'&&['reset','range','units','alerts'].includes(m.action)&&window.__atompunkDispatch){
+      window.__atompunkDispatch(m.action,m.value);report();post('interfaces:action',{action:m.action,value:m.value});
+    }
+  });
+  window.addEventListener('resize',report);
+  report();post('interfaces:ready',{});
+})();
+</script>
+</body>
+</html>
