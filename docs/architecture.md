@@ -146,3 +146,9 @@ Only Pulse loads `assets/aqua.css`; the dedicated renderer adapts the supplied o
 ## Swiss supplied Pulse sheet (8 December 2026)
 
 Only Pulse loads `assets/swiss.css`; `swissPulse()` adapts the supplied twelve-column sheet with native CSS subgrids. `swissChart()` and its exact table use canonical twelve-reading data; the week view is labelled illustrative. Shared state, reset and comparison action messaging remain unchanged. The stylesheet is scoped away from the neutral specimen navigation; companions retain their existing implementations.
+
+## Giscardpunk supplied Pulse instrument (8 December 2026)
+
+All five Giscardpunk entries load `assets/giscardpunk.css`, after `retro.css`. The canonical style ID and routes stay `retro`. `giscardPulse()` adapts the supplied amber register, separate seven-segment weather display and working unit knob. SVG digits and exact chart readings derive from shared state; the knob sends the existing units action. Reset and comparison messaging remain shared. Weekly data stays a twelve-interval illustrative sample. Native CSS/SVG texture and symbols are self-contained; neutral navigation retains its existing implementation.
+
+Giscardpunk companions use `giscardArchive()`, `giscardDaily()` and `giscardSystem()` with the same physical housing. Shared filters, record/story selection and saving remain native; component modules reuse the existing demo handlers. The standalone component route uses the same numbered module renderer.

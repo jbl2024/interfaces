@@ -321,3 +321,15 @@ Implemented the review's P0 tier plus its §12 AGENTS.md rules:
 - Adapted the supplied typographic grid, original red mark, large numeric readings, black bars with red peak locator, service register and red travel notice. The canonical twelve-reading arrays and semantic actions remain shared; weekly data is explicitly illustrative. Companion designs are unchanged.
 - Direct-file Chrome at 390/768/1440px: one H1, no horizontal overflow or page errors; keyboard Enter on Fahrenheit, periods, twelve exact rows, notice and reset/closed disclosure pass. Bidirectional Pulse comparison with Braun and reset pass. Narrow/wide screenshots inspected; inherited chart aspect ratio removed to retain the supplied spacing.
 - Pulse preview refreshed in canonical embed mode. Eighteen repository tests, JS syntax, local references and whitespace checks pass. Evidence: `swiss-pulse-verification-2026-12-08.json`. HTTP/subdirectory, screen readers, contrast audit and cross-browser behaviour were not re-tested.
+
+### Giscardpunk supplied Pulse instrument (8 December 2026)
+
+- Adapted the supplied ivory housing, amber register, original seven-segment temperature display, olive service modules and working unit knob. Visible labels are English. The canonical `retro` ID, twelve-reading arrays and semantic actions remain shared; weekly data is explicitly illustrative. Companion designs are unchanged.
+- Direct-file Chrome at 390/768/1440px: one H1, no horizontal overflow or page errors; keyboard Enter on the knob, direct unit selection, correct Fahrenheit digit segments, periods, twelve exact rows, notice and reset/closed disclosure pass. Bidirectional Pulse comparison with Braun and reset pass. Narrow/wide screenshots inspected; inherited chart colours and outer padding corrected.
+- Canonical Pulse embed preview refreshed. Eighteen repository tests, JS syntax, local references and whitespace checks pass. Evidence: `giscardpunk-pulse-verification-2026-12-08.json`. HTTP/subdirectory, full keyboard traversal, screen readers, contrast audit and cross-browser checks were not re-run.
+
+### Giscardpunk companion instruments (8 December 2026)
+
+- Extended Pulse’s ivory housing, amber register, olive modules and tactile keys to Archive, The Daily, Design System and standalone components. The component contents panel precedes the studies on narrow layouts.
+- Direct-file Chrome checks pass at 390/768/1440px: one H1, no horizontal overflow or page errors; Archive/Daily search, empty results, categories, save/saved filtering, inspect/read/return and reset; Archive year sort; all interactive component categories and reset, including keyboard dialog Enter/Escape. All twelve standalone component routes fit at 390px. Narrow/wide screenshots inspected.
+- Bidirectional Archive query, record selection and reset with Braun pass in file mode. Three companion previews refreshed. Eighteen repository tests, JS syntax, local references and whitespace checks pass. Evidence: `giscard-companions-verification-2026-12-08.json`. HTTP/subdirectory, full keyboard traversal, screen readers, contrast audit and cross-browser behaviour were not re-tested.

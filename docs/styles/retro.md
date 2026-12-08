@@ -44,6 +44,11 @@ The terminal display uses VT323 by Peter Hull / The VT323 Project Authors, under
 
 ## Layout and composition
 
+**Supplied Pulse revision (8 December 2026):** all five Giscardpunk entries load `assets/giscardpunk.css` last. `giscardPulse()` adapts `giscardpunk-pulse.html`: ivory housing, a dark instrument face, amber energy screen, separate seven-segment temperature display, olive service modules and a physical control deck. Inline SVG digits and the chart derive from shared state. The working knob toggles units; labelled unit keys provide direct selection. System Helvetica Neue / Arial and Courier New follow the reference; Archive uses an amber record register beside olive query/inspection modules. The Daily uses an amber bulletin beside selection and saved-story information. Design System and standalone components share numbered working register modules and a contents panel. The neutral navigation stays outside the housing. Visible controls and labels are English.
+
+The week view keeps the canonical twelve illustrative readings rather than the supplied seven-day series. Exact values and chart bars use the same array; reset closes the disclosure. The nearest contrast is Braun: compare the period task to see the amber register and separate instrument deck against Braun’s recessed energy display. This remains a speculative software interpretation, not a reconstruction of a named historical product.
+
+
 **Collection finishing pass (8 December 2026):** preserve the service screen, give the reference a contents route. The canonical finishing rules live in `assets/refinements.css`, linked after the existing specimen styles. The reference app has a working twelve-section index, numbered component headings and explicit reset. Shared fixture actions remain in `assets/apps.js`; the publication shell is unaffected.
 
 - Composition profile: `base specimen layout` — the original six styles use the base specimen layout in `assets/specimen.css`.
@@ -116,7 +121,7 @@ Contents links jump to real service sections; Guide opens native instructions. L
 
 ## Application translations
 
-Pulse becomes a numbered weather, energy and system-information service, with no analogue dial. Archive becomes a text-first collection directory with a selected record below its index. The Daily becomes a bulletin with a contents list and a readable story page; abstract thumbnail decoration is removed.
+Pulse pairs an amber energy register with a separate seven-segment weather display and a working unit knob. Archive pairs an amber record directory with olive query and inspection modules. The Daily puts its bulletin on the amber display beside selection and saved-story information. Design System pairs twelve numbered working studies with a contents panel.
 
 The Design System page (`showroom/system-retro.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
