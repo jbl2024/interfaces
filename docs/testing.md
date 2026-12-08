@@ -22,7 +22,7 @@ Inspect typography, hierarchy, alignment, density, material cues and coherence. 
 
 ## Delivery verification
 
-### Homepage redesign (8 December 2026, interfaces-homepage-spec.md)
+### Homepage redesign (8 December 2026, docs/interfaces-homepage-spec.md)
 
 - Follow-up: the catalogue door label "Collection" (introduced on the homepage by the spec) is now used on all 98 editorial pages for a consistent menu; the nav test expects "Collection" everywhere.
 - Follow-up 2: the compact header is now global — all 98 editorial pages share the same masthead markup (publication line, left wordmark, catalogue counts derived from `assets/catalog.js`, single nav row) and the 1440px shell, so the header rules align across pages. Verified: identical header markup on 13 sampled pages (modulo `aria-current`), stats text identical, 0px overflow at 390/1440 on 13 pages, 7 tests pass.
@@ -68,7 +68,7 @@ Inspect typography, hierarchy, alignment, density, material cues and coherence. 
 - Browser-verified in Chromium at 1280×800 and 390px: Pulse, The Daily, Archive and the component specimen render the scene with zero console/page errors; °F toggle and travel-notice toggle work; 0px horizontal overflow at 390px. The three `assets/previews/*-frutiger-aero.png` captures were regenerated (3/3, 0 failures). Seven standard-library tests pass.
 - Not an emulation or pixel-accurate historical reconstruction; graphics are original. Not an accessibility or cross-browser audit.
 
-### Showroom stage and catalogue round (8 December 2026, from interfaces-review.md partially-done items)
+### Showroom stage and catalogue round (8 December 2026, from docs/interfaces-review.md partially-done items)
 
 - Showroom stage: thumbnail style rail with previous/next buttons and ArrowLeft/ArrowRight keys, semantic action replay when switching styles (the action log recorded from `interfaces:action` messages is replayed on the new frame's `interfaces:ready`), and an Inspect panel reading `window.InterfacesStudies` (classification, palette swatches, fonts, composition, provisional Visual DNA bands, monograph/showroom links). Browser-verified in Chromium.
 - Catalogue (`styles.html`): cards use the captured `assets/previews/pulse-<style>.png`; view presets (dense-mono, physical, loose, colourful), sort control (curated / name / recent / similar-to-reference via Euclidean distance over the seven DNA dimensions), and CSV export of the style table. URL parameter mapping (`style-sort`→`sort`, `style-search`→`q`) verified.
@@ -79,7 +79,7 @@ Inspect typography, hierarchy, alignment, density, material cues and coherence. 
 - Full browser scan of all 430 HTML routes: 430 clean, 0 console errors, 0 page errors. Seven standard-library tests pass (`python3 -m unittest discover -s tests -p 'test_*.py'`), covering the rail, replay, inspect, presets, sort, CSV export, previews, A/B toggle, sidebar and lazy-mount markup.
 - Not an accessibility or cross-browser audit; visual review remains separate.
 
-### Review-driven revision (8 December 2026, from interfaces-review.md)
+### Review-driven revision (8 December 2026, from docs/interfaces-review.md)
 
 Implemented the review's P0 tier plus its §12 AGENTS.md rules:
 

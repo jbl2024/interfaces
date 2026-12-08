@@ -27,7 +27,7 @@
 
 No default gradients, glass, pastel-purple palettes, gratuitous shadows, rounded-card grids, excessive hero marketing copy, decorative badges or generic iconography. Exceptions must be justified by the specific visual language (e.g. tactile depth in skeuomorphism). Never turn every application into the same dashboard.
 
-## Mandatory UX and design rules (from interfaces-review.md §12)
+## Mandatory UX and design rules (from docs/interfaces-review.md §12)
 
 - Preserve the publication's neutral editorial shell; isolate specimen visual languages.
 - Treat the visitor's context as Style × Object × Mode. Changing one coordinate must preserve the others where applicable.
