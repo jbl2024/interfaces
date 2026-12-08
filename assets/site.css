@@ -16,7 +16,7 @@
 .sheet-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1.2rem}
 .sheet-card{border:1px solid var(--rule);min-width:0;display:flex;flex-direction:column}
 .sheet-thumb{text-decoration:none}
-.sheet-thumb img{width:100%;aspect-ratio:8/5;object-fit:cover;object-position:top left}
+.sheet-thumb img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:top left}
 .sheet-thumb .meta{display:block;padding:.45rem .6rem .2rem}
 .sheet-actions{display:flex;gap:.9rem;padding:.35rem .6rem .55rem;font-size:.72rem;font-weight:bold;text-transform:uppercase;letter-spacing:.04em;border-top:1px solid var(--rule);margin-top:auto}
 .tab-group{display:flex;gap:.4rem;align-items:end;flex-wrap:wrap}
