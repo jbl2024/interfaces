@@ -38,6 +38,11 @@ Single source of truth: the custom-property block `.swiss` in `assets/specimen.c
 
 ## Layout and composition
 
+**Supplied Pulse revision (8 December 2026):** only `pulse-swiss.html` loads `assets/swiss.css` last. `swissPulse()` adapts `swiss-pulse.html`: a twelve-column sheet, a four-column weather reading beside eight columns of electricity, a lower service register and a red travel notice. The supplied original pulse mark and weather symbol remain inline SVG. System Helvetica Neue / Helvetica / Arial follow the reference; companion designs retain their existing layouts and fonts. The neutral navigation stays outside the sheet.
+
+All semantic actions remain shared. Weekly data keeps the canonical twelve illustrative intervals rather than the supplied seven-day series. Bars, peak interval and exact table derive from the same array; reset closes the disclosure. At narrow widths the sheet becomes six columns and sections stack. The nearest contrast is Newspaper Editorial: compare the same energy-period task to see Swiss’s numeric grid against a publication-led briefing.
+
+
 **Collection finishing pass (8 December 2026):** a working typographic grid, red used as a locator. The canonical finishing rules live in `assets/refinements.css`, linked after the existing specimen styles. The reference app has a working twelve-section index, numbered component headings and explicit reset. Shared fixture actions remain in `assets/apps.js`; the publication shell is unaffected.
 
 - Composition profile: `base specimen layout` — the original six styles use the base specimen layout in `assets/specimen.css`.

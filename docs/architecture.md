@@ -142,3 +142,7 @@ All five Art Deco entries load `assets/art-deco.css` last. Dedicated renderers c
 ## Aqua Pulse supplied window (8 December 2026)
 
 Only Pulse loads `assets/aqua.css`; the dedicated renderer adapts the supplied original SVG/CSS wallpaper and window. Native radio/checkbox changes call the shared semantic actions. Window hide/restore/zoom state is local and resettable, with explicit focus return; it does not extend the comparison domain contract. The exact table and chart use canonical twelve-reading data. The desktop avoids viewport-linked minimum height, and its wallpaper is scoped away from the neutral specimen navigation. Companion layouts are unchanged.
+
+## Swiss supplied Pulse sheet (8 December 2026)
+
+Only Pulse loads `assets/swiss.css`; `swissPulse()` adapts the supplied twelve-column sheet with native CSS subgrids. `swissChart()` and its exact table use canonical twelve-reading data; the week view is labelled illustrative. Shared state, reset and comparison action messaging remain unchanged. The stylesheet is scoped away from the neutral specimen navigation; companions retain their existing implementations.
