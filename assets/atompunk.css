@@ -40,13 +40,6 @@ button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}butto
 @media (max-width:620px){body{align-content:start;padding:12px 8px 20px}.console{border-radius:25px;padding:7px}.shell{border-radius:19px;padding:15px 12px 12px}.face{padding:12px;border-radius:10px}.brandmark{gap:7px}.atom{width:40px;height:38px}.wordmark{font-size:44px}.brand small{font-size:6.5px;letter-spacing:.09em;margin-top:8px}.model{font-size:8px;letter-spacing:.06em}.model strong{font-size:15px}.model .serial{display:none}.toprail{padding:0 16px 9px;font-size:8px;letter-spacing:.05em}.toprail .date{font-size:8px}.toprail .screw{width:10px;height:10px}.screw::after{top:3px}.instruments,.lower{grid-template-columns:1fr;gap:12px}.module-head{font-size:11px}.gauge{max-height:none}.counter-output{font-size:35px}.counter{min-height:57px}.range-control{gap:4px}.selector{min-width:70px}.selector .knob-ring{width:60px;height:60px}.knob{width:49px;height:49px}.lower{margin-top:13px}.notice p{font-size:21px}.bottomrail{margin-top:14px;gap:8px}.grille{width:51px;height:18px}.plate{font-size:8px;letter-spacing:.02em}.reset{padding:6px 9px}.bottom-label{font-size:8px;letter-spacing:0}.outside{font-size:9px}.key{min-height:44px}.reset{min-height:36px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}
 
-/* Site specimen navigation (matches assets/specimen.css .spec-nav, themed to this console). */
-.spec-nav{display:flex;align-items:center;gap:.45rem;flex-wrap:wrap;padding:.55rem 0;border-bottom:1px solid #f1e5c74d;margin-bottom:1rem;font-size:.78rem;width:min(1180px,100%)}
-.spec-nav a{text-decoration:none;border:1px solid #f1e5c766;padding:.32rem .6rem;background:#f1e5c714;color:#f1e5c7;border-radius:3px}
-.spec-nav a:hover{text-decoration:underline;text-underline-offset:.2em}
-.spec-nav a[aria-current=page]{background:#f3be65;color:#233d3a;border-color:#f3be65;text-decoration:none}
-.spec-nav .pos{margin-left:auto;font-size:.66rem;letter-spacing:.08em;text-transform:uppercase;color:#f1e5c7aa}
-
 
 /* Companion applications: the same enclosure, task-specific work areas. */
 body.study.atompunk{--fg:#233d3a;--surface:#eee2be;--edge:#8a9680;--accent:#a13c28;--on-accent:#fff4d4;--focus:#183f83;font:15px/1.5 'Arial Narrow','Helvetica Neue',Arial,sans-serif;display:block;padding:30px 24px;color:var(--fg)}
@@ -92,8 +85,6 @@ body.study.atompunk{--fg:#233d3a;--surface:#eee2be;--edge:#8a9680;--accent:#a13c
 .atompunk .state.warn::before{background:#b84631}
 .atompunk dialog{background:#f1e5c7;color:#233d3a;border:7px double #657a6c;border-radius:10px;max-width:calc(100% - 32px)}
 .atompunk :focus-visible{outline:3px solid #183f83;outline-offset:4px}
-.atompunk .spec-nav a{color:#f1e5c7}.atompunk .spec-nav a[aria-current=page]{color:#233d3a}
-.atompunk .spec-nav .pos{color:#e1e7d4}
 .atompunk .outside{margin-top:18px}
 @media(max-width:800px){body.study.atompunk{padding:18px 12px}.atompunk .atomic-records{grid-template-columns:1fr}.atompunk .system-grid{grid-template-columns:1fr 1fr}.atompunk .brand{flex-wrap:wrap}.atompunk .model{text-align:left}}
 @media(max-width:620px){body.study.atompunk{padding:12px 8px 20px}.atompunk .article-list,.atompunk .system-grid{grid-template-columns:1fr}.atompunk .atomic-module,.atompunk .atomic-edition,.atompunk .component-demo{padding:12px}.atompunk .brand .wordmark{font-size:36px}.atompunk .model{display:none}.atompunk .data-row{flex-wrap:wrap}.atompunk .filter{display:grid;grid-template-columns:1fr}.atompunk .filter label{min-width:0;width:100%}.atompunk .filter input,.atompunk .filter select{width:100%}.atompunk .article-list article:first-child{grid-row:auto}}

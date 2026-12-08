@@ -102,3 +102,54 @@
 
 .search-result p{font-size:.875rem;color:var(--muted)}
 #global-search{max-width:42rem;min-height:2.75rem}
+
+/* Stage 04 layout modes (docs/interfaces-ux-implementation-guide.md §5):
+   browse pages use the full defined width, reading pages a narrower measure,
+   workspace (Compare) the full available width with a compact shell. */
+.shell{max-width:1600px}
+body.reading .shell{max-width:1240px}
+body.workspace .shell{max-width:none;padding:0 clamp(12px,1.5vw,24px)}
+body.workspace .intro{display:flex;align-items:baseline;gap:1rem;flex-wrap:wrap;padding-block:16px}
+body.workspace .intro h1{font-size:clamp(1.6rem,2.2vw,2rem);margin:0}
+body.workspace .intro .lede{margin:0}
+body.workspace .intro .action{margin-left:auto}
+.lab-toolbar{margin:.6rem 0}
+.lab-toolbar .toolbar{margin:.4rem 0}
+.compare-bar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;margin:.6rem 0 .4rem}
+.compare-bar .ab-toggle{display:inline-flex}
+.compare .pane-open{font-size:.75rem;font-weight:bold;text-transform:uppercase;letter-spacing:.04em;margin-left:.6rem}
+.pane-head{display:flex;align-items:baseline;gap:.4rem;margin-bottom:.4rem}
+.pane-head h2{font-size:1.05rem;margin:0}
+#experiment-state{font-size:.75rem;color:var(--muted);margin:0}
+@media(max-width:899px){
+  .compare{grid-template-columns:minmax(0,1fr)}
+  .compare.show-left>div:last-child,.compare.show-right>div:first-child{display:none}
+  body.workspace .intro .action{margin-left:0}
+}
+
+/* Stage 05/06 specimen shell + monograph plates (scoped, publication only). */
+.showroom .sheet-grid[data-view="gallery"]{grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:24px 16px}
+.showroom .sheet-grid[data-view="contact"]{grid-template-columns:repeat(auto-fill,minmax(min(100%,215px),1fr));gap:16px 12px}
+.showroom .sheet-grid[data-view="gallery"] .sheet-thumb img{aspect-ratio:8/5;object-fit:contain;background:#e9e7df}
+@media(max-width:600px){.showroom .sheet-grid[data-view="contact"]{grid-template-columns:repeat(auto-fill,minmax(min(100%,140px),1fr))}}
+.page-monograph .mono-meta{margin:0 0 1.2rem}
+.page-monograph .mono-meta dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:.3rem 1.4rem;margin:0}
+.page-monograph .mono-meta dt{font-size:.68rem;text-transform:uppercase;color:var(--muted);font-family:var(--mono)}
+.page-monograph .mono-meta dd{margin:0 0 .5rem}
+.specimen-plates{margin:0 0 1.6rem}
+.specimen-plates .plates-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:20px}
+.specimen-plates figure{margin:0;min-width:0}
+.specimen-plates img{display:block;width:100%;aspect-ratio:8/5;object-fit:contain;background:#e9e7df;border:1px solid var(--rule)}
+.specimen-plates figcaption{margin-top:.4rem;font-size:.85rem}
+.specimen-plates figcaption .meta{display:block}
+.specimen-plates .plate-actions{display:flex;gap:1.2rem;flex-wrap:wrap;margin-top:1rem;font-size:.85rem;font-weight:bold}
+.page-monograph .article-layout{grid-template-columns:200px minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:start}
+.page-monograph .article-copy{max-width:70ch;min-width:0}
+.page-monograph .contents-rail{font-size:.85rem}
+.page-monograph .contents-rail ul{list-style:none;padding:0;margin:0 0 1.2rem}
+.page-monograph .contents-rail li{margin:.3rem 0}
+@media(max-width:900px){
+  .page-monograph .article-layout{grid-template-columns:minmax(0,1fr)}
+  .page-monograph .contents-rail{border-top:1px solid var(--rule);padding-top:.8rem}
+  .page-monograph .contents-rail ul{display:flex;flex-wrap:wrap;gap:.3rem 1rem}
+}

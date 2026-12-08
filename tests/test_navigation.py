@@ -97,7 +97,7 @@ class NavigationContractTests(unittest.TestCase):
             style, body = m.group(1), m.group(2)
             # find the app of the enclosing section
             section = sheet[:m.start()].rsplit('data-app-section="', 1)[1].split('"', 1)[0]
-            self.assertIn(f'href="showroom/{section}-{style}.html"', body, (section, style))
+            self.assertIn(f'class="sheet-thumb" href="showroom/{section}-{style}.html"', body, (section, style))
             self.assertIn(f'href="laboratory.html?app={section}&amp;left={style}"', body, (section, style))
 
     def test_lab_panes_use_embed_mode(self):
@@ -138,7 +138,7 @@ class NavigationContractTests(unittest.TestCase):
 
     def test_publication_pages_have_layout_mode(self):
         browse = ['index.html', 'styles.html', 'showroom.html', 'collections.html',
-                  'timeline.html', 'search.html', 'specimens.html', 'journal.html', 'about.html']
+                  'timeline.html', 'search.html', 'specimens.html', 'journal.html']
         for name in browse:
             body = re.search(r'<body[^>]*class="([^"]*)"', (ROOT / name).read_text()).group(1)
             self.assertIn('browse', body, name)

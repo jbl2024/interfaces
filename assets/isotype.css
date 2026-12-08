@@ -9,7 +9,6 @@ body.isotype h1,body.isotype h2,body.isotype h3,body.isotype .brand{font-family:
 body.isotype button,body.isotype input,body.isotype select{font-family:var(--body);border-radius:0;font-weight:400}
 body.isotype button{border:1px solid var(--ink);background:transparent;color:var(--ink);box-shadow:none;padding:8px 12px;min-height:44px}
 body.isotype button[aria-pressed=true],body.isotype .actions button[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
-body.isotype .spec-nav{font:11px/1.5 var(--body);border-bottom:1px solid var(--rule);padding-bottom:12px;margin-bottom:20px}
 body.isotype .section-title{font-family:var(--body);border:0;padding:0;text-transform:none;letter-spacing:0;font-size:inherit}
 body.isotype .picto-chart{display:grid;gap:0;min-width:0}
 body.isotype .metric.temperature{font-family:var(--sans);font-size:67px;letter-spacing:-.09em;margin:0;font-weight:500;line-height:1}

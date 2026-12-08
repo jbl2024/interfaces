@@ -9,10 +9,6 @@
 .her a{color:inherit;text-underline-offset:3px}
 .her .wrap{width:100%;padding:0;max-width:1180px}
 .her h1,.her h2,.her p{overflow-wrap:break-word}
-.her .spec-nav{display:flex;flex-wrap:wrap;gap:6px 18px;border:0;margin:0 0 16px;padding:0;align-items:center;font-size:11px}
-.her .spec-nav a{border:0;background:none;color:#554536;padding:4px 0;border-radius:0;text-transform:none;font:inherit}
-.her .spec-nav a[aria-current=page]{color:#712c24;border-bottom:1px solid currentColor}
-.her .spec-nav .pos{color:#554536;font-size:10px}
 .her .wordmark{font-family:var(--font);text-decoration:none}
 .her .screen-header .date{margin:0}
 .her .notice{background:transparent;border-radius:0;margin:0;font:inherit;color:var(--ink)}
@@ -121,7 +117,7 @@
 .her .noscript-fallback img{max-width:100%;height:auto}
 .her [hidden]{display:none!important}
 @media(max-width:1000px){.her .her-library{grid-template-columns:200px minmax(0,1fr)}.her .her-inspector{grid-column:2;border-top:1px solid var(--rule);border-left:0}}
-@media(max-width:850px){.her .her-edition{grid-template-columns:1fr}.her .her-feature{min-height:330px}.her .her-feature h2{font-size:34px}.her .spec-nav .pos{flex-basis:100%}}
+@media(max-width:850px){.her .her-edition{grid-template-columns:1fr}.her .her-feature{min-height:330px}.her .her-feature h2{font-size:34px}}
 @media(max-width:650px){.her .her-heading,.her .her-reading-controls,.her .specimen{padding:24px 18px}.her .her-heading h1,.her .reference-mast h1{font-size:30px}.her .her-library{grid-template-columns:minmax(0,1fr)}.her .her-inspector{grid-column:auto}.her .her-query{border-right:0;border-bottom:1px solid var(--rule);padding:24px 18px}.her .her-records,.her .her-inspector{padding:24px 18px}.her .her-feature{padding:28px 24px}.her .her-stories{padding:10px 18px 24px}.her .system-grid{grid-template-columns:minmax(0,1fr)}.her .filter{display:block}.her .filter label{display:flex;flex-direction:column;align-items:start;margin-bottom:16px;min-width:0}.her .detail{padding:24px 18px}.her .data-row{gap:10px}.her .data-row>button{padding:7px 9px!important}.her .colophon{flex-wrap:wrap}}
 /* Continuous reference chapters, rather than boxed cards inherited from the base. */
 .her .system-grid{align-items:stretch}

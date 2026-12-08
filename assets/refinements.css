@@ -359,8 +359,6 @@
 .macintosh .component-demo{background:#fff;border:2px solid #111;box-shadow:3px 3px #111;padding:22px}
 .macintosh .reference-mast{background:#fff;border:2px solid #111;padding:25px;box-shadow:3px 3px #111}
 .macintosh .reference-index{background:#fff;border:2px solid #111;padding:16px}
-/* 22 — NeXTSTEP: dock-like command rail, bevelled browser, persistent inspector. */
-.nextstep .study-heading,.nextstep .footer,.nextstep .spec-nav{color:#fff}
 .nextstep .study-heading h1{font-size:clamp(2.6rem,5vw,4rem);font-weight:600;letter-spacing:-.04em}
 .nextstep .study-contents a{background:#303033;color:#fff;border:3px outset #8c8c8d;padding:12px;text-decoration:none}
 .nextstep .main-window,.nextstep .inspector-window,.nextstep .record-browser,.nextstep .record-inspector,.nextstep .command-window,.nextstep .desktop-window{background:#c5c5c5;color:#111;border:3px outset #ddd;padding:24px;box-shadow:4px 4px #29292b}
@@ -369,9 +367,6 @@
 .nextstep .component-demo>h2{background:#222;color:white;margin:-19px -19px 0;padding:10px 12px;font-size:.95rem;font-weight:600}
 .nextstep .reference-mast{color:white;border-color:#aaa}
 .nextstep .reference-index{background:#333;color:white;padding:18px;border:2px outset #999}
-.nextstep .spec-nav a{background:#333;border-color:#aaa;color:#fff}
-/* 23 — Unix Workstation: Motif-like relief and warm window titles. */
-.unix-workstation .study-heading,.unix-workstation .footer,.unix-workstation .spec-nav{color:#fff}
 .unix-workstation .study-heading h1{font-size:clamp(2.6rem,5vw,4rem);font-weight:600}
 .unix-workstation .workstation-status,.unix-workstation .workstation-panes>.study-section,.unix-workstation .record-browser,.unix-workstation .record-inspector,.unix-workstation .command-window,.unix-workstation .desktop-window{background:#c8c4ba;color:#141b25;border:4px outset #dedbd1;padding:24px;box-shadow:4px 4px #243a40}
 .unix-workstation .section-title{background:#74581d;color:#fff;padding:9px 12px;margin-bottom:20px;letter-spacing:.02em}
@@ -380,7 +375,6 @@
 .unix-workstation .component-demo>h2{background:#74581d;color:#fff;padding:9px 12px;margin:-18px -18px 0}
 .unix-workstation .reference-mast{color:white;border-color:#c8c4ba}
 .unix-workstation .reference-index{background:#c8c4ba;color:#141b25;border:3px outset #dedbd1;padding:18px}
-.unix-workstation .spec-nav a{background:#c8c4ba;color:#141b25;border:2px outset #dedbd1}
 /* 24 — Early Web: hypertext document, linked contents and honest browser forms. */
 .early-web .wrap{max-width:1040px;padding:24px 32px}
 .early-web .bar{border-top:3px double #111;border-bottom:3px double #111;padding:16px 0}
@@ -432,7 +426,6 @@
 .windows95 .component-demo>h2{background:#000080;color:#fff;margin:-18px -18px 0;padding:7px 10px;font-weight:700}
 .windows95 .reference-mast{color:white;border-color:#c0c0c0}
 .windows95 .reference-index{background:#c0c0c0;color:#111;border:3px outset #ddd;padding:18px}
-.windows95 .spec-nav a{background:#c0c0c0;color:#111;border:2px outset #ddd}
 /* 28 — Amiga: orange selection belongs inside white drawers. */
 .amiga .workbench-drawer{background:#fff;color:#111;border:2px solid #111;padding:22px;box-shadow:3px 3px #0e2b55}
 .amiga .study-heading{background:#fff;color:#111;border:2px solid #111;max-width:none;padding:26px}
@@ -442,8 +435,6 @@
 .amiga .component-demo>h2{font-family:var(--font-display,var(--font));font-size:1.2rem;border-bottom:2px solid #111;padding-bottom:12px}
 .amiga .reference-mast{background:#fff;color:#111;border:2px solid #111;padding:26px}
 .amiga .reference-index{background:#fff;color:#111;border:2px solid #111;padding:18px}
-.amiga .spec-nav a{background:#fff;color:#111;border:1px solid #111}
-.amiga .spec-nav a[aria-current=page]{background:#a24c04;color:white}
 /* 29 — OS/2: object field, teal frames and a warm selection plane. */
 .os2 .document-sheets>.study-section,.os2 .record-browser,.os2 .record-inspector,.os2 .command-window,.os2 .desktop-window{background:#d3d9d4;color:#172a36;border:3px outset #edf2eb;padding:24px}
 .os2 .study-heading{color:#fff;max-width:none;border-bottom:1px solid #c5d5d4;padding-bottom:28px}
@@ -454,7 +445,6 @@
 .os2 .component-demo>h2{background:#174d69;color:white;padding:9px 12px;margin:-18px -18px 0}
 .os2 .reference-mast{color:white;border-color:#d3d9d4}
 .os2 .reference-index{background:#d3d9d4;color:#172a36;border:3px outset #edf2eb;padding:18px}
-.os2 .spec-nav a{background:#d3d9d4;color:#172a36;border:2px outset #edf2eb}
 /* 30 — Aqua: pinstriped framing around white content wells, gel only on controls. */
 .aqua .wrap{max-width:1240px;padding:32px}
 .aqua .study-heading{background:repeating-linear-gradient(#fafbfc 0 2px,#e6ebf0 2px 4px);border:1px solid #8d9bac;border-radius:12px 12px 0 0;padding:28px;max-width:none}
@@ -1256,7 +1246,6 @@
 @media(max-width:800px){
  .quality .system-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
  .quality .system-grid .component-demo{grid-column:auto}
- .quality .spec-nav .pos{flex-basis:100%;margin-left:0}
  .quality .reference-index{column-count:2}
  .quality .reference-index a{overflow-wrap:anywhere}
  .quality .component-demo form{display:flex;flex-direction:column;align-items:start;gap:12px}
@@ -1301,7 +1290,6 @@
  .quality .study-heading::before{display:none}
  .quality .study-heading{display:block}
  .quality .archive-route-layout>aside{grid-column:auto}
- .quality .spec-nav{font-size:.75rem}
  .quality .data-row{grid-template-columns:minmax(0,1fr);padding-top:22px;padding-bottom:22px}
  .quality .bar{margin-top:20px;margin-bottom:28px;gap:12px;flex-wrap:wrap}
  .quality .filter{display:flex!important;flex-wrap:wrap;gap:16px}
@@ -1340,8 +1328,6 @@
 .swiss .data-row .fixture-id{margin:0}
 .retro .system-specimen.telematic-terminal{background:#1b251e;color:#e8edca;border:9px ridge #8e9675;padding:24px}
 .retro .reference-mast h1,.retro .component-demo>h2{font-family:var(--terminal-font);color:#e8edca}
-.skeuo .spec-nav a{color:#302a22;background:#f7efdc;text-shadow:none}
-.skeuo .spec-nav a[aria-current=page]{background:#75412d;color:#fff4db}
 .instrumentation .article-list h2 button{color:#f2e5c4;background:none;border:0;box-shadow:none;padding:0}
 .cassette .article-list h2 button{color:#d4e4b7;background:none;border:0;box-shadow:none;padding:0}
 .nextstep .query-section,.unix-workstation .query-section{background:var(--surface);color:var(--fg);border:3px outset #ddd;padding:24px}
@@ -1356,13 +1342,6 @@
 .os2 .system-specimen>.small{background:#d3d9d4;color:#172a36;padding:12px}
 .mechanical-digitalism .component-body .panel{background:#efe4c5;color:#2d382e;border-color:#a6ad94}
 .borland .system-specimen>.small{color:#fff5be}
-.quality .spec-nav .pos{opacity:1;color:inherit}
-.windows95 .spec-nav,.amiga .spec-nav{color:#fff}
-.os2 .spec-nav{color:#fff}
-.nextstep .spec-nav a[aria-current=page]{background:#384b60;color:#fff}
-.unix-workstation .spec-nav a[aria-current=page]{background:#74581d;color:#fff}
-.windows95 .spec-nav a[aria-current=page]{background:#000080;color:#fff}
-.os2 .spec-nav a[aria-current=page]{background:#174d69;color:#fff}
 .xerox-star .query-section>.section-title{margin-left:0;margin-right:0}
 @media(max-width:650px){
  .swiss .data-row>div{display:block}
@@ -1375,7 +1354,6 @@
  .retro .system-specimen.telematic-terminal{border-width:5px;padding:20px 12px}
  .os2 .study-heading{padding:22px}
 }
-.os2 .spec-nav .pos{background:#174d69;color:#fff;padding:3px 8px}
 .os2 .record-section{background:#d3d9d4;color:#172a36;border:3px outset #edf2eb;padding:24px}
 .instrumentation .weather-gauge{width:100%;max-width:310px;position:relative;margin:20px auto}
 .instrumentation .weather-gauge svg{width:100%;height:auto;display:block;border-radius:50%;background:#697463;padding:5px;box-shadow:0 3px 4px #18251a66,inset 0 1px #e2e8cc}

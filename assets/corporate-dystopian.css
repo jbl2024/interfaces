@@ -5,9 +5,6 @@ body.corporate-dystopian{color-scheme:light;--ivory:#e5e8e0;--paper:#f0f1e9;--in
 /* The supplied material frame is shared; each application owns its reading layout. */
 body.quality.corporate-dystopian{font:15px/1.45 var(--sans);color:var(--ink)}
 body.quality.corporate-dystopian .wrap{border:0;max-width:1180px;padding:0;margin:0 auto;min-height:0;background:none}
-body.corporate-dystopian .spec-nav{color:#e3e9de;font:11px/1.5 var(--sans);border-bottom:1px solid #c5d5c966;margin-bottom:22px;padding-bottom:12px}
-body.corporate-dystopian .spec-nav a{background:#e5e8e0;color:var(--ink);border:1px solid #bdc9be;padding:5px 8px}
-body.corporate-dystopian .spec-nav a[aria-current=page]{background:var(--teal);color:#e3e9de}
 body.corporate-dystopian .dept-head h1{font-family:var(--sans);font-size:21px;letter-spacing:-.025em;line-height:1.15;font-weight:600;max-width:none}
 body.corporate-dystopian .screen{--fg:var(--phosphor);--surface:var(--screen);--edge:var(--line);--focus:#fff3a7;color:var(--phosphor)}
 body.corporate-dystopian .screen h2,body.corporate-dystopian .screen h3,body.corporate-dystopian .screen button,body.corporate-dystopian .screen input,body.corporate-dystopian .screen select{font-family:var(--mono)}
