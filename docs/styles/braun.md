@@ -3,7 +3,7 @@
 **Classification:** Design tradition · Postwar industrial-design reference
 **Family:** Physical & industrial · **Collections:** Systems of Order
 **Specimens:** `showroom/pulse-braun.html` · `showroom/daily-braun.html` · `showroom/archive-braun.html` · `showroom/system-braun.html` (all twelve component categories on one page) · `showroom/component-braun.html?component=<category>`
-**Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.braun`; canonical composition profile `instrument` (`assets/study-profiles.js`).
+**Styles:** `assets/specimen.css` + `assets/studies.css` + `assets/refinements.css` + `assets/braun.css`, scoped to `body.braun`; canonical composition profile `instrument` (`assets/study-profiles.js`).
 
 ## Overview
 
@@ -15,7 +15,7 @@ The control surface of a tool should reveal what can be adjusted and what can on
 
 ## Design tokens
 
-Single source of truth: the custom-property block `.braun` in `assets/studies.css`. Components must consume these variables, not hardcoded values.
+The current instrument overrides live in `assets/braun.css`; the legacy defaults below remain in `assets/studies.css`. Components must consume these variables, not hardcoded values.
 
 | Token | Value | Role |
 |---|---|---|
@@ -37,6 +37,12 @@ Single source of truth: the custom-property block `.braun` in `assets/studies.cs
 - **Display/headings:** `--font-display` = `'Barlow', Arial, Helvetica, sans-serif`
 - Base sizes: finished specimens `16px/1.55`; individual reading surfaces retain style-specific measures (see `assets/specimen.css` / `assets/studies.css` `body` rules).
 - Faces are self-hosted WOFF2 (latin subset) under `assets/fonts/`, declared in `assets/fonts/fonts.css`; licences and provenance are in each family directory and `docs/fonts.md`. No font is fetched from the network at runtime.
+
+### Supplied instrument revision (8 December 2026)
+
+All five Braun entries load `assets/braun.css` last and uses `braunPulse()` in `assets/apps.js`. The supplied enamel housing, recessed dark energy display, humidity scale, round unit/period keys and service lamps replace its former instrument deck. Helvetica system typography follows the reference. Archive uses a ruled record register beside a dark inspection display. The Daily places edition controls and a recessed count readout beside a continuous reading surface. Design System and standalone components use numbered ruled modules, tactile keys and recessed feedback windows. The neutral navigation stays outside the instrument. All textures and service symbols come from the supplied HTML; no new external assets are loaded.
+
+The shared twelve-reading daily and weekly arrays, rounded Fahrenheit readout, reset and comparison action contracts are retained. The weekly view is explicitly an illustrative sample, rather than the supplied seven-day series. Exact readings derive from the same array as the chart. The nearest contrast is Olivetti: compare the same Pulse unit/period task to see Braun’s separated readouts and physical key plate.
 
 ## Layout and composition
 

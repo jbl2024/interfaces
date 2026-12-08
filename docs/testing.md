@@ -277,3 +277,16 @@ Implemented the review's P0 tier plus its §12 AGENTS.md rules:
 - Thematic collections: the full per-volume inventory is now behind a "Full index (N styles)" disclosure; the curated anchors, View styles and Showroom links remain visible.
 - `python tests/journeys.py` extended with the reviewer's acceptance checklist and passes (Chromium 156): NeXTSTEP→Macintosh keeps Archive, Archive→Pulse keeps Macintosh, monograph return restores the filtered showroom, browser Back restores filters and scroll position, Memphis×ISOTYPE sync/scenario/reset, share URL restores configuration in a fresh tab, display=left at 390/768/1440, keyboard tab reaches the specimen style select, embed mode has no spec-nav.
 - Deferred deliberately: the proposed timeline reorganisation into broad period bands needs per-entry documented dates (43 entries share "Reference tradition / contemporary interpretation"); inventing dates would violate the editorial rules, so the timeline keeps its existing accurate labels. Comparative journal articles remain ongoing editorial work.
+
+### Braun Pulse supplied instrument (8 December 2026)
+
+- Adapted the supplied enamel housing, dark energy display, round control plate, humidity scale and service symbols. Shared twelve-reading arrays and semantic actions remain canonical; companions retain their existing layouts.
+- Local Chrome via Playwright in direct-file mode: units by keyboard Enter, both periods, twelve exact rows, notice hide/show and reset passed. All five Braun entry points fit at 390/768/1440px with no page errors; narrow/wide Pulse screenshots inspected. Evidence: `braun-verification-2026-12-08.json`.
+- Eighteen repository tests, JS syntax and whitespace checks passed. Pulse preview refreshed in canonical embed mode. Comparison synchronisation, HTTP/subdirectory, screen readers and cross-browser behaviour were not re-tested for this revision.
+- Braun label follow-up: removed inherited padding from circular keys, keeping Day/Week text centred. Re-ran direct-file Chrome checks at 390/768/1440px and inspected the narrow screenshot; period actions and reset pass. Refreshed the Pulse preview.
+
+### Braun companion instruments (8 December 2026)
+
+- Archive, The Daily, Design System and standalone components carry Pulse’s enamel housing, recessed displays and tactile controls.
+- Direct-file Chrome checks pass at 390/768/1440px: one H1, no horizontal overflow or page errors; Archive/Daily search, empty results, categories, save/saved filtering, inspect/read/return and reset; Archive year sort; all interactive component categories and reset, including keyboard dialog Enter/Escape. All twelve standalone component routes fit at 390px. Narrow/wide screenshots inspected. Evidence: `braun-companions-verification-2026-12-08.json`.
+- Refreshed companion previews. Repository tests, JS syntax and whitespace checks pass. Comparison sync, HTTP/subdirectory, screen readers and cross-browser behaviour were not re-tested.

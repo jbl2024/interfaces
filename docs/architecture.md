@@ -124,3 +124,9 @@ The five Isotype entry points load `assets/isotype.css` last. Dedicated renderer
 ## Corporate Dystopian supplied workstation (8 December 2026)
 
 The five Corporate Dystopian entry points load `assets/corporate-dystopian.css` last. `corporateFrame()` wraps dedicated application contents in the supplied housing/display/deck structure. Pulse, Archive, Daily and the control manual keep shared domain state, native demo handlers and frame messaging. `corporateValues()` preserves canonical readings as integer thousandths of kWh; the chart and visible matrix derive from the same values. Action and section-link keys have real destinations; no session, permission or telemetry state is introduced. The outer `.wrap` has no viewport-linked minimum height, avoiding iframe-height feedback.
+
+## Braun Pulse supplied instrument (8 December 2026)
+
+`braunPulse()` adapts the supplied enamel instrument inside the shared renderer. All five Braun entries load `assets/braun.css`; all instrument selectors are scoped away from the neutral navigation. Shared actions, fixtures, reset, direct-file operation and frame messaging remain in `apps.js`. The weekly view keeps twelve illustrative intervals rather than substituting the supplied seven-day dataset.
+
+Braun companions use `braunArchive()`, `braunDaily()` and `braunSystem()` with the same chassis. Shared filtering, saving, reading and native component handlers remain unchanged. The standalone component route reuses the same numbered module renderer.
