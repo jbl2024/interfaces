@@ -22,6 +22,12 @@ Inspect typography, hierarchy, alignment, density, material cues and coherence. 
 
 ## Delivery verification
 
+### P2 DNA re-scoring round v2 (8 December 2026)
+
+- The eleven P2-reworked styles were re-scored against their rendered specimens and now carry `version: 2, status: rescored` in the new `dnaMeta.review` map of `assets/catalog.js`, with a note per style; catalogue vectors, static monograph meter tables and guide DNA tables were updated together. The Ulm/ISOTYPE duplicated vector is broken. The showroom Inspect panel and the catalogue CSV export read the review map (`rescored v2` vs `provisional v1`).
+- `docs/classification.md` documents the v2 round and keeps the remaining duplicate clusters queued as provisional.
+- 44 specimen routes (11 styles × 4 pages) re-checked in Chromium: 0 console/page errors. 7 tests pass.
+
 ### P2 priority styles: Swiss, Newspaper Editorial + stylesheet link fix (8 December 2026)
 
 - Bug fix: the 24 specimen pages of the six original styles (swiss, editorial, brutal, skeuo, retro, terminal) never linked `assets/studies.css`; the link is now added after `specimen.css` on all 24.

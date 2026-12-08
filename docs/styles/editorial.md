@@ -43,10 +43,10 @@ Subjective editorial assessments (0–100), not objective measurements.
 
 | Dimension | Assessment |
 |---|---|
-| Structural rigidity | 85 |
-| Ornamentation | 15 |
+| Structural rigidity | 90 |
+| Ornamentation | 20 |
 | Information density | 90 |
 | Physical materiality | 30 |
-| Visual expressiveness | 55 |
-| Geometric abstraction | 55 |
-| Chromatic richness | 5 |
+| Visual expressiveness | 60 |
+| Geometric abstraction | 60 |
+| Chromatic richness | 10 |

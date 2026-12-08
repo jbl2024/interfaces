@@ -44,6 +44,10 @@ Scores carry a version and a status in the `dnaMeta` block of `assets/catalog.js
 - **No ranking.** DNA values must never be summed into an overall score or used to rank styles. Similarity, if used, must apply a documented distance measure with adjustable weights and omit unknown dimensions.
 - **Workflow.** Re-scoring records date and assessor, bumps `dnaMeta.version`, and updates the static monograph, the Markdown guide and the catalogue together. Browsing should use the low/medium/high bands and meaningful contrast pairs, not the raw numbers.
 
+### Re-scoring round v2 (8 December 2026, P2 rework round)
+
+Eleven styles were reworked against the rendered specimens in the P2 authenticity round and then re-scored: Frutiger Aero, Braun, Xerox Star, HyperCard, Ulm, ISOTYPE, Material, Post-Dashboard, Cartographic, Swiss and Newspaper Editorial. Their per-style entries in the `dnaMeta.review` map now carry `version: 2, status: rescored` with a note naming the change; the CSV export and the showroom Inspect panel read this map, so they report `rescored v2` for these styles and `provisional v1` for the rest. The Ulm/ISOTYPE duplicate vector is broken (Ulm 95/25/75/15/55/85/50 vs ISOTYPE 90/15/80/10/50/75/45). The remaining duplicated v1 clusters listed above are still queued; they stay `provisional` until independently re-scored.
+
 ## Boundaries and overlapping names
 
 - Architectural Brutalism, Web Brutalism and Neo-Brutalism have separate entries. Shared terminology does not establish a direct historical lineage.

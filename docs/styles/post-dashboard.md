@@ -46,13 +46,13 @@ Subjective editorial assessment of these software implementations, not objective
 
 | Dimension | Assessment |
 |---|---|
-| Structural rigidity | 65 |
-| Ornamentation | 5 |
-| Information density | 65 |
+| Structural rigidity | 70 |
+| Ornamentation | 10 |
+| Information density | 70 |
 | Physical materiality | 5 |
-| Visual expressiveness | 50 |
+| Visual expressiveness | 60 |
 | Geometric abstraction | 45 |
-| Chromatic richness | 20 |
+| Chromatic richness | 25 |
 
 ## Palette
 

@@ -48,6 +48,6 @@ Subjective editorial assessments (0–100), not objective measurements.
 | Ornamentation | 10 |
 | Information density | 80 |
 | Physical materiality | 10 |
-| Visual expressiveness | 35 |
-| Geometric abstraction | 85 |
-| Chromatic richness | 25 |
+| Visual expressiveness | 40 |
+| Geometric abstraction | 90 |
+| Chromatic richness | 30 |
