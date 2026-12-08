@@ -23,6 +23,8 @@ import sys
 import urllib.request
 from pathlib import Path
 
+LATIN_URANGE = 'U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD'
+
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'assets/fonts'
 CSS_OUT = OUT / 'fonts.css'
@@ -203,6 +205,9 @@ def main():
                      'css2': url, 'version': faces[0]['version'], 'retrieved': today, 'faces': faces})
     css_out.append("@font-face{font-family:'VT323';font-style:normal;font-weight:400;font-display:swap;"
                  "src:url('vt323/VT323-Regular.ttf') format('truetype')}")
+    for w in (400, 600, 700):
+        css_out.append("@font-face{font-family:'Selawik';font-style:normal;font-weight:%d;font-display:swap;"
+                       "src:url('selawik/selawik-%d.woff2') format('woff2');unicode-range:%s}" % (w, w, LATIN_URANGE))
     CSS_OUT.write_text('\n'.join(css_out) + '\n')
     # README provenance
     lines = ['# Bundled specimen fonts', '',
@@ -215,7 +220,8 @@ def main():
     for r in rows:
         files = ', '.join(f"{f['file']} `{f['sha256']}` {f['bytes']}B w{f['weight']}" for f in r['faces'])
         lines.append(f"| {r['family']} | {r['license']} | {r['version']} | {files} | {r['upstream']} |")
-    lines += ['', 'VT323 is bundled separately under `assets/fonts/vt323/` (SIL OFL 1.1, see its README).', '']
+    lines += ['', 'VT323 is bundled separately under `assets/fonts/vt323/` (SIL OFL 1.1, see its README).',
+             'Selawik 1.01 is bundled separately under `assets/fonts/selawik/` (SIL OFL 1.1, from the Microsoft GitHub release; see its README).', '']
     README_OUT.write_text('\n'.join(lines))
     (OUT / 'manifest.json').write_text(json.dumps({'retrieved': today, 'families': [r['family'] for r in rows], 'failures': failures}, indent=2) + '\n')
     print(f'fonts.css: {len(css_out)-1} @font-face rules, {len(rows)} families')

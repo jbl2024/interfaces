@@ -22,6 +22,13 @@ Inspect typography, hierarchy, alignment, density, material cues and coherence. 
 
 ## Delivery verification
 
+### Frutiger Aero rework (8 December 2026)
+
+- The Frutiger Aero specimen now uses a layered original CSS scene: sky gradient with sun flare and bokeh orbs, a pale water band at the horizon, two grass hills, and a fixed original SVG leaf sprig. Content sits on translucent Aero-style glass panels (backdrop blur, white specular edge, cool shadow); the lead weather panel uses a saturated blue glass gradient with white glossy type and water droplets. Buttons, pressed states and nav pills are glossy gel capsules; chart bars are rounded with one warm peak accent. Text-only buttons (record titles, story headlines) stay plain links.
+- Typography switched from Lato/Nunito Sans to self-hosted Selawik 400/600/700 (Microsoft's SIL OFL 1.1 Segoe UI-compatible face, release 1.01), installed under `assets/fonts/selawik/` with LICENSE.txt, README provenance and sha256, declared in `assets/fonts/fonts.css` and emitted by `tools/fetch_fonts.py` on regeneration. The four frutiger-aero specimen pages preload the new faces; catalog font map, `docs/fonts.md`, the style guide, the monograph palette swatches and the original SVG plate were updated to match; catalogue colours now `#4aa8e0, #7ec850, #0b4f7a, #eaf7ff, #bfe9ff`.
+- Browser-verified in Chromium at 1280×800 and 390px: Pulse, The Daily, Archive and the component specimen render the scene with zero console/page errors; °F toggle and travel-notice toggle work; 0px horizontal overflow at 390px. The three `assets/previews/*-frutiger-aero.png` captures were regenerated (3/3, 0 failures). Seven standard-library tests pass.
+- Not an emulation or pixel-accurate historical reconstruction; graphics are original. Not an accessibility or cross-browser audit.
+
 ### Showroom stage and catalogue round (8 December 2026, from interfaces-review.md partially-done items)
 
 - Showroom stage: thumbnail style rail with previous/next buttons and ArrowLeft/ArrowRight keys, semantic action replay when switching styles (the action log recorded from `interfaces:action` messages is replayed on the new frame's `interfaces:ready`), and an Inspect panel reading `window.InterfacesStudies` (classification, palette swatches, fonts, composition, provisional Visual DNA bands, monograph/showroom links). Browser-verified in Chromium.

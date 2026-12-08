@@ -244,7 +244,7 @@
 .nextstep{--bg:#626266;--fg:#111111;--surface:#c5c5c5;--accent:#384b60;--on-accent:#ffffff;--edge:#252525;--focus:#e5c779;--font:'Arimo', Arial, Helvetica, sans-serif;--font-mono:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace}
 .unix-workstation{--bg:#496a73;--fg:#141b25;--surface:#b8b4ae;--accent:#74581d;--on-accent:#ffffff;--edge:#252d40;--focus:#e5c779;--font:'Arimo', Arial, Helvetica, sans-serif;--font-mono:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace}
 .early-web{--bg:#ffffff;--fg:#111111;--surface:#ffffff;--accent:#0000a0;--on-accent:#ffffff;--edge:#777777;--focus:#902f20;--font-mono:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace;}
-.frutiger-aero{--bg:#99d2e8;--fg:#123c50;--surface:#f1fbff;--accent:#00618b;--on-accent:#ffffff;--edge:#4987a1;--focus:#902f20;--font:'Lato', Arial, Helvetica, sans-serif;--font-display:'Nunito Sans', Arial, Helvetica, sans-serif}
+.frutiger-aero{--bg:#4aa8e0;--fg:#0b3d5c;--surface:#eaf7ff;--accent:#0b6fb8;--on-accent:#ffffff;--edge:#7db9d9;--focus:#d95f02;--font:'Selawik','Segoe UI',Arial,Helvetica,sans-serif;--font-display:'Selawik','Segoe UI',Arial,Helvetica,sans-serif}
 .y2k{--bg:#a7b3bd;--fg:#10252a;--surface:#dfe9e8;--accent:#246061;--on-accent:#ffffff;--edge:#445d62;--focus:#902f20;--font:'Space Grotesk', Arial, Helvetica, sans-serif;--font-display:'Michroma', Arial, Helvetica, sans-serif}
 .windows95{--bg:#008080;--fg:#111111;--surface:#c0c0c0;--accent:#000080;--on-accent:#ffffff;--edge:#111111;--focus:#e5c779;--font:'Arimo', Arial, Helvetica, sans-serif;--font-mono:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace}
 .amiga{--bg:#2455a3;--fg:#111111;--surface:#f0eee2;--accent:#a24c04;--on-accent:#ffffff;--edge:#111111;--focus:#e5c779;--font:'Pixelify Sans', Arial, Helvetica, sans-serif;--font-mono:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace}
@@ -408,12 +408,45 @@
 .early-web a,.early-web .text-button,.early-web .article-list h2 button{color:#0000aa;text-decoration:underline}
 .early-web .section-title{font:700 1.4rem var(--font-display,var(--font));text-transform:none;letter-spacing:0}
 .early-web button,.early-web select{background:#eee;border:2px outset #ddd}
-.frutiger-aero{background-image:radial-gradient(ellipse at 10% 100%,#5f9e48 0,transparent 45%),linear-gradient(#64bbdf,#d3f0f3)}
-.frutiger-aero .bar{background:#ffffffb8;border:1px solid #91c8d7;padding:16px;border-radius:14px 14px 0 0}
-.frutiger-aero .environment-layout>.weather-section{background:linear-gradient(#f5ffff,#ddf5fb);box-shadow:inset 0 2px white,0 6px 12px #23678540}
-.frutiger-aero .environment-detail{padding:20px;background:#f2fbffe8;border:1px solid #8cc2d6;border-radius:16px}
-.frutiger-aero button{background:linear-gradient(#f7ffff,#81c5dc);border:1px solid #4386a1;border-radius:25px;box-shadow:inset 0 1px white}
-.frutiger-aero .article-list article{border-radius:15px;padding:24px;background:#f6ffff}
+/* Frutiger Aero: sky/grass/water scene, Aero glass panels, glossy gel controls. Original CSS/SVG only. */
+.frutiger-aero{background-image:radial-gradient(circle at 84% 9%,rgba(255,255,235,.95) 0,rgba(255,246,190,.6) 3.5%,rgba(255,226,130,.22) 8%,transparent 15%),radial-gradient(circle at 12% 30%,rgba(255,255,255,.28) 0 14px,transparent 15px),radial-gradient(circle at 30% 17%,rgba(255,255,255,.22) 0 9px,transparent 10px),radial-gradient(circle at 62% 24%,rgba(255,255,255,.25) 0 18px,transparent 19px),radial-gradient(circle at 46% 38%,rgba(255,255,255,.18) 0 7px,transparent 8px),radial-gradient(ellipse 95% 42% at 12% 112%,#93d45e 0,#5aa93c 42%,rgba(63,143,47,0) 72%),radial-gradient(ellipse 85% 38% at 88% 116%,#7cc84e 0,#3f8f2f 55%,rgba(63,143,47,0) 78%),linear-gradient(180deg,#2f8fd0 0%,#63bdee 30%,#a5ddf5 58%,#e9f8ff 73%,#ffffff 75.5%,#b9e6f7 79%,#d8f3ff 100%);background-attachment:fixed}
+.frutiger-aero::after{content:'';position:fixed;left:-12px;bottom:-8px;width:230px;height:170px;pointer-events:none;opacity:.92;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 230 170'%3E%3Cpath d='M8 168 Q70 118 122 82 T224 16' fill='none' stroke='%232e7d32' stroke-width='5' stroke-linecap='round'/%3E%3Cg fill='%2357a83a'%3E%3Cellipse cx='52' cy='128' rx='34' ry='13' transform='rotate(-38 52 128)'/%3E%3Cellipse cx='96' cy='100' rx='36' ry='14' transform='rotate(24 96 100)'/%3E%3Cellipse cx='112' cy='72' rx='34' ry='13' transform='rotate(-42 112 72)'/%3E%3Cellipse cx='152' cy='56' rx='32' ry='12' transform='rotate(22 152 56)'/%3E%3Cellipse cx='176' cy='38' rx='28' ry='11' transform='rotate(-40 176 38)'/%3E%3Cellipse cx='210' cy='22' rx='24' ry='10' transform='rotate(20 210 22)'/%3E%3C/g%3E%3Cg fill='%23a5d6a7' opacity='.85'%3E%3Cellipse cx='48' cy='124' rx='26' ry='7' transform='rotate(-38 48 124)'/%3E%3Cellipse cx='92' cy='96' rx='28' ry='7' transform='rotate(24 92 96)'/%3E%3Cellipse cx='108' cy='68' rx='26' ry='7' transform='rotate(-42 108 68)'/%3E%3Cellipse cx='148' cy='52' rx='24' ry='6' transform='rotate(22 148 52)'/%3E%3Cellipse cx='172' cy='34' rx='21' ry='6' transform='rotate(-40 172 34)'/%3E%3Cellipse cx='206' cy='19' rx='18' ry='5' transform='rotate(20 206 19)'/%3E%3C/g%3E%3C/svg%3E" no-repeat left bottom/230px 170px)}
+.frutiger-aero .wrap{position:relative;z-index:1}
+.frutiger-aero .bar,.frutiger-aero .study-section,.frutiger-aero .panel,.frutiger-aero .environment-detail,.frutiger-aero .reading-surface,.frutiger-aero .article-list article,.frutiger-aero .detail,.frutiger-aero .filter{background:linear-gradient(180deg,rgba(255,255,255,.84),rgba(219,242,252,.68));border:1px solid rgba(255,255,255,.9);border-radius:14px;box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 -14px 26px rgba(90,160,200,.16),0 10px 28px rgba(8,60,100,.25);backdrop-filter:blur(8px) saturate(1.4);-webkit-backdrop-filter:blur(8px) saturate(1.4)}
+.frutiger-aero .study-section{padding:22px;border-bottom:0}
+.frutiger-aero .bar{padding:14px 20px}
+.frutiger-aero .environment-detail{padding:22px}
+.frutiger-aero .environment-detail>.study-section{border-left:0;padding-left:0;border-bottom:0;background:none;border:0;border-radius:0;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none}
+.frutiger-aero .environment-layout>.weather-section{position:relative;color:#fff;text-shadow:0 1px 2px rgba(0,40,70,.45);background:linear-gradient(180deg,rgba(140,214,248,.9) 0%,rgba(46,140,205,.92) 55%,rgba(11,93,156,.94) 100%);border:1px solid rgba(255,255,255,.85);border-radius:18px;box-shadow:inset 0 1px 0 rgba(255,255,255,.9),inset 0 -18px 30px rgba(0,40,80,.25),0 14px 34px rgba(8,60,100,.35)}
+.frutiger-aero .environment-layout>.weather-section .section-title{color:#fff;border-bottom-color:rgba(255,255,255,.35)}
+.frutiger-aero .environment-layout>.weather-section .metric{color:#fff;text-shadow:0 2px 12px rgba(0,50,90,.55),0 1px 0 rgba(255,255,255,.35)}
+.frutiger-aero .environment-layout>.weather-section a{color:#fff}
+.frutiger-aero button,.frutiger-aero select{border-radius:999px;border:1px solid rgba(255,255,255,.9);background:linear-gradient(180deg,#ffffff 0%,#d9f1fc 45%,#a8dcf2 50%,#cdeafa 100%);box-shadow:inset 0 1px 1px #fff,inset 0 -8px 12px rgba(20,110,170,.28),0 2px 5px rgba(6,50,85,.35);color:#0b3d5c;text-shadow:0 1px 0 rgba(255,255,255,.8);padding:.5rem 1.1rem;font-weight:600}
+.frutiger-aero button:hover:not(:disabled){filter:brightness(1.07);box-shadow:inset 0 1px 1px #fff,inset 0 -8px 12px rgba(20,110,170,.22),0 0 14px rgba(150,225,255,.95),0 2px 5px rgba(6,50,85,.35)}
+.frutiger-aero button:active:not(:disabled){transform:translateY(1px);box-shadow:inset 0 2px 8px rgba(10,80,130,.45)}
+.frutiger-aero .actions button[aria-pressed=true]{background:linear-gradient(180deg,#2f8ec9,#0b5d9c);color:#fff;text-shadow:0 -1px 1px rgba(0,30,60,.5);border-color:rgba(255,255,255,.7);box-shadow:inset 0 2px 8px rgba(0,25,50,.5),inset 0 1px 0 rgba(255,255,255,.35)}
+.frutiger-aero .text-button,.frutiger-aero .article-list h2 button{border:0;border-radius:0;background:none;box-shadow:none;padding:0;text-shadow:none;color:#0b5d9c;font-weight:600}
+.frutiger-aero .article-list h2 button{color:inherit;font:inherit;font-weight:700;text-align:left}
+.frutiger-aero .text-button:hover:not(:disabled),.frutiger-aero .article-list h2 button:hover:not(:disabled){filter:none;background:none;text-decoration:underline;text-underline-offset:.2em}
+.frutiger-aero .text-button:active:not(:disabled),.frutiger-aero .article-list h2 button:active:not(:disabled){transform:none}
+.frutiger-aero select,.frutiger-aero input:not([type=checkbox]):not([type=radio]):not([type=range]){border-radius:12px;background:rgba(255,255,255,.88);border:1px solid rgba(255,255,255,.95);box-shadow:inset 0 2px 6px rgba(20,90,140,.25);color:#0b3d5c;text-shadow:none}
+.frutiger-aero .spec-nav a{border-radius:999px;background:rgba(255,255,255,.55);border:1px solid rgba(255,255,255,.8);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.frutiger-aero .spec-nav a[aria-current=page]{background:linear-gradient(180deg,#2f8ec9,#0b5d9c);color:#fff;border-color:rgba(255,255,255,.7)}
+.frutiger-aero .study-heading h1,.frutiger-aero .brand{color:#fff;text-shadow:0 1px 0 rgba(255,255,255,.55),0 3px 10px rgba(0,60,110,.55)}
+.frutiger-aero .study-heading .kicker,.frutiger-aero .study-heading>p:last-child{color:#f0faff;text-shadow:0 1px 3px rgba(0,60,110,.6)}
+.frutiger-aero .section-title{font:600 .95rem var(--font-display,var(--font));text-transform:none;letter-spacing:.02em;color:#0b3d5c;border-bottom:1px solid rgba(11,61,92,.25);padding-bottom:8px}
+.frutiger-aero .kicker{color:#0b5d9c}
+.frutiger-aero a{color:#0b5d9c}
+.frutiger-aero .chart rect{rx:3;fill:#0b6fb8;opacity:.85}
+.frutiger-aero .chart rect.peak{fill:#f08c1e;opacity:1}
+.frutiger-aero .chart text{fill:#0b3d5c}
+.frutiger-aero .chart line{stroke:rgba(11,61,92,.4)}
+.frutiger-aero .article-list article{padding:24px}
+.frutiger-aero .art{background:linear-gradient(120deg,#7cc4ee,#c4efff 45%,#8ed05a 135%);box-shadow:inset 0 1px 0 rgba(255,255,255,.8)}
+.frutiger-aero .data-row{border-bottom:1px solid rgba(11,61,92,.14)}
+.frutiger-aero .notice{background:rgba(255,246,205,.92);border:1px solid rgba(255,255,255,.9);border-radius:10px;padding:.5rem .8rem;color:#5c4300;text-shadow:none}
+.frutiger-aero .footer{color:#eaf7ff;text-shadow:0 1px 3px rgba(0,60,110,.55);border-top:1px solid rgba(255,255,255,.45)}
+.frutiger-aero .study-contents a{padding:10px 14px;border-radius:999px;background:rgba(255,255,255,.6);border:1px solid rgba(255,255,255,.85);text-decoration:none}
 .y2k .bar{border:3px ridge #b9d1d1;padding:12px;border-radius:40px 4px 40px 4px;background:linear-gradient(#f5ffff,#98abad)}
 .y2k .brand{font-style:italic;letter-spacing:.12em}
 .y2k .capsule-layout{background:linear-gradient(125deg,#f3fbf9,#b0bfc0 48%,#e0e9e9);box-shadow:inset 0 2px white,0 6px 0 #596d70}
@@ -762,7 +795,7 @@
 .domestic-futurism .measurement-bank{--fg:#fff4d8;--surface:#343e32;--edge:#a89a7e;--accent:#e7ad6e;--on-accent:#262e25;--focus:#e7ad6e}
 .domestic-futurism .measurement-bank button{background:#eee3c8;color:#302f28}
 .domestic-futurism .measurement-bank button[aria-pressed=true]{background:#e7ad6e;color:#262e25}
-.frutiger-aero .environment-layout>.weather-section::after{content:'';display:block;width:130px;height:65px;margin:50px 0 0 auto;background:linear-gradient(135deg,#62a247,#1e744a);border-radius:100% 0;opacity:.3;box-shadow:inset 0 1px #fff}
+.frutiger-aero .environment-layout>.weather-section::after{content:'';position:absolute;right:16px;bottom:12px;width:130px;height:64px;pointer-events:none;background:radial-gradient(circle at 18% 62%,rgba(255,255,255,.9) 0 7px,rgba(255,255,255,.28) 8px 10px,transparent 12px),radial-gradient(circle at 42% 40%,rgba(255,255,255,.8) 0 5px,rgba(255,255,255,.22) 6px 8px,transparent 10px),radial-gradient(circle at 63% 66%,rgba(255,255,255,.85) 0 6px,rgba(255,255,255,.25) 7px 9px,transparent 11px),radial-gradient(circle at 84% 42%,rgba(255,255,255,.75) 0 4px,rgba(255,255,255,.2) 5px 7px,transparent 9px)}
 .corporate-memphis .study-heading::before{content:'';position:absolute;right:17px;bottom:100px;width:25px;height:25px;background:#a86550;border-radius:50%}
 .instrumentation .primary-instrument,.mechanical-digitalism .primary-instrument{--focus:#902f20}
 .bauhaus .weather-section .metric{display:grid;place-items:center;width:min(100%,290px);aspect-ratio:1;margin:24px auto;border:8px solid #e5b531;border-radius:50%;background:#24488f;color:#fff4db;font-size:clamp(3rem,8vw,7rem);line-height:1;letter-spacing:-.08em}

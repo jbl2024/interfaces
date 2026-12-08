@@ -62,4 +62,7 @@ the font version is the `vNN` segment of the gstatic URL. sha256 is truncated to
 | Zen Kaku Gothic New | SIL Open Font License 1.1 | zenkakugothicnew | zenkakugothicnew/zenkakugothicnew-400.woff2 `5b1bfc34d603aef6` 9752B w400, zenkakugothicnew/zenkakugothicnew-500.woff2 `e4ab8e9dc6984461` 9588B w500, zenkakugothicnew/zenkakugothicnew-700.woff2 `3be1f563567099c0` 9680B w700, zenkakugothicnew/zenkakugothicnew-900.woff2 `9b7779306c604c1c` 9564B w900 | https://fonts.google.com/specimen/Zen+Kaku+Gothic+New |
 | Noto Serif JP | SIL Open Font License 1.1 | notoserifjp | notoserifjp/notoserifjp-400.woff2 `13fe53f32a68bba5` 33388B w400, notoserifjp/notoserifjp-700.woff2 `13fe53f32a68bba5` 33388B w700 | https://fonts.google.com/specimen/Noto+Serif+JP |
 
+| Selawik | SIL Open Font License 1.1 | 1.01 | selawik/selawik-400.woff2 `0f11afe1e85c8fd5` 14632B w400, selawik/selawik-600.woff2 `83767c05ef6b99e0` 14896B w600, selawik/selawik-700.woff2 `e8e9896309b2b003` 14424B w700 | https://github.com/microsoft/Selawik/releases/tag/1.01 |
+
 VT323 is bundled separately under `assets/fonts/vt323/` (SIL OFL 1.1, see its README).
+Selawik is bundled separately under `assets/fonts/selawik/` (SIL OFL 1.1, Microsoft's openly licensed Segoe UI-compatible face; see its README and LICENSE.txt).

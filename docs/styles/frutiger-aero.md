@@ -2,11 +2,11 @@
 
 **Classification:** Interface paradigm · Reference tradition / contemporary interpretation
 
-**Typography:** specimens use self-hosted Lato, display Nunito Sans (latin subset; see docs/fonts.md).
+**Typography:** specimens use self-hosted Selawik, Microsoft's openly licensed Segoe UI-compatible face (latin subset; see docs/fonts.md).
 
 **Collection:** Forgotten Computers
 
-A contemporary software interpretation. The environment surrounds the reading. Blue glass-like surfaces and original leaf forms place weather in an optimistic landscape.
+A contemporary software interpretation. Blue skies, sun flare, grass and a water sheen surround translucent glass panels and glossy gel controls; an original leaf sprig frames the scene.
 
 ## Context
 
@@ -18,7 +18,7 @@ The environment surrounds the reading. Opaque reading surfaces preserve text cla
 
 ## Visual grammar
 
-Blue glass-like surfaces and original leaf forms place weather in an optimistic landscape.
+Layered CSS gradients build the scene: a bright sky with a sun flare and soft bokeh orbs, a pale water band at the horizon and two green hills. Content sits on translucent glass panels (backdrop blur, white specular top edge, cool drop shadow); the lead panel uses a saturated blue glass gradient with white glossy type. Buttons and pressed states are gel pills with a top highlight; chart bars are rounded with a single warm peak accent.
 
 ## Interaction
 
@@ -56,7 +56,7 @@ Subjective editorial assessment of these software implementations, not objective
 
 ## Palette
 
-`#99d2e8`, `#123c50`, `#00618b`, `#f1fbff`
+`#4aa8e0`, `#7ec850`, `#0b4f7a`, `#eaf7ff`, `#bfe9ff`
 
 ## Component guidance
 

@@ -40,7 +40,7 @@ are covered by the unicode-range. Licenses, upstream URLs, font versions and fil
 | NeXTSTEP | Arimo, IBM Plex Mono | Arimo | — | IBM Plex Mono |
 | Unix Workstation Aesthetic | Arimo, IBM Plex Mono | Arimo | — | IBM Plex Mono |
 | Early Web / Hypertext | browser serif, IBM Plex Mono | system | — | IBM Plex Mono |
-| Frutiger Aero | Nunito Sans, Lato | Lato | Nunito Sans | — |
+| Frutiger Aero | Segoe UI, Selawik | Selawik | Selawik | — |
 | Y2K Futurism | Michroma, Space Grotesk | Space Grotesk | Michroma | — |
 | Windows 95 | Arimo, IBM Plex Mono | Arimo | — | IBM Plex Mono |
 | Amiga Workbench | Pixelify Sans, IBM Plex Mono | Pixelify Sans | — | IBM Plex Mono |
