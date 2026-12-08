@@ -50,7 +50,7 @@ def find_chrome(arg):
 
 
 def load_targets(apps, styles):
-    data = json.loads(CATALOG.read_text().split(' = ', 1)[1].split('\n/* Shared route')[0].rstrip(';\n'))
+    data = json.loads(CATALOG.read_text().split(' = ', 1)[1].rstrip(';\n'))
     style_ids = [s['id'] for s in data['styles']]
     if styles:
         wanted = set(styles.split(','))

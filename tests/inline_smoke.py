@@ -4,7 +4,7 @@ from bs4 import BeautifulSoup
 from urllib.parse import urlsplit,unquote
 R=Path(__file__).resolve().parents[1]; failures=[]; count=0
 import json
-STYLES=[s['id'] for s in json.loads((R/'assets/catalog.js').read_text().split(' = ',1)[1].split('\n/* Shared route')[0].rstrip(';\n'))['styles']]
+STYLES=[s['id'] for s in json.loads((R/'assets/catalog.js').read_text().split(' = ',1)[1].rstrip(';\n'))['styles']]
 for f in R.rglob('*.html'):
  soup=BeautifulSoup(f.read_text(),'html.parser')
  for el in soup.find_all(['a','link','script','img','iframe']):
@@ -21,7 +21,7 @@ with sync_playwright() as p:
  css=(R/'assets/specimen.css').read_text()+(R/'assets/studies.css').read_text()+(R/'assets/retro.css').read_text();profiles=(R/'assets/study-profiles.js').read_text();js=(R/'assets/apps.js').read_text();sitecss=(R/'assets/site.css').read_text();catalog=(R/'assets/catalog.js').read_text();sitejs=(R/'assets/site.js').read_text();
  def setup(style,app,component='button'):
   # Replace location query access only in test harness; normal entry points use URLSearchParams.
-  profile=json.loads(profiles.split(' = ',1)[1].split('\n/* Shared route')[0].rstrip(';\n')).get(style)
+  profile=json.loads(profiles.split(' = ',1)[1].rstrip(';\n')).get(style)
   classes=style+(' study composition-'+profile['layout'] if profile else '')
   script=js.replace("new URLSearchParams(location.search).get('component')||'button'",repr(component))
   page.set_content(f'<html lang="en"><head><style>{css}</style></head><body data-style="{style}" class="{classes}" data-app="{app}"><main id="app" class="wrap"></main><script>{profiles}</script><script>{script}</script></body></html>')

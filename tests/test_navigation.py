@@ -16,7 +16,7 @@ import unittest
 from urllib.parse import unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
-CATALOG = json.loads((ROOT / 'assets/catalog.js').read_text().split(' = ', 1)[1].split('\n/* Shared route')[0].rstrip(';\n'))
+CATALOG = json.loads((ROOT / 'assets/catalog.js').read_text().split(' = ', 1)[1].rstrip(';\n'))
 STYLE_IDS = [s['id'] for s in CATALOG['styles']]
 APPS = ['pulse', 'daily', 'archive', 'system']
 
@@ -51,9 +51,10 @@ class RouteHelperTests(unittest.TestCase):
     def run_js(self, code):
         with tempfile.NamedTemporaryFile('w', suffix='.js', delete=False) as f:
             f.write("global.window={};const fs=require('fs');"
-                    "eval(fs.readFileSync(process.argv[2],'utf8'));\n" + code)
+                    "eval(fs.readFileSync(process.argv[2],'utf8'));"
+                    "eval(fs.readFileSync(process.argv[3],'utf8'));\n" + code)
             path = f.name
-        proc = subprocess.run([self.node, path, str(ROOT / 'assets/catalog.js')],
+        proc = subprocess.run([self.node, path, str(ROOT / 'assets/catalog.js'), str(ROOT / 'assets/routes.js')],
                               capture_output=True, text=True)
         self.assertEqual(proc.returncode, 0, proc.stderr)
         return proc.stdout

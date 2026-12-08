@@ -112,7 +112,7 @@ if ($('show-frame')) {
   const viewBtns = [...document.querySelectorAll('[data-view]')];
   const collections = [...new Set(styles.flatMap(s => s.collections || [s.collection]))].sort();
   const sel = $('sheet-collection');
-  if (sel && !sel.options.length) { const all = document.createElement('option'); all.textContent = 'All collections'; sel.append(all); collections.forEach(c => { const o = document.createElement('option'); o.textContent = c; sel.append(o); }); }
+  if (sel && sel.options.length <= 1) collections.forEach(c => { const o = document.createElement('option'); o.textContent = c; sel.append(o); });
   const readParams = () => {
     const p = P();
     pick('app-select', p.get('app'), 'pulse');

@@ -9,7 +9,7 @@ from urllib.parse import unquote, urlsplit
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
-CATALOG = json.loads((ROOT / 'assets/catalog.js').read_text().split(' = ', 1)[1].split('\n/* Shared route')[0].rstrip(';\n'))
+CATALOG = json.loads((ROOT / 'assets/catalog.js').read_text().split(' = ', 1)[1].rstrip(';\n'))
 
 
 class Elements(HTMLParser):
@@ -27,7 +27,7 @@ class CollectionTests(unittest.TestCase):
         styles = CATALOG['styles']
         self.assertEqual(len(styles), 85)
         self.assertEqual(len({s['id'] for s in styles}), 85)
-        profiles = json.loads((ROOT / 'assets/study-profiles.js').read_text().split(' = ', 1)[1].split('\n/* Shared route')[0].rstrip(';\n'))
+        profiles = json.loads((ROOT / 'assets/study-profiles.js').read_text().split(' = ', 1)[1].rstrip(';\n'))
         self.assertEqual(set(profiles), {s['id'] for s in styles[6:]})
         for style in styles:
             with self.subTest(style=style['id']):
