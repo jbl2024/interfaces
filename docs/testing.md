@@ -22,6 +22,17 @@ Inspect typography, hierarchy, alignment, density, material cues and coherence. 
 
 ## Delivery verification
 
+### Showroom stage and catalogue round (8 December 2026, from interfaces-review.md partially-done items)
+
+- Showroom stage: thumbnail style rail with previous/next buttons and ArrowLeft/ArrowRight keys, semantic action replay when switching styles (the action log recorded from `interfaces:action` messages is replayed on the new frame's `interfaces:ready`), and an Inspect panel reading `window.InterfacesStudies` (classification, palette swatches, fonts, composition, provisional Visual DNA bands, monograph/showroom links). Browser-verified in Chromium.
+- Catalogue (`styles.html`): cards use the captured `assets/previews/pulse-<style>.png`; view presets (dense-mono, physical, loose, colourful), sort control (curated / name / recent / similar-to-reference via Euclidean distance over the seven DNA dimensions), and CSV export of the style table. URL parameter mapping (`style-sort`→`sort`, `style-search`→`q`) verified.
+- Components page (`specimens.html`): specimen iframes mount lazily via IntersectionObserver when listing all styles and immediately for a single style; mounted frames always refresh on component change.
+- Laboratory: Both/Left/Right toggle for narrow viewports, wired to `.compare.show-left/.show-right`.
+- Monographs: sticky sidebar on desktop with an Experience preview image linking to the live Pulse specimen and a Revision line; all 83 monographs updated.
+- All 332 specimen pages now reference `assets/favicon.svg`, removing the `/favicon.ico` 404 seen in browser scans.
+- Full browser scan of all 430 HTML routes: 430 clean, 0 console errors, 0 page errors. Seven standard-library tests pass (`python3 -m unittest discover -s tests -p 'test_*.py'`), covering the rail, replay, inspect, presets, sort, CSV export, previews, A/B toggle, sidebar and lazy-mount markup.
+- Not an accessibility or cross-browser audit; visual review remains separate.
+
 ### Review-driven revision (8 December 2026, from interfaces-review.md)
 
 Implemented the review's P0 tier plus its §12 AGENTS.md rules:

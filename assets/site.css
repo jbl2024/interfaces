@@ -31,3 +31,26 @@
 .room-actions{font-size:.85rem}
 @media(max-width:850px){.hero-compare .hero-plates{grid-template-columns:1fr}.sheet-grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}}
 @media(max-width:520px){.sheet-grid{grid-template-columns:1fr 1fr}.tab-group{flex-wrap:wrap}}
+
+/* Stage style rail, inspect panel, catalogue presets/sort, lab A/B toggle, sticky monograph sidebar (Dec 2026). */
+.style-rail{display:flex;align-items:center;gap:.5rem;margin:.8rem 0}
+.rail-track{display:flex;gap:.4rem;overflow-x:auto;scrollbar-width:thin;padding:.2rem;flex:1}
+.rail-thumb{padding:0;border:1px solid var(--rule);background:var(--paper);border-radius:0;line-height:0;flex:0 0 auto}
+.rail-thumb img{width:96px;height:60px;object-fit:cover;object-position:top left}
+.rail-thumb[aria-pressed=true]{outline:3px solid #a93c20;outline-offset:1px}
+.presets{display:inline-flex;gap:.4rem;flex-wrap:wrap;align-items:end}
+.presets button{font-size:.72rem;padding:.4rem .6rem}
+.inspect{margin:.8rem 0}
+.inspect-meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:.3rem 1.2rem;margin:.6rem 0}
+.inspect-meta dt{font-size:.68rem;text-transform:uppercase;color:var(--muted);font-family:var(--mono)}
+.inspect-meta dd{margin:0 0 .6rem}
+.inspect-dna{list-style:none;padding:0;margin:.6rem 0;display:flex;flex-wrap:wrap;gap:.3rem 1rem;font-size:.8rem;color:var(--muted)}
+.ab-toggle{display:none;gap:.3rem;align-items:end}
+.ab-toggle button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.sidebar{position:sticky;top:1rem;align-self:start}
+.sidebar img{border:1px solid var(--rule);margin-bottom:.8rem;width:100%;height:auto}
+@media(max-width:850px){
+  .ab-toggle{display:inline-flex}
+  .compare.show-left>div:last-child,.compare.show-right>div:first-child{display:none}
+  .sidebar{position:static}
+}

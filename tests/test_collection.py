@@ -109,6 +109,24 @@ class CollectionTests(unittest.TestCase):
             self.assertEqual(len(links), 2, style['id'])
             self.assertEqual(links[0], ('../styles.html', 'Monograph'))
             self.assertRegex(links[1][0], r'^\.\./styles\.html\?(family|collection)=')
+        # Showroom stage rail + inspect; catalogue presets/sort/csv; lab A/B toggle; monograph experience/revision.
+        showroom = (ROOT / 'showroom.html').read_text()
+        self.assertIn('id="rail-track"', showroom)
+        self.assertIn('id="style-inspect"', showroom)
+        styles_page = (ROOT / 'styles.html').read_text()
+        self.assertIn('data-preset="dense-mono"', styles_page)
+        self.assertIn('id="style-sort"', styles_page)
+        self.assertIn('id="dna-csv"', styles_page)
+        self.assertIn('assets/previews/pulse-swiss.png', styles_page)
+        lab = (ROOT / 'laboratory.html').read_text()
+        self.assertIn('id="view-left"', lab)
+        for style in CATALOG['styles'][:5] + CATALOG['styles'][-5:]:
+            mono = (ROOT / f'styles/{style["id"]}.html').read_text()
+            self.assertIn(f'previews/pulse-{style["id"]}.png', mono)
+            self.assertIn('Revision', mono)
+        # Specimen frames lazy-mount via data-src.
+        spec = (ROOT / 'specimens.html').read_text()
+        self.assertIn('data-src="showroom/component-swiss.html', spec)
         # Host-level metadata.
         self.assertTrue((ROOT / '404.html').is_file())
         self.assertIn('sitemap.xml', (ROOT / 'robots.txt').read_text())
