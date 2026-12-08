@@ -27,6 +27,7 @@ Designers and developers should be able to discover a language, understand its c
 | 3 — Reference applications | Pulse, The Daily, Archive; 18 standalone interpretations |
 | 4 — Comparative tools | Side-by-side lab, width controls, subsequent action sync, reset, grid overlay, accent editor and CSS export; 72 component combinations |
 | 5 — Editorial expansion | Four essays, chronology, related-style navigation, implementation references and six agent-friendly style guides |
+| 6 — Review revision | Four-door navigation, contact-sheet showroom with captured previews and static fallbacks, scenario-based laboratory, provisional DNA governance with aliases and grouped search, sitemap/robots/404, curated rooms |
 
 ## Expanded collection
 

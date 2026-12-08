@@ -4,26 +4,45 @@
 
 ```text
 index.html, styles.html, showroom.html, laboratory.html, specimens.html
-journal.html, timeline.html, search.html, about.html
+journal.html, timeline.html, search.html, collections.html, about.html, 404.html
 styles/                 # 83 static monographs
 journal/                # four static essays
 showroom/               # standalone application and component HTML entry points
 assets/site.css         # editorial design system
 assets/specimen.css     # isolated style rules and tokens
-assets/catalog.js       # structured catalogue and local search index
-assets/site.js          # discovery, showroom and laboratory orchestration
+assets/catalog.js       # structured catalogue, dnaMeta and local search index
+assets/site.js          # discovery, showroom, laboratory and search orchestration
 assets/apps.js          # deterministic fixtures, domain actions, visual renderers
 assets/*.svg            # original graphic plates
+assets/previews/        # static captured application previews (see tools/)
+tools/                  # development-only tooling (dev server, capture, sitemap)
 docs/                   # product, design, editorial and implementation guidance
+robots.txt, sitemap.xml # host-level metadata generated from the route inventory
 ```
 
 No framework, bundler, dependency manager, runtime fetch or application server. Static HTML is authoritative for editorial pages. `catalog.js` is a plain script rather than JSON fetched at runtime so local file URLs work. Keep index metadata aligned with the HTML content. All links use relative paths. Standalone apps declare `data-app` and `data-style` on body.
+
+## Navigation model
+
+Global navigation exposes four doors plus search: **Explore** (`styles.html`), **Showroom** (`showroom.html`), **Compare** (`laboratory.html`, titled “The laboratory”), **Journal** (`journal.html`) and **Search** (`search.html`). The masthead wordmark is the home link. Legacy destinations — Collections (the eight rooms), Timeline and the component Specimens book — remain as routes, linked from the Explore page and the footer of every page. `aria-current="page"` marks the active door. Visitors' context is Style × Object × Mode: changing one coordinate preserves the others, and meaningful navigation state lives in the URL (`?app=&style=&viewport=`, `?app=&left=&right=&width=&scenario=`, `?collection=&q=`).
 
 ## Expanded collection composition
 
 `assets/study-profiles.js` maps the 77 additions to named composition systems. `assets/apps.js` composes their domain fragments as manuals, object fields, inspectors, registers, equipment compartments, reading sequences and other structures. `assets/studies.css` defines their layouts and individual typography, controls and materials. The original six renderers remain in place. New standalone entries load the profiles and study CSS directly as ordinary static scripts and stylesheets; there is no generation or runtime fetch requirement.
 
-`collections.html` provides static thematic indexes. Catalogue metadata includes `collection`, seven `dna` values and a `composition` identifier. Family, collection and DNA filters update catalogue entries and the comparison table together, preserve URL parameters and expose a clear-filters action. The 83 static monographs and guides include the same DNA values. The native meter elements describe subjective assessments, not measured data; see `classification.md`.
+`collections.html` provides static thematic indexes; each of the eight rooms opens with a guiding question, anchor specimens and a preconfigured comparison prompt. Catalogue metadata includes `collection`, seven `dna` values and a `composition` identifier. Family, collection and DNA filters update catalogue entries and the comparison table together, preserve URL parameters and expose a clear-filters action. The 83 static monographs and guides include the same DNA values. The native meter elements describe subjective assessments, not measured data; see `classification.md`.
+
+DNA assessments carry a `dnaMeta` block in `catalog.js` (version, status, anchors, bands). Current state is version 1, status `provisional`: values are single-assessor editorial judgements pending independent re-scoring, and identical vectors across styles are marked as inherited defaults. Unknown is never mapped to low; values are never summed into a ranking. Search entries may carry `aliases` (e.g. “Minitel” → Giscardpunk, “Dieter Rams” → Braun, “Win 3.1” → Windows 3.1), matched in addition to title, kind and description; results are grouped by kind.
+
+## Showroom, previews and fallbacks
+
+`showroom.html` leads with a contact sheet: three static sections (Pulse, The Daily, Archive), each an 83-card grid of captured preview images (`assets/previews/<app>-<style>.png`, `loading="lazy"`, fixed dimensions), with per-card Open and Compare (prefilled `laboratory.html?app=…&left=…`) links. App tabs and a style filter are progressive enhancement in `site.js`; without JavaScript all three sections render stacked. Below the sheet, the live stage keeps the app/style/viewport selects, reset, full-screen and compare links, and stores `app`, `style` and `viewport` in the URL. The 83 × 3 availability matrix is retained as a collapsed “Dense matrix” alternate view whose links carry descriptive accessible names (“Open Pulse — Bauhaus”).
+
+Every `showroom/*.html` page has a static `<noscript>` fallback: a preview image (or the style plate for component pages), a description of the application's fictional fixtures and tasks, and links to the monograph, showroom and component book. Previews are committed static assets regenerated only by the development tool `tools/capture_previews.py` (stdlib Python driving a headless Chrome/Chromium CLI; `python3 tools/capture_previews.py --force`). The site never calls it at runtime.
+
+## Laboratory scenarios
+
+Beside app, left/right style, viewport, sync, swap, reset and share, the laboratory offers named scenario presets (e.g. Pulse “Travel disruption shown”, The Daily “Read the lead story”, Archive “Find a record”). A scenario sends the same sequence of allowlisted semantic actions to both frames, so the comparison holds data and task constant; a status line reports readiness (“Waiting for specimens…”, “Both ready …”) and sync state. Grid overlay and the accent experiment live in a collapsed Inspect panel and affect only the lab copies. `tools/make_sitemap.py` regenerates `sitemap.xml` (base `https://interfaces.apps.jbl2024.com/`); `404.html` is the static error page and `robots.txt` references the sitemap.
 
 ## Application contracts
 

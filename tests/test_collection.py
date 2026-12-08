@@ -61,6 +61,32 @@ class CollectionTests(unittest.TestCase):
                         failures.append((str(page.relative_to(ROOT)), url))
         self.assertEqual(failures, [])
 
+    def test_review_revision_assets(self):
+        # Four-door navigation model on every editorial page.
+        for page in list(ROOT.glob('*.html')) + list((ROOT / 'styles').glob('*.html')) + list((ROOT / 'journal').glob('*.html')):
+            src = page.read_text()
+            for label in ['Explore', 'Showroom', 'Compare', 'Journal', 'Search']:
+                self.assertIn(f'>{label}</a>', src, msg=str(page))
+        # DNA governance metadata.
+        self.assertEqual(CATALOG['dnaMeta']['status'], 'provisional')
+        self.assertEqual(CATALOG['dnaMeta']['version'], 1)
+        self.assertEqual(len(CATALOG['dnaMeta']['anchors']), 5)
+        # Contact-sheet previews exist and are referenced everywhere they are needed.
+        sheet = (ROOT / 'showroom.html').read_text()
+        for style in CATALOG['styles']:
+            for app in ['pulse', 'daily', 'archive']:
+                rel = f'assets/previews/{app}-{style["id"]}.png'
+                self.assertTrue((ROOT / rel).is_file(), rel)
+                self.assertIn(rel, sheet)
+                fallback = (ROOT / f'showroom/{app}-{style["id"]}.html').read_text()
+                self.assertIn(f'../{rel}', fallback)
+        # Host-level metadata.
+        self.assertTrue((ROOT / '404.html').is_file())
+        self.assertIn('sitemap.xml', (ROOT / 'robots.txt').read_text())
+        sitemap = (ROOT / 'sitemap.xml').read_text()
+        html_count = len([p for p in ROOT.rglob('*.html') if p.name != '404.html'])
+        self.assertEqual(sitemap.count('<url>'), html_count)
+
     def test_every_style_is_discoverable(self):
         expected = {s['id'] for s in CATALOG['styles']}
         cards = Elements((ROOT / 'styles.html').read_text()).elements

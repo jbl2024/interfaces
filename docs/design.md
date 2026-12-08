@@ -21,7 +21,7 @@ System fonts are an intentional offline choice for the publication. Giscardpunkâ
 ## 2. Layout and navigation
 
 - Responsive shell, max width 1320px, fluid horizontal margins. Editorial home uses an asymmetric two-column feature, collection of three columns and split editorial sections. Collapse to two columns then one on small screens.
-- Global masthead and navigation remain consistent. Standalone specimens are independent and provide an exit link.
+- Global masthead and navigation remain consistent: four doors (Explore, Showroom, Compare, Journal) plus Search; legacy routes (Collections, Timeline, component Specimens) stay reachable from the Explore page and the footer. Standalone specimens are independent and provide an exit link.
 - Each primary article has a stable local HTML URL. Catalogue and lab selections are shareable through query parameters where supported by browser history.
 - Prefer native HTML links and forms. Ensure keyboard navigation, visible focus, semantic landmarks and skip link.
 - Motion is minimal; reduced-motion preference is respected. No parallax or scroll hijacking.
@@ -38,11 +38,11 @@ Catalogue entries provide a visual plate, name, family and proposition. Filter b
 
 Application contracts define the same data and tasks, but each style determines its own spatial and visual organisation. Use distinctive layouts: Swiss grid and hierarchy, newspaper lead and digest, Neo-Brutalist assertive graphic blocks, skeuomorphic object cues, Giscardpunk telematics services, terminal textual sequences. Do not force identical DOM structures. Ensure content and task parity.
 
-Controls select app, style and viewport. Standalone pages work directly. A reset restores canonical fixtures. All data are fictional. The design must never imply real telemetry, live journalism or actual search of an external collection.
+The showroom opens with a contact sheet of static captured previews (one application across all styles), then a live stage. Controls select app, style and viewport; the selection is stored in the URL. Standalone pages work directly and carry a static no-JavaScript fallback with a preview image. A reset restores canonical fixtures. All data are fictional. The design must never imply real telemetry, live journalism or actual search of an external collection.
 
 ## 6. Laboratory
 
-Two independently isolated frames, same reference app, independently selected styles. Fit/tablet/mobile width presets, capped by available space. Synchronisation forwards subsequent user actions; reset both to establish equal state. Grid overlay indicates a twelve-column inspection reference, not the actual grid used by every language. Accent editing changes the left experimental specimen; nested material-specific overrides may retain their own accent. Canonical code is untouched. Export the current accent as CSS. Arbitrary experimental colours are not accessibility-certified.
+Two independently isolated frames, same reference app, independently selected styles. Fit/tablet/mobile width presets, capped by available space. Named scenario presets send the same semantic actions to both frames; swap exchanges the sides. Synchronisation forwards subsequent user actions; reset both to establish equal state. A status line reports readiness and sync mode. Grid overlay indicates a twelve-column inspection reference, not the actual grid used by every language. Accent editing changes the left experimental specimen; nested material-specific overrides may retain their own accent. Canonical code is untouched. Export the current accent as CSS. Arbitrary experimental colours are not accessibility-certified.
 
 ## 7. Specimen library
 

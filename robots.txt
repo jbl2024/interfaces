@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://interfaces.apps.jbl2024.com/sitemap.xml

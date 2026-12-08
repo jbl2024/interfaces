@@ -33,6 +33,17 @@ Each value is a subjective editorial assessment of the current application inter
 
 Filter bands are low (0–33), medium (34–66) and high (67–100). The comparison table follows the same filters as the catalogue. Monographs show the seven values with native meter elements and textual numbers. Scores live in `assets/catalog.js`; update the static monograph and guide when changing an assessment.
 
+### Assessment governance (added 8 December 2026)
+
+Scores carry a version and a status in the `dnaMeta` block of `assets/catalog.js`. The current state is **version 1, status `provisional`, assessed 2026-12-08**: every value is an editorial judgement that still awaits independent re-scoring against the rendered specimens.
+
+- **Anchors.** If numeric scores are retained, 0/25/50/75/100 are the defined anchor points; intermediate values are interpolations, not measurements.
+- **Status values.** `reviewed` (independently re-scored against rendered specimens), `provisional` (inherited or single-assessor value), `unknown` (no assessment). Unknown is never silently mapped to low.
+- **Known provisional clusters.** Several v1 vectors are exactly duplicated across dissimilar designs, which marks inherited defaults rather than independent evidence: 85/35/65/85/40/55/20 (Braun, Instrumentation, Neumorphism, Mechanical Digitalism, Domestic Futurism); 85/30/80/50/45/80/5 (Classic Macintosh, Windows 95, Apple Aqua); 90/40/85/90/60/65/25 (MS-DOS TUI, Cassette Futurism); 95/10/75/10/45/80/40 (Ulm, ISOTYPE, Institutional Modernism, Civic Futurism); 70/5/25/10/15/35/5 (Japanese Functional Minimalism, Radical Minimalism, Soft UI, Quiet Computing); 80/15/55/40/30/40/5 (Modernist Book Design, Arts and Crafts, Letterpress); 40/80/55/45/90/90/75 (Memphis, Claymorphism, Corporate Memphis); 80/25/60/30/45/70/30 (Material Design, Glassmorphism); 30/65/80/20/95/65/55 (New Wave, Punk Zine, Anti-Design, Deconstructivism). These clusters are queued for independent re-scoring before any value is marked `reviewed`.
+- **Definitions.** Ornamentation means non-functional visual embellishment; physical materiality means simulated physical surface or object cues, not historical hardware; information density means visible meaningful facts and actions per viewport at a defined size; expressiveness means visible typographic, compositional or material departure from a neutral baseline. A style can vary by application.
+- **No ranking.** DNA values must never be summed into an overall score or used to rank styles. Similarity, if used, must apply a documented distance measure with adjustable weights and omit unknown dimensions.
+- **Workflow.** Re-scoring records date and assessor, bumps `dnaMeta.version`, and updates the static monograph, the Markdown guide and the catalogue together. Browsing should use the low/medium/high bands and meaningful contrast pairs, not the raw numbers.
+
 ## Boundaries and overlapping names
 
 - Architectural Brutalism, Web Brutalism and Neo-Brutalism have separate entries. Shared terminology does not establish a direct historical lineage.

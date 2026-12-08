@@ -1,0 +1,12 @@
+{
+  "tool": "tools/capture_previews.py",
+  "browser": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+  "viewport": [
+    1280,
+    800
+  ],
+  "resizeMax": 800,
+  "captured": 249,
+  "failed": 0,
+  "note": "Static dev-time captures of fictional specimens; regenerate with --force after changing specimen rendering."
+}
