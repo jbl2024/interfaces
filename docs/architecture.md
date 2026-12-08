@@ -103,3 +103,7 @@ The 84th study uses `assets/nosedive.css` and a dedicated `nosedive` composition
 Direct-file messaging now tests `location.protocol === 'file:'`, because Chromium can expose `location.origin` as `file://` while serialising message origins as `null`. File frames use the wildcard target only in file mode and incoming shared-app messages still require the exact parent/source window. HTTP keeps the same-origin target and validation. Atompunk's standalone Pulse integration now forwards local button actions and does not echo remote actions, preserving bidirectional comparisons with the new study.
 
 Nosedive screen-study revision: Pulse follows the user-supplied framed profile screen, with a fixed explicitly fictional 4.267 decorative score. Shared readings and all semantic actions remain unchanged; an exact-values disclosure derives from the shared energy arrays. Daily, Archive and the component reference share the continuous screen material and understated controls while keeping their own task layouts.
+
+## Her supplied-screen study (8 December 2026)
+
+`assets/her.css` and the `her` composition profile adapt the user-supplied `her-pulse.html`. `herFrame()` preserves its physical surround across all five entry points; Pulse preserves the split red presence and cream detail workspace. Daily, Archive and the twelve-component reference use distinct reading layouts. Her uses the shared semantic actions and energy arrays; only its own SVG chart/table presentation is dedicated. No voice runtime, listening state or new data source is introduced.

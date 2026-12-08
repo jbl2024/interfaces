@@ -1,0 +1,292 @@
+{
+  "date": "2026-12-08",
+  "style": "Her-inspired Warm Computing",
+  "reference": "User-supplied her-pulse.html",
+  "referenceSha256": "7e5a5f9bba2034c97b7e11c205a926a9dac788adf66f9418dc3d2070786f12af",
+  "browser": "Chromium / installed Google Chrome",
+  "functionalAndResponsive": [
+    {
+      "style": "her",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "nosedive",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    }
+  ],
+  "keyboardAndDiscovery": {
+    "checks": [
+      {
+        "app": "pulse",
+        "axe": []
+      },
+      {
+        "app": "daily",
+        "axe": []
+      },
+      {
+        "app": "archive",
+        "axe": []
+      },
+      {
+        "app": "system",
+        "axe": []
+      },
+      {
+        "app": "component",
+        "axe": []
+      },
+      {
+        "app": "monograph",
+        "axe": []
+      }
+    ],
+    "errors": []
+  },
+  "hostingAndMessageRegressions": {
+    "cases": [
+      {
+        "mode": "file",
+        "pair": "her / nosedive",
+        "result": "passed in both directions"
+      },
+      {
+        "mode": "file",
+        "pair": "her / retro",
+        "result": "passed in both directions"
+      },
+      {
+        "mode": "file",
+        "pair": "her / atompunk",
+        "result": "passed in both directions"
+      },
+      {
+        "mode": "HTTP subdirectory",
+        "pair": "her / nosedive",
+        "result": "passed in both directions"
+      },
+      {
+        "mode": "HTTP subdirectory",
+        "pair": "her / retro",
+        "result": "passed in both directions"
+      },
+      {
+        "mode": "HTTP subdirectory",
+        "pair": "her / atompunk",
+        "result": "passed in both directions"
+      }
+    ],
+    "httpApplications": 4,
+    "iframeHeight": {
+      "frame": 1073,
+      "content": 1073
+    },
+    "errors": [],
+    "external": []
+  },
+  "additionalChecks": [
+    "Today and Week exact readings match shared chart totals within rounding",
+    "Reset closes readings disclosure",
+    "Monograph lazy image decodes and live iframe unit control works",
+    "Supplied-reference screenshot compared visually; all four apps inspected at narrow and wide widths",
+    "Final component reference reviewed at 390 and 1440px after removing inherited card boundaries"
+  ],
+  "previewCaptures": {
+    "count": 4,
+    "viewport": "1280x800",
+    "saved": "800x500"
+  },
+  "repositoryTests": 7,
+  "limitations": [
+    "Cross-browser and screen-reader testing unverified",
+    "Automated accessibility checks cover initial states and do not establish compliance",
+    "Film/typeface fidelity is not claimed",
+    "DNA values are provisional editorial judgements"
+  ]
+}

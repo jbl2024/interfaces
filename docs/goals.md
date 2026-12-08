@@ -52,3 +52,7 @@ Borland / Turbo Vision, Atari ST / GEM and Windows 3.1 extend the collection to 
 ## Nosedive-inspired addition
 
 Nosedive-inspired Pastel adds one fiction-inspired study: 84 styles, 336 application specimens and 1,008 component combinations. It uses the four existing task contracts and adds no social-rating domain or external services.
+
+## Her-inspired addition
+
+Her-inspired Warm Computing extends the inventory to 85 styles, 340 application specimens and 1,020 component combinations, retaining the shared task contracts.

@@ -105,3 +105,5 @@ system serif; Web Brutalism keeps system fonts per §7.54. Substitutions are doc
 silently shipped.
 
 Nosedive-inspired Pastel uses the user-supplied system stack (Helvetica Neue / Clear Sans / Arial), without new embedded font assets. Availability and weight rendering depend on installed fonts; no episode typeface fidelity is claimed.
+
+Her follows the supplied Lato / Avenir Next / Helvetica Neue / Arial stack. Lato Light 300 is self-hosted in `assets/fonts/lato/lato-300.ttf` and loaded only by `assets/her.css`; existing local 400/700 faces provide body and emphasis. Source: `https://fonts.gstatic.com/s/lato/v25/S6u9w4BMUTPHh7USew8.ttf` (v25), retrieved 8 December 2026; SHA-256 `28c4399152f47d2699fd28e8f4021cbd897a80b07d5a4b9c74edd96532e212a6`. SIL OFL 1.1 is included in `assets/fonts/lato/OFL.txt`. No programme typeface fidelity is claimed.

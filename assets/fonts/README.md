@@ -66,3 +66,7 @@ the font version is the `vNN` segment of the gstatic URL. sha256 is truncated to
 
 VT323 is bundled separately under `assets/fonts/vt323/` (SIL OFL 1.1, see its README).
 Selawik is bundled separately under `assets/fonts/selawik/` (SIL OFL 1.1, Microsoft's openly licensed Segoe UI-compatible face; see its README and LICENSE.txt).
+
+### Her screen study — Lato Light
+
+Added the full TTF Lato v25 weight 300 from `https://fonts.gstatic.com/s/lato/v25/S6u9w4BMUTPHh7USew8.ttf`, retrieved 2026-12-08. SHA-256 `28c4399152f47d2699fd28e8f4021cbd897a80b07d5a4b9c74edd96532e212a6`. Licence: SIL Open Font License 1.1, original `google/fonts/ofl/lato/OFL.txt` included alongside the font. Loaded locally only by the Her stylesheet.

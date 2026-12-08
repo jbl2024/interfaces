@@ -74,3 +74,5 @@ Borland / Turbo Vision separates command strips, reading panes and dialogs. Atar
 ## Nosedive-inspired Pastel
 
 Added as a fiction-inspired interpretation, referencing the 2016 Black Mirror episode. Its seven DNA values are an initial, provisional single-assessor judgement of the software composition. The documented pastel/matte direction is separated from our original layouts. Its nearest contrast is Soft UI; the shared travel-notice scenario demonstrates the difference.
+
+Her-inspired Warm Computing is a fiction-inspired interpretation with a 2013 film reference, not a historical movement or official OS reproduction. Its nearest contrast is Nosedive-inspired Pastel; DNA values are initial provisional judgements. The current inventory is 85 styles.

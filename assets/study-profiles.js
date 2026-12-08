@@ -501,5 +501,9 @@ window.InterfacesStudies = {
   "nosedive": {
     "name": "Nosedive-inspired Pastel",
     "layout": "nosedive"
+  },
+  "her": {
+    "name": "Her-inspired Warm Computing",
+    "layout": "her"
   }
 };
