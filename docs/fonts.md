@@ -63,7 +63,7 @@ are covered by the unicode-range. Licenses, upstream URLs, font versions and fil
 | Punk Zine | Special Elite, Archivo Black, IBM Plex Sans | Special Elite | Archivo Black | — |
 | Technical Manual | IBM Plex Sans, IBM Plex Mono | IBM Plex Sans | — | IBM Plex Mono |
 | Archival Design | Libre Baskerville, IBM Plex Mono | Libre Baskerville | — | IBM Plex Mono |
-| Infographic Modernism / ISOTYPE | Source Sans 3, Barlow | Source Sans 3 | Barlow | — |
+| Infographic Modernism / ISOTYPE | Local system stack | Trebuchet MS / Arial | Futura / Century Gothic / Trebuchet MS / Arial | — |
 | Typographic Maximalism | Unbounded, Barlow Condensed, IBM Plex Sans | IBM Plex Sans | Unbounded | — |
 | Arts and Crafts | Alegreya, Alegreya Sans | Alegreya Sans | Alegreya | — |
 | Letterpress | Alegreya, Libre Caslon Text | Libre Caslon Text | Alegreya | — |

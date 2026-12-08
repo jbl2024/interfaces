@@ -111,3 +111,7 @@ Nosedive screen-study revision: Pulse follows the user-supplied framed profile s
 ## Memphis supplied-object revision (8 December 2026)
 
 The five Memphis entry points load `assets/memphis.css` last. `memphisPulse()` adapts the supplied domestic-object composition inside the shared renderer and uses canonical state/actions, energy arrays and frame messaging. The native readings disclosure exposes all twelve illustrative intervals; reset closes it through rerender. `memphisArchive()` composes the shared filtered/sorted records as staggered trays beside a query spine and reading stand. `memphisSystem()` and `memphisComponent()` assemble the same twelve native component contracts with task-specific object geometry; standalone categories reuse those objects. The Daily keeps its reading layout. No network resources or runtime dependencies are introduced.
+
+## Isotype supplied-plate revision (8 December 2026)
+
+The five Isotype entry points load `assets/isotype.css` last. Dedicated renderers in `apps.js` translate the supplied plate into the existing four applications and standalone components. `isotypePicto()` emits original inline SVG silhouettes and unique clip IDs; no runtime fetch is needed. Pulse keeps canonical raw readings as integer thousandths, groups them in threes and displays exact values beside equal-sized pictograms. Archive and Daily tally only visible results; native controls and all action messages remain shared. The completion demo updates its pictorial scale from the native range input. The publication shell is unchanged.
