@@ -10,7 +10,7 @@
 
 ## Add an application
 
-Define fictional fixtures, supported tasks, state transitions and reset. Add renderer branches for each supported style. Record unsupported combinations explicitly; do not add dead links. Expand the matrix, metadata and local search. Test parity across style implementations.
+Define fictional fixtures, supported tasks, state transitions and reset. Add renderer branches for each supported style. The Design System app (`showroom/system-<style>.html`, `data-app="system"`) reuses the twelve `componentHTML` categories in `assets/apps.js` stacked on one page; keep component demos scoped per `.component-demo` block. Record unsupported combinations explicitly; do not add dead links. Expand the matrix, metadata, contact sheet and local search. Test parity across style implementations.
 
 ## Add an article
 
@@ -28,4 +28,4 @@ Create a static HTML article in `journal/`. Write a concrete argument linked to 
 
 ## Collection and assessment consistency
 
-When adding a study, update `collections.html`, its collection and DNA metadata, the static DNA table in the monograph and its Markdown guide, every selector, the component index and the showroom availability matrix. Every style must expose three real applications and all twelve component categories. Keep reference context distinct from original interpretation; related Wikipedia pages must not be presented as dedicated histories of new descriptive names. See `classification.md`.
+When adding a study, update `collections.html`, its collection and DNA metadata, the static DNA table in the monograph and its Markdown guide, every selector, the component index and the showroom availability matrix. Every style must expose four real applications (including the all-components Design System page) and all twelve component categories. Keep reference context distinct from original interpretation; related Wikipedia pages must not be presented as dedicated histories of new descriptive names. See `classification.md`.

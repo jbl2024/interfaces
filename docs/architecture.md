@@ -54,11 +54,11 @@ Beside app, left/right style, viewport, sync, swap, reset and share, the laborat
 | Archive | Six fictional bibliographic records | Search, category, sort, inspect record, save/unsave, saved-only, reset |
 | The Daily | Four fictional stories with authors and body text | Search, category, open/read/close, save/unsave, saved-only, reset |
 
-State is session-local in each frame. `initial()` defines canonical state. `act()` changes state. `pulse()`, `archive()`, `daily()` define the independent presentation branches. Shared markup helpers implement small native controls, list items and fixtures; each style can introduce its own structure as required. Reset is deterministic. A style must not alter fixtures to improve its appearance.
+State is session-local in each frame. `initial()` defines canonical state. `act()` changes state. `pulse()`, `archive()`, `daily()` define the independent presentation branches; `system()` stacks all twelve `componentHTML` categories on one page per style. Shared markup helpers implement small native controls, list items and fixtures; each style can introduce its own structure as required. Reset is deterministic. A style must not alter fixtures to improve its appearance.
 
 ## Components
 
-`showroom/component-<style>.html?component=<category>` selects one of twelve examples. Native controls demonstrate state and functionality with a minimal client-side event layer. Source is `componentHTML` and component event handling in `apps.js`, with style rules in `specimen.css`.
+`showroom/component-<style>.html?component=<category>` selects one of twelve examples; `showroom/system-<style>.html` renders all twelve on one page. Native controls demonstrate state and functionality with a minimal client-side event layer. Source is `componentHTML` and component event handling in `apps.js`, with style rules in `specimen.css`.
 
 ## Messaging contract
 

@@ -43,8 +43,8 @@ No template marketplace, production app platform, Figma replacement, website bui
 
 ## Success criteria
 
-Every canonical style has an attributable introduction, visual and interaction grammar, concrete do/don't guidance, a graphic plate, three working applications and representative component examples. The site works locally with no network. Every application supports the same core tasks across styles. The lab permits real comparison without pretending that one aesthetic is objectively superior. Quality is measured by editorial clarity, design coherence, task completion, keyboard access and maintainability, not the number of entries alone.
+Every canonical style has an attributable introduction, visual and interaction grammar, concrete do/don't guidance, a graphic plate, four working applications and representative component examples. The site works locally with no network. Every application supports the same core tasks across styles. The lab permits real comparison without pretending that one aesthetic is objectively superior. Quality is measured by editorial clarity, design coherence, task completion, keyboard access and maintainability, not the number of entries alone.
 
 ## Additional computer-interface studies
 
-Borland / Turbo Vision, Atari ST / GEM and Windows 3.1 extend the collection to 83 styles, 249 application specimens and 996 component combinations. The existing Amiga Workbench interpretation now uses explicit drawer layouts. These studies preserve the domain contracts and modern keyboard access; they are not operating-system emulators.
+Borland / Turbo Vision, Atari ST / GEM and Windows 3.1 extend the collection to 83 styles, 332 application specimens and 996 component combinations. The existing Amiga Workbench interpretation now uses explicit drawer layouts. These studies preserve the domain contracts and modern keyboard access; they are not operating-system emulators.

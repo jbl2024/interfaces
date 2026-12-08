@@ -83,10 +83,10 @@
 .skeuo .specimen>.kicker{border-bottom:1px solid #a9997c;padding-bottom:12px;margin-bottom:18px}
 .skeuo .specimen label{gap:10px}
 .skeuo .specimen form{display:flex;gap:12px;flex-wrap:wrap;align-items:end}
-.skeuo .specimen #demo-toggle{appearance:none;position:relative;flex-shrink:0;width:54px;height:28px;margin:0;border:1px solid #5b5140;border-radius:15px;background:#6c6555;box-shadow:inset 0 2px 4px #241b1477;cursor:pointer}
-.skeuo .specimen #demo-toggle::before{content:'';position:absolute;left:2px;top:2px;width:22px;height:22px;border:1px solid #96876b;border-radius:50%;background:linear-gradient(#fff9e6,#cdbb98);box-shadow:0 1px 3px #0008}
-.skeuo .specimen #demo-toggle:checked{background:#486247}
-.skeuo .specimen #demo-toggle:checked::before{left:28px}
+.skeuo .specimen .demo-toggle{appearance:none;position:relative;flex-shrink:0;width:54px;height:28px;margin:0;border:1px solid #5b5140;border-radius:15px;background:#6c6555;box-shadow:inset 0 2px 4px #241b1477;cursor:pointer}
+.skeuo .specimen .demo-toggle::before{content:'';position:absolute;left:2px;top:2px;width:22px;height:22px;border:1px solid #96876b;border-radius:50%;background:linear-gradient(#fff9e6,#cdbb98);box-shadow:0 1px 3px #0008}
+.skeuo .specimen .demo-toggle:checked{background:#486247}
+.skeuo .specimen .demo-toggle:checked::before{left:28px}
 .skeuo .specimen input[type=range]{accent-color:#75412d;margin:18px 0}
 .skeuo .specimen progress{height:18px;accent-color:var(--accent);border:1px solid #766449;border-radius:4px;overflow:hidden;background:#a39980;box-shadow:inset 0 2px 3px #3b2b1d66}
 .skeuo progress::-webkit-progress-bar{background:#a39980;box-shadow:inset 0 2px 3px #3b2b1d66}
@@ -113,3 +113,10 @@
  .skeuo .data-row button{justify-self:start}
  .skeuo .specimen{padding:16px}
 }
+
+/* Design-system page: all component categories on one page. */
+.system-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:1.2rem;align-items:start;margin-top:.8rem}
+.component-demo{border:1px solid var(--edge);padding:.9rem;min-width:0}
+.component-demo>h2{font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;margin:0 0 .6rem}
+.component-body .demo-status{margin:.5rem 0 0;font-size:.8rem}
+@media(max-width:520px){.system-grid{grid-template-columns:1fr}}

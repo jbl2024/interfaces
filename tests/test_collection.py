@@ -35,7 +35,7 @@ class CollectionTests(unittest.TestCase):
                 self.assertEqual(len(style['dna']), 7)
                 self.assertTrue(all(isinstance(n, int) and 0 <= n <= 100 for n in style['dna'].values()))
                 self.assertTrue(style['collections'])
-                for app in ['pulse', 'daily', 'archive', 'component']:
+                for app in ['pulse', 'daily', 'archive', 'system', 'component']:
                     self.assertTrue((ROOT / f'showroom/{app}-{ident}.html').is_file())
                 self.assertTrue((ROOT / f'docs/styles/{ident}.md').is_file())
                 ET.parse(ROOT / f'assets/{ident}.svg')
@@ -75,7 +75,7 @@ class CollectionTests(unittest.TestCase):
         # Contact-sheet previews exist and are referenced everywhere they are needed.
         sheet = (ROOT / 'showroom.html').read_text()
         for style in CATALOG['styles']:
-            for app in ['pulse', 'daily', 'archive']:
+            for app in ['pulse', 'daily', 'archive', 'system']:
                 rel = f'assets/previews/{app}-{style["id"]}.png'
                 self.assertTrue((ROOT / rel).is_file(), rel)
                 self.assertIn(rel, sheet)
@@ -83,7 +83,7 @@ class CollectionTests(unittest.TestCase):
                 self.assertIn(f'../{rel}', fallback)
         # Specimen pages load the catalogue (prev/next style navigation) and disable inner scrolling on the showroom stage.
         for style in CATALOG['styles']:
-            for app in ['pulse', 'daily', 'archive', 'component']:
+            for app in ['pulse', 'daily', 'archive', 'system', 'component']:
                 page_src = (ROOT / f'showroom/{app}-{style["id"]}.html').read_text()
                 self.assertIn('../assets/catalog.js', page_src)
         self.assertIn('scrolling="no"', (ROOT / 'showroom.html').read_text())

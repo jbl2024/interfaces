@@ -38,6 +38,12 @@ Inspect typography, hierarchy, alignment, density, material cues and coherence. 
 - All 98 editorial pages scanned in headless Chromium: no console/page errors, no horizontal overflow at 390px, one H1 per page. axe-core 4.10.2 reports zero violations on 14 sampled changed routes. Search excerpts verified to show the §5 descriptor (e.g. Swiss Style). 7 unit tests pass (breadcrumb-label assertion updated to `Collection` per spec §4.2).
 - Not verified: pixel-level comparison against the spec wireframes beyond the sampled screenshots, and cross-browser rendering.
 
+### Design System application (8 December 2026)
+
+- New fourth application `system` ("Design System"): `showroom/system-<style>.html` x 83 renders all twelve component categories on one page via `system()` in `assets/apps.js`; demo ids became classes scoped to `.component-demo`, so single-component pages behave as before. Wired into the showroom tab/selector/contact sheet/matrix (249 → 332 specimens), laboratory app selector, specimen cards, monograph "Working applications", homepage applications section, catalogue `apps`, 83 search entries, sitemap (512 URLs) and masthead counts (dynamic `styles x apps`).
+- Headless Chromium: system pages render 12 sections, no duplicate ids, no console/page errors; scoped demo interactions verified (button action, select, search filter, alert dismiss, skeuo toggle switch); component and Pulse pages unchanged. 7 unit tests pass (app lists extended with `system`; preview existence checks extended).
+- Static previews `assets/previews/system-<id>.png` captured with `tools/capture_previews.py --apps system` (Chrome headless, 1280x800, sips-resized to 800px) and used as card thumbnails and no-JavaScript fallbacks.
+
 ### Accessibility audit artifact (8 December 2026, review §10.3)
 
 - axe-core 4.10.2 run over all 430 HTML routes (main frame + same-origin iframes) in Chromium; full artifact in `docs/audit-2026-12-08.md` with per-style computed font stacks and palettes.
