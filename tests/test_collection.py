@@ -103,11 +103,11 @@ class CollectionTests(unittest.TestCase):
             mono = (ROOT / f'styles/{style["id"]}.html').read_text()
             self.assertIn('scrolling="no"', mono)
             self.assertIn('../assets/site.js', mono)
-            # clickable breadcrumb: Monograph -> catalogue, label -> filtered catalogue
+            # clickable breadcrumb: Collection -> catalogue, label -> filtered catalogue
             crumb = re.search(r'<p class="eyebrow">(.*?)</p>', mono).group(1)
             links = re.findall(r'<a href="([^"]+)">([^<]+)</a>', crumb)
             self.assertEqual(len(links), 2, style['id'])
-            self.assertEqual(links[0], ('../styles.html', 'Monograph'))
+            self.assertEqual(links[0], ('../styles.html', 'Collection'))
             self.assertRegex(links[1][0], r'^\.\./styles\.html\?(family|collection)=')
         # Showroom stage rail + inspect; catalogue presets/sort/csv; lab A/B toggle; monograph experience/revision.
         showroom = (ROOT / 'showroom.html').read_text()
