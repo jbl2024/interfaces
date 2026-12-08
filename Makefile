@@ -8,12 +8,13 @@ export PORT IMAGE
 
 help:
 	@echo "make run    Build and run Compose in the foreground at http://localhost:$(PORT)"
-	@echo "make serve  Alias for make run"
+	@echo "make serve  Serve local edits with automatic browser refresh (Compose, foreground)"
 	@echo "make build  Build the Compose image ($(IMAGE))"
 	@echo "make down   Remove the Compose containers and network"
 	@echo "Override defaults with PORT=8080 or IMAGE=interfaces:dev. Stop with Ctrl+C."
 
-serve: run
+serve:
+	docker compose -f compose.dev.yaml up
 
 build:
 	docker compose build

@@ -14,7 +14,9 @@ make serve
 
 Open `http://localhost:8000/`. This is optional; the server does not run application logic.
 
-`make serve` is an alias for `make run`. Stop with Ctrl+C; use `make serve PORT=8080` to choose another port. To serve files directly without Docker, use any static web server, such as `python3 -m http.server 8000 --bind 127.0.0.1` with Python 3 installed.
+`make serve` runs the development Compose service in the foreground with automatic restart disabled. Local files are mounted read-only: edits appear immediately, and open browser pages refresh within about a second of changes to HTML, assets, specimens or documentation. Refreshing resets specimen state. Stop with Ctrl+C; use `make serve PORT=8080` to choose another port. Run `make down` to remove the stopped container and network.
+
+The optional development server uses Python's standard library inside the container; Python is not required on your host. It injects a local change-checking script into served HTML only, without modifying source files or the production image. You can also run `python3 tools/dev_server.py` directly with Python 3 installed.
 
 ## Docker and Dokploy
 

@@ -2,6 +2,8 @@
 
 ## Automated smoke test
 
+For the optional development reload server, run `python3 -m unittest discover -s tests -p test_dev_server.py`. These standard-library tests check HTML-only script injection, unchanged source files, revision changes after edits/additions/deletions, uncached responses, static assets, HEAD and missing paths without opening a network port. Browser refresh itself still requires a browser check: start `make serve`, open the site, edit a CSS or HTML file and confirm the page reloads. `make run` should serve the production image without the development script.
+
 `tests/smoke.py` is an optional development test using Python and Playwright with Chromium installed. It is not required to run the website. Run from the project root with `python tests/smoke.py`. It checks file and HTTP operation, application tasks across all six styles, representative component interactions, catalogue and search, and comparison messaging. It does not certify WCAG compliance or replace visual review.
 
 ## Manual acceptance

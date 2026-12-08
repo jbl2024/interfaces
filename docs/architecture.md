@@ -43,4 +43,6 @@ Canonical tokens live in CSS style classes (`--bg`, `--fg`, `--surface`, `--edge
 
 ## Deployment
 
+`make serve` uses `compose.dev.yaml` to mount the source read-only and run the optional Python standard-library server in `tools/dev_server.py`. Development HTML responses include a script that polls a local revision endpoint once per second and reloads after file changes. Source HTML and production responses contain no reload script. `make run` uses the Nginx production image through `compose.yaml`; both services run in the foreground with restart disabled.
+
 Copy the entire folder as-is to a static host. Preserve paths. HTTP hosting makes clipboard and history behaviour more predictable; direct file mode is supported with graceful fallbacks. No server-side configuration beyond serving static files is needed. Deployment-dependent absolute canonical URLs, RSS and sitemap can be added when a public domain is selected.
