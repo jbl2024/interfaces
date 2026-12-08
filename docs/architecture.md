@@ -60,7 +60,9 @@ State is session-local in each frame. `initial()` defines canonical state. `act(
 
 ## Messaging contract
 
-Parent and iframe use a small same-origin `postMessage` protocol, allowing null origin for direct file opening only after checking the exact source window. Use the actual origin when served over HTTP(S), never send personal data. Messages: `interfaces:ready`, `interfaces:action` (allowlisted action and value), `interfaces:overlay` (boolean enabled), `interfaces:token` (allowlisted token and hex colour or null). Remote actions must not echo. The laboratory forwards actions only between its two frames and only when sync is enabled. Reset both for equal state. Do not introduce untrusted external frames; this is a local demo protocol, not an authentication boundary.
+Parent and iframe use a small same-origin `postMessage` protocol, allowing null origin for direct file opening only after checking the exact source window. Use the actual origin when served over HTTP(S), never send personal data. Messages: `interfaces:ready`, `interfaces:height` (integer document height, sent after every render and on resize), `interfaces:action` (allowlisted action and value), `interfaces:overlay` (boolean enabled), `interfaces:token` (allowlisted token and hex colour or null). Remote actions must not echo. The laboratory forwards actions only between its two frames and only when sync is enabled. Reset both for equal state. Do not introduce untrusted external frames; this is a local demo protocol, not an authentication boundary.
+
+Every standalone specimen page renders a `spec-nav` bar (from `assets/catalog.js` order): previous/next style within the same application with wrap-around, application tabs for the same style, and a position label (“Name · n/83”). The static `<noscript>` fallback carries the same previous/next links. The showroom live stage (`#show-frame`) has `scrolling="no"` and sizes itself to the specimen's reported `interfaces:height`, so the stage never scrolls internally; the page scrolls instead.
 
 ## Tokens and extensions
 

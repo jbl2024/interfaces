@@ -80,6 +80,12 @@ class CollectionTests(unittest.TestCase):
                 self.assertIn(rel, sheet)
                 fallback = (ROOT / f'showroom/{app}-{style["id"]}.html').read_text()
                 self.assertIn(f'../{rel}', fallback)
+        # Specimen pages load the catalogue (prev/next style navigation) and disable inner scrolling on the showroom stage.
+        for style in CATALOG['styles']:
+            for app in ['pulse', 'daily', 'archive', 'component']:
+                page_src = (ROOT / f'showroom/{app}-{style["id"]}.html').read_text()
+                self.assertIn('../assets/catalog.js', page_src)
+        self.assertIn('scrolling="no"', (ROOT / 'showroom.html').read_text())
         # Host-level metadata.
         self.assertTrue((ROOT / '404.html').is_file())
         self.assertIn('sitemap.xml', (ROOT / 'robots.txt').read_text())
