@@ -1,0 +1,80 @@
+{
+  "checks": [
+    {
+      "app": "pulse",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "app": "pulse",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "app": "pulse",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "app": "daily",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "app": "daily",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "app": "daily",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "app": "archive",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "app": "archive",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "app": "archive",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "app": "system",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "app": "system",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "app": "system",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "app": "component",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "app": "component",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "app": "component",
+      "width": 1440,
+      "overflow": false
+    }
+  ],
+  "pageErrors": []
+}

@@ -134,3 +134,7 @@ Braun companions use `braunArchive()`, `braunDaily()` and `braunSystem()` with t
 ## Olivetti supplied instrument (8 December 2026)
 
 All five Olivetti entries load `assets/olivetti.css` last. Dedicated Pulse, Archive, Daily and component renderers adapt the amber operator panel and paper output while retaining shared fixtures, semantic actions and native demo handlers. `olivettiChart()` uses the same canonical twelve-reading arrays as its exact table, with a green stem-and-dot plot and red peak. The stylesheet is isolated from the neutral specimen navigation. Original textures and service symbols come from the supplied HTML; no network assets or new runtime are introduced.
+
+## Art Deco supplied instrument (8 December 2026)
+
+All five Art Deco entries load `assets/art-deco.css` last. Dedicated renderers carry the supplied stepped surround, ivory face and ruled bays across all application contracts and standalone components. `decoChart()` and the exact table use the canonical twelve-reading arrays; weekly data remains an illustrative sample. Native shared action/demo handlers and same-origin frame messaging are unchanged. Inline SVG symbols and CSS texture come from the supplied HTML. The neutral specimen navigation sits outside the instrument.
