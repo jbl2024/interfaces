@@ -33,16 +33,18 @@ Single source of truth: the custom-property block `.skeuo` in `assets/specimen.c
 
 - **Body:** `--font` = `'IBM Plex Sans', Arial, Helvetica, sans-serif`
 - **Display/headings:** `--font-display` = `'Lora', Georgia, 'Times New Roman', serif`
-- Base sizes: specimen body `15px/1.5`; study display text `1.1rem/1.7` (see `assets/specimen.css` / `assets/studies.css` `body` rules).
+- Base sizes: finished specimens `16px/1.55`; individual reading surfaces retain style-specific measures (see `assets/specimen.css` / `assets/studies.css` `body` rules).
 - Faces are self-hosted WOFF2 (latin subset) under `assets/fonts/`, declared in `assets/fonts/fonts.css`; licences and provenance are in each family directory and `docs/fonts.md`. No font is fetched from the network at runtime.
 
 ## Layout and composition
+
+**Collection finishing pass (8 December 2026):** the reference bench extends to every component. The canonical finishing rules live in `assets/refinements.css`, linked after the existing specimen styles. The reference app has a working twelve-section index, numbered component headings and explicit reset. Shared fixture actions remain in `assets/apps.js`; the publication shell is unaffected.
 
 - Composition profile: `base specimen layout` — the original six styles use the base specimen layout in `assets/specimen.css`.
 - Base container: `.study .wrap` — `max-width:1180px;padding:clamp(16px,3vw,40px)` (mobile `padding:16px` under 520px).
 - Style-specific container rules: `.retro .wrap,.skeuo .wrap{margin:5px auto;max-width:calc(100% - 10px)}`; `.skeuo .wrap{max-width:1100px;margin:24px auto;padding:clamp(18px,4vw,42px);border:8px solid #583824;border-radius:12px;background:repeating-linear-gradient(1deg,transparent 0 3px,#30170824 4px,transparent 6px 11px),linear-gradient(100deg,#754a30,#a97549 24%,#855334 62%,#694129);box-shadow:inset 0 2px 2px #e6b98390,inset 0 -3px 4px #27190e,0 12px 24px #0005;color:#fff4db}`
 - Style-specific grids: `.skeuo .pulse-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:20px;align-items:stretch}`; `.skeuo .archive-layout{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:22px;align-items:start}`; `.skeuo .article-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}`
-- Breakpoints: 520px and 850px media queries in the stylesheets; narrow layouts collapse grids to one column.
+- Finishing breakpoints: 1050px, 800px and 650px in `assets/refinements.css`; reference modules reflow to two columns and then one. Original application breakpoints remain in the base stylesheets. Narrow layouts preserve native controls and complete text.
 
 ## Components
 

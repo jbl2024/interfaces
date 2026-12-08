@@ -37,18 +37,20 @@ Single source of truth: the custom-property block `.retro` in `assets/retro.css`
 - **Body:** `--font` = `'Barlow Condensed', Arial, Helvetica, sans-serif`
 - **Display/headings:** `--font-display` = `'VT323', ui-monospace, Menlo, Consolas, monospace`
 - **Terminal/character display:** `--terminal-font` = `'Interfaces Videotex','Courier New',monospace`
-- Base sizes: specimen body `15px/1.5`; study display text `1.1rem/1.7` (see `assets/specimen.css` / `assets/studies.css` `body` rules).
+- Base sizes: finished specimens `16px/1.55`; individual reading surfaces retain style-specific measures (see `assets/specimen.css` / `assets/studies.css` `body` rules).
 - Faces are self-hosted WOFF2 (latin subset) under `assets/fonts/`, declared in `assets/fonts/fonts.css`; licences and provenance are in each family directory and `docs/fonts.md`. No font is fetched from the network at runtime.
 
 The terminal display uses VT323 by Peter Hull / The VT323 Project Authors, under SIL OFL 1.1. It is based on DEC VT320 glyphs, not the Minitel ROM. Font bytes are embedded in `assets/retro.css` and the graphic plate for reliable direct-file use. Original font, licence, source metadata, retrieval date and SHA-256 are in `assets/fonts/vt323/`. The housing uses restrained system sans-serif lettering. No other specimen or publication typography changes.
 
 ## Layout and composition
 
+**Collection finishing pass (8 December 2026):** preserve the service screen, give the reference a contents route. The canonical finishing rules live in `assets/refinements.css`, linked after the existing specimen styles. The reference app has a working twelve-section index, numbered component headings and explicit reset. Shared fixture actions remain in `assets/apps.js`; the publication shell is unaffected.
+
 - Composition profile: `base specimen layout` — the original six styles use the base specimen layout in `assets/specimen.css`.
 - Base container: `.study .wrap` — `max-width:1180px;padding:clamp(16px,3vw,40px)` (mobile `padding:16px` under 520px).
 - Style-specific container rules: `.retro .wrap,.skeuo .wrap{margin:5px auto;max-width:calc(100% - 10px)}`; `.retro .wrap{max-width:980px;margin:20px auto;padding:clamp(16px,3vw,34px);border:2px solid #a6997d;border-bottom:10px solid #96876c;border-radius:22px 22px 8px 8px;background:linear-gradient(110deg,#ede2c5,#cfc1a2);box-shadow:inset 0 2px #fff5dc,0 6px 12px #3932242b}`
 - Style-specific grids: `.retro .videotex-mark{display:grid;grid-template-columns:repeat(2,8px);grid-template-rows:repeat(3,10px);gap:2px;flex-shrink:0}`; `.retro .telematic-contents{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 20px;margin-bottom:24px;padding-bottom:20px;border-bottom:1px solid #66775b}`; `.retro .videotex-mark{grid-template-columns:repeat(2,6px);grid-template-rows:repeat(3,8px)}`
-- Breakpoints: 520px and 850px media queries in the stylesheets; narrow layouts collapse grids to one column.
+- Finishing breakpoints: 1050px, 800px and 650px in `assets/refinements.css`; reference modules reflow to two columns and then one. Original application breakpoints remain in the base stylesheets. Narrow layouts preserve native controls and complete text.
 
 ## Components
 

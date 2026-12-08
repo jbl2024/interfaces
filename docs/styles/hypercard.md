@@ -36,17 +36,19 @@ Single source of truth: the custom-property block `.hypercard` in `assets/studie
 - **Body:** `--font` = `'IBM Plex Sans', Arial, Helvetica, sans-serif`
 - **Display/headings:** `--font-display` = `None`
 - **Monospace:** `'Space Mono', ui-monospace, Menlo, Consolas, monospace`
-- Base sizes: specimen body `15px/1.5`; study display text `1.1rem/1.7` (see `assets/specimen.css` / `assets/studies.css` `body` rules).
+- Base sizes: finished specimens `16px/1.55`; individual reading surfaces retain style-specific measures (see `assets/specimen.css` / `assets/studies.css` `body` rules).
 - Faces are self-hosted WOFF2 (latin subset) under `assets/fonts/`, declared in `assets/fonts/fonts.css`; licences and provenance are in each family directory and `docs/fonts.md`. No font is fetched from the network at runtime.
 
 ## Layout and composition
+
+**Collection finishing pass (8 December 2026):** a stack has an index, a card and a real navigation row. The canonical finishing rules live in `assets/refinements.css`, linked after the existing specimen styles. The reference app has a working twelve-section index, numbered component headings and explicit reset. Shared fixture actions remain in `assets/apps.js`; the publication shell is unaffected.
 
 - Composition profile: `cards` (entry `hypercard` in `assets/study-profiles.js`).
 - Base container: `.study .wrap` — `max-width:1180px;padding:clamp(16px,3vw,40px)` (mobile `padding:16px` under 520px).
 - Style-specific container rules: `/* HyperCard: monochrome stack window, one card at a time with index, count and prev/next. */
 .hypercard .wrap{border:2px solid #181818;background:#fff;box-shadow:6px 6px #181818;margin:12px auto;max-width:calc(100% - 24px)}`
-- No style-specific grid-template rules; use the base single-column flow.
-- Breakpoints: 520px and 850px media queries in the stylesheets; narrow layouts collapse grids to one column.
+- Composition and reference-module geometry are refined in the style’s named block in `assets/refinements.css`; keep its task hierarchy when extending it.
+- Finishing breakpoints: 1050px, 800px and 650px in `assets/refinements.css`; reference modules reflow to two columns and then one. Original application breakpoints remain in the base stylesheets. Narrow layouts preserve native controls and complete text.
 
 ## Components
 

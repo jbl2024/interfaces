@@ -85,3 +85,13 @@ Copy the entire folder as-is to a static host. Preserve paths. HTTP hosting make
 The four `*-retro.html` entries load `assets/retro.css` after the shared specimen stylesheet. It includes the locally embedded VT323 font so direct file opening does not depend on font CORS or a network service. Font provenance and the original licence are in `assets/fonts/vt323/`. The same bytes are embedded in the original `retro.svg` plate.
 
 `telematicFrame()` and `telematicContents()` in `apps.js` organise the original three domain contracts as numbered services. Contents links navigate to actual sections; Guide is a native disclosure. Queries, saving, reading, reset and comparison messaging retain the same action contracts. No presentation-only service state or new data source is introduced.
+
+## Collection finishing layer (8 December 2026)
+
+Standalone specimens, except the supplied atompunk implementation and its dedicated companions, carry `body.quality` and link `assets/refinements.css` after their base style files. The stylesheet contains named per-language blocks, followed by frame-width constraints and recorded review fixes. It does not load in the publication. Existing fixture renderers and composition profiles remain the domain/presentation boundary; the finishing layer changes task surfaces, typographic hierarchy, reference geometry and native control treatment without adding a runtime loader or build step.
+
+The Design System now has a native twelve-section contents index, numbered component headings and a reset. Print-oriented references can use continuous chapters or annotated rows; equipment and desktop references use their own work surfaces. The single-component pages inherit the same control and surface rules. Shared energy SVGs expose an interval scale and units; weekly figures are explicitly illustrative samples. Original library, journal, computer and sign drawings come from the existing `folioIllustration()` function, rather than abstract placeholder artwork.
+
+The table component sorts numerical years in both directions and reports the current order. HyperCard's existing `card` action is now included in the child-frame message allowlist, so card-index navigation is forwarded in the laboratory. The supplied atompunk Pulse remains standalone. Visual DNA values have not been re-scored as part of this finishing pass; existing provisional assessments retain their documented limits.
+
+Per-style decisions and executed checks: `quality-review-2026-12-08.md` and `quality-checks-2026-12-08.json`.

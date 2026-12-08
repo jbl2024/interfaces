@@ -1,0 +1,8850 @@
+{
+  "date": "2026-12-08",
+  "scope": "83 styles \u00d7 Pulse, The Daily, Archive, Design System",
+  "browser": "Installed Google Chrome / Chromium; Playwright development tooling",
+  "axeVersion": "4.10.2",
+  "layoutWidths": [
+    390,
+    768,
+    1440
+  ],
+  "layoutCases": 996,
+  "initialStateAxePages": 332,
+  "initialStateAxeViolations": 0,
+  "styles": [
+    {
+      "style": "swiss",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "editorial",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "brutal",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "skeuo",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "retro",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "terminal",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "bauhaus",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "constructivism",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "de-stijl",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "art-deco",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "new-wave",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "memphis",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "ulm",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "braun",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "olivetti",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "high-tech",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "architectural-brutalism",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "instrumentation",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "japanese-minimalism",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "xerox-star",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "macintosh",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "nextstep",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "unix-workstation",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "early-web",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "frutiger-aero",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "y2k",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "windows95",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "amiga",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "os2",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "aqua",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "msdos",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "palm",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "hypercard",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "cassette",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "space-age",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "corporate-dystopian",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "cyberpunk",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "solarpunk",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "lcars",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "atompunk",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "clinical-futurism",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "academic",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "luxury-editorial",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "modernist-book",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "punk-zine",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "technical-manual",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "archival-design",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "isotype",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "typographic-maximalism",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "arts-crafts",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "letterpress",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "scientific-publishing",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "cartographic",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "web-brutalism",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "flat",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "material",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "glass",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "neumorphism",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "clay",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "anti-design",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "radical-minimalism",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "monochrome",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "bento",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "corporate-memphis",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "digital-maximalism",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "soft-ui",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "dark-industrial",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "institutional-modernism",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "scientific-rationalism",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "paper-computing",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "quiet-computing",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "mechanical-digitalism",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "archival-computing",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "domestic-futurism",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "typographic-computing",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "civic-futurism",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "post-dashboard",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "technical-romanticism",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "spatial-computing",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "deconstructivism",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "borland",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "atari-st",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    },
+    {
+      "style": "windows31",
+      "errors": [],
+      "layouts": [
+        {
+          "app": "pulse",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "pulse",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "daily",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "archive",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 1440,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 768,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        },
+        {
+          "app": "system",
+          "width": 390,
+          "overflow": 0,
+          "h1": 1,
+          "emptyLinks": 0
+        }
+      ],
+      "tasks": [
+        "pulse units / period / reset",
+        "daily open / return / save / search / empty / reset",
+        "archive inspect / save / search / category / sort / empty / reset",
+        "all twelve component categories / reset"
+      ],
+      "links": []
+    }
+  ],
+  "keyboardAndHosting": {
+    "keyboard": [
+      {
+        "style": "swiss",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "brutal",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "editorial",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "skeuo",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "terminal",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "retro",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "bauhaus",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "de-stijl",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "constructivism",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "art-deco",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "memphis",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "new-wave",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "ulm",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "olivetti",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "braun",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "high-tech",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "instrumentation",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "architectural-brutalism",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "japanese-minimalism",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "macintosh",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "xerox-star",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "nextstep",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "early-web",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "unix-workstation",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "frutiger-aero",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "windows95",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "y2k",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "amiga",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "aqua",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "os2",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "hypercard",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "msdos",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "palm",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "corporate-dystopian",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "cassette",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "space-age",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "lcars",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "cyberpunk",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "solarpunk",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "atompunk",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "academic",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "clinical-futurism",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "punk-zine",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "luxury-editorial",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "modernist-book",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "isotype",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "technical-manual",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "archival-design",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "letterpress",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "typographic-maximalism",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "arts-crafts",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "web-brutalism",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "scientific-publishing",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "cartographic",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "glass",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "flat",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "material",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "anti-design",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "neumorphism",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "clay",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "bento",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "radical-minimalism",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "monochrome",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "soft-ui",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "corporate-memphis",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "digital-maximalism",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "scientific-rationalism",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "dark-industrial",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "institutional-modernism",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "mechanical-digitalism",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "paper-computing",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "quiet-computing",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "typographic-computing",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "archival-computing",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "domestic-futurism",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "technical-romanticism",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "civic-futurism",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "post-dashboard",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "borland",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "spatial-computing",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "deconstructivism",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "atari-st",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      },
+      {
+        "style": "windows31",
+        "keyboard": [
+          "pulse",
+          "daily",
+          "archive",
+          "system"
+        ]
+      }
+    ],
+    "iframeCases": 13,
+    "subdirectory": true,
+    "noJavaScriptCases": 20,
+    "errors": [],
+    "externalRequests": []
+  },
+  "finalRechecks": {
+    "allTasksAndWidths": [
+      "swiss",
+      "new-wave",
+      "xerox-star",
+      "os2",
+      "paper-computing",
+      "instrumentation",
+      "y2k"
+    ],
+    "axe": [
+      "os2",
+      "instrumentation"
+    ],
+    "reason": "Screenshot review identified squeezed document columns, a Y2K orphan letter and a new Instrumentation thermometer; affected pages were rechecked after correction.",
+    "result": "Passed"
+  },
+  "limitations": [
+    "Chromium only; no cross-browser run.",
+    "Automated axe results cover initial desktop states, not every dynamic state or full WCAG compliance.",
+    "Native keyboard activation and dialog return tested; no screen-reader audit or exhaustive keyboard traversal.",
+    "Visual DNA was not re-scored."
+  ],
+  "tableOrderFollowup": {
+    "styles": 83,
+    "errors": []
+  }
+}

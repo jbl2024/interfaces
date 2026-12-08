@@ -35,16 +35,18 @@ Single source of truth: the custom-property block `.atari-st` in `assets/studies
 
 - **Body:** `--font` = `'IBM Plex Sans', Arial, Helvetica, sans-serif`
 - **Display/headings:** `--font-display` = `'Pixelify Sans', Arial, Helvetica, sans-serif`
-- Base sizes: specimen body `15px/1.5`; study display text `1.1rem/1.7` (see `assets/specimen.css` / `assets/studies.css` `body` rules).
+- Base sizes: finished specimens `16px/1.55`; individual reading surfaces retain style-specific measures (see `assets/specimen.css` / `assets/studies.css` `body` rules).
 - Faces are self-hosted WOFF2 (latin subset) under `assets/fonts/`, declared in `assets/fonts/fonts.css`; licences and provenance are in each family directory and `docs/fonts.md`. No font is fetched from the network at runtime.
 
 ## Layout and composition
+
+**Collection finishing pass (8 December 2026):** green desk, white directory windows, fine black rules. The canonical finishing rules live in `assets/refinements.css`, linked after the existing specimen styles. The reference app has a working twelve-section index, numbered component headings and explicit reset. Shared fixture actions remain in `assets/apps.js`; the publication shell is unaffected.
 
 - Composition profile: `gem` (entry `atari-st` in `assets/study-profiles.js`).
 - Base container: `.study .wrap` — `max-width:1180px;padding:clamp(16px,3vw,40px)` (mobile `padding:16px` under 520px).
 - Style-specific container rules: `.atari-st .study-heading{background:#fff;border:2px solid #111;padding:18px 22px;max-width:none}`; `.atari-st .article-list{display:block;max-width:75ch;margin:auto}`
 - Style-specific grids: `.atari-st .gem-desktop{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:26px;align-items:start}`
-- Breakpoints: 520px and 850px media queries in the stylesheets; narrow layouts collapse grids to one column.
+- Finishing breakpoints: 1050px, 800px and 650px in `assets/refinements.css`; reference modules reflow to two columns and then one. Original application breakpoints remain in the base stylesheets. Narrow layouts preserve native controls and complete text.
 
 ## Components
 
