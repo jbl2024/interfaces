@@ -1,0 +1,37 @@
+{
+  "browser": "Local Chrome / Playwright",
+  "checks": [
+    "file:///Users/jbl2024/jbl42/interfaces archive core tasks",
+    "file:///Users/jbl2024/jbl42/interfaces all 12 components and reset",
+    "file:///Users/jbl2024/jbl42/interfaces responsive and semantic checks",
+    "file:///Users/jbl2024/jbl42/interfaces archive bidirectional lab actions",
+    "http://127.0.0.1:55186/nested archive core tasks",
+    "http://127.0.0.1:55186/nested all 12 components and reset",
+    "http://127.0.0.1:55186/nested responsive and semantic checks",
+    "http://127.0.0.1:55186/nested archive bidirectional lab actions",
+    "all 12 standalone components at 390px"
+  ],
+  "axe": [
+    {
+      "base": "file:///Users/jbl2024/jbl42/interfaces",
+      "app": "archive",
+      "violations": []
+    },
+    {
+      "base": "file:///Users/jbl2024/jbl42/interfaces",
+      "app": "system",
+      "violations": []
+    },
+    {
+      "base": "http://127.0.0.1:55186/nested",
+      "app": "archive",
+      "violations": []
+    },
+    {
+      "base": "http://127.0.0.1:55186/nested",
+      "app": "system",
+      "violations": []
+    }
+  ],
+  "errors": []
+}

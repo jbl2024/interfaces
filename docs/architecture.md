@@ -107,3 +107,7 @@ Nosedive screen-study revision: Pulse follows the user-supplied framed profile s
 ## Her supplied-screen study (8 December 2026)
 
 `assets/her.css` and the `her` composition profile adapt the user-supplied `her-pulse.html`. `herFrame()` preserves its physical surround across all five entry points; Pulse preserves the split red presence and cream detail workspace. Daily, Archive and the twelve-component reference use distinct reading layouts. Her uses the shared semantic actions and energy arrays; only its own SVG chart/table presentation is dedicated. No voice runtime, listening state or new data source is introduced.
+
+## Memphis supplied-object revision (8 December 2026)
+
+The five Memphis entry points load `assets/memphis.css` last. `memphisPulse()` adapts the supplied domestic-object composition inside the shared renderer and uses canonical state/actions, energy arrays and frame messaging. The native readings disclosure exposes all twelve illustrative intervals; reset closes it through rerender. `memphisArchive()` composes the shared filtered/sorted records as staggered trays beside a query spine and reading stand. `memphisSystem()` and `memphisComponent()` assemble the same twelve native component contracts with task-specific object geometry; standalone categories reuse those objects. The Daily keeps its reading layout. No network resources or runtime dependencies are introduced.

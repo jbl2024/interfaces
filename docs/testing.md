@@ -229,3 +229,16 @@ Implemented the review's P0 tier plus its §12 AGENTS.md rules:
 - Native keyboard units, story open/return, visible focus, modal Enter/Escape and focus return passed. Catalogue discovery, Geoff McFetridge alias search, component iframe, four no-JavaScript fallbacks, monograph reflow and lazy/live previews passed. axe-core 4.10.2 reports zero violations in the five Her specimen initial states and the monograph at desktop. No compliance claim is made.
 - Six bidirectional Pulse comparisons passed with Nosedive, Giscardpunk and Atompunk in direct-file mode and HTTP under `/nested/`. All four Her apps loaded under that hosting prefix; showroom iframe height matched content, with no external HTTP requests or page errors. Exact-values disclosures match both shared energy samples, and reset closes the disclosure.
 - Four static previews captured; seven repository tests, JS syntax, local references and whitespace checks passed. Evidence: `her-verification-2026-12-08.json`. Cross-browser and screen-reader testing remain unverified.
+
+### Memphis supplied implementation (8 December 2026)
+
+- Local Chrome via Playwright: Pulse, Daily, Archive, Design System and standalone component rendered in direct-file mode at 390/768/1440px with one H1, no horizontal overflow and no page errors.
+- Executed: keyboard Enter on Fahrenheit; Today/Week selection; notice hide and reset; story open/back; archive query/select/save; native modal dismissal with Escape. Four static previews refreshed. Narrow/wide screenshots reviewed.
+- Four collection tests, JavaScript syntax and whitespace checks passed. Screen-reader, cross-browser and independent accessibility auditing remain unverified.
+
+### Memphis cabinet and working objects (8 December 2026)
+
+- Archive now has a patterned query spine, staggered trays and a blue inspection stand; Design System and standalone components share task-specific object renderers.
+- Local Chrome checks passed in direct-file mode and HTTP under `/nested/`: archive query, empty result, category, sort, save, inspect/close, reset, all twelve component interactions, keyboard Enter/Space/ArrowRight/Escape, focus return and bidirectional Archive comparison with Corporate Memphis. All twelve standalone component routes fit at 390px.
+- Archive and Design System have one H1 and no horizontal overflow at 390/768/1440px. Narrow/wide screenshots reviewed and static previews refreshed. axe reports zero violations in their checked desktop initial states in both hosting modes; this is not an accessibility compliance claim.
+- Seven repository tests, JS syntax and whitespace checks passed. Evidence: `memphis-objects-verification-2026-12-08.json`. Cross-browser and screen-reader testing remain unverified.

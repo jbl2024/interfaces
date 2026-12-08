@@ -27,7 +27,7 @@ are covered by the unicode-range. Licenses, upstream URLs, font versions and fil
 | De Stijl | Archivo, Work Sans | Work Sans | Archivo | — |
 | Art Deco | Poiret One, Cormorant Garamond, Source Sans 3 | Source Sans 3 | Poiret One | — |
 | New Wave Typography | Space Grotesk, IBM Plex Sans Condensed | IBM Plex Sans Condensed | Space Grotesk | — |
-| Memphis Design | Fredoka, Space Grotesk | Space Grotesk | Fredoka | — |
+| Memphis Design | Local system stack | Century Gothic / Futura / Avenir Next / Arial | Same system stack | Courier New |
 | Ulm School / Systematic Design | Barlow, IBM Plex Sans | IBM Plex Sans | Barlow | — |
 | Braun Functionalism | Barlow, IBM Plex Sans | IBM Plex Sans | Barlow | — |
 | Olivetti Modernism | Figtree, IBM Plex Mono | Figtree | — | IBM Plex Mono |

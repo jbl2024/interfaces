@@ -3,7 +3,7 @@
 **Classification:** Historical reference · 1980s design reference
 **Family:** Modernism · **Collections:** Against the Grid
 **Specimens:** `showroom/pulse-memphis.html` · `showroom/daily-memphis.html` · `showroom/archive-memphis.html` · `showroom/system-memphis.html` (all twelve component categories on one page) · `showroom/component-memphis.html?component=<category>`
-**Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.memphis`; canonical composition profile `objects` (`assets/study-profiles.js`).
+**Styles:** `assets/specimen.css` + `assets/studies.css` + `assets/refinements.css` + `assets/memphis.css`, scoped to `body.memphis`; canonical composition profile `objects` (`assets/study-profiles.js`).
 
 ## Overview
 
@@ -15,28 +15,28 @@ Objects can coexist without adopting the same outline or finish. A rounded weath
 
 ## Design tokens
 
-Single source of truth: the custom-property block `.memphis` in `assets/studies.css`. Components must consume these variables, not hardcoded values.
+Single source of truth: the `body.memphis` block in `assets/memphis.css`. Components must consume these variables, not hardcoded values.
 
 | Token | Value | Role |
 |---|---|---|
-| `--accent` | `#ad2664` | Accent: selection, primary actions, emphasis |
-| `--bg` | `#f8e6c6` | Page background |
-| `--edge` | `#232428` | Borders, rules, separators |
-| `--fg` | `#232428` | Primary text and foreground |
-| `--focus` | `#902f20` | Keyboard focus ring colour |
-| `--font` | `'Space Grotesk', Arial, Helvetica, sans-serif` | Body font stack |
-| `--font-display` | `'Fredoka', Arial, Helvetica, sans-serif` | Display / heading font stack |
-| `--on-accent` | `#ffffff` | Text/icon colour on accent fills |
-| `--surface` | `#f7f2e6` | Panel / raised surface |
+| `--accent` | `#284c9c` | Accent: selection, primary actions, emphasis |
+| `--bg` | `#f0e9dc` | Page background |
+| `--edge` | `#80776b` | Borders, rules, separators |
+| `--fg` | `#222526` | Primary text and foreground |
+| `--focus` | `#222526` | Keyboard focus ring colour |
+| `--font` | `'Century Gothic', Futura, 'Avenir Next', Arial, sans-serif` | Body font stack |
+| `--font-display` | `'Century Gothic', Futura, 'Avenir Next', Arial, sans-serif` | Display / heading font stack |
+| `--on-accent` | `#fff8e6` | Text/icon colour on accent fills |
+| `--surface` | `#fff2d6` | Panel / raised surface |
 
-**Palette:** `#f8e6c6`, `#232428`, `#ad2664`, `#f7f2e6`
+**Palette:** `#f0e9dc`, `#222526`, `#284c9c`, `#fff2d6`
 
 ## Typography
 
-- **Body:** `--font` = `'Space Grotesk', Arial, Helvetica, sans-serif`
-- **Display/headings:** `--font-display` = `'Fredoka', Arial, Helvetica, sans-serif`
+- **Body:** `--font` = `'Century Gothic', Futura, 'Avenir Next', Arial, sans-serif`
+- **Display/headings:** `--font-display` = `'Century Gothic', Futura, 'Avenir Next', Arial, sans-serif`
 - Base sizes: finished specimens `16px/1.55`; individual reading surfaces retain style-specific measures (see `assets/specimen.css` / `assets/studies.css` `body` rules).
-- Faces are self-hosted WOFF2 (latin subset) under `assets/fonts/`, declared in `assets/fonts/fonts.css`; licences and provenance are in each family directory and `docs/fonts.md`. No font is fetched from the network at runtime.
+- This revision uses the supplied system font stack. Memphis pages no longer preload Fredoka or Space Grotesk; no font download is required.
 
 ## Layout and composition
 
@@ -44,7 +44,8 @@ Single source of truth: the custom-property block `.memphis` in `assets/studies.
 
 - Composition profile: `objects` (entry `memphis` in `assets/study-profiles.js`).
 - Base container: `.study .wrap` — `max-width:1180px;padding:clamp(16px,3vw,40px)` (mobile `padding:16px` under 520px).
-- No style-specific container override; use the base `.wrap`.
+- Archive uses a three-part cabinet at wide widths: a 220px query spine, staggered record trays and a sticky inspection stand. At 1000px the inspector moves below the trays; at 650px all three areas stack in task order.
+- The Design System uses a six-column assembly with unequal spans, deliberate offsets and task-specific silhouettes. At 1000px it becomes paired objects; at 650px it becomes a single sequence. Controls and reading text stay upright.
 - Composition and reference-module geometry are refined in the style’s named block in `assets/refinements.css`; keep its task hierarchy when extending it.
 - Finishing breakpoints: 1050px, 800px and 650px in `assets/refinements.css`; reference modules reflow to two columns and then one. Original application breakpoints remain in the base stylesheets. Narrow layouts preserve native controls and complete text.
 
@@ -113,9 +114,9 @@ Put pattern around controls rather than behind their labels. Native controls, vi
 
 ## Application translations
 
-Pulse treats its three functional groups as distinct objects. Archive keeps document objects beside an inspection area. The Daily presents stories as individually selectable reading objects.
+Pulse adapts the user-supplied `memphis-pulse.html`: a pink weather pedestal with a yellow disc, an offset blue energy volume, a patterned service board and a separate red travel notice. The supplied seven-day series is replaced with the canonical twelve illustrative weekly intervals so comparison actions and fixtures remain equivalent. Exact values are available in a native disclosure. Archive uses a patterned pink query spine, staggered cream trays with category tabs, and a blue inspection stand. Selecting a title shows a catalogue slip with a red bookmark; saving, filtering, sorting and reset retain the shared action contract. The Daily presents stories as individually selectable reading objects.
 
-The Design System page (`showroom/system-memphis.html`) renders all twelve component categories together in this style; use it as the component-level reference.
+The Design System page (`showroom/system-memphis.html`) assembles all twelve categories as working objects: circular action keys and checkbox, a yellow selection disc on a patterned slab, an angled navigation rail, ledger table, folded red notice, upright dialog stand, graduated progress instrument, geometric status markers, hinged-looking disclosures and a search rack. The geometry is decorative; native controls carry every action. Standalone components use the same object renderers and labelled dialog/progress controls.
 
 ## Limitations
 
@@ -148,3 +149,9 @@ Subjective editorial assessments of these software interpretations (0–100), no
 - [Wikipedia — Memphis Group (reference context)](https://en.wikipedia.org/wiki/Memphis_Group)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.
+
+### Supplied implementation revision — 8 December 2026
+
+`assets/memphis.css` is the final scoped layer. Original grain, squiggle and chip SVG patterns come from the supplied implementation; no external resources are loaded. Its furniture-like offsets and shallow material edges replace the earlier thick black card shadows. The Daily retains its reading objects. Archive and the Design System now use dedicated cabinet and object-assembly compositions, with the supplied paper, pink, yellow, blue and green materials. Pulse uses the shared action engine, including laboratory messages and reset.
+
+Nearest contrast: Corporate Memphis. Compare Pulse weather units, weekly energy and a hidden travel notice: Memphis separates angular, patterned domestic objects; Corporate Memphis uses soft illustrative planes. This is an original web interpretation, not a reconstruction of a historical Memphis product. Historical claims and new reference links from the supplied file were not imported.
