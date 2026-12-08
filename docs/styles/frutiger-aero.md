@@ -2,6 +2,8 @@
 
 **Classification:** Interface paradigm · Reference tradition / contemporary interpretation
 
+**Typography:** specimens use self-hosted Lato, display Nunito Sans (latin subset; see docs/fonts.md).
+
 **Collection:** Forgotten Computers
 
 A contemporary software interpretation. The environment surrounds the reading. Blue glass-like surfaces and original leaf forms place weather in an optimistic landscape.

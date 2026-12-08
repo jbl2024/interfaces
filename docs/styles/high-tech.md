@@ -2,6 +2,8 @@
 
 **Classification:** Design tradition · Reference tradition / contemporary interpretation
 
+**Typography:** specimens use self-hosted Barlow Condensed, data IBM Plex Mono (latin subset; see docs/fonts.md).
+
 **Collection:** Systems of Order
 
 A contemporary software interpretation. Expose the service structure. Functional rails connect labelled service groups around an open central workspace.

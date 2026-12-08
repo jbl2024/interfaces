@@ -2,6 +2,8 @@
 
 **Classification:** Design tradition · Reference tradition / contemporary interpretation
 
+**Typography:** specimens use self-hosted Source Sans 3, display Barlow (latin subset; see docs/fonts.md).
+
 **Collection:** The Printed Interface
 
 A contemporary software interpretation. Repeated units make comparison possible. Numbered rows and unit-labelled blocks replace decorative data pictures.

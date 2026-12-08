@@ -2,6 +2,8 @@
 
 **Classification:** Design tradition · Reference tradition / contemporary interpretation
 
+**Typography:** specimens use self-hosted Barlow Condensed, display Archivo (latin subset; see docs/fonts.md).
+
 **Collection:** Systems of Order
 
 A contemporary software interpretation. Weight comes from structure. Deep monochrome divisions and repeated vertical bays establish a monumental hierarchy.

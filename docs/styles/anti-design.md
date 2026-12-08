@@ -2,6 +2,8 @@
 
 **Classification:** Contemporary aesthetic · Reference tradition / contemporary interpretation
 
+**Typography:** specimens use self-hosted Space Mono, display Archivo Black (latin subset; see docs/fonts.md).
+
 **Collection:** Against the Grid
 
 A contemporary software interpretation. Conventions are questioned visibly. Misaligned headline blocks and abrupt type changes interrupt an otherwise operable document.

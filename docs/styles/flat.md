@@ -2,6 +2,8 @@
 
 **Classification:** Contemporary aesthetic · Reference tradition / contemporary interpretation
 
+**Typography:** specimens use self-hosted Lato (latin subset; see docs/fonts.md).
+
 **Collection:** Contemporary Digital
 
 A contemporary software interpretation. Shape replaces simulated material. Solid colour fields and flat controls establish hierarchy without relief or texture.

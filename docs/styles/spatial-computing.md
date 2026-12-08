@@ -2,6 +2,8 @@
 
 **Classification:** Original study · Original Interfaces study
 
+**Typography:** specimens use self-hosted IBM Plex Sans, display Space Grotesk (latin subset; see docs/fonts.md).
+
 **Collection:** Original Studies
 
 An original Interfaces study. Information is organised through position. Distinct work areas and a persistent textual legend assign location to tasks and records.

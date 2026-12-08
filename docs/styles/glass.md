@@ -2,6 +2,8 @@
 
 **Classification:** Contemporary aesthetic · Reference tradition / contemporary interpretation
 
+**Typography:** specimens use self-hosted Manrope, display Inter (latin subset; see docs/fonts.md).
+
 **Collection:** Contemporary Digital
 
 A contemporary software interpretation. Layers remain visible through their framing. Translucent outer panels surround opaque text surfaces with crisp boundaries.

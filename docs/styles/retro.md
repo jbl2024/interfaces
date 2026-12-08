@@ -2,6 +2,8 @@
 
 **Classification:** Speculative interpretation · 1970s optimism / 1980s telematics reference
 
+**Typography:** specimens use self-hosted Barlow Condensed, display VT323 (latin subset; see docs/fonts.md).
+
 An original Interfaces interpretation of French domestic télématique: a warm terminal housing, a character-led service screen and physical function keys. It connects 1970s technological optimism with later Minitel and videotex references, without claiming a documented historical movement.
 
 ## Context

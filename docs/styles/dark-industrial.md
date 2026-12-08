@@ -2,6 +2,8 @@
 
 **Classification:** Contemporary aesthetic · Reference tradition / contemporary interpretation
 
+**Typography:** specimens use self-hosted IBM Plex Sans Condensed, data IBM Plex Mono (latin subset; see docs/fonts.md).
+
 **Collection:** Contemporary Digital
 
 A contemporary software interpretation. Dense operations need clear boundaries. Dark service bays, fine steel rules and a single warning accent support grouped operations.

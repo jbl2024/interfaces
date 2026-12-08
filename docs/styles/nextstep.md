@@ -2,6 +2,8 @@
 
 **Classification:** Interface paradigm · Late 1980s–1990s interface reference
 
+**Typography:** specimens use self-hosted Arimo, data IBM Plex Mono (latin subset; see docs/fonts.md).
+
 **Collection:** Forgotten Computers
 
 A contemporary software interpretation. Selection and inspection coexist. A dark command rail, grey bevels and a separate inspector give records stable locations.

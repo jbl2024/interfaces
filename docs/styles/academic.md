@@ -2,6 +2,8 @@
 
 **Classification:** Design tradition · Reference tradition / contemporary interpretation
 
+**Typography:** specimens use self-hosted Source Sans 3, display Source Serif 4 (latin subset; see docs/fonts.md).
+
 **Collection:** The Printed Interface
 
 A contemporary software interpretation. Content gains a reference apparatus. A main text column sits beside labelled notes and a compact record index.

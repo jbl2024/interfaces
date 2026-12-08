@@ -2,6 +2,8 @@
 
 **Classification:** Interface paradigm · Reference tradition / contemporary interpretation
 
+**Typography:** specimens use self-hosted IBM Plex Sans, display Silkscreen (latin subset; see docs/fonts.md).
+
 **Collection:** Forgotten Computers
 
 A contemporary software interpretation. One compact task at a time. A narrow olive display uses underlined headings, ruled entries and small category controls.

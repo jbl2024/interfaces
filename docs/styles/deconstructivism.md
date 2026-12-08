@@ -2,6 +2,8 @@
 
 **Classification:** Historical reference · Reference tradition / contemporary interpretation
 
+**Typography:** specimens use self-hosted Space Grotesk, display Barlow Condensed (latin subset; see docs/fonts.md).
+
 **Collection:** Against the Grid
 
 A contemporary software interpretation. Expose the tension between competing orders. Split headline strips and dislocated framing interrupt a stable semantic text flow.

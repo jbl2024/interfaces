@@ -2,6 +2,8 @@
 
 **Classification:** Contemporary aesthetic · Reference tradition / contemporary interpretation
 
+**Typography:** specimens use self-hosted Manrope, display DM Sans (latin subset; see docs/fonts.md).
+
 **Collection:** Contemporary Digital
 
 A contemporary software interpretation. Unequal modules share a finite field. A compact matrix assigns more area to the current reading than to secondary controls.

@@ -2,6 +2,8 @@
 
 **Classification:** Design tradition · Print tradition · digital adaptation
 
+**Typography:** specimens use self-hosted Source Sans 3, display Newsreader (latin subset; see docs/fonts.md).
+
 A way of arranging information through the language of publishing: mastheads, headlines, columns, captions, rules and a clear editorial hierarchy. Its digital interpretation balances browsing, scanning and deep reading.
 
 ## Principles

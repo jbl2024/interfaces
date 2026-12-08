@@ -2,6 +2,8 @@
 
 **Classification:** Design tradition · Reference tradition / contemporary interpretation
 
+**Typography:** specimens use self-hosted Alegreya Sans, display Alegreya (latin subset; see docs/fonts.md).
+
 **Collection:** The Printed Interface
 
 A contemporary software interpretation. The page carries a crafted border. Leaf-like original rules and warm ink frame a measured book column.

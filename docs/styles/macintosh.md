@@ -2,6 +2,8 @@
 
 **Classification:** Interface paradigm · Reference tradition / contemporary interpretation
 
+**Typography:** specimens use self-hosted IBM Plex Sans, display Pixelify Sans (latin subset; see docs/fonts.md).
+
 **Collection:** Forgotten Computers
 
 A contemporary software interpretation. A small desktop of readable objects. Black outlines, stippled headers and sharp white workspaces recall monochrome desktops.

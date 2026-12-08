@@ -2,6 +2,8 @@
 
 **Classification:** Contemporary aesthetic · Reference tradition / contemporary interpretation
 
+**Typography:** specimens use self-hosted Inter, display Geist (latin subset; see docs/fonts.md).
+
 **Collection:** Contemporary Digital
 
 A contemporary software interpretation. Keep only the task and its evidence. A single narrow column uses plain links and decisive whitespace rather than containers.

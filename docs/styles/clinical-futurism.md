@@ -2,6 +2,8 @@
 
 **Classification:** Speculative interpretation · Fictional and speculative reference
 
+**Typography:** specimens use self-hosted Space Grotesk, data IBM Plex Mono (latin subset; see docs/fonts.md).
+
 **Collection:** Futures That Never Happened
 
 A contemporary software interpretation. Precision is the visual atmosphere. Sparse cyan measurements, fine coordinate rules and translucent framing support isolated data.

@@ -2,6 +2,7 @@
 
 from html.parser import HTMLParser
 import json
+import re
 from pathlib import Path
 import unittest
 from urllib.parse import unquote, urlsplit
@@ -86,6 +87,28 @@ class CollectionTests(unittest.TestCase):
                 page_src = (ROOT / f'showroom/{app}-{style["id"]}.html').read_text()
                 self.assertIn('../assets/catalog.js', page_src)
         self.assertIn('scrolling="no"', (ROOT / 'showroom.html').read_text())
+        # Fonts: stylesheet, files, per-style metadata and page links.
+        fonts_css = (ROOT / 'assets/fonts/fonts.css').read_text()
+        self.assertGreaterEqual(fonts_css.count('@font-face'), 50)
+        for url in re.findall(r"src:url\('([^']+)'\)", fonts_css):
+            self.assertTrue((ROOT / 'assets/fonts' / url).is_file(), url)
+        self.assertTrue((ROOT / 'assets/fonts/README.md').is_file())
+        for style in CATALOG['styles']:
+            self.assertIn('fonts', style)
+            self.assertIn(style['fonts']['body'] or 'system', ['system'] + re.findall(r"font-family:'([^']+)'", fonts_css) + ['VT323'])
+            page_src = (ROOT / f'showroom/pulse-{style["id"]}.html').read_text()
+            self.assertIn('../assets/fonts/fonts.css', page_src)
+        # Monograph live-specimen frames are scroll-free.
+        for style in CATALOG['styles']:
+            mono = (ROOT / f'styles/{style["id"]}.html').read_text()
+            self.assertIn('scrolling="no"', mono)
+            self.assertIn('../assets/site.js', mono)
+            # clickable breadcrumb: Monograph -> catalogue, label -> filtered catalogue
+            crumb = re.search(r'<p class="eyebrow">(.*?)</p>', mono).group(1)
+            links = re.findall(r'<a href="([^"]+)">([^<]+)</a>', crumb)
+            self.assertEqual(len(links), 2, style['id'])
+            self.assertEqual(links[0], ('../styles.html', 'Monograph'))
+            self.assertRegex(links[1][0], r'^\.\./styles\.html\?(family|collection)=')
         # Host-level metadata.
         self.assertTrue((ROOT / '404.html').is_file())
         self.assertIn('sitemap.xml', (ROOT / 'robots.txt').read_text())

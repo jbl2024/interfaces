@@ -2,6 +2,8 @@
 
 **Classification:** Original study · Original Interfaces study
 
+**Typography:** specimens use self-hosted IBM Plex Sans, display Literata (latin subset; see docs/fonts.md).
+
 **Collection:** Original Studies
 
 An original Interfaces study. Software as a collection of documents. Paper-like sheets and a narrow shared command rail distinguish files from controls.

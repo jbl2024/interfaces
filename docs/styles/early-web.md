@@ -2,6 +2,8 @@
 
 **Classification:** Interface paradigm · Reference tradition / contemporary interpretation
 
+**Typography:** specimens use self-hosted system fonts, data IBM Plex Mono (latin subset; see docs/fonts.md).
+
 **Collection:** Forgotten Computers
 
 A contemporary software interpretation. Follow the document links. Underlined blue links, serif text and a linked contents list replace application chrome.

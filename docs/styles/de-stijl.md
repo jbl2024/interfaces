@@ -2,6 +2,8 @@
 
 **Classification:** Historical reference · Early twentieth-century graphic reference
 
+**Typography:** specimens use self-hosted Work Sans, display Archivo (latin subset; see docs/fonts.md).
+
 **Collection:** Systems of Order
 
 A contemporary software interpretation. Each function occupies a plane. Black orthogonal divisions separate unequal red, blue, yellow and white fields.

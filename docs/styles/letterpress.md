@@ -2,6 +2,8 @@
 
 **Classification:** Design tradition · Reference tradition / contemporary interpretation
 
+**Typography:** specimens use self-hosted Libre Caslon Text, display Alegreya (latin subset; see docs/fonts.md).
+
 **Collection:** The Printed Interface
 
 A contemporary software interpretation. Ink and spacing define the page. A limited ink palette and heavy rules suggest impression through restrained text shadows.

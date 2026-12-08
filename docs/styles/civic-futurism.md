@@ -2,6 +2,8 @@
 
 **Classification:** Original study · Original Interfaces study
 
+**Typography:** specimens use self-hosted Public Sans, display Barlow (latin subset; see docs/fonts.md).
+
 **Collection:** Original Studies
 
 An original Interfaces study. Public information can be clear and optimistic. Route numbers and blue information rails organise a spacious shared display.

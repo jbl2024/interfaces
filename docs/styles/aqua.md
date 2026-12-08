@@ -2,6 +2,8 @@
 
 **Classification:** Interface paradigm · Reference tradition / contemporary interpretation
 
+**Typography:** specimens use self-hosted Arimo, display Nunito Sans (latin subset; see docs/fonts.md).
+
 **Collection:** Forgotten Computers
 
 A contemporary software interpretation. Controls sit above the document. Pinstriped framing and glossy blue buttons surround a clean white content well.

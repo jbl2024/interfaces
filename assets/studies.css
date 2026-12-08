@@ -6,7 +6,7 @@
 .study .study-heading h1{font-size:clamp(2rem,4.8vw,4.2rem);line-height:1.04}
 .study .study-heading>p:last-child{font-size:.85rem}
 .study .study-section{min-width:0;padding:20px 0}
-.study .section-title{font:700 .72rem/1.5 Arial,Helvetica,sans-serif;letter-spacing:.07em;text-transform:uppercase;margin-bottom:16px}
+.study .section-title{font:700 .72rem/1.5 var(--font);letter-spacing:.07em;text-transform:uppercase;margin-bottom:16px}
 .study .study-section .panel{border:0;padding:0;background:transparent}
 .study .panel,.study .detail,.study .study-section,.study .article-list article,.study aside{min-width:0}
 .study .study-contents{display:flex;flex-direction:column;gap:12px;padding:16px 0;font-size:.8rem}
@@ -45,7 +45,7 @@
 .study .route-stops>.study-section{border-bottom:1px solid var(--edge)}
 .study .route-stops .section-title{background:var(--accent);color:var(--on-accent);padding:10px 14px}
 .study .manual-sections>.study-section{border-top:2px solid var(--fg);counter-increment:section}
-.study .manual-sections .section-title{font-family:ui-monospace,Menlo,monospace}
+.study .manual-sections .section-title{font-family:var(--font-mono,ui-monospace,Menlo,monospace)}
 .study .ribbon-layout>.study-contents,.study .archive-route-layout>.study-contents{padding:28px 18px;background:var(--accent);color:var(--on-accent);border-radius:50px 0 0 50px}
 .study .ribbon-content{border-top:18px solid var(--accent);border-bottom:18px solid var(--accent);padding:4px 20px}
 .study .archive-route-layout{display:grid;grid-template-columns:140px minmax(0,1.1fr) minmax(0,1fr);gap:22px}
@@ -226,80 +226,80 @@
 .study button,.study select,.study input{color:var(--fg)}
 .study button[aria-pressed=true]{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
 /* Canonical material and typography definitions. */
-.bauhaus{--bg:#f0e9d8;--fg:#1c2023;--surface:#f8f2e4;--accent:#b32c20;--on-accent:#ffffff;--edge:#1c2023;--focus:#902f20;--font:Arial,Helvetica,sans-serif}
-.constructivism{--bg:#ece0c8;--fg:#171719;--surface:#f7ecd5;--accent:#ae261e;--on-accent:#ffffff;--edge:#171719;--focus:#902f20;--font:Arial,Helvetica,sans-serif}
-.de-stijl{--bg:#f3eedc;--fg:#141414;--surface:#fffaf0;--accent:#b82021;--on-accent:#ffffff;--edge:#141414;--focus:#902f20;--font:Arial,Helvetica,sans-serif}
-.art-deco{--bg:#182b2b;--fg:#f4e3b2;--surface:#223b39;--accent:#dcc586;--on-accent:#111820;--edge:#a8915d;--focus:#e5c779;--font:Georgia,serif}
-.new-wave{--bg:#e8e4d7;--fg:#182326;--surface:#f6f1e5;--accent:#ac1f3a;--on-accent:#ffffff;--edge:#182326;--focus:#902f20;--font:Arial,Helvetica,sans-serif}
-.memphis{--bg:#f8e6c6;--fg:#232428;--surface:#f7f2e6;--accent:#ad2664;--on-accent:#ffffff;--edge:#232428;--focus:#902f20;--font:Arial,Helvetica,sans-serif}
-.ulm{--bg:#f6f4ea;--fg:#172b36;--surface:#f6f4ea;--accent:#005d83;--on-accent:#ffffff;--edge:#aebbc0;--focus:#902f20;--font:Arial,Helvetica,sans-serif}
-.braun{--bg:#e3dfd4;--fg:#272b29;--surface:#f4f1e9;--accent:#b34b12;--on-accent:#ffffff;--edge:#a29e91;--focus:#902f20;--font:Arial,Helvetica,sans-serif}
-.olivetti{--bg:#ece5d9;--fg:#283933;--surface:#faf4e9;--accent:#ae2e24;--on-accent:#ffffff;--edge:#a8a393;--focus:#902f20;--font:Arial,Helvetica,sans-serif}
-.high-tech{--bg:#eceddf;--fg:#162f3a;--surface:#f9f8ed;--accent:#b7291f;--on-accent:#ffffff;--edge:#64808a;--focus:#902f20;--font:Arial,Helvetica,sans-serif}
-.architectural-brutalism{--bg:#d0cdc3;--fg:#202421;--surface:#dedbd1;--accent:#343c35;--on-accent:#ffffff;--edge:#5d655e;--focus:#902f20;--font:Arial,Helvetica,sans-serif}
-.instrumentation{--bg:#393c39;--fg:#f2e5c4;--surface:#454b43;--accent:#efb657;--on-accent:#111820;--edge:#939984;--focus:#e5c779;--font:ui-monospace,Menlo,Consolas,monospace}
-.japanese-minimalism{--bg:#f2eee4;--fg:#39372e;--surface:#fcf9ef;--accent:#655c40;--on-accent:#ffffff;--edge:#c3bfb0;--focus:#902f20;--font:Georgia,serif}
-.xerox-star{--bg:#d4d4c9;--fg:#101410;--surface:#ffffff;--accent:#202820;--on-accent:#ffffff;--edge:#252b25;--focus:#902f20;--font:Arial,Helvetica,sans-serif}
-.macintosh{--bg:#cccccc;--fg:#111111;--surface:#ffffff;--accent:#222222;--on-accent:#ffffff;--edge:#111111;--focus:#902f20;--font:ui-monospace,Menlo,Consolas,monospace}
-.nextstep{--bg:#626266;--fg:#111111;--surface:#c5c5c5;--accent:#384b60;--on-accent:#ffffff;--edge:#252525;--focus:#e5c779;--font:Arial,Helvetica,sans-serif}
-.unix-workstation{--bg:#496a73;--fg:#141b25;--surface:#b8b4ae;--accent:#74581d;--on-accent:#ffffff;--edge:#252d40;--focus:#e5c779;--font:Arial,Helvetica,sans-serif}
-.early-web{--bg:#ffffff;--fg:#111111;--surface:#ffffff;--accent:#0000a0;--on-accent:#ffffff;--edge:#777777;--focus:#902f20;--font:Arial,Helvetica,sans-serif}
-.frutiger-aero{--bg:#99d2e8;--fg:#123c50;--surface:#f1fbff;--accent:#00618b;--on-accent:#ffffff;--edge:#4987a1;--focus:#902f20;--font:Arial,Helvetica,sans-serif}
-.y2k{--bg:#a7b3bd;--fg:#10252a;--surface:#dfe9e8;--accent:#246061;--on-accent:#ffffff;--edge:#445d62;--focus:#902f20;--font:Arial,Helvetica,sans-serif}
-.windows95{--bg:#008080;--fg:#111111;--surface:#c0c0c0;--accent:#000080;--on-accent:#ffffff;--edge:#111111;--focus:#e5c779;--font:Arial,Helvetica,sans-serif}
-.amiga{--bg:#2455a3;--fg:#111111;--surface:#f0eee2;--accent:#a24c04;--on-accent:#ffffff;--edge:#111111;--focus:#e5c779;--font:ui-monospace,Menlo,Consolas,monospace}
-.os2{--bg:#627d85;--fg:#172a36;--surface:#d3d9d4;--accent:#174d69;--on-accent:#ffffff;--edge:#47606a;--focus:#e5c779;--font:Arial,Helvetica,sans-serif}
-.aqua{--bg:#dfe5ec;--fg:#203043;--surface:#f4f7fb;--accent:#175fac;--on-accent:#ffffff;--edge:#6b849c;--focus:#902f20;--font:Arial,Helvetica,sans-serif}
-.msdos{--bg:#000077;--fg:#ffffdd;--surface:#000099;--accent:#ffff77;--on-accent:#111820;--edge:#aaaadd;--focus:#e5c779;--font:ui-monospace,Menlo,Consolas,monospace}
-.palm{--bg:#b0b997;--fg:#263326;--surface:#d4d9b8;--accent:#354f30;--on-accent:#ffffff;--edge:#5e6f4c;--focus:#902f20;--font:ui-monospace,Menlo,Consolas,monospace}
-.hypercard{--bg:#cccccc;--fg:#181818;--surface:#ffffff;--accent:#303030;--on-accent:#ffffff;--edge:#181818;--focus:#902f20;--font:ui-monospace,Menlo,Consolas,monospace}
-.cassette{--bg:#30342f;--fg:#d4e4b7;--surface:#151f19;--accent:#ecb363;--on-accent:#111820;--edge:#788467;--focus:#e5c779;--font:ui-monospace,Menlo,Consolas,monospace}
-.space-age{--bg:#f1f0e8;--fg:#1c3542;--surface:#ffffff;--accent:#b82e20;--on-accent:#ffffff;--edge:#99adb3;--focus:#902f20;--font:Arial,Helvetica,sans-serif}
-.corporate-dystopian{--bg:#e7ede5;--fg:#173b32;--surface:#f6f8ef;--accent:#295e4d;--on-accent:#ffffff;--edge:#78968b;--focus:#902f20;--font:Arial,Helvetica,sans-serif}
-.cyberpunk{--bg:#171d24;--fg:#e3f0d7;--surface:#222b31;--accent:#e6f071;--on-accent:#111820;--edge:#5c7e72;--focus:#e5c779;--font:ui-monospace,Menlo,Consolas,monospace}
-.solarpunk{--bg:#e9e9cf;--fg:#234538;--surface:#f8f5e1;--accent:#326748;--on-accent:#ffffff;--edge:#9aa789;--focus:#902f20;--font:Arial,Helvetica,sans-serif}
-.lcars{--bg:#10151f;--fg:#f6e5c7;--surface:#171d2a;--accent:#e9b46b;--on-accent:#111820;--edge:#b98dba;--focus:#e5c779;--font:Arial,Helvetica,sans-serif}
-.atompunk{--bg:#dce5d2;--fg:#274735;--surface:#f6efdb;--accent:#a34d1c;--on-accent:#ffffff;--edge:#81937e;--focus:#902f20;--font:Arial,Helvetica,sans-serif}
-.clinical-futurism{--bg:#eaf3f3;--fg:#193d47;--surface:#f9ffff;--accent:#176b7e;--on-accent:#ffffff;--edge:#87aeb6;--focus:#902f20;--font:Arial,Helvetica,sans-serif}
-.academic{--bg:#f8f6ec;--fg:#282824;--surface:#f8f6ec;--accent:#4b4d40;--on-accent:#ffffff;--edge:#b9b8ab;--focus:#902f20;--font:Georgia,serif}
-.luxury-editorial{--bg:#f4eee0;--fg:#292523;--surface:#f4eee0;--accent:#79624a;--on-accent:#ffffff;--edge:#b9ad9a;--focus:#902f20;--font:Georgia,serif}
-.modernist-book{--bg:#f4f1e6;--fg:#272722;--surface:#f4f1e6;--accent:#7b3424;--on-accent:#ffffff;--edge:#beb9a8;--focus:#902f20;--font:Georgia,serif}
-.punk-zine{--bg:#e7e5d7;--fg:#161716;--surface:#f8f6eb;--accent:#a11b31;--on-accent:#ffffff;--edge:#161716;--focus:#902f20;--font:Arial,Helvetica,sans-serif}
-.technical-manual{--bg:#f8f7ed;--fg:#26343c;--surface:#ffffff;--accent:#1e4b69;--on-accent:#ffffff;--edge:#9baab0;--focus:#902f20;--font:ui-monospace,Menlo,Consolas,monospace}
-.archival-design{--bg:#e3d8bf;--fg:#3a3025;--surface:#fbf3dc;--accent:#744535;--on-accent:#ffffff;--edge:#b4a07c;--focus:#902f20;--font:Georgia,serif}
-.isotype{--bg:#f1ecda;--fg:#29302d;--surface:#fff8e4;--accent:#a43625;--on-accent:#ffffff;--edge:#8e9486;--focus:#902f20;--font:Arial,Helvetica,sans-serif}
-.typographic-maximalism{--bg:#efe5cc;--fg:#221e25;--surface:#f7efd9;--accent:#7d214c;--on-accent:#ffffff;--edge:#221e25;--focus:#902f20;--font:Arial,Helvetica,sans-serif}
-.arts-crafts{--bg:#eee3c5;--fg:#34432b;--surface:#f6eed5;--accent:#71402d;--on-accent:#ffffff;--edge:#7c845f;--focus:#902f20;--font:Georgia,serif}
-.letterpress{--bg:#e9dfc6;--fg:#39382d;--surface:#eee7d6;--accent:#7f3425;--on-accent:#ffffff;--edge:#a99c7e;--focus:#902f20;--font:Georgia,serif}
-.scientific-publishing{--bg:#f8f9f2;--fg:#243542;--surface:#ffffff;--accent:#245675;--on-accent:#ffffff;--edge:#a5b1b8;--focus:#902f20;--font:Georgia,serif}
-.cartographic{--bg:#e6e5c9;--fg:#314d44;--surface:#f8f4dc;--accent:#9b4c29;--on-accent:#ffffff;--edge:#9aa88e;--focus:#902f20;--font:Arial,Helvetica,sans-serif}
-.web-brutalism{--bg:#ffffff;--fg:#151515;--surface:#ffffff;--accent:#0000aa;--on-accent:#ffffff;--edge:#151515;--focus:#902f20;--font:Arial,Helvetica,sans-serif}
-.flat{--bg:#ecf1ed;--fg:#203d46;--surface:#ffffff;--accent:#006573;--on-accent:#ffffff;--edge:#a3b8bd;--focus:#902f20;--font:Arial,Helvetica,sans-serif}
-.material{--bg:#eff0e7;--fg:#29372d;--surface:#ffffff;--accent:#405b36;--on-accent:#ffffff;--edge:#a1b29d;--focus:#902f20;--font:Arial,Helvetica,sans-serif}
-.glass{--bg:#809aa6;--fg:#17343d;--surface:#f2fbff;--accent:#176074;--on-accent:#ffffff;--edge:#5c7f8e;--focus:#902f20;--font:Arial,Helvetica,sans-serif}
-.neumorphism{--bg:#d9dedb;--fg:#263c37;--surface:#e2e7e4;--accent:#235f53;--on-accent:#ffffff;--edge:#839b91;--focus:#902f20;--font:Arial,Helvetica,sans-serif}
-.clay{--bg:#e3d1ba;--fg:#403328;--surface:#f7e3c9;--accent:#955131;--on-accent:#ffffff;--edge:#b59072;--focus:#902f20;--font:Arial,Helvetica,sans-serif}
-.anti-design{--bg:#fff69a;--fg:#151515;--surface:#fffcec;--accent:#ab1043;--on-accent:#ffffff;--edge:#151515;--focus:#902f20;--font:Arial,Helvetica,sans-serif}
-.radical-minimalism{--bg:#ffffff;--fg:#242721;--surface:#ffffff;--accent:#404638;--on-accent:#ffffff;--edge:#c4c7bd;--focus:#902f20;--font:Arial,Helvetica,sans-serif}
-.monochrome{--bg:#f5f5ee;--fg:#171717;--surface:#ffffff;--accent:#333333;--on-accent:#ffffff;--edge:#76766f;--focus:#902f20;--font:Arial,Helvetica,sans-serif}
-.bento{--bg:#dfe5df;--fg:#263d3d;--surface:#f5f8ee;--accent:#205d56;--on-accent:#ffffff;--edge:#99afa6;--focus:#902f20;--font:Arial,Helvetica,sans-serif}
-.corporate-memphis{--bg:#f0e5c6;--fg:#303544;--surface:#fff7e2;--accent:#6f3a73;--on-accent:#ffffff;--edge:#bba987;--focus:#902f20;--font:Arial,Helvetica,sans-serif}
-.digital-maximalism{--bg:#1c2741;--fg:#fff1ce;--surface:#293650;--accent:#f3b84e;--on-accent:#111820;--edge:#bba17a;--focus:#e5c779;--font:Arial,Helvetica,sans-serif}
-.soft-ui{--bg:#eeece3;--fg:#3b453c;--surface:#f8f6ed;--accent:#526c54;--on-accent:#ffffff;--edge:#a5af9c;--focus:#902f20;--font:Arial,Helvetica,sans-serif}
-.dark-industrial{--bg:#202a2d;--fg:#e4e6d3;--surface:#2b373a;--accent:#e9b45c;--on-accent:#111820;--edge:#697e7c;--focus:#e5c779;--font:ui-monospace,Menlo,Consolas,monospace}
-.institutional-modernism{--bg:#eceee3;--fg:#153644;--surface:#fafbf0;--accent:#005d87;--on-accent:#ffffff;--edge:#a0b6bc;--focus:#902f20;--font:Arial,Helvetica,sans-serif}
-.scientific-rationalism{--bg:#f3f8f7;--fg:#213d48;--surface:#ffffff;--accent:#1b6279;--on-accent:#ffffff;--edge:#9fb5bd;--focus:#902f20;--font:Arial,Helvetica,sans-serif}
-.paper-computing{--bg:#d7d0bc;--fg:#3a382e;--surface:#fff8e7;--accent:#69563d;--on-accent:#ffffff;--edge:#9d947d;--focus:#902f20;--font:Georgia,serif}
-.quiet-computing{--bg:#f4f3e9;--fg:#394139;--surface:#f4f3e9;--accent:#51614c;--on-accent:#ffffff;--edge:#bdc5b6;--focus:#902f20;--font:Arial,Helvetica,sans-serif}
-.mechanical-digitalism{--bg:#3b4240;--fg:#efe4c5;--surface:#4c5550;--accent:#e6b16a;--on-accent:#111820;--edge:#939f8d;--focus:#e5c779;--font:ui-monospace,Menlo,Consolas,monospace}
-.archival-computing{--bg:#e9e2cd;--fg:#373d32;--surface:#faf5df;--accent:#655736;--on-accent:#ffffff;--edge:#aba68d;--focus:#902f20;--font:Georgia,serif}
-.domestic-futurism{--bg:#d9cdb2;--fg:#302f28;--surface:#eee3c8;--accent:#8a481f;--on-accent:#ffffff;--edge:#a89a7e;--focus:#902f20;--font:Arial,Helvetica,sans-serif}
-.typographic-computing{--bg:#f2eee2;--fg:#1e2827;--surface:#f2eee2;--accent:#8b2f24;--on-accent:#ffffff;--edge:#8f9c95;--focus:#902f20;--font:Arial,Helvetica,sans-serif}
-.civic-futurism{--bg:#eaf3ed;--fg:#16394b;--surface:#fafff4;--accent:#00637d;--on-accent:#ffffff;--edge:#8baab6;--focus:#902f20;--font:Arial,Helvetica,sans-serif}
-.post-dashboard{--bg:#f3f1e4;--fg:#253a3a;--surface:#fffef2;--accent:#a24327;--on-accent:#ffffff;--edge:#a6b6ac;--focus:#902f20;--font:Arial,Helvetica,sans-serif}
-.technical-romanticism{--bg:#ebead9;--fg:#264249;--surface:#fcf9e9;--accent:#366a72;--on-accent:#ffffff;--edge:#9aafb0;--focus:#902f20;--font:Georgia,serif}
-.spatial-computing{--bg:#dce4dd;--fg:#29423b;--surface:#f7f6e5;--accent:#416d55;--on-accent:#ffffff;--edge:#97ada1;--focus:#902f20;--font:Arial,Helvetica,sans-serif}
-.deconstructivism{--bg:#dedbd2;--fg:#21292b;--surface:#f7f2df;--accent:#a82420;--on-accent:#ffffff;--edge:#21292b;--focus:#902f20;--font:Arial,Helvetica,sans-serif}
+.bauhaus{--bg:#f0e9d8;--fg:#1c2023;--surface:#f8f2e4;--accent:#b32c20;--on-accent:#ffffff;--edge:#1c2023;--focus:#902f20;--font:'Barlow', Arial, Helvetica, sans-serif;--font-display:'Jost', Arial, Helvetica, sans-serif}
+.constructivism{--bg:#ece0c8;--fg:#171719;--surface:#f7ecd5;--accent:#ae261e;--on-accent:#ffffff;--edge:#171719;--focus:#902f20;--font:'PT Sans', Arial, Helvetica, sans-serif;--font-display:'Oswald', Arial, Helvetica, sans-serif}
+.de-stijl{--bg:#f3eedc;--fg:#141414;--surface:#fffaf0;--accent:#b82021;--on-accent:#ffffff;--edge:#141414;--focus:#902f20;--font:'Work Sans', Arial, Helvetica, sans-serif;--font-display:'Archivo', Arial, Helvetica, sans-serif}
+.art-deco{--bg:#182b2b;--fg:#f4e3b2;--surface:#223b39;--accent:#dcc586;--on-accent:#111820;--edge:#a8915d;--focus:#e5c779;--font:'Source Sans 3', Arial, Helvetica, sans-serif;--font-display:'Poiret One', Arial, Helvetica, sans-serif}
+.new-wave{--bg:#e8e4d7;--fg:#182326;--surface:#f6f1e5;--accent:#ac1f3a;--on-accent:#ffffff;--edge:#182326;--focus:#902f20;--font:'IBM Plex Sans Condensed', Arial, Helvetica, sans-serif;--font-display:'Space Grotesk', Arial, Helvetica, sans-serif}
+.memphis{--bg:#f8e6c6;--fg:#232428;--surface:#f7f2e6;--accent:#ad2664;--on-accent:#ffffff;--edge:#232428;--focus:#902f20;--font:'Space Grotesk', Arial, Helvetica, sans-serif;--font-display:'Fredoka', Arial, Helvetica, sans-serif}
+.ulm{--bg:#f6f4ea;--fg:#172b36;--surface:#f6f4ea;--accent:#005d83;--on-accent:#ffffff;--edge:#aebbc0;--focus:#902f20;--font:'IBM Plex Sans', Arial, Helvetica, sans-serif;--font-display:'Barlow', Arial, Helvetica, sans-serif}
+.braun{--bg:#e3dfd4;--fg:#272b29;--surface:#f4f1e9;--accent:#b34b12;--on-accent:#ffffff;--edge:#a29e91;--focus:#902f20;--font:'IBM Plex Sans', Arial, Helvetica, sans-serif;--font-display:'Barlow', Arial, Helvetica, sans-serif}
+.olivetti{--bg:#ece5d9;--fg:#283933;--surface:#faf4e9;--accent:#ae2e24;--on-accent:#ffffff;--edge:#a8a393;--focus:#902f20;--font:'Figtree', Arial, Helvetica, sans-serif;--font-mono:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace}
+.high-tech{--bg:#eceddf;--fg:#162f3a;--surface:#f9f8ed;--accent:#b7291f;--on-accent:#ffffff;--edge:#64808a;--focus:#902f20;--font:'Barlow Condensed', Arial, Helvetica, sans-serif;--font-mono:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace}
+.architectural-brutalism{--bg:#d0cdc3;--fg:#202421;--surface:#dedbd1;--accent:#343c35;--on-accent:#ffffff;--edge:#5d655e;--focus:#902f20;--font:'Barlow Condensed', Arial, Helvetica, sans-serif;--font-display:'Archivo', Arial, Helvetica, sans-serif}
+.instrumentation{--bg:#393c39;--fg:#f2e5c4;--surface:#454b43;--accent:#efb657;--on-accent:#111820;--edge:#939984;--focus:#e5c779;--font:'Barlow Condensed', Arial, Helvetica, sans-serif;--font-mono:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace}
+.japanese-minimalism{--bg:#f2eee4;--fg:#39372e;--surface:#fcf9ef;--accent:#655c40;--on-accent:#ffffff;--edge:#c3bfb0;--focus:#902f20;--font:'Zen Kaku Gothic New', Arial, Helvetica, sans-serif;--font-display:'Noto Serif JP', Georgia, 'Times New Roman', serif}
+.xerox-star{--bg:#d4d4c9;--fg:#101410;--surface:#ffffff;--accent:#202820;--on-accent:#ffffff;--edge:#252b25;--focus:#902f20;--font:'IBM Plex Sans', Arial, Helvetica, sans-serif;--font-mono:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace}
+.macintosh{--bg:#cccccc;--fg:#111111;--surface:#ffffff;--accent:#222222;--on-accent:#ffffff;--edge:#111111;--focus:#902f20;--font:'IBM Plex Sans', Arial, Helvetica, sans-serif;--font-display:'Pixelify Sans', Arial, Helvetica, sans-serif}
+.nextstep{--bg:#626266;--fg:#111111;--surface:#c5c5c5;--accent:#384b60;--on-accent:#ffffff;--edge:#252525;--focus:#e5c779;--font:'Arimo', Arial, Helvetica, sans-serif;--font-mono:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace}
+.unix-workstation{--bg:#496a73;--fg:#141b25;--surface:#b8b4ae;--accent:#74581d;--on-accent:#ffffff;--edge:#252d40;--focus:#e5c779;--font:'Arimo', Arial, Helvetica, sans-serif;--font-mono:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace}
+.early-web{--bg:#ffffff;--fg:#111111;--surface:#ffffff;--accent:#0000a0;--on-accent:#ffffff;--edge:#777777;--focus:#902f20;--font-mono:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace;}
+.frutiger-aero{--bg:#99d2e8;--fg:#123c50;--surface:#f1fbff;--accent:#00618b;--on-accent:#ffffff;--edge:#4987a1;--focus:#902f20;--font:'Lato', Arial, Helvetica, sans-serif;--font-display:'Nunito Sans', Arial, Helvetica, sans-serif}
+.y2k{--bg:#a7b3bd;--fg:#10252a;--surface:#dfe9e8;--accent:#246061;--on-accent:#ffffff;--edge:#445d62;--focus:#902f20;--font:'Space Grotesk', Arial, Helvetica, sans-serif;--font-display:'Michroma', Arial, Helvetica, sans-serif}
+.windows95{--bg:#008080;--fg:#111111;--surface:#c0c0c0;--accent:#000080;--on-accent:#ffffff;--edge:#111111;--focus:#e5c779;--font:'Arimo', Arial, Helvetica, sans-serif;--font-mono:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace}
+.amiga{--bg:#2455a3;--fg:#111111;--surface:#f0eee2;--accent:#a24c04;--on-accent:#ffffff;--edge:#111111;--focus:#e5c779;--font:'Pixelify Sans', Arial, Helvetica, sans-serif;--font-mono:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace}
+.os2{--bg:#627d85;--fg:#172a36;--surface:#d3d9d4;--accent:#174d69;--on-accent:#ffffff;--edge:#47606a;--focus:#e5c779;--font:'Arimo', Arial, Helvetica, sans-serif;--font-display:'IBM Plex Sans', Arial, Helvetica, sans-serif}
+.aqua{--bg:#dfe5ec;--fg:#203043;--surface:#f4f7fb;--accent:#175fac;--on-accent:#ffffff;--edge:#6b849c;--focus:#902f20;--font:'Arimo', Arial, Helvetica, sans-serif;--font-display:'Nunito Sans', Arial, Helvetica, sans-serif}
+.msdos{--bg:#000077;--fg:#ffffdd;--surface:#000099;--accent:#ffff77;--on-accent:#111820;--edge:#aaaadd;--focus:#e5c779;--font:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace;--font-display:'VT323', ui-monospace, Menlo, Consolas, monospace;--font-mono:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace}
+.palm{--bg:#b0b997;--fg:#263326;--surface:#d4d9b8;--accent:#354f30;--on-accent:#ffffff;--edge:#5e6f4c;--focus:#902f20;--font:'IBM Plex Sans', Arial, Helvetica, sans-serif;--font-display:'Silkscreen', Arial, Helvetica, sans-serif}
+.hypercard{--bg:#cccccc;--fg:#181818;--surface:#ffffff;--accent:#303030;--on-accent:#ffffff;--edge:#181818;--focus:#902f20;--font:'IBM Plex Sans', Arial, Helvetica, sans-serif;--font-mono:'Space Mono', ui-monospace, Menlo, Consolas, monospace}
+.cassette{--bg:#30342f;--fg:#d4e4b7;--surface:#151f19;--accent:#ecb363;--on-accent:#111820;--edge:#788467;--focus:#e5c779;--font:'Share Tech Mono', ui-monospace, Menlo, Consolas, monospace;--font-display:'Rajdhani', Arial, Helvetica, sans-serif}
+.space-age{--bg:#f1f0e8;--fg:#1c3542;--surface:#ffffff;--accent:#b82e20;--on-accent:#ffffff;--edge:#99adb3;--focus:#902f20;--font:'Jost', Arial, Helvetica, sans-serif;--font-display:'Michroma', Arial, Helvetica, sans-serif}
+.corporate-dystopian{--bg:#e7ede5;--fg:#173b32;--surface:#f6f8ef;--accent:#295e4d;--on-accent:#ffffff;--edge:#78968b;--focus:#902f20;--font:'IBM Plex Sans', Arial, Helvetica, sans-serif;--font-display:'Barlow Condensed', Arial, Helvetica, sans-serif}
+.cyberpunk{--bg:#171d24;--fg:#e3f0d7;--surface:#222b31;--accent:#e6f071;--on-accent:#111820;--edge:#5c7e72;--focus:#e5c779;--font:'Rajdhani', Arial, Helvetica, sans-serif;--font-display:'Oxanium', Arial, Helvetica, sans-serif;--font-mono:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace}
+.solarpunk{--bg:#e9e9cf;--fg:#234538;--surface:#f8f5e1;--accent:#326748;--on-accent:#ffffff;--edge:#9aa789;--focus:#902f20;--font:'Manrope', Arial, Helvetica, sans-serif;--font-display:'Fraunces', Georgia, 'Times New Roman', serif}
+.lcars{--bg:#10151f;--fg:#f6e5c7;--surface:#171d2a;--accent:#e9b46b;--on-accent:#111820;--edge:#b98dba;--focus:#e5c779;--font:'Barlow Condensed', Arial, Helvetica, sans-serif;--font-display:'Antonio', Arial, Helvetica, sans-serif}
+.atompunk{--bg:#dce5d2;--fg:#274735;--surface:#f6efdb;--accent:#a34d1c;--on-accent:#ffffff;--edge:#81937e;--focus:#902f20;--font:'Barlow Condensed', Arial, Helvetica, sans-serif;--font-display:'Righteous', Arial, Helvetica, sans-serif;--font-mono:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace}
+.clinical-futurism{--bg:#eaf3f3;--fg:#193d47;--surface:#f9ffff;--accent:#176b7e;--on-accent:#ffffff;--edge:#87aeb6;--focus:#902f20;--font:'Space Grotesk', Arial, Helvetica, sans-serif;--font-mono:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace}
+.academic{--bg:#f8f6ec;--fg:#282824;--surface:#f8f6ec;--accent:#4b4d40;--on-accent:#ffffff;--edge:#b9b8ab;--focus:#902f20;--font:'Source Sans 3', Arial, Helvetica, sans-serif;--font-display:'Source Serif 4', Georgia, 'Times New Roman', serif}
+.luxury-editorial{--bg:#f4eee0;--fg:#292523;--surface:#f4eee0;--accent:#79624a;--on-accent:#ffffff;--edge:#b9ad9a;--focus:#902f20;--font:'DM Sans', Arial, Helvetica, sans-serif;--font-display:'Bodoni Moda', Georgia, 'Times New Roman', serif}
+.modernist-book{--bg:#f4f1e6;--fg:#272722;--surface:#f4f1e6;--accent:#7b3424;--on-accent:#ffffff;--edge:#beb9a8;--focus:#902f20;--font:'IBM Plex Sans', Arial, Helvetica, sans-serif;--font-display:'Literata', Georgia, 'Times New Roman', serif}
+.punk-zine{--bg:#e7e5d7;--fg:#161716;--surface:#f8f6eb;--accent:#a11b31;--on-accent:#ffffff;--edge:#161716;--focus:#902f20;--font:'Special Elite', Arial, Helvetica, sans-serif;--font-display:'Archivo Black', Arial, Helvetica, sans-serif}
+.technical-manual{--bg:#f8f7ed;--fg:#26343c;--surface:#ffffff;--accent:#1e4b69;--on-accent:#ffffff;--edge:#9baab0;--focus:#902f20;--font:'IBM Plex Sans', Arial, Helvetica, sans-serif;--font-mono:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace}
+.archival-design{--bg:#e3d8bf;--fg:#3a3025;--surface:#fbf3dc;--accent:#744535;--on-accent:#ffffff;--edge:#b4a07c;--focus:#902f20;--font:'Libre Baskerville', Georgia, 'Times New Roman', serif;--font-mono:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace}
+.isotype{--bg:#f1ecda;--fg:#29302d;--surface:#fff8e4;--accent:#a43625;--on-accent:#ffffff;--edge:#8e9486;--focus:#902f20;--font:'Source Sans 3', Arial, Helvetica, sans-serif;--font-display:'Barlow', Arial, Helvetica, sans-serif}
+.typographic-maximalism{--bg:#efe5cc;--fg:#221e25;--surface:#f7efd9;--accent:#7d214c;--on-accent:#ffffff;--edge:#221e25;--focus:#902f20;--font:'IBM Plex Sans', Arial, Helvetica, sans-serif;--font-display:'Unbounded', Arial, Helvetica, sans-serif}
+.arts-crafts{--bg:#eee3c5;--fg:#34432b;--surface:#f6eed5;--accent:#71402d;--on-accent:#ffffff;--edge:#7c845f;--focus:#902f20;--font:'Alegreya Sans', Arial, Helvetica, sans-serif;--font-display:'Alegreya', Georgia, 'Times New Roman', serif}
+.letterpress{--bg:#e9dfc6;--fg:#39382d;--surface:#eee7d6;--accent:#7f3425;--on-accent:#ffffff;--edge:#a99c7e;--focus:#902f20;--font:'Libre Caslon Text', Georgia, 'Times New Roman', serif;--font-display:'Alegreya', Georgia, 'Times New Roman', serif}
+.scientific-publishing{--bg:#f8f9f2;--fg:#243542;--surface:#ffffff;--accent:#245675;--on-accent:#ffffff;--edge:#a5b1b8;--focus:#902f20;--font:'IBM Plex Sans', Arial, Helvetica, sans-serif;--font-display:'STIX Two Text', Georgia, 'Times New Roman', serif;--font-mono:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace}
+.cartographic{--bg:#e6e5c9;--fg:#314d44;--surface:#f8f4dc;--accent:#9b4c29;--on-accent:#ffffff;--edge:#9aa88e;--focus:#902f20;--font:'Public Sans', Arial, Helvetica, sans-serif;--font-display:'IBM Plex Sans Condensed', Arial, Helvetica, sans-serif}
+.web-brutalism{--bg:#ffffff;--fg:#151515;--surface:#ffffff;--accent:#0000aa;--on-accent:#ffffff;--edge:#151515;--focus:#902f20;--font:var(--font)}
+.flat{--bg:#ecf1ed;--fg:#203d46;--surface:#ffffff;--accent:#006573;--on-accent:#ffffff;--edge:#a3b8bd;--focus:#902f20;--font:'Lato', Arial, Helvetica, sans-serif;}
+.material{--bg:#eff0e7;--fg:#29372d;--surface:#ffffff;--accent:#405b36;--on-accent:#ffffff;--edge:#a1b29d;--focus:#902f20;--font:'Roboto', Arial, Helvetica, sans-serif;}
+.glass{--bg:#809aa6;--fg:#17343d;--surface:#f2fbff;--accent:#176074;--on-accent:#ffffff;--edge:#5c7f8e;--focus:#902f20;--font:'Manrope', Arial, Helvetica, sans-serif;--font-display:'Inter', Arial, Helvetica, sans-serif}
+.neumorphism{--bg:#d9dedb;--fg:#263c37;--surface:#e2e7e4;--accent:#235f53;--on-accent:#ffffff;--edge:#839b91;--focus:#902f20;--font:'Manrope', Arial, Helvetica, sans-serif;--font-display:'DM Sans', Arial, Helvetica, sans-serif}
+.clay{--bg:#e3d1ba;--fg:#403328;--surface:#f7e3c9;--accent:#955131;--on-accent:#ffffff;--edge:#b59072;--focus:#902f20;--font:'Nunito', Arial, Helvetica, sans-serif;--font-display:'Fredoka', Arial, Helvetica, sans-serif}
+.anti-design{--bg:#fff69a;--fg:#151515;--surface:#fffcec;--accent:#ab1043;--on-accent:#ffffff;--edge:#151515;--focus:#902f20;--font:'Space Mono', ui-monospace, Menlo, Consolas, monospace;--font-display:'Archivo Black', Arial, Helvetica, sans-serif}
+.radical-minimalism{--bg:#ffffff;--fg:#242721;--surface:#ffffff;--accent:#404638;--on-accent:#ffffff;--edge:#c4c7bd;--focus:#902f20;--font:'Inter', Arial, Helvetica, sans-serif;--font-display:'Geist', Arial, Helvetica, sans-serif}
+.monochrome{--bg:#f5f5ee;--fg:#171717;--surface:#ffffff;--accent:#333333;--on-accent:#ffffff;--edge:#76766f;--focus:#902f20;--font:'Geist', Arial, Helvetica, sans-serif;--font-mono:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace}
+.bento{--bg:#dfe5df;--fg:#263d3d;--surface:#f5f8ee;--accent:#205d56;--on-accent:#ffffff;--edge:#99afa6;--focus:#902f20;--font:'Manrope', Arial, Helvetica, sans-serif;--font-display:'DM Sans', Arial, Helvetica, sans-serif}
+.corporate-memphis{--bg:#f0e5c6;--fg:#303544;--surface:#fff7e2;--accent:#6f3a73;--on-accent:#ffffff;--edge:#bba987;--focus:#902f20;--font:'DM Sans', Arial, Helvetica, sans-serif;--font-display:'Plus Jakarta Sans', Arial, Helvetica, sans-serif}
+.digital-maximalism{--bg:#1c2741;--fg:#fff1ce;--surface:#293650;--accent:#f3b84e;--on-accent:#111820;--edge:#bba17a;--focus:#e5c779;--font:'Space Grotesk', Arial, Helvetica, sans-serif;--font-display:'Unbounded', Arial, Helvetica, sans-serif;--font-mono:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace}
+.soft-ui{--bg:#eeece3;--fg:#3b453c;--surface:#f8f6ed;--accent:#526c54;--on-accent:#ffffff;--edge:#a5af9c;--focus:#902f20;--font:'Nunito Sans', Arial, Helvetica, sans-serif;--font-display:'DM Sans', Arial, Helvetica, sans-serif}
+.dark-industrial{--bg:#202a2d;--fg:#e4e6d3;--surface:#2b373a;--accent:#e9b45c;--on-accent:#111820;--edge:#697e7c;--focus:#e5c779;--font:'IBM Plex Sans Condensed', Arial, Helvetica, sans-serif;--font-mono:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace}
+.institutional-modernism{--bg:#eceee3;--fg:#153644;--surface:#fafbf0;--accent:#005d87;--on-accent:#ffffff;--edge:#a0b6bc;--focus:#902f20;--font:'Source Sans 3', Arial, Helvetica, sans-serif;--font-display:'Public Sans', Arial, Helvetica, sans-serif}
+.scientific-rationalism{--bg:#f3f8f7;--fg:#213d48;--surface:#ffffff;--accent:#1b6279;--on-accent:#ffffff;--edge:#9fb5bd;--focus:#902f20;--font:'IBM Plex Sans', Arial, Helvetica, sans-serif;--font-mono:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace}
+.paper-computing{--bg:#d7d0bc;--fg:#3a382e;--surface:#fff8e7;--accent:#69563d;--on-accent:#ffffff;--edge:#9d947d;--focus:#902f20;--font:'IBM Plex Sans', Arial, Helvetica, sans-serif;--font-display:'Literata', Georgia, 'Times New Roman', serif}
+.quiet-computing{--bg:#f4f3e9;--fg:#394139;--surface:#f4f3e9;--accent:#51614c;--on-accent:#ffffff;--edge:#bdc5b6;--focus:#902f20;--font:'Atkinson Hyperlegible', Arial, Helvetica, sans-serif;--font-display:'Manrope', Arial, Helvetica, sans-serif}
+.mechanical-digitalism{--bg:#3b4240;--fg:#efe4c5;--surface:#4c5550;--accent:#e6b16a;--on-accent:#111820;--edge:#939f8d;--focus:#e5c779;--font:'Barlow Condensed', Arial, Helvetica, sans-serif;--font-mono:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace}
+.archival-computing{--bg:#e9e2cd;--fg:#373d32;--surface:#faf5df;--accent:#655736;--on-accent:#ffffff;--edge:#aba68d;--focus:#902f20;--font:'Source Sans 3', Arial, Helvetica, sans-serif;--font-mono:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace}
+.domestic-futurism{--bg:#d9cdb2;--fg:#302f28;--surface:#eee3c8;--accent:#8a481f;--on-accent:#ffffff;--edge:#a89a7e;--focus:#902f20;--font:'Barlow', Arial, Helvetica, sans-serif;--font-display:'Jost', Arial, Helvetica, sans-serif}
+.typographic-computing{--bg:#f2eee2;--fg:#1e2827;--surface:#f2eee2;--accent:#8b2f24;--on-accent:#ffffff;--edge:#8f9c95;--focus:#902f20;--font:'IBM Plex Sans', Arial, Helvetica, sans-serif;--font-display:'Newsreader', Georgia, 'Times New Roman', serif;--font-mono:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace}
+.civic-futurism{--bg:#eaf3ed;--fg:#16394b;--surface:#fafff4;--accent:#00637d;--on-accent:#ffffff;--edge:#8baab6;--focus:#902f20;--font:'Public Sans', Arial, Helvetica, sans-serif;--font-display:'Barlow', Arial, Helvetica, sans-serif}
+.post-dashboard{--bg:#f3f1e4;--fg:#253a3a;--surface:#fffef2;--accent:#a24327;--on-accent:#ffffff;--edge:#a6b6ac;--focus:#902f20;--font:'Source Sans 3', Arial, Helvetica, sans-serif;--font-display:'Newsreader', Georgia, 'Times New Roman', serif}
+.technical-romanticism{--bg:#ebead9;--fg:#264249;--surface:#fcf9e9;--accent:#366a72;--on-accent:#ffffff;--edge:#9aafb0;--focus:#902f20;--font:'Barlow Condensed', Arial, Helvetica, sans-serif;--font-display:'Cormorant Garamond', Georgia, 'Times New Roman', serif;--font-mono:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace}
+.spatial-computing{--bg:#dce4dd;--fg:#29423b;--surface:#f7f6e5;--accent:#416d55;--on-accent:#ffffff;--edge:#97ada1;--focus:#902f20;--font:'IBM Plex Sans', Arial, Helvetica, sans-serif;--font-display:'Space Grotesk', Arial, Helvetica, sans-serif}
+.deconstructivism{--bg:#dedbd2;--fg:#21292b;--surface:#f7f2df;--accent:#a82420;--on-accent:#ffffff;--edge:#21292b;--focus:#902f20;--font:'Space Grotesk', Arial, Helvetica, sans-serif;--font-display:'Barlow Condensed', Arial, Helvetica, sans-serif}
 /* Historical graphic languages. */
 .bauhaus .weather-section{border-radius:0 100px 0 0;background:#b32c20;color:#fff4db}
 .bauhaus .metric{font-weight:400;letter-spacing:-.08em}
@@ -349,7 +349,7 @@
 .braun .primary-instrument .kicker{font-size:.65rem}
 .braun .story-number{width:3rem;border-top:6px solid var(--accent);padding-top:8px}
 .olivetti .wrap{border-left:24px solid var(--accent)}
-.olivetti .brand{font:italic 2rem Georgia,serif;letter-spacing:-.05em}
+.olivetti .brand{font:italic 2rem var(--font-display,var(--font));letter-spacing:-.05em}
 .olivetti .study-heading h1{font-weight:400}
 .olivetti button{border-radius:50px;font-weight:bold}
 .olivetti .writing-paper{box-shadow:0 4px 0 #b9b3a5}
@@ -403,10 +403,10 @@
 .unix-workstation button,.unix-workstation select{border:3px outset #d6d1c6;background:#c0bbb0}
 .unix-workstation .study-heading,.unix-workstation .footer{color:#fff5da}
 .early-web .wrap{max-width:none;padding:16px}
-.early-web .study-heading h1{font:700 2rem Georgia,serif}
-.early-web .brand{font:700 1.4rem Georgia,serif;letter-spacing:0}
+.early-web .study-heading h1{font:700 2rem var(--font-display,var(--font))}
+.early-web .brand{font:700 1.4rem var(--font-display,var(--font));letter-spacing:0}
 .early-web a,.early-web .text-button,.early-web .article-list h2 button{color:#0000aa;text-decoration:underline}
-.early-web .section-title{font:700 1.4rem Georgia,serif;text-transform:none;letter-spacing:0}
+.early-web .section-title{font:700 1.4rem var(--font-display,var(--font));text-transform:none;letter-spacing:0}
 .early-web button,.early-web select{background:#eee;border:2px outset #ddd}
 .frutiger-aero{background-image:radial-gradient(ellipse at 10% 100%,#5f9e48 0,transparent 45%),linear-gradient(#64bbdf,#d3f0f3)}
 .frutiger-aero .bar{background:#ffffffb8;border:1px solid #91c8d7;padding:16px;border-radius:14px 14px 0 0}
@@ -444,7 +444,7 @@
 .msdos h1{font:700 2rem ui-monospace,monospace;letter-spacing:0;text-transform:uppercase}
 .msdos .console-screen{border:4px double #aaaadd}
 .msdos button,.msdos input,.msdos select{background:#000077;color:#ffff77;border:1px solid #aaaadd;box-shadow:3px 3px black}
-.msdos .section-title{font-family:ui-monospace,monospace;color:#ffff77}
+.msdos .section-title{font-family:var(--font-mono,ui-monospace,monospace);color:#ffff77}
 .palm .wrap{max-width:780px}
 .palm .bar{border-bottom:3px solid var(--fg)}
 .palm .brand{font-weight:400;font-size:1.3rem;letter-spacing:0}
@@ -454,7 +454,7 @@
 .palm .metric{font:400 4rem ui-monospace,monospace}
 .hypercard .wrap{border:2px solid black;margin:12px auto;max-width:calc(100% - 24px)}
 .hypercard .bar{background:white;border:2px solid black;padding:8px 14px}
-.hypercard .brand{font:700 1.4rem Georgia,serif;letter-spacing:0}
+.hypercard .brand{font:700 1.4rem var(--font-display,var(--font));letter-spacing:0}
 .hypercard .stack-cards .section-title{border-bottom:2px dotted black}
 .hypercard .archive-stack-layout>.study-section{border-radius:15px 0 0 0}
 .hypercard button{background:white;border:2px solid black;border-radius:6px;box-shadow:2px 2px black}
@@ -462,7 +462,7 @@
 .cassette .wrap{border:12px solid #5b6156;box-shadow:inset 0 0 0 3px #111c14;margin:12px auto;max-width:calc(100% - 24px)}
 .cassette .study-heading h1{font:700 clamp(2rem,4vw,3rem) ui-monospace,monospace;text-transform:uppercase}
 .cassette .console-screen{border:8px inset #697260;border-radius:12px;color:#d4e4b7;box-shadow:inset 0 0 20px #0005}
-.cassette .section-title{font-family:ui-monospace,monospace;letter-spacing:.13em}
+.cassette .section-title{font-family:var(--font-mono,ui-monospace,monospace);letter-spacing:.13em}
 .cassette button{background:#c9c7aa;color:#242c24;border:3px outset #e0dfc2;border-radius:2px}
 .cassette button[aria-pressed=true]{background:#ecb363;color:#18221a;border-style:inset}
 .space-age .bar{border-bottom:2px solid #1c3542}
@@ -470,12 +470,12 @@
 .space-age .orbital-layout>.weather-section{border-color:#d6dbd7;border-width:12px;box-shadow:inset 0 1px white}
 .space-age .orbital-satellites .section-title{letter-spacing:.2em}
 .space-age button{border-radius:50px;background:#fff;border:2px solid #8b9b9f}
-.corporate-dystopian .wrap{border-left:36px solid #173b32;padding-top:55px;min-height:100vh}
+.corporate-dystopian .wrap{border-left:36px solid #173b32;padding-top:55px;min-height:640px}
 .corporate-dystopian .bar{border-bottom:0;gap:40px}
-.corporate-dystopian .brand{font:400 1.3rem Georgia,serif;letter-spacing:.12em}
+.corporate-dystopian .brand{font:400 1.3rem var(--font-display,var(--font));letter-spacing:.12em}
 .corporate-dystopian .study-heading{margin-bottom:65px}
 .corporate-dystopian .study-heading h1{font-weight:400;font-size:2.5rem}
-.corporate-dystopian .bureau-heading{display:flex;justify-content:space-between;border-top:1px solid var(--edge);padding:15px 0;font:12px/1.6 Georgia,serif}
+.corporate-dystopian .bureau-heading{display:flex;justify-content:space-between;border-top:1px solid var(--edge);padding:15px 0;font:12px/1.6 var(--font-display,var(--font))}
 .corporate-dystopian .bureau-sheet{background:var(--surface);padding:clamp(20px,4vw,50px);border:1px solid #aebfb4}
 .corporate-dystopian .bureau-sheet>.study-section{max-width:68ch;margin:0 auto}
 .corporate-dystopian .bureau-annex{border-top:1px solid var(--edge);margin-top:30px}
@@ -483,14 +483,14 @@
 .corporate-dystopian button{border-radius:0;border:1px solid #78968b;background:#edf2e8}
 .cyberpunk .bar{border-bottom:8px solid var(--accent);border-right:60px solid var(--accent);padding-right:10px}
 .cyberpunk h1{text-transform:uppercase;font-weight:900;letter-spacing:-.06em}
-.cyberpunk .section-title{font-family:ui-monospace,monospace;color:var(--accent)}
+.cyberpunk .section-title{font-family:var(--font-mono,ui-monospace,monospace);color:var(--accent)}
 .cyberpunk .dispatch-lead{border-right:1px dashed var(--accent)}
 .cyberpunk button{border:1px solid var(--accent);background:#253539;clip-path:none}
 .cyberpunk .article-list article{border-top:4px solid var(--accent)}
 .solarpunk .bar{border-bottom:2px solid #326748}
 .solarpunk .environment-layout>.weather-section{border:1px solid #94a177;border-radius:0 80px 0 80px}
 .solarpunk .environment-detail>.study-section{border-left-width:5px;border-radius:0 0 0 35px}
-.solarpunk h1{font-family:Georgia,serif;font-weight:400}
+.solarpunk h1{font-family:var(--font-display,var(--font));font-weight:400}
 .solarpunk button{border-radius:30px;background:#f8f5e1;border:1px solid #52744f}
 .solarpunk .data-row{border-bottom:1px dashed #7e9c6a}
 .lcars .bar{border-top:20px solid #b98dba;border-bottom:0;border-radius:40px 0 0 0;padding-left:28px}
@@ -501,54 +501,54 @@
 .lcars .story-number{background:#b98dba;color:#10151f;padding:8px 14px;border-radius:30px 0 0 30px;display:inline-block}
 .atompunk .bar{border-top:6px solid #274735;border-bottom:2px solid #274735}
 .atompunk .orbital-layout>.weather-section{border-radius:50% 50% 12px 12px;border:8px double #81937e}
-.atompunk .section-title{font-family:ui-monospace,monospace;letter-spacing:.12em}
+.atompunk .section-title{font-family:var(--font-mono,ui-monospace,monospace);letter-spacing:.12em}
 .atompunk button{border-radius:15px;background:#f6efdb;border-bottom:3px solid #81937e}
 .atompunk .article-list article:first-child{border-top:8px double #81937e}
 .clinical-futurism .bar{border-bottom:1px solid #87aeb6;letter-spacing:.1em}
 .clinical-futurism h1{font-weight:300;font-size:3rem}
 .clinical-futurism .lab-figure{background:#f9ffff;border:1px solid #87aeb6;padding:32px}
 .clinical-futurism .lab-observations{border-top:8px solid #176b7e}
-.clinical-futurism .section-title{font-family:ui-monospace,monospace;font-weight:400}
+.clinical-futurism .section-title{font-family:var(--font-mono,ui-monospace,monospace);font-weight:400}
 .clinical-futurism button{border:1px solid #176b7e;background:transparent}
 /* Publishing traditions. */
-.academic .brand{font:400 1.8rem Georgia,serif;letter-spacing:0}
-.academic h1,.academic h2{font-family:Georgia,serif;font-weight:400}
-.academic .section-title{font:700 .8rem Georgia,serif;letter-spacing:0;text-transform:none}
-.academic .marginalia-layout>.main-text{font-family:Georgia,serif;font-size:1.1rem}
+.academic .brand{font:400 1.8rem var(--font-display,var(--font));letter-spacing:0}
+.academic h1,.academic h2{font-family:var(--font-display,var(--font));font-weight:400}
+.academic .section-title{font:700 .8rem var(--font-display,var(--font));letter-spacing:0;text-transform:none}
+.academic .marginalia-layout>.main-text{font-family:var(--font-display,var(--font));font-size:1.1rem}
 .academic .story-number{font-style:italic;border-bottom:1px solid var(--edge);padding-bottom:8px}
 .academic .daily-reference-layout>aside{font-size:.8rem}
 .luxury-editorial .wrap{padding-top:48px;max-width:1080px}
 .luxury-editorial .bar{margin-bottom:70px;border-bottom:1px solid #b9ad9a}
-.luxury-editorial .brand{font:400 2.8rem Georgia,serif;letter-spacing:-.08em}
+.luxury-editorial .brand{font:400 2.8rem var(--font-display,var(--font));letter-spacing:-.08em}
 .luxury-editorial .study-heading{text-align:center;margin:0 auto 60px}
-.luxury-editorial .study-heading h1{font:400 clamp(2.5rem,6vw,5rem) Georgia,serif}
-.luxury-editorial .article-list h2{font:400 clamp(2rem,4vw,3rem) Georgia,serif}
+.luxury-editorial .study-heading h1{font:400 clamp(2.5rem,6vw,5rem) var(--font-display,var(--font))}
+.luxury-editorial .article-list h2{font:400 clamp(2rem,4vw,3rem) var(--font-display,var(--font))}
 .luxury-editorial .article-list article{padding:40px 0}
 .luxury-editorial button{background:transparent;border:0;border-bottom:1px solid #79624a;padding:.7rem 0}
 .modernist-book .wrap{max-width:1000px}
-.modernist-book .brand{font:400 1.6rem Georgia,serif;letter-spacing:0}
+.modernist-book .brand{font:400 1.6rem var(--font-display,var(--font));letter-spacing:0}
 .modernist-book .study-heading{margin:40px auto}
-.modernist-book h1,.modernist-book .article-list h2{font-family:Georgia,serif;font-weight:400}
+.modernist-book h1,.modernist-book .article-list h2{font-family:var(--font-display,var(--font));font-weight:400}
 .modernist-book .section-title{font-size:.75rem;letter-spacing:.13em}
 .modernist-book .book-layout>.study-section{margin-top:20px}
 .punk-zine .bar{border-bottom:7px solid #161716}
 .punk-zine .brand{background:#161716;color:#f8f6eb;padding:6px 12px;text-transform:uppercase;letter-spacing:.05em}
-.punk-zine .study-heading h1{font-family:Georgia,serif;font-weight:900;max-width:9ch;border-bottom:16px solid #a11b31}
+.punk-zine .study-heading h1{font-family:var(--font-display,var(--font));font-weight:900;max-width:9ch;border-bottom:16px solid #a11b31}
 .punk-zine .section-title{background:#161716;color:#f8f6eb;padding:8px 12px;display:inline-block}
 .punk-zine .story-number{font-size:3rem;display:inline-block;border:3px dashed #161716;padding:8px}
-.punk-zine .daily-montage-layout article:nth-child(2) h2{font-family:ui-monospace,monospace;font-size:2rem}
+.punk-zine .daily-montage-layout article:nth-child(2) h2{font-family:var(--font-mono,ui-monospace,monospace);font-size:2rem}
 .technical-manual .wrap{border-top:12px solid #26343c}
 .technical-manual .bar{border-bottom:3px double #26343c}
 .technical-manual .brand{font:700 1.3rem ui-monospace,monospace;letter-spacing:0}
 .technical-manual .study-heading h1{font-size:2.6rem;font-weight:400}
 .technical-manual .study-contents{border-right:1px solid #9baab0;padding-right:15px}
-.technical-manual .section-title{font-family:ui-monospace,monospace;background:#e4e9e5;padding:8px 10px}
+.technical-manual .section-title{font-family:var(--font-mono,ui-monospace,monospace);background:#e4e9e5;padding:8px 10px}
 .technical-manual .article-list .story-number{border-bottom:1px solid #9baab0;padding-bottom:8px}
 .archival-design .bar{border-top:4px solid #744535;border-bottom:1px solid #b4a07c}
-.archival-design h1,.archival-design h2{font-family:Georgia,serif;font-weight:400}
+.archival-design h1,.archival-design h2{font-family:var(--font-display,var(--font));font-weight:400}
 .archival-design .data-row{padding:20px;background:#fbf3dc;border:1px solid #b4a07c;margin-bottom:12px;box-shadow:0 2px 0 #c6b591}
 .archival-design .record-section{padding:22px;background:repeating-linear-gradient(0deg,transparent 0 29px,#b4a07c22 29px 30px),#fbf3dc;border:1px solid #b4a07c}
-.archival-design .story-number{font-family:ui-monospace,monospace;color:#744535;letter-spacing:.16em}
+.archival-design .story-number{font-family:var(--font-mono,ui-monospace,monospace);color:#744535;letter-spacing:.16em}
 .isotype .bar{border-top:12px solid #a43625;border-bottom:0}
 .isotype .section-number{background:#a43625;color:#fff8e4;padding:6px 8px}
 .isotype .story-number{font-size:3rem;border-left:15px solid #a43625;padding-left:16px}
@@ -558,34 +558,34 @@
 .typographic-maximalism .brand{font-size:3rem;letter-spacing:-.08em}
 .typographic-maximalism .study-heading h1{font-size:clamp(3rem,9vw,7rem);font-weight:900;max-width:10ch}
 .typographic-maximalism .section-title{font-size:1rem}
-.typographic-maximalism .story-number{font:900 4rem/1 Georgia,serif;color:#7d214c}
+.typographic-maximalism .story-number{font:900 4rem/1 var(--font-display,var(--font));color:#7d214c}
 .typographic-maximalism .article-list h2{letter-spacing:-.06em;font-weight:900}
 .arts-crafts .wrap{border:6px double #7c845f;max-width:calc(100% - 24px);margin:12px auto}
 .arts-crafts .bar{border-bottom:4px double #7c845f}
-.arts-crafts .brand{font:700 2rem Georgia,serif;letter-spacing:.04em}
-.arts-crafts h1,.arts-crafts h2{font-family:Georgia,serif}
+.arts-crafts .brand{font:700 2rem var(--font-display,var(--font));letter-spacing:.04em}
+.arts-crafts h1,.arts-crafts h2{font-family:var(--font-display,var(--font))}
 .arts-crafts .section-title:before{content:'';display:inline-block;width:18px;height:10px;border:1px solid #7c845f;border-radius:100% 0;margin-right:8px}
 .arts-crafts .book-page{border-top:6px double #7c845f}
-.letterpress .brand{font:700 2.3rem Georgia,serif;text-shadow:0 1px #fff8}
+.letterpress .brand{font:700 2.3rem var(--font-display,var(--font));text-shadow:0 1px #fff8}
 .letterpress .bar{border-bottom:6px solid #39382d}
-.letterpress h1,.letterpress .article-list h2{font-family:Georgia,serif;font-weight:900;text-shadow:0 1px #fff9}
+.letterpress h1,.letterpress .article-list h2{font-family:var(--font-display,var(--font));font-weight:900;text-shadow:0 1px #fff9}
 .letterpress .section-title{border-bottom:3px solid #7f3425;padding-bottom:10px}
-.letterpress button{border:2px solid #39382d;background:transparent;font-family:Georgia,serif}
+.letterpress button{border:2px solid #39382d;background:transparent;font-family:var(--font-display,var(--font))}
 .scientific-publishing .bar{border-bottom:3px double #243542}
-.scientific-publishing h1{font:400 2.5rem Georgia,serif}
-.scientific-publishing .section-title{font:700 .85rem Georgia,serif;text-transform:none;letter-spacing:0}
+.scientific-publishing h1{font:400 2.5rem var(--font-display,var(--font))}
+.scientific-publishing .section-title{font:700 .85rem var(--font-display,var(--font));text-transform:none;letter-spacing:0}
 .scientific-publishing .lab-figure .chart{border:1px solid #a5b1b8;padding:12px;max-height:230px}
-.scientific-publishing .lab-observations{font-family:Georgia,serif}
-.scientific-publishing .article-body{font:1.1rem/1.7 Georgia,serif}
+.scientific-publishing .lab-observations{font-family:var(--font-display,var(--font))}
+.scientific-publishing .article-body{font:1.1rem/1.7 var(--font-display,var(--font))}
 .cartographic .bar{border-top:6px double #314d44;border-bottom:1px solid #9aa88e}
 .cartographic .study-contents{padding:20px;background:#f8f4dc;border:1px solid #9aa88e}
-.cartographic .section-title{font-family:ui-monospace,monospace;letter-spacing:.12em}
+.cartographic .section-title{font-family:var(--font-mono,ui-monospace,monospace);letter-spacing:.12em}
 .cartographic .spatial-field{background-size:35px 35px}
 .cartographic .data-row{border:1px solid #9aa88e;background:#f8f4dc}
 /* Contemporary digital systems, deliberately lower in the catalogue. */
 .web-brutalism .wrap{max-width:none;padding:12px}
 .web-brutalism .bar{border:0;border-bottom:5px solid black}
-.web-brutalism h1{font:900 clamp(2.5rem,7vw,6rem) Arial,sans-serif;letter-spacing:-.06em}
+.web-brutalism h1{font:900 clamp(2.5rem,7vw,6rem) var(--font);letter-spacing:-.06em}
 .web-brutalism .study-contents{flex-direction:row;border-top:2px solid black;border-bottom:2px solid black}
 .web-brutalism .section-title{font-size:1.2rem;text-transform:none;letter-spacing:0}
 .web-brutalism .text-button,.web-brutalism a{color:#0000aa;text-decoration:underline}
@@ -615,10 +615,10 @@
 .clay .study-heading h1{font-weight:900;letter-spacing:-.06em}
 .clay .data-row{border-radius:20px}
 .anti-design .bar{border-bottom:12px solid #151515}
-.anti-design .brand{font-family:Georgia,serif;font-style:italic;font-size:3rem}
+.anti-design .brand{font-family:var(--font-display,var(--font));font-style:italic;font-size:3rem}
 .anti-design .study-heading{margin-left:15%;border-left:20px solid #ab1043;padding-left:16px}
 .anti-design .study-heading h1{letter-spacing:.03em;text-transform:lowercase}
-.anti-design .article-list article:nth-child(2n) h2{font-family:Georgia,serif;text-decoration:underline}
+.anti-design .article-list article:nth-child(2n) h2{font-family:var(--font-display,var(--font));text-decoration:underline}
 .anti-design button{border:3px solid #151515;background:#fffcec}
 .radical-minimalism .wrap{max-width:950px;padding-top:50px}
 .radical-minimalism .bar{border:0;margin-bottom:50px}
@@ -648,7 +648,7 @@
 .digital-maximalism .brand{font-size:3rem;letter-spacing:-.08em}
 .digital-maximalism .study-heading h1{font-size:clamp(3rem,9vw,7rem);text-transform:uppercase;max-width:10ch}
 .digital-maximalism .typewall-data{border-top:16px solid #f3b84e}
-.digital-maximalism .story-number{font:900 4rem/1 Arial,sans-serif;color:#f3b84e}
+.digital-maximalism .story-number{font:900 4rem/1 var(--font);color:#f3b84e}
 .digital-maximalism .daily-montage-layout article:nth-child(2){border:4px solid #f3b84e;padding:22px}
 .soft-ui .bar{border-bottom:1px solid #c0c6b6}
 .soft-ui .brand{font-weight:400;letter-spacing:0}
@@ -659,7 +659,7 @@
 .dark-industrial .bar{border-bottom:5px solid #697e7c}
 .dark-industrial .brand{font-size:1.3rem;letter-spacing:.13em;text-transform:uppercase}
 .dark-industrial .service-branches{border-top:8px solid #e9b45c}
-.dark-industrial .section-title{font-family:ui-monospace,monospace;border-bottom:1px solid #697e7c;padding-bottom:8px}
+.dark-industrial .section-title{font-family:var(--font-mono,ui-monospace,monospace);border-bottom:1px solid #697e7c;padding-bottom:8px}
 .dark-industrial button{background:#354347;border:1px solid #819797;border-radius:2px}
 /* Original Interfaces studies. */
 .institutional-modernism .bar{border-top:18px solid #005d87;border-bottom:2px solid #005d87}
@@ -669,18 +669,18 @@
 .institutional-modernism button{border:2px solid #005d87;background:#fafbf0;font-weight:bold}
 .scientific-rationalism .bar{border-top:3px solid #213d48;border-bottom:1px solid #9fb5bd}
 .scientific-rationalism .lab-figure{border:1px solid #9fb5bd;border-top:10px solid #1b6279}
-.scientific-rationalism .section-title{font-family:ui-monospace,monospace;text-transform:none;letter-spacing:0}
+.scientific-rationalism .section-title{font-family:var(--font-mono,ui-monospace,monospace);text-transform:none;letter-spacing:0}
 .scientific-rationalism .chart{max-height:240px;border-bottom:2px solid #213d48}
 .scientific-rationalism .article-list article{border-top:1px solid #213d48}
 .paper-computing .bar{border-bottom:1px solid #9d947d}
-.paper-computing .brand{font:italic 1.9rem Georgia,serif;letter-spacing:0}
+.paper-computing .brand{font:italic 1.9rem var(--font-display,var(--font));letter-spacing:0}
 .paper-computing .document-sheets>.study-section{box-shadow:2px 3px 0 #b8af97,3px 4px 0 #fff8e7}
 .paper-computing .object-field .data-row{border-top:6px solid #d1c6a9;box-shadow:0 3px 0 #b8af97}
 .paper-computing .article-list article{border-top:5px solid #d1c6a9;box-shadow:0 3px 0 #b8af97}
 .quiet-computing .wrap{max-width:950px;padding-top:55px}
 .quiet-computing .bar{border-bottom:0;margin-bottom:55px}
-.quiet-computing .brand{font:400 1.2rem Georgia,serif;letter-spacing:.1em}
-.quiet-computing h1{font-family:Georgia,serif;font-weight:400;font-size:2.5rem}
+.quiet-computing .brand{font:400 1.2rem var(--font-display,var(--font));letter-spacing:.1em}
+.quiet-computing h1{font-family:var(--font-display,var(--font));font-weight:400;font-size:2.5rem}
 .quiet-computing .metric{font-weight:400;font-size:5rem}
 .quiet-computing button{border:1px solid #bdc5b6;background:none;border-radius:2px}
 .mechanical-digitalism .wrap{border:8px ridge #939f8d;max-width:calc(100% - 24px);margin:12px auto}
@@ -689,21 +689,21 @@
 .mechanical-digitalism .primary-instrument{background:#efe4c5;color:#2d382e;border:5px inset #a6ad94;padding:25px}
 .mechanical-digitalism button{border:3px outset #c7c9b5;background:#c7c9b5;color:#263126}
 .mechanical-digitalism .section-title{letter-spacing:.18em}
-.archival-computing .brand{font:400 1.8rem Georgia,serif;letter-spacing:0}
+.archival-computing .brand{font:400 1.8rem var(--font-display,var(--font));letter-spacing:0}
 .archival-computing .data-row{border-top:1px solid #aba68d;border-bottom:0;background:#faf5df;padding:20px;margin-bottom:12px}
 .archival-computing .record-section{border:1px solid #aba68d;padding:25px;background:#faf5df}
 .archival-computing .register-layout>.systems-section{border-top:5px double #655736;border-bottom:1px solid #aba68d}
-.archival-computing .section-title{font-family:ui-monospace,monospace;letter-spacing:.12em}
+.archival-computing .section-title{font-family:var(--font-mono,ui-monospace,monospace);letter-spacing:.12em}
 .domestic-futurism .bar{border-bottom:5px solid #8a481f}
-.domestic-futurism .brand{font:400 1.8rem Georgia,serif;letter-spacing:0}
+.domestic-futurism .brand{font:400 1.8rem var(--font-display,var(--font));letter-spacing:0}
 .domestic-futurism .instrument-deck{border:5px solid #a89a7e;border-radius:16px;background:#eee3c8}
 .domestic-futurism .measurement-bank{background:#343e32;color:#fff4d8;border-radius:10px;padding:20px}
 .domestic-futurism button{border-radius:20px;background:#eee3c8;border:2px solid #a89a7e}
 .typographic-computing .bar{border-bottom:3px solid #1e2827}
 .typographic-computing .brand{font-size:2.8rem;letter-spacing:-.08em}
-.typographic-computing .study-heading h1{font:400 clamp(3rem,7vw,5rem) Georgia,serif;max-width:11ch}
+.typographic-computing .study-heading h1{font:400 clamp(3rem,7vw,5rem) var(--font-display,var(--font));max-width:11ch}
 .typographic-computing .section-title{letter-spacing:.18em}
-.typographic-computing .article-list h2{font:400 clamp(2rem,4vw,3.8rem) Georgia,serif}
+.typographic-computing .article-list h2{font:400 clamp(2rem,4vw,3.8rem) var(--font-display,var(--font))}
 .typographic-computing button{border:0;border-bottom:2px solid #8b2f24;background:none;padding:.6rem .1rem}
 .civic-futurism .bar{border-top:15px solid #00637d;border-bottom:0}
 .civic-futurism .brand{font-weight:400;letter-spacing:.01em}
@@ -711,14 +711,14 @@
 .civic-futurism .section-number{padding:4px 8px;background:#00637d;color:white;border-radius:3px}
 .civic-futurism button{border:2px solid #00637d;border-radius:5px;background:#fafff4}
 .post-dashboard .bar{border-bottom:1px solid #a6b6ac}
-.post-dashboard .brand{font:400 1.8rem Georgia,serif;letter-spacing:0}
+.post-dashboard .brand{font:400 1.8rem var(--font-display,var(--font));letter-spacing:0}
 .post-dashboard .study-heading h1{font-weight:400;font-size:2.7rem}
 .post-dashboard .priority-explanation{font:.8rem/1.5 ui-monospace,monospace;padding:12px 0}
 .post-dashboard .priority-layout.incident-visible>.systems-section{border-left:10px solid #a24327;padding-left:25px}
 .post-dashboard .priority-layout>.study-section:first-child .section-title{font-size:1rem}
 .technical-romanticism .bar{border-top:6px double #264249;border-bottom:1px solid #9aafb0}
-.technical-romanticism .brand{font:italic 1.9rem Georgia,serif;letter-spacing:0}
-.technical-romanticism .study-heading h1{font:400 clamp(2.5rem,5vw,4rem) Georgia,serif}
+.technical-romanticism .brand{font:italic 1.9rem var(--font-display,var(--font));letter-spacing:0}
+.technical-romanticism .study-heading h1{font:400 clamp(2.5rem,5vw,4rem) var(--font-display,var(--font))}
 .technical-romanticism .manual-sections>.study-section{border-top:1px solid #9aafb0;border-left:1px solid #9aafb0;padding-left:24px;margin-top:24px}
 .technical-romanticism .section-title{color:#366a72;letter-spacing:.16em}
 .technical-romanticism .chart{border:1px solid #9aafb0;padding:16px;max-height:220px}
@@ -730,9 +730,9 @@
 .spatial-computing .section-number{border:1px solid #416d55;padding:3px 7px}
 .deconstructivism .bar{border-bottom:12px solid #21292b}
 .deconstructivism .study-heading{padding-left:12%;border-top:10px solid #a82420}
-.deconstructivism .study-heading h1{font-family:Georgia,serif;font-weight:400;letter-spacing:-.07em;max-width:8ch}
+.deconstructivism .study-heading h1{font-family:var(--font-display,var(--font));font-weight:400;letter-spacing:-.07em;max-width:8ch}
 .deconstructivism .montage-side{border-top:2px solid #21292b;margin-top:45px}
-.deconstructivism .daily-montage-layout article:nth-child(2n) h2{font-family:ui-monospace,monospace;font-size:1.9rem}
+.deconstructivism .daily-montage-layout article:nth-child(2n) h2{font-family:var(--font-mono,ui-monospace,monospace);font-size:1.9rem}
 .deconstructivism .story-number{font-size:3.3rem;letter-spacing:.15em;color:#a82420}
 /* Final frame constraints override study-specific desktop geometry. */
 @media(max-width:650px){
@@ -768,7 +768,7 @@
 .bauhaus .weather-section .metric{display:grid;place-items:center;width:min(100%,290px);aspect-ratio:1;margin:24px auto;border:8px solid #e5b531;border-radius:50%;background:#24488f;color:#fff4db;font-size:clamp(3rem,8vw,7rem);line-height:1;letter-spacing:-.08em}
 
 /* Borland / Turbo Vision: character-framed reading panes and grey dialogs. */
-.borland{--bg:#000077;--fg:#ffffdf;--surface:#000077;--edge:#aaaacc;--accent:#ffff55;--on-accent:#000077;--focus:#ffff55;--font:ui-monospace,Menlo,Consolas,monospace}
+.borland{--bg:#000077;--fg:#ffffdf;--surface:#000077;--edge:#aaaacc;--accent:#ffff55;--on-accent:#000077;--focus:#ffff55;--font:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace;--font-display:'VT323', ui-monospace, Menlo, Consolas, monospace;--font-mono:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace}
 .borland .wrap{max-width:1180px;padding-top:16px}
 .borland .bar{background:#c0c0c0;color:#000077;border:0;padding:7px 14px;margin-bottom:24px}
 .borland .brand{font-size:1.2rem;letter-spacing:0}
@@ -787,7 +787,7 @@
 .borland .borland-reading{margin-top:24px}
 .borland .borland-editor>.study-section+.study-section{border-top:1px solid #aaaacc}
 .borland .section-title,.borland .retro-window-title{font:700 .85rem/1.5 ui-monospace,Menlo,monospace;letter-spacing:0;text-transform:none;text-align:center;border-bottom:1px solid currentColor;padding-bottom:8px}
-.borland button,.borland select{font-family:ui-monospace,Menlo,monospace;border:0;background:#c0c0c0;color:#000077;box-shadow:3px 3px 0 #0009;border-radius:0}
+.borland button,.borland select{font-family:var(--font-mono,ui-monospace,Menlo,monospace);border:0;background:#c0c0c0;color:#000077;box-shadow:3px 3px 0 #0009;border-radius:0}
 .borland button:active:not(:disabled){box-shadow:1px 1px 0 #0009;transform:translate(2px,2px)}
 .borland input:not([type=checkbox]):not([type=range]){background:#006c6c;color:white;border:1px solid #111;box-shadow:inset 2px 2px #004545}
 .borland .borland-dialog button{background:#aaa;color:#111;box-shadow:3px 3px 0 #333}
@@ -800,7 +800,7 @@
 .borland .specimen{background:#c0c0c0;color:#111;border:4px double #222;--fg:#111;--surface:#c0c0c0;--accent:#006c6c;--on-accent:#fff;--edge:#555;--focus:#000077;box-shadow:8px 8px 0 #0007}
 .borland .specimen dialog{background:#c0c0c0;color:#111;border:4px double #111;box-shadow:8px 8px 0 #0007}
 /* Atari ST / GEM: green stipple, white outlined windows, directory plus info. */
-.atari-st{--bg:#21845d;--fg:#111;--surface:#fff;--edge:#111;--accent:#111;--on-accent:#fff;--focus:#000077;--font:Arial,Helvetica,sans-serif;background:repeating-conic-gradient(#21845d 0 25%,#298c65 0 50%) 0/4px 4px}
+.atari-st{--bg:#21845d;--fg:#111;--surface:#fff;--edge:#111;--accent:#111;--on-accent:#fff;--focus:#000077;--font:'IBM Plex Sans', Arial, Helvetica, sans-serif;background:repeating-conic-gradient(#21845d 0 25%,#298c65 0 50%) 0/4px 4px;--font-display:'Pixelify Sans', Arial, Helvetica, sans-serif}
 .atari-st .bar,.atari-st .retro-command-strip{background:#fff;border:2px solid #111;padding:8px 14px}
 .atari-st .brand{font:700 1.25rem ui-monospace,Menlo,monospace;letter-spacing:0}
 .atari-st .study-heading{background:#fff;border:2px solid #111;padding:18px 22px;max-width:none}
@@ -821,7 +821,7 @@
 .atari-st .specimen{background:#fff;border:3px double #111;box-shadow:3px 3px #111}
 .atari-st .specimen dialog{background:#fff;border:3px double #111;box-shadow:4px 4px #111}
 /* Windows 3.1: Program Manager-like nested groups, before the Start/taskbar model. */
-.windows31{--bg:#828282;--fg:#111;--surface:#fff;--edge:#444;--accent:#000080;--on-accent:#fff;--focus:#000080;--font:Arial,Helvetica,sans-serif}
+.windows31{--bg:#828282;--fg:#111;--surface:#fff;--edge:#444;--accent:#000080;--on-accent:#fff;--focus:#000080;--font:'Arimo', Arial, Helvetica, sans-serif;--font-mono:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace}
 .windows31 .bar{background:#c0c0c0;border:3px outset #eee;padding:8px 12px}
 .windows31 .brand{font-size:1.25rem;letter-spacing:0}
 .windows31 .study-heading{background:#c0c0c0;border:1px solid #333;max-width:none;padding:18px 22px}

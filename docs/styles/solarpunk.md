@@ -2,6 +2,8 @@
 
 **Classification:** Speculative interpretation · Fictional and speculative reference
 
+**Typography:** specimens use self-hosted Manrope, display Fraunces (latin subset; see docs/fonts.md).
+
 **Collection:** Futures That Never Happened
 
 A contemporary software interpretation. A local ecology of information. Warm reading surfaces and branching green section rules connect a calm common workspace.

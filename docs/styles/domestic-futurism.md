@@ -2,6 +2,8 @@
 
 **Classification:** Original study · Original Interfaces study
 
+**Typography:** specimens use self-hosted Barlow, display Jost (latin subset; see docs/fonts.md).
+
 **Collection:** Original Studies
 
 An original Interfaces study. A future designed for everyday rooms. Warm domestic housings meet precise dark readouts and a small set of physical-feeling keys.

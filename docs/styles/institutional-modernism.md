@@ -2,6 +2,8 @@
 
 **Classification:** Original study · Original Interfaces study
 
+**Typography:** specimens use self-hosted Source Sans 3, display Public Sans (latin subset; see docs/fonts.md).
+
 **Collection:** Original Studies
 
 An original Interfaces study. Software as public infrastructure. A numbered public-information rail and broad dark-blue headings create predictable routes.

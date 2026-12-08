@@ -2,6 +2,8 @@
 
 **Classification:** Speculative interpretation · Contemporary fictional office reference
 
+**Typography:** specimens use self-hosted IBM Plex Sans, display Barlow Condensed (latin subset; see docs/fonts.md).
+
 **Collection:** Futures That Never Happened
 
 A contemporary software interpretation. Institutional order becomes atmosphere. Deep green rails and excessive blank space enclose a restrained administrative sheet.

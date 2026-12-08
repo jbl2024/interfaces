@@ -2,6 +2,8 @@
 
 **Classification:** Design tradition · Technical publishing tradition
 
+**Typography:** specimens use self-hosted IBM Plex Sans, data IBM Plex Mono (latin subset; see docs/fonts.md).
+
 **Collection:** The Printed Interface
 
 A contemporary software interpretation. Find the procedure, then the detail. Numbered sections, a contents rail and cross-reference rules organise every operation.

@@ -2,6 +2,8 @@
 
 **Classification:** Historical reference · Early twentieth-century art reference
 
+**Typography:** specimens use self-hosted PT Sans, display Oswald (latin subset; see docs/fonts.md).
+
 **Collection:** Against the Grid
 
 A contemporary software interpretation. Direction establishes priority. An offset red headline band directs the eye into a dense black news column.

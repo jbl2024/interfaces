@@ -2,6 +2,8 @@
 
 **Classification:** Design tradition · Reference tradition / contemporary interpretation
 
+**Typography:** specimens use self-hosted Special Elite, display Archivo Black (latin subset; see docs/fonts.md).
+
 **Collection:** Against the Grid
 
 A contemporary software interpretation. The page is an assembly of voices. Rough-edged headline strips, photocopy-like rules and type contrasts interrupt the page.

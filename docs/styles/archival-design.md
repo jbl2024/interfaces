@@ -2,6 +2,8 @@
 
 **Classification:** Design tradition · Reference tradition / contemporary interpretation
 
+**Typography:** specimens use self-hosted Libre Baskerville, data IBM Plex Mono (latin subset; see docs/fonts.md).
+
 **Collection:** The Printed Interface
 
 A contemporary software interpretation. Keep the record and its context together. Accession-like fixture identifiers, cream slips and a separate inspection column reveal context.

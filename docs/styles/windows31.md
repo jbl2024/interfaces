@@ -2,6 +2,8 @@
 
 **Classification:** Interface paradigm · 1992 Windows 3.1 reference
 
+**Typography:** specimens use self-hosted Arimo, data IBM Plex Mono (latin subset; see docs/fonts.md).
+
 **Collection:** Forgotten Computers
 
 A Windows 3.1 interpretation centred on Program Manager-like groups: grey outer framing, white work areas, blue title bands and collections of labelled document objects.

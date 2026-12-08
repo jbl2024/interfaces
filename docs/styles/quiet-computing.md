@@ -2,6 +2,8 @@
 
 **Classification:** Original study · Original Interfaces study
 
+**Typography:** specimens use self-hosted Atkinson Hyperlegible, display Manrope (latin subset; see docs/fonts.md).
+
 **Collection:** Original Studies
 
 An original Interfaces study. Demand as little attention as the task allows. A restrained text column exposes the current reading before secondary operations.

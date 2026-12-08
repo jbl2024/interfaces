@@ -2,6 +2,8 @@
 
 **Classification:** Design tradition · Reference tradition / contemporary interpretation
 
+**Typography:** specimens use self-hosted Barlow Condensed, data IBM Plex Mono (latin subset; see docs/fonts.md).
+
 **Collection:** Systems of Order
 
 A contemporary software interpretation. Group controls by operation. Engraved-style labels, framed meters and separate annunciator rows organise readings.

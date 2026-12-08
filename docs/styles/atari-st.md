@@ -2,6 +2,8 @@
 
 **Classification:** Interface paradigm · 1980s Atari TOS and GEM reference
 
+**Typography:** specimens use self-hosted IBM Plex Sans, display Pixelify Sans (latin subset; see docs/fonts.md).
+
 **Collection:** Forgotten Computers
 
 An Atari ST interpretation built around a green stippled desktop, sharply outlined white windows and direct directory browsing. Common commands remain outside the document field.

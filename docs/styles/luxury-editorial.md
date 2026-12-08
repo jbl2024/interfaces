@@ -2,6 +2,8 @@
 
 **Classification:** Design tradition · Reference tradition / contemporary interpretation
 
+**Typography:** specimens use self-hosted DM Sans, display Bodoni Moda (latin subset; see docs/fonts.md).
+
 **Collection:** The Printed Interface
 
 A contemporary software interpretation. Pacing gives content its weight. Large serif headlines and unusually generous margins establish a slow reading sequence.

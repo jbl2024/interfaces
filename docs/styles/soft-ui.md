@@ -2,6 +2,8 @@
 
 **Classification:** Contemporary aesthetic · Reference tradition / contemporary interpretation
 
+**Typography:** specimens use self-hosted Nunito Sans, display DM Sans (latin subset; see docs/fonts.md).
+
 **Collection:** Contemporary Digital
 
 A contemporary software interpretation. A gentle interface can still be explicit. Quiet neutral surfaces use soft edge relief and generous space around labelled controls.

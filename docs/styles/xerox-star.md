@@ -2,6 +2,8 @@
 
 **Classification:** Interface paradigm · Reference tradition / contemporary interpretation
 
+**Typography:** specimens use self-hosted IBM Plex Sans, data IBM Plex Mono (latin subset; see docs/fonts.md).
+
 **Collection:** Forgotten Computers
 
 A contemporary software interpretation. Begin with the document. Monochrome document sheets and shared commands organise the collection as objects.

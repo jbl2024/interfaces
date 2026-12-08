@@ -2,6 +2,8 @@
 
 **Classification:** Original study · Original Interfaces study
 
+**Typography:** specimens use self-hosted Source Sans 3, display Newsreader (latin subset; see docs/fonts.md).
+
 **Collection:** Original Studies
 
 An original Interfaces study. Relevance can change the entire composition. An active travel notice moves the status region ahead of weather and energy; hiding it restores the ordinary reading hierarchy.

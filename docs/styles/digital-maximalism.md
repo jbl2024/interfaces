@@ -2,6 +2,8 @@
 
 **Classification:** Contemporary aesthetic · Reference tradition / contemporary interpretation
 
+**Typography:** specimens use self-hosted Space Grotesk, display Unbounded, data IBM Plex Mono (latin subset; see docs/fonts.md).
+
 **Collection:** Contemporary Digital
 
 A contemporary software interpretation. Many signals require a strong hierarchy. Layered headings, contrasting blocks and dense side notes create a deliberate information field.

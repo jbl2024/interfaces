@@ -2,6 +2,8 @@
 
 **Classification:** Speculative interpretation · 1970s–1980s imagined hardware reference
 
+**Typography:** specimens use self-hosted Share Tech Mono, display Rajdhani (latin subset; see docs/fonts.md).
+
 **Collection:** Futures That Never Happened
 
 A contemporary software interpretation. A future built from replaceable modules. A charcoal equipment case surrounds pale-green text displays and labelled amber keys.

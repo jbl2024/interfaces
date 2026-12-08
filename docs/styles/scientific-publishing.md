@@ -2,6 +2,8 @@
 
 **Classification:** Design tradition · Reference tradition / contemporary interpretation
 
+**Typography:** specimens use self-hosted IBM Plex Sans, display STIX Two Text, data IBM Plex Mono (latin subset; see docs/fonts.md).
+
 **Collection:** The Printed Interface
 
 A contemporary software interpretation. Separate observations from interpretation. Labelled figures, units and a narrow annotation rail create an evidence-oriented page.

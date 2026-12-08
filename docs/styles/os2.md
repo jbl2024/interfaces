@@ -2,6 +2,8 @@
 
 **Classification:** Interface paradigm · Reference tradition / contemporary interpretation
 
+**Typography:** specimens use self-hosted Arimo, display IBM Plex Sans (latin subset; see docs/fonts.md).
+
 **Collection:** Forgotten Computers
 
 A contemporary software interpretation. Treat the workspace as a collection. A cool grey object field, teal borders and warm selection distinguish records.

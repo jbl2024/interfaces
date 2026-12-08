@@ -2,6 +2,8 @@
 
 **Classification:** Historical reference · Interwar design reference
 
+**Typography:** specimens use self-hosted Source Sans 3, display Poiret One (latin subset; see docs/fonts.md).
+
 **Collection:** Systems of Order
 
 A contemporary software interpretation. A measured sequence of entrances. Stepped rules, tall capitals and a central axis create a formal reading sequence.

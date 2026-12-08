@@ -2,6 +2,8 @@
 
 **Classification:** Design tradition · Postwar industrial-design reference
 
+**Typography:** specimens use self-hosted IBM Plex Sans, display Barlow (latin subset; see docs/fonts.md).
+
 **Collection:** Systems of Order
 
 A contemporary software interpretation. A tool explains its own use. A pale chassis separates large readouts from a compact bank of dark controls.

@@ -2,6 +2,8 @@
 
 **Classification:** Interface paradigm · Reference tradition / contemporary interpretation
 
+**Typography:** specimens use self-hosted IBM Plex Sans, data Space Mono (latin subset; see docs/fonts.md).
+
 **Collection:** Forgotten Computers
 
 A contemporary software interpretation. Browse a stack of related cards. A monochrome stack gives contents and the selected record separate card surfaces.

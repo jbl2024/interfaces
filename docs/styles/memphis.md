@@ -2,6 +2,8 @@
 
 **Classification:** Historical reference · 1980s design reference
 
+**Typography:** specimens use self-hosted Space Grotesk, display Fredoka (latin subset; see docs/fonts.md).
+
 **Collection:** Against the Grid
 
 A contemporary software interpretation. Contrasting objects share a room. Patterned margins frame unequal panels with blocks, stripes and assertive accents.

@@ -2,6 +2,8 @@
 
 **Classification:** Design tradition · Reference tradition / contemporary interpretation
 
+**Typography:** specimens use self-hosted Figtree, data IBM Plex Mono (latin subset; see docs/fonts.md).
+
 **Collection:** Systems of Order
 
 A contemporary software interpretation. The office machine has a human scale. A red utility rail meets a warm paper workspace and restrained humanist lettering.

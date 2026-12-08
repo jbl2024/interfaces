@@ -2,6 +2,8 @@
 
 **Classification:** Speculative interpretation · Fictional and speculative reference
 
+**Typography:** specimens use self-hosted Jost, display Michroma (latin subset; see docs/fonts.md).
+
 **Collection:** Futures That Never Happened
 
 A contemporary software interpretation. Each reading has an orbit. White instrument pods, circular geometry and a precise central axis order the console.

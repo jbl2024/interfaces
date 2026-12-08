@@ -2,6 +2,8 @@
 
 **Classification:** Interface paradigm · 1960s–present
 
+**Typography:** specimens use self-hosted IBM Plex Mono, display Share Tech Mono, data IBM Plex Mono (latin subset; see docs/fonts.md).
+
 A text-first interface inspired by character terminals and command-line environments. Fixed-width typography, explicit state and compact textual organisation make operations visible.
 
 ## Principles

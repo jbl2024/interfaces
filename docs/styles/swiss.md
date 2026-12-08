@@ -2,6 +2,8 @@
 
 **Classification:** Historical movement · 1950s–1960s
 
+**Typography:** specimens use self-hosted Inter, display Archivo (latin subset; see docs/fonts.md).
+
 A rational visual language in which the grid, typography and alignment make complex information legible. Often called the International Typographic Style, it is not a recipe for neutral-looking software: its expressive force comes from the deliberate arrangement of information.
 
 ## Principles

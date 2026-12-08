@@ -2,6 +2,8 @@
 
 **Classification:** Interface paradigm · Reference tradition / contemporary interpretation
 
+**Typography:** specimens use self-hosted Space Grotesk, display Michroma (latin subset; see docs/fonts.md).
+
 **Collection:** Forgotten Computers
 
 A contemporary software interpretation. Software becomes an unusual device. Silver capsules, acidic accents and narrow technical lettering frame a central display.

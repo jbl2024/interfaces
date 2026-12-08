@@ -2,6 +2,8 @@
 
 **Classification:** Contemporary aesthetic · Reference tradition / contemporary interpretation
 
+**Typography:** specimens use self-hosted DM Sans, display Plus Jakarta Sans (latin subset; see docs/fonts.md).
+
 **Collection:** Contemporary Digital
 
 A contemporary software interpretation. Illustration gives way to useful content. Original abstract figures sit outside generous flat panels with rounded geometry.

@@ -2,6 +2,8 @@
 
 **Classification:** Original study · Original Interfaces study
 
+**Typography:** specimens use self-hosted Barlow Condensed, display Cormorant Garamond, data IBM Plex Mono (latin subset; see docs/fonts.md).
+
 **Collection:** Original Studies
 
 An original Interfaces study. Engineering detail can carry expressive beauty. Fine drafting rules and generous annotation space frame numbered instrument and document sections.

@@ -2,6 +2,8 @@
 
 **Classification:** Design tradition · Reference tradition / contemporary interpretation
 
+**Typography:** specimens use self-hosted Zen Kaku Gothic New, display Noto Serif JP (latin subset; see docs/fonts.md).
+
 **Collection:** Systems of Order
 
 A contemporary software interpretation. Leave room for the task. Uncoated-paper tones and small quiet labels surround a single dominant reading column.

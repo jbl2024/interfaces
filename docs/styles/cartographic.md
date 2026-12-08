@@ -2,6 +2,8 @@
 
 **Classification:** Design tradition · Reference tradition / contemporary interpretation
 
+**Typography:** specimens use self-hosted Public Sans, display IBM Plex Sans Condensed (latin subset; see docs/fonts.md).
+
 **Collection:** The Printed Interface
 
 A contemporary software interpretation. The legend explains the territory. A gridded field and explicit textual legend make relationships spatial.

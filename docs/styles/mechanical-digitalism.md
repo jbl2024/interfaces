@@ -2,6 +2,8 @@
 
 **Classification:** Original study · Original Interfaces study
 
+**Typography:** specimens use self-hosted Barlow Condensed, data IBM Plex Mono (latin subset; see docs/fonts.md).
+
 **Collection:** Original Studies
 
 An original Interfaces study. Software as a precision instrument. A machined dark enclosure separates labelled key banks from cream measurement wells.

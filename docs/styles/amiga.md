@@ -2,6 +2,8 @@
 
 **Classification:** Interface paradigm · Workbench 1.x colour-interface reference
 
+**Typography:** specimens use self-hosted Pixelify Sans, data IBM Plex Mono (latin subset; see docs/fonts.md).
+
 **Collection:** Forgotten Computers
 
 An early Amiga Workbench interpretation: a blue desktop, white drawer windows and orange selection. Task groups behave as drawers rather than a generic workstation grid.

@@ -2,6 +2,8 @@
 
 **Classification:** Original study · Original Interfaces study
 
+**Typography:** specimens use self-hosted IBM Plex Sans, data IBM Plex Mono (latin subset; see docs/fonts.md).
+
 **Collection:** Original Studies
 
 An original Interfaces study. Every element communicates a quantity or relation. White measurement fields and precise annotation columns expose units and fixture limits.

@@ -2,6 +2,8 @@
 
 **Classification:** Speculative interpretation · Fictional and speculative reference
 
+**Typography:** specimens use self-hosted Barlow Condensed, display Antonio (latin subset; see docs/fonts.md).
+
 **Collection:** Futures That Never Happened
 
 A contemporary software interpretation. Navigation is a continuous structure. Broad coloured elbows and a continuous side rail connect the available tasks.

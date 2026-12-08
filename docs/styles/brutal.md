@@ -2,6 +2,8 @@
 
 **Classification:** Contemporary aesthetic · 2020s · contemporary web
 
+**Typography:** specimens use self-hosted Space Grotesk, display Archivo Black (latin subset; see docs/fonts.md).
+
 A contemporary web aesthetic that uses assertive borders, strong type, abrupt colour contrast and deliberately visible controls. Unlike deliberately raw web brutalism, this interpretation is designed to be playful and usable.
 
 ## Principles

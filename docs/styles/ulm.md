@@ -2,6 +2,8 @@
 
 **Classification:** Historical reference · 1953–1968 school reference
 
+**Typography:** specimens use self-hosted IBM Plex Sans, display Barlow (latin subset; see docs/fonts.md).
+
 **Collection:** Systems of Order
 
 A contemporary software interpretation. Find the route through the system. Numbered routes, aligned values and consistent blue information bands organise tasks.

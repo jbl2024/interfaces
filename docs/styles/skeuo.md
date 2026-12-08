@@ -2,6 +2,8 @@
 
 **Classification:** Interface paradigm · Graphical interfaces · 2000s–2010s revival
 
+**Typography:** specimens use self-hosted IBM Plex Sans, display Lora (latin subset; see docs/fonts.md).
+
 A design approach that carries familiar characteristics of physical objects into digital interfaces. A notebook, instrument, shelf or switch can suggest both a use and an expected behaviour.
 
 ## Principles

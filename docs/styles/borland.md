@@ -2,6 +2,8 @@
 
 **Classification:** Interface paradigm · 1990s character-interface reference
 
+**Typography:** specimens use self-hosted IBM Plex Mono, display VT323, data IBM Plex Mono (latin subset; see docs/fonts.md).
+
 **Collection:** Forgotten Computers
 
 A Borland-inspired text interface: a cyan reading workspace, grey command surfaces, double-line frames and a persistent keyboard guide. The reference is Turbo Vision, not a generic green terminal.

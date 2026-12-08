@@ -2,6 +2,8 @@
 
 **Classification:** Speculative interpretation · Fictional and speculative reference
 
+**Typography:** specimens use self-hosted Rajdhani, display Oxanium, data IBM Plex Mono (latin subset; see docs/fonts.md).
+
 **Collection:** Futures That Never Happened
 
 A contemporary software interpretation. The urgent channel cuts through noise. Asymmetric dark panes, acid rules and compact data fragments privilege the active task.

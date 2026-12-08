@@ -2,6 +2,8 @@
 
 **Classification:** Original study · Original Interfaces study
 
+**Typography:** specimens use self-hosted Source Sans 3, data IBM Plex Mono (latin subset; see docs/fonts.md).
+
 **Collection:** Original Studies
 
 An original Interfaces study. Information carries its context into the interface. A fixture identifier column connects a persistent list to an adjacent reading slip.

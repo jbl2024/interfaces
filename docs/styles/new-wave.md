@@ -2,6 +2,8 @@
 
 **Classification:** Historical reference · Late twentieth-century typography reference
 
+**Typography:** specimens use self-hosted IBM Plex Sans Condensed, display Space Grotesk (latin subset; see docs/fonts.md).
+
 **Collection:** Against the Grid
 
 A contemporary software interpretation. Break the grid with intent. Expanded tracking and an offset headline interrupt a disciplined text measure.

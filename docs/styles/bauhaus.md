@@ -2,6 +2,8 @@
 
 **Classification:** Historical reference · 1919–1933 school reference
 
+**Typography:** specimens use self-hosted Barlow, display Jost (latin subset; see docs/fonts.md).
+
 **Collection:** Systems of Order
 
 A contemporary software interpretation. Build from elementary parts. Use a large circular reading, a square energy plot and a narrow status strip.

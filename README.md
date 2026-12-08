@@ -32,6 +32,7 @@ The image serves the HTML, assets, specimens and linked style documentation dire
 - Three fictional applications (Pulse, The Daily, Archive), composed across eighty-three visual languages: 249 standalone application pages.
 - Twelve functional component categories across eighty-three styles (996 combinations).
 - Thematic collections and seven-dimensional Visual DNA filters, explicitly labelled as subjective editorial assessments. See [the classification rubric](docs/classification.md).
+- Self-hosted latin-subset fonts per style (SIL OFL/Apache licensed, provenance in `assets/fonts/README.md`, mapping in [docs/fonts.md](docs/fonts.md)); specimen pages preload only their own faces, publication pages keep system fonts.
 - A contact-sheet showroom: static captured previews of all 249 application specimens with Open and Compare links, a live stage, and a dense matrix view. Every specimen page has a static no-JavaScript fallback with a preview image and description.
 - Side-by-side comparison with named scenario presets, subsequent action synchronisation, swap, reset, viewport controls; grid overlay and left accent experiment in an Inspect panel; CSS token export.
 - Four original editorial essays, grouped local search with aliases, catalogue filtering, curated collection rooms, timeline and related-style links.

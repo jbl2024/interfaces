@@ -2,6 +2,8 @@
 
 **Classification:** Speculative interpretation · Fictional and speculative reference
 
+**Typography:** specimens use self-hosted Barlow Condensed, display Righteous, data IBM Plex Mono (latin subset; see docs/fonts.md).
+
 **Collection:** Futures That Never Happened
 
 A contemporary software interpretation. Atomic optimism meets everyday controls. Cream instrument pods, small orbit marks and orange functional accents recall retro-science.
