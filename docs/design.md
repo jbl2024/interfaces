@@ -20,7 +20,9 @@ System fonts are an intentional offline choice for the publication. Giscardpunk�
 
 ## 2. Layout and navigation
 
-- Responsive shell, max width 1320px, fluid horizontal margins. Editorial home uses an asymmetric two-column feature, collection of three columns and split editorial sections. Collapse to two columns then one on small screens.
+- Three scoped layout modes on `<body>`: `browse` (max width 1600px; home, catalogue, showroom, collections, timeline, search, specimens, journal index), `reading` (max 1240px; monographs, journal articles, About; prose measure 70ch), `workspace` (full available width; the Compare laboratory with a compact masthead and two-row toolbar). Same masthead, fonts and colours in all three.
+- Responsive shell with fluid horizontal margins. Collapse columns progressively; at 320px there is no publication-level horizontal overflow.
+- Standalone specimens carry a neutral `spec-nav` shell in fixed paper/ink colours (never a style's tokens, fonts or textures); `?embed=1` removes it inside comparison panes and preview captures.
 - Global masthead and navigation remain consistent: four doors (Collection, Showroom, Compare, Journal) plus Search; legacy routes (Collections, Timeline, component Specimens) stay reachable from the Collection page and the footer. Standalone specimens are independent and provide an exit link.
 - Each primary article has a stable local HTML URL. Catalogue and lab selections are shareable through query parameters where supported by browser history.
 - Prefer native HTML links and forms. Ensure keyboard navigation, visible focus, semantic landmarks and skip link.
@@ -32,15 +34,19 @@ A front page, not a marketing hero. Featured monograph (Swiss), collection, thre
 
 ## 4. Catalogue and monographs
 
+Monographs are visual-first: classification/period/family/collections/revision metadata, four working-specimen preview plates (one link per plate) and the live Pulse preview appear before the long article, in document order; the article then uses a narrow contents rail beside a 70ch column. The catalogue keeps primary filters (search, family, collection, sort) visible and places density, presets and Visual DNA filters behind an `Advanced filters` disclosure that shows its active count.
+
 Catalogue entries provide a visual plate, name, family and proposition. Filter by text, family and density. A random style feature encourages discovery. Density is an editorial assessment, not measured evidence. Monographs contain definition, classification, origins, philosophy, visual grammar, interaction grammar, translation, limitations, do/don't guidance, related styles, references, palette and live application. The article itself preserves publication typography. The specimen does not.
 
 ## 5. Showroom
 
 Application contracts define the same data and tasks, but each style determines its own spatial and visual organisation. Use distinctive layouts: Swiss grid and hierarchy, newspaper lead and digest, Neo-Brutalist assertive graphic blocks, skeuomorphic object cues, Giscardpunk telematics services, terminal textual sequences. Do not force identical DOM structures. Ensure content and task parity.
 
-The showroom opens with a contact sheet of static captured previews (one application across all styles), then a live stage. Controls select app, style and viewport; the selection is stored in the URL. Standalone pages work directly and carry a static no-JavaScript fallback with a preview image. A reset restores canonical fixtures. All data are fictional. The design must never imply real telemetry, live journalism or actual search of an external collection.
+The showroom opens with a contact sheet of static captured previews (all four specimen types across all styles), with Gallery/Contact-sheet density toggles over one shared filtered set; every card thumbnail is the specimen link and keeps a distinct Compare action. Preview captures are real browser captures in clean embed mode (`?embed=1`) at 1280 × 800 with the default fixture state, 800 × 500 after downscale, `object-fit: contain`, never `cover`. The stage follows. Controls select app, style and viewport; the selection is stored in the URL. Standalone pages work directly and carry a static no-JavaScript fallback with a preview image. A reset restores canonical fixtures. All data are fictional. The design must never imply real telemetry, live journalism or actual search of an external collection.
 
 ## 6. Laboratory
+
+The workspace prioritises choosing and viewing two specimens: the application and both style selects sit in the first toolbar row; viewport, scenario, synchronise, swap and reset in the second; the Both/Left/Right display control sits beside the panes. Advanced inspection (grid overlay, accent experiment, token restore/export) is a collapsed disclosure. Both panes load specimens with `?embed=1`, so no publication shell repeats inside a pane; hiding a pane never reloads or resets it.
 
 Two independently isolated frames, same reference app, independently selected styles. Fit/tablet/mobile width presets, capped by available space. Named scenario presets send the same semantic actions to both frames; swap exchanges the sides. Synchronisation forwards subsequent user actions; reset both to establish equal state. A status line reports readiness and sync mode. Grid overlay indicates a twelve-column inspection reference, not the actual grid used by every language. Accent editing changes the left experimental specimen; nested material-specific overrides may retain their own accent. Canonical code is untouched. Export the current accent as CSS. Arbitrary experimental colours are not accessibility-certified.
 

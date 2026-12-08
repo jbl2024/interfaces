@@ -51,3 +51,17 @@ No default gradients, glass, pastel-purple palettes, gratuitous shadows, rounded
 ## Definition of done
 
 Correct content, meaningful stylistic decisions, functional controls, equivalent application capabilities, responsive layout, keyboard access, local operation, documented limitations and passing smoke checks. Do not mark unimplemented work as complete.
+
+## Publication architecture and navigation
+
+- Preserve existing public routes and canonical style/app IDs (`system` stays the Design System ID in URLs).
+- Use `assets/catalog.js` for all metadata and counts and `assets/routes.js` (`window.InterfacesRoutes`) for link construction, availability checks and validated return contexts (`?return=` accepts only `showroom.html`/`styles.html` with recognised query keys).
+- Changing a specimen's style preserves its application; changing application preserves its style. Discrete navigation (app, style, filters, view, sort, pane) uses `history.pushState`; search text uses `replaceState`; `popstate` re-applies URL state without writing new entries. Keep validated browsing context across navigation.
+- Keep publication and specimen CSS isolated. Standalone specimens render the neutral `spec-nav` shell (fixed paper/ink palette, inserted outside `#app`); `?embed=1` hides it inside comparison panes and preview captures. Do not theme `.spec-nav` per style.
+- Page layout modes: `browse` (max 1600px), `reading` (max 1240px, 70ch measure), `workspace` (full width, Compare). Publication shell classes live on `<body>`; do not restyle specimen interiors.
+- Monographs are visual-first: metadata block, four specimen plates and the live preview precede the article; the article uses a contents rail plus 70ch column.
+- Use real screenshots from the canonical capture (`tools/capture_previews.py`, 1280x800, `?embed=1`, default fixture state) shared by showroom, monographs and homepage.
+- Keep primary controls visible and advanced controls progressively disclosed (`<details>`).
+- Keep homepage scope limited to its existing sections and controls.
+- Do not add frameworks, services, accounts, speculative metadata or new features to solve layout or copy problems.
+- Test existing application tasks and synchronisation before declaring a change complete. Report untested capabilities and known limitations explicitly.

@@ -420,7 +420,7 @@ if ($('hero-style')) {
 /* ---------- Masthead counts from the catalogue ---------- */
 {
   const st = document.querySelector('.mast-stats');
-  if (st && C.styles) {
+  if (st && C.styles && C.styles.length) {
     const langs = C.styles.length, appN = Object.keys(C.apps).length;
     st.textContent = `${langs} design languages · ${langs * appN} working interfaces`;
   }

@@ -66,6 +66,8 @@ def capture(chrome, app, style, width, height, budget, jobs_hint):
     page = ROOT / 'showroom' / f'{app}-{style}.html'
     if not page.is_file():
         return (app, style, 'missing page')
+    # Clean/embed mode: the specimen without the publication navigation shell.
+    capture_url = page.as_uri() + '?embed=1'
     out = OUT / f'{app}-{style}.png'
     with tempfile.TemporaryDirectory(prefix='chrome-prof-') as profile:
         cmd = [
@@ -75,7 +77,7 @@ def capture(chrome, app, style, width, height, budget, jobs_hint):
             f'--virtual-time-budget={budget}',
             f'--user-data-dir={profile}',
             f'--screenshot={out}',
-            page.as_uri(),
+            capture_url,
         ]
         proc = subprocess.run(cmd, capture_output=True, text=True, timeout=90)
     if not out.is_file() or out.stat().st_size == 0:
@@ -134,7 +136,7 @@ def main():
         'resizeMax': args.resize,
         'captured': len(targets) - len(failures),
         'failed': len(failures),
-        'note': 'Static dev-time captures of fictional specimens; regenerate with --force after changing specimen rendering.',
+        'note': 'Static dev-time captures of fictional specimens in clean embed mode (?embed=1, no publication nav) at the canonical 1280x800 viewport; regenerate with --force after changing specimen rendering.',
     }
     (OUT / 'manifest.json').write_text(json.dumps(manifest, indent=2) + '\n')
     print(f'Done: {done} captured, {len(failures)} failed. Manifest written to assets/previews/manifest.json')

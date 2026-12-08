@@ -163,5 +163,25 @@ class NavigationContractTests(unittest.TestCase):
             self.assertIn(f'id="{id_}"', primary, id_)
 
 
+class PreviewInventoryTests(unittest.TestCase):
+    """Stage 08: real captures, correct dimensions, non-blank, referenced."""
+
+    def test_previews_exist_dimensions_nonblank(self):
+        import os, struct
+        prev = ROOT / 'assets/previews'
+        for app in APPS:
+            for sid in STYLE_IDS:
+                f = prev / f'{app}-{sid}.png'
+                self.assertTrue(f.is_file(), str(f))
+                data = f.read_bytes()
+                self.assertEqual(data[:8], b'\x89PNG\r\n\x1a\n', str(f))
+                w, h = struct.unpack('>II', data[16:24])
+                self.assertEqual((w, h), (800, 500), str(f))
+                self.assertGreater(len(data), 10000, f'{f} looks blank/empty')
+        manifest = __import__('json').loads((prev / 'manifest.json').read_text())
+        self.assertEqual(manifest['captured'], 340)
+        self.assertEqual(manifest['viewport'], [1280, 800])
+
+
 if __name__ == '__main__':
     unittest.main()

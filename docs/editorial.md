@@ -28,6 +28,8 @@ Use primary institutional sources where available, then credible design publicat
 
 Each essay must have a clear argument and connect to a real specimen. Avoid generic trend roundups, listicles, superlatives, fake quotations and inflated prose. Do not simply repeat a monograph. Original editorial opinion does not require pretending to be historical evidence; factual claims do require verification.
 
+Comparative claims must point at the site's actual specimens: real captured previews with descriptive captions, working specimen links and a preconfigured laboratory URL that selects both styles and the same application. Never compare different fixtures or scenarios and attribute the result to style alone; if a scenario cannot be restored by URL, explain how to choose it manually. Distinguish observed behaviour of Interfaces specimens from broader design history.
+
 ## Review
 
 Check title, classification, spelling, dates, source links, consistency between page and catalogue metadata, accessible image descriptions and links to specimens. Ask whether each paragraph provides information. Remove redundant filler and unsupported specificity.

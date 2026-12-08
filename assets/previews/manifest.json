@@ -6,7 +6,7 @@
     800
   ],
   "resizeMax": 800,
-  "captured": 1,
+  "captured": 340,
   "failed": 0,
-  "note": "Static dev-time captures of fictional specimens; regenerate with --force after changing specimen rendering."
+  "note": "Static dev-time captures of fictional specimens in clean embed mode (?embed=1, no publication nav) at the canonical 1280x800 viewport; regenerate with --force after changing specimen rendering."
 }

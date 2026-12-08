@@ -133,7 +133,7 @@ body.workspace .intro .action{margin-left:auto}
 .showroom .sheet-grid[data-view="gallery"] .sheet-thumb img{aspect-ratio:8/5;object-fit:contain;background:#e9e7df}
 @media(max-width:600px){.showroom .sheet-grid[data-view="contact"]{grid-template-columns:repeat(auto-fill,minmax(min(100%,140px),1fr))}}
 .page-monograph .mono-meta{margin:0 0 1.2rem}
-.page-monograph .mono-meta dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:.3rem 1.4rem;margin:0}
+.page-monograph .mono-meta dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:.4rem 2rem;margin:0}
 .page-monograph .mono-meta dt{font-size:.68rem;text-transform:uppercase;color:var(--muted);font-family:var(--mono)}
 .page-monograph .mono-meta dd{margin:0 0 .5rem}
 .specimen-plates{margin:0 0 1.6rem}

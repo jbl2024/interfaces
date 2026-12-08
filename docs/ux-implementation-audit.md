@@ -46,3 +46,16 @@ Return context:                ?return= on specimen routes, validated by Interfa
 - Specimen navigation (spec-nav) was themed per style (atompunk/her/isotype/memphis/nosedive/corporate-dystopian CSS) and appeared inside comparison panes; no embed mode existed (fixed in stages 05/07/08).
 - All URL updates used replaceState; Back/Forward did not restore discrete navigation choices (fixed in stage 03).
 - Monographs placed the Experience sidebar and live preview after the article in document order (fixed in stage 06).
+
+## Stage 08 preview recapture (8 December 2026)
+
+All 340 previews regenerated with `python3 tools/capture_previews.py --force`
+(Google Chrome headless, 1280x800, `?embed=1` clean mode, default fixture
+state, sips downscale to 800x500). Result: 340 captured, 0 failed; every file
+is 800x500 PNG, none blank (byte-variance probe), median 60 KB. Outliers over
+400 KB are the detailed supplied designs and are kept for legibility:
+pulse-isotype 563 KB, archive-isotype 538, system-isotype 538, daily-isotype
+552, daily-atompunk 470, system-atompunk 485, pulse-atompunk 509,
+archive-corporate-dystopian 420, system-corporate-dystopian 428,
+daily-corporate-dystopian 434, archive-atompunk 477, pulse-memphis 438,
+pulse-corporate-dystopian 446.
