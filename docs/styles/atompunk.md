@@ -42,9 +42,9 @@ Single source of truth: the custom-property block `.atompunk` in `assets/studies
 
 - Composition profile: `orbital` (entry `atompunk` in `assets/study-profiles.js`).
 - Base container: `.study .wrap` — `max-width:1180px;padding:clamp(16px,3vw,40px)` (mobile `padding:16px` under 520px).
-- No style-specific container override; use the base `.wrap`.
-- No style-specific grid-template rules; use the base single-column flow.
-- Breakpoints: 520px and 850px media queries in the stylesheets; narrow layouts collapse grids to one column.
+- Companion applications load `assets/atompunk.css`, adapted from the standalone Pulse reference. Their `.wrap` has no padding; the chrome surround, enamel shell and cream face provide the enclosure.
+- Daily uses a full-width lead story above two editorial columns. Archive pairs a collection browser with an inset record inspector. The Design System groups twelve working component modules; these grids collapse on narrow screens.
+- Companion breakpoints: 800px and 620px; narrow layouts collapse collection, edition and component grids to one column.
 
 ## Components
 
@@ -63,7 +63,7 @@ All specimens implement the same twelve component categories (shared markup in `
 - **Disclosure** (`accordion`)
 - **Search** (`search`)
 
-- Per-component styling lives in `assets/specimen.css` / `assets/studies.css` under the `.atompunk` scope.
+- Per-component styling lives in `assets/atompunk.css`, loaded after the shared specimen and study rules. Cream mechanical keys depress into coral selected states; fields sit in inset cream surfaces, and status lamps accompany text.
 - Verify any component visually on the Design System page: `showroom/system-atompunk.html`.
 
 
@@ -75,7 +75,7 @@ All specimens implement the same twelve component categories (shared markup in `
 
 ## Colour variants (dark/light)
 
-This style defines a **single dark colour scheme** (tokens above). No `prefers-color-scheme` switching is implemented in the specimens; do not add a dark/light variant without an explicit project decision. The publication shell around specimens stays monochrome and is not themed per style.
+This style defines a **single appliance palette**: a dark teal surround, enamel shell and light cream work surfaces. Pulse retains its standalone tokens; companion pages use dark ink (`#233d3a`) and blue focus (`#183f83`) on their light work areas. No `prefers-color-scheme` switching is implemented in the specimens; do not add a dark/light variant without an explicit project decision. The publication shell around specimens stays monochrome and is not themed per style.
 
 ## Motion
 
@@ -110,7 +110,7 @@ Use atomic motifs as framing, never fabricated scientific data. Native controls,
 
 ## Application translations
 
-Pulse centres the weather reading and places secondary readings beside it. Archive gives the record a distinct work area. The Daily uses geometric framing without circular text or clipped content.
+Pulse supplies the material reference: chrome surround, teal enamel, cream face, atomic mark and tactile keys. The Daily translates it into an edition receiver with a selection bank and paper reading area. Archive uses separate collection and record inspection compartments. The Design System and single-component page use the same enclosure, fields, keys and textual status lamps. Shared fixtures, reset actions and laboratory messaging remain in `assets/apps.js`.
 
 The Design System page (`showroom/system-atompunk.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 

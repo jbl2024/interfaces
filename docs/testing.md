@@ -191,3 +191,9 @@ Implemented the review's P0 tier plus its §12 AGENTS.md rules:
 - Desktop homepage rendering was visually inspected.
 - The execution environment blocked both `file://` and localhost navigation by administrator policy. Full end-to-end URL navigation, iframe synchronisation, clipboard and direct-file operation could not be verified here. `tests/smoke.py` is provided for those checks on a normal local browser. `tests/inline_smoke.py` is the alternative DOM harness (requires Playwright and BeautifulSoup).
 - This is not a full accessibility, historical or cross-browser audit.
+
+### Atompunk companion applications (8 December 2026)
+
+- Daily, Archive, Design System and the single-component specimen now load `assets/atompunk.css`, carrying the Pulse reference's chrome surround, enamel shell, cream face, atomic mark and tactile keys. Pulse's supplied standalone implementation is unchanged. Daily has a lead-led paper edition, Archive separates the browser and inspector, and the system contains twelve control modules.
+- Chromium file-mode checks at 390, 768 and 1440px: no horizontal overflow, one H1 per page, no page errors. Exercised Daily open/back, save, saved filtering, search and reset; Archive search, inspect, save and reset; system action, dialog open/close, selection, checkbox, search and reset. Tab produced native focused controls with solid outlines. Screenshots reviewed for desktop Daily/Archive and narrow Design System. Static links checked locally; three discovery previews regenerated.
+- Seven standard-library tests pass; JavaScript syntax check passes. Full keyboard traversal, screen readers, contrast audit and cross-browser checks remain unverified.
