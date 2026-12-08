@@ -112,7 +112,7 @@ window.InterfacesStudies = {
   },
   "windows95": {
     "name": "Windows 95",
-    "layout": "desktop"
+    "layout": "program-manager"
   },
   "amiga": {
     "name": "Amiga Workbench",
@@ -129,7 +129,7 @@ window.InterfacesStudies = {
   },
   "aqua": {
     "name": "Apple Aqua",
-    "layout": "desktop"
+    "layout": "inspector"
   },
   "msdos": {
     "name": "MS-DOS TUI",
@@ -160,7 +160,7 @@ window.InterfacesStudies = {
   },
   "cassette": {
     "name": "Cassette Futurism",
-    "layout": "console",
+    "layout": "workbench",
     "titles": {
       "pulse": "Domestic terminal",
       "archive": "Archive retrieval",
@@ -229,7 +229,7 @@ window.InterfacesStudies = {
   },
   "punk-zine": {
     "name": "Punk Zine",
-    "layout": "montage"
+    "layout": "typewall"
   },
   "technical-manual": {
     "name": "Technical Manual",
@@ -264,7 +264,7 @@ window.InterfacesStudies = {
   },
   "arts-crafts": {
     "name": "Arts and Crafts",
-    "layout": "book",
+    "layout": "writing",
     "titles": {
       "pulse": "The daily record",
       "archive": "A catalogue of readings",
@@ -273,7 +273,7 @@ window.InterfacesStudies = {
   },
   "letterpress": {
     "name": "Letterpress",
-    "layout": "book",
+    "layout": "manual",
     "titles": {
       "pulse": "The daily record",
       "archive": "A catalogue of readings",
@@ -317,11 +317,11 @@ window.InterfacesStudies = {
   },
   "glass": {
     "name": "Glassmorphism",
-    "layout": "sheets"
+    "layout": "orbital"
   },
   "neumorphism": {
     "name": "Neumorphism",
-    "layout": "instrument",
+    "layout": "capsule",
     "titles": {
       "pulse": "Domestic readings",
       "archive": "Record instrument",
@@ -330,15 +330,15 @@ window.InterfacesStudies = {
   },
   "clay": {
     "name": "Claymorphism",
-    "layout": "objects"
+    "layout": "ceremony"
   },
   "anti-design": {
     "name": "Anti-Design",
-    "layout": "montage"
+    "layout": "dispatch"
   },
   "radical-minimalism": {
     "name": "Radical Minimalism",
-    "layout": "quiet"
+    "layout": "mass"
   },
   "monochrome": {
     "name": "Monochrome UI",
@@ -355,7 +355,7 @@ window.InterfacesStudies = {
   },
   "corporate-memphis": {
     "name": "Corporate Memphis",
-    "layout": "objects"
+    "layout": "planes"
   },
   "digital-maximalism": {
     "name": "Digital Maximalism",
@@ -363,7 +363,7 @@ window.InterfacesStudies = {
   },
   "soft-ui": {
     "name": "Soft UI",
-    "layout": "quiet"
+    "layout": "capsule"
   },
   "dark-industrial": {
     "name": "Dark Industrial",
@@ -402,7 +402,7 @@ window.InterfacesStudies = {
   },
   "mechanical-digitalism": {
     "name": "Mechanical Digitalism",
-    "layout": "instrument",
+    "layout": "workstation",
     "titles": {
       "pulse": "Domestic readings",
       "archive": "Record instrument",
@@ -420,7 +420,7 @@ window.InterfacesStudies = {
   },
   "domestic-futurism": {
     "name": "Domestic Futurism",
-    "layout": "instrument",
+    "layout": "handheld",
     "titles": {
       "pulse": "Domestic readings",
       "archive": "Record instrument",
@@ -433,7 +433,7 @@ window.InterfacesStudies = {
   },
   "civic-futurism": {
     "name": "Civic Futurism",
-    "layout": "wayfinding",
+    "layout": "services",
     "titles": {
       "pulse": "Northbank / conditions",
       "archive": "Collection / routes",
@@ -469,7 +469,7 @@ window.InterfacesStudies = {
   },
   "deconstructivism": {
     "name": "Deconstructivism",
-    "layout": "montage"
+    "layout": "register"
   },
   "borland": {
     "name": "Borland / Turbo Vision",
