@@ -3,7 +3,7 @@
 ## Add a style
 
 1. Research and classify the visual language. Write `docs/styles/<id>.md` with sources, principles, interaction grammar and anti-patterns.
-2. Add a static monograph in `styles/` using the existing editorial shell; add an original SVG plate in `assets/`.
+2. Add a static monograph in `styles/` using the existing editorial shell (the sidebar shows only the live Pulse preview, no SVG plate); add an original SVG plate in `assets/` for the homepage collection entry.
 3. Add structured metadata and local search entries (including `aliases`) to `assets/catalog.js`; update `styles.html`, `timeline.html`, the showroom contact sheet cards and matrix, selector options, the component list and lab selectors. Update `apps.js` style name registry, or add an expanded study profile in `assets/study-profiles.js` with individual rules in `assets/studies.css`. Then regenerate the static preview and the sitemap: `python3 tools/capture_previews.py --styles <id>` and `python3 tools/make_sitemap.py`. Refresh the `<noscript>` fallback of the new `showroom/*.html` pages (app description, preview image, links).
 4. Add style CSS tokens and style-specific composition branches for the three reference apps. Add standalone app and component entry pages using relative paths.
 5. Test all core tasks, keyboard operation and narrow/desktop layouts. Add evidence and describe differences from other interpretations. Do not publish incomplete specimens as complete.
