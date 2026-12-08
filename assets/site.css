@@ -101,7 +101,8 @@
 }
 
 .search-result p{font-size:.875rem;color:var(--muted)}
-#global-search{max-width:42rem;min-height:2.75rem}
+#global-search{width:100%;max-width:100%;min-height:2.75rem}
+.toolbar label:has(> #global-search){flex:1 1 100%}
 
 /* Stage 04 layout modes (docs/interfaces-ux-implementation-guide.md §5):
    browse pages use the full defined width, reading pages a narrower measure,
