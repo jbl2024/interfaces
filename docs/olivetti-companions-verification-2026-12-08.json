@@ -1,0 +1,60 @@
+{
+  "checks": [
+    {
+      "app": "archive",
+      "width": 390,
+      "tasks": "pass",
+      "overflow": false
+    },
+    {
+      "app": "archive",
+      "width": 768,
+      "tasks": "pass",
+      "overflow": false
+    },
+    {
+      "app": "archive",
+      "width": 1440,
+      "tasks": "pass",
+      "overflow": false
+    },
+    {
+      "app": "daily",
+      "width": 390,
+      "tasks": "pass",
+      "overflow": false
+    },
+    {
+      "app": "daily",
+      "width": 768,
+      "tasks": "pass",
+      "overflow": false
+    },
+    {
+      "app": "daily",
+      "width": 1440,
+      "tasks": "pass",
+      "overflow": false
+    },
+    {
+      "app": "system",
+      "width": 390,
+      "tasks": "pass",
+      "overflow": false
+    },
+    {
+      "app": "system",
+      "width": 768,
+      "tasks": "pass",
+      "overflow": false
+    },
+    {
+      "app": "system",
+      "width": 1440,
+      "tasks": "pass",
+      "overflow": false
+    }
+  ],
+  "standaloneComponents": 12,
+  "pageErrors": []
+}

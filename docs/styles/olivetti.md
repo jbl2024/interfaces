@@ -3,19 +3,19 @@
 **Classification:** Design tradition · Reference tradition / contemporary interpretation
 **Family:** Physical & industrial · **Collections:** Systems of Order
 **Specimens:** `showroom/pulse-olivetti.html` · `showroom/daily-olivetti.html` · `showroom/archive-olivetti.html` · `showroom/system-olivetti.html` (all twelve component categories on one page) · `showroom/component-olivetti.html?component=<category>`
-**Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.olivetti`; canonical composition profile `writing` (`assets/study-profiles.js`).
+**Styles:** `assets/specimen.css` + `assets/studies.css` + `assets/refinements.css` + `assets/olivetti.css`, scoped to `body.olivetti`; canonical composition profile `writing` (`assets/study-profiles.js`).
 
 ## Overview
 
 Italian office-machine design, humanist typography and restrained industrial detailing.
 
-A contemporary software interpretation. The office machine has a human scale. A red utility rail meets a warm paper workspace and restrained humanist lettering.
+A contemporary software interpretation. The office machine has a human scale. An amber moulded housing separates tactile operator keys from a cream paper report.
 
-Office machinery provides a useful tension between technical apparatus and human reading. This interpretation gives a warm document surface most of the available space and pushes utility information into a red rail. The apparatus frames writing rather than becoming the subject.
+This contemporary interpretation separates operator controls from printed output. Amber moulded surfaces hold green selection keys; cream paper carries readings, records and stories. The machine metaphor groups real tasks without simulating a printer.
 
 ## Design tokens
 
-Single source of truth: the custom-property block `.olivetti` in `assets/studies.css`. Components must consume these variables, not hardcoded values.
+Current instrument overrides live in `assets/olivetti.css`, loaded last; legacy defaults below remain in `assets/studies.css`. Components must consume these variables, not hardcoded values.
 
 | Token | Value | Role |
 |---|---|---|
@@ -41,7 +41,12 @@ Single source of truth: the custom-property block `.olivetti` in `assets/studies
 
 ## Layout and composition
 
-**Collection finishing pass (8 December 2026):** a red service rail against warm, humanist paper. The canonical finishing rules live in `assets/refinements.css`, linked after the existing specimen styles. The reference app has a working twelve-section index, numbered component headings and explicit reset. Shared fixture actions remain in `assets/apps.js`; the publication shell is unaffected.
+**Supplied instrument revision (8 December 2026):** `assets/olivetti.css` and dedicated renderers in `apps.js` adapt `olivetti-pulse.html` across all five entries. The amber shell, moulded operator panel, paper slot, serrated paper edge, original service symbols and textures follow the supplied implementation. System Avenir Next / Century Gothic / Helvetica Neue / Arial and Courier New replace the former font mapping; no new assets or runtime dependency are loaded. Native control actions and the twelve canonical readings remain shared. Weekly data stays explicitly illustrative rather than adopting the supplied seven-day series. Exact values derive from the same chart array. Reset closes disclosures.
+
+Archive places query and inspection on the operator panel, with records on paper. The Daily reserves paper for headlines and full stories. Design System and standalone components share numbered paper modules, a working index and reset. The nearest contrast is Braun: compare the same Pulse period task to see Olivetti’s paper report and green keys against Braun’s recessed display.
+
+
+**Earlier collection finishing pass (superseded by the supplied revision):** a red service rail against warm, humanist paper. The canonical finishing rules live in `assets/refinements.css`, linked after the existing specimen styles. The reference app has a working twelve-section index, numbered component headings and explicit reset. Shared fixture actions remain in `assets/apps.js`; the publication shell is unaffected.
 
 - Composition profile: `writing` (entry `olivetti` in `assets/study-profiles.js`).
 - Base container: `.study .wrap` — `max-width:1180px;padding:clamp(16px,3vw,40px)` (mobile `padding:16px` under 520px).
@@ -98,7 +103,7 @@ The office machine has a human scale. Give document content more space than the 
 
 ## Visual grammar
 
-A red utility rail meets a warm paper workspace and restrained humanist lettering.
+An amber moulded housing separates tactile operator keys from a cream paper report.
 
 ## Interaction
 
@@ -114,7 +119,7 @@ Give document content more space than the machinery around it. Native controls, 
 
 ## Application translations
 
-Pulse puts utility information beside a paper-like main reading area. Archive separates record content from query apparatus. The Daily keeps the edition as the dominant reading surface.
+Pulse pairs weather and operator keys with a paper energy report. Archive puts query and inspection controls beside a printed record register. The Daily presents its edition on a paper reading surface. Design System pairs a numbered index with twelve working control studies.
 
 The Design System page (`showroom/system-olivetti.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 

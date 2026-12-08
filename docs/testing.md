@@ -295,3 +295,10 @@ Implemented the review's P0 tier plus its §12 AGENTS.md rules:
 
 - Reading and workspace shells now share the homepage’s 1600px maximum width and horizontal padding. Article prose keeps its existing 70ch measure; specimen interiors are unchanged.
 - Direct-file Chrome checks: identical shell bounds and padding on home, Editorial monograph (with return query), About, Journal and Compare at 390/1440/1920px; no horizontal overflow. Narrow/wide monograph screenshots inspected. Eighteen repository tests and whitespace checks pass. No specimen interaction changes; application synchronisation and cross-browser behaviour were not re-tested.
+
+### Olivetti supplied instrument (8 December 2026)
+
+- Adapted the supplied amber moulded housing, green keys, paper slot, serrated paper, stem-and-dot energy graph, service symbols and textures across Pulse, Archive, The Daily, Design System and standalone components. The shared twelve-reading arrays replace the supplied seven-day series; weekly readings remain explicitly illustrative.
+- Direct-file Chrome: all five entries have no horizontal overflow at 390/768/1440px. Pulse units by keyboard Enter, periods, twelve exact rows, notice and reset pass. Archive/Daily search, empty results, categories, save/saved filtering, inspect/read/return and reset pass; Archive year sort passes. Interactive component categories and reset pass, including keyboard dialog Enter/Escape. All twelve standalone component routes fit at 390px. Narrow/wide application screenshots inspected.
+- Bidirectional Pulse comparison with Braun and reset pass in file mode. Four canonical 1280×800 embed previews refreshed and resized to 800×500; catalogue/monograph prose and implementation guidance updated. Local asset/navigation references, eighteen repository tests, JS syntax and whitespace checks pass. Evidence: `olivetti-verification-2026-12-08.json` and `olivetti-companions-verification-2026-12-08.json`.
+- HTTP/subdirectory, full keyboard traversal, screen readers, contrast audit and cross-browser behaviour were not re-tested. No accessibility compliance claim is made.

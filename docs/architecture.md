@@ -130,3 +130,7 @@ The five Corporate Dystopian entry points load `assets/corporate-dystopian.css` 
 `braunPulse()` adapts the supplied enamel instrument inside the shared renderer. All five Braun entries load `assets/braun.css`; all instrument selectors are scoped away from the neutral navigation. Shared actions, fixtures, reset, direct-file operation and frame messaging remain in `apps.js`. The weekly view keeps twelve illustrative intervals rather than substituting the supplied seven-day dataset.
 
 Braun companions use `braunArchive()`, `braunDaily()` and `braunSystem()` with the same chassis. Shared filtering, saving, reading and native component handlers remain unchanged. The standalone component route reuses the same numbered module renderer.
+
+## Olivetti supplied instrument (8 December 2026)
+
+All five Olivetti entries load `assets/olivetti.css` last. Dedicated Pulse, Archive, Daily and component renderers adapt the amber operator panel and paper output while retaining shared fixtures, semantic actions and native demo handlers. `olivettiChart()` uses the same canonical twelve-reading arrays as its exact table, with a green stem-and-dot plot and red peak. The stylesheet is isolated from the neutral specimen navigation. Original textures and service symbols come from the supplied HTML; no network assets or new runtime are introduced.
