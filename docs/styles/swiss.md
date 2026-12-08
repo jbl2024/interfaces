@@ -35,3 +35,17 @@ Pulse places its lead temperature in a large typographic block and aligns readin
 - [Poster House — The Swiss Grid](https://swissgrid.posterhouse.org/)
 - [About Switzerland — Swiss Style forever](https://www.aboutswitzerland.eda.admin.ch/en/swiss-style-forever-the-story-of-a-graphic-design-tradition)
 - [Wikipedia — International Typographic Style](https://en.wikipedia.org/wiki/International_Typographic_Style)
+
+## Visual DNA
+
+Subjective editorial assessments (0–100), not objective measurements.
+
+| Dimension | Assessment |
+|---|---|
+| Structural rigidity | 95 |
+| Ornamentation | 10 |
+| Information density | 80 |
+| Physical materiality | 10 |
+| Visual expressiveness | 35 |
+| Geometric abstraction | 85 |
+| Chromatic richness | 25 |

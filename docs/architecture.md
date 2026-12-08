@@ -5,7 +5,7 @@
 ```text
 index.html, styles.html, showroom.html, laboratory.html, specimens.html
 journal.html, timeline.html, search.html, about.html
-styles/                 # six static monographs
+styles/                 # 83 static monographs
 journal/                # four static essays
 showroom/               # standalone application and component HTML entry points
 assets/site.css         # editorial design system
@@ -18,6 +18,12 @@ docs/                   # product, design, editorial and implementation guidance
 ```
 
 No framework, bundler, dependency manager, runtime fetch or application server. Static HTML is authoritative for editorial pages. `catalog.js` is a plain script rather than JSON fetched at runtime so local file URLs work. Keep index metadata aligned with the HTML content. All links use relative paths. Standalone apps declare `data-app` and `data-style` on body.
+
+## Expanded collection composition
+
+`assets/study-profiles.js` maps the 77 additions to named composition systems. `assets/apps.js` composes their domain fragments as manuals, object fields, inspectors, registers, equipment compartments, reading sequences and other structures. `assets/studies.css` defines their layouts and individual typography, controls and materials. The original six renderers remain in place. New standalone entries load the profiles and study CSS directly as ordinary static scripts and stylesheets; there is no generation or runtime fetch requirement.
+
+`collections.html` provides static thematic indexes. Catalogue metadata includes `collection`, seven `dna` values and a `composition` identifier. Family, collection and DNA filters update catalogue entries and the comparison table together, preserve URL parameters and expose a clear-filters action. The 83 static monographs and guides include the same DNA values. The native meter elements describe subjective assessments, not measured data; see `classification.md`.
 
 ## Application contracts
 
@@ -46,3 +52,9 @@ Canonical tokens live in CSS style classes (`--bg`, `--fg`, `--surface`, `--edge
 `make serve` uses `compose.dev.yaml` to mount the source read-only and run the optional Python standard-library server in `tools/dev_server.py`. Development HTML responses include a script that polls a local revision endpoint once per second and reloads after file changes. Source HTML and production responses contain no reload script. `make run` uses the Nginx production image through `compose.yaml`; both services run in the foreground with restart disabled.
 
 Copy the entire folder as-is to a static host. Preserve paths. HTTP hosting makes clipboard and history behaviour more predictable; direct file mode is supported with graceful fallbacks. No server-side configuration beyond serving static files is needed. Deployment-dependent absolute canonical URLs, RSS and sitemap can be added when a public domain is selected.
+
+## Giscardpunk service screen
+
+The four `*-retro.html` entries load `assets/retro.css` after the shared specimen stylesheet. It includes the locally embedded VT323 font so direct file opening does not depend on font CORS or a network service. Font provenance and the original licence are in `assets/fonts/vt323/`. The same bytes are embedded in the original `retro.svg` plate.
+
+`telematicFrame()` and `telematicContents()` in `apps.js` organise the original three domain contracts as numbered services. Contents links navigate to actual sections; Guide is a native disclosure. Queries, saving, reading, reset and comparison messaging retain the same action contracts. No presentation-only service state or new data source is introduced.

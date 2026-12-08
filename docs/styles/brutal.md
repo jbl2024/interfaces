@@ -35,3 +35,17 @@ Pulse frames the lead metric like a poster and puts system alerts in an explicit
 - [Nielsen Norman Group — Neobrutalism](https://www.nngroup.com/articles/neobrutalism/)
 - [Nielsen Norman Group — Brutalism and Antidesign](https://www.nngroup.com/articles/brutalism-antidesign/)
 - [Wikipedia — Brutalist architecture (architectural background; not the web aesthetic)](https://en.wikipedia.org/wiki/Brutalist_architecture)
+
+## Visual DNA
+
+Subjective editorial assessments (0–100), not objective measurements.
+
+| Dimension | Assessment |
+|---|---|
+| Structural rigidity | 60 |
+| Ornamentation | 25 |
+| Information density | 65 |
+| Physical materiality | 10 |
+| Visual expressiveness | 90 |
+| Geometric abstraction | 80 |
+| Chromatic richness | 65 |

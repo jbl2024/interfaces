@@ -1,6 +1,8 @@
 *
 !Dockerfile
 !*.html
+!README.md
+!AGENTS.md
 !assets/
 !assets/**
 !styles/

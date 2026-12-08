@@ -46,3 +46,17 @@ Pulse pairs a glazed Celsius meter with a recessed energy display in a wooden ca
 - The Daily's folio reflows to a single reading column on narrow screens. Bookmark buttons retain explicit save labels and pressed state. No page-flip animation or simulated pagination.
 - Component examples retain native inputs, labels, dialogs and progress semantics. The sliding checkbox has an observable text status and works with Space.
 - Materials and illustrations are original CSS and SVG, with no external image, font or runtime dependencies. The cited examples inform the material approach; their screenshots are not redistributed.
+
+## Visual DNA
+
+Subjective editorial assessments (0–100), not objective measurements.
+
+| Dimension | Assessment |
+|---|---|
+| Structural rigidity | 75 |
+| Ornamentation | 70 |
+| Information density | 60 |
+| Physical materiality | 95 |
+| Visual expressiveness | 60 |
+| Geometric abstraction | 65 |
+| Chromatic richness | 30 |

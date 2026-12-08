@@ -1,4 +1,4 @@
-# Interfaces — Volume 01
+# Interfaces — The collection
 
 An independent digital publication and functional design laboratory. Same function. Different forms. Different ways of seeing.
 
@@ -28,9 +28,10 @@ The image serves the HTML, assets, specimens and linked style documentation dire
 
 ## What is included
 
-- Six researched introductory style monographs, original SVG plates and six Markdown style guides.
-- Three fictional applications (Pulse, The Daily, Archive), independently composed in six visual languages: 18 standalone application pages.
-- Twelve functional component categories across six styles (72 combinations).
+- Eighty-three style monographs, original SVG composition studies and eighty-three Markdown implementation guides.
+- Three fictional applications (Pulse, The Daily, Archive), composed across eighty-three visual languages: 249 standalone application pages.
+- Twelve functional component categories across eighty-three styles (996 combinations).
+- Thematic collections and seven-dimensional Visual DNA filters, explicitly labelled as subjective editorial assessments. See [the classification rubric](docs/classification.md).
 - Side-by-side comparison, subsequent action synchronisation, reset, viewport controls, grid overlay, left accent experiment and CSS export.
 - Four original editorial essays, local search, catalogue filtering, timeline and related-style links.
 - Documentation for design, goals, architecture, editorial standards, contribution and testing.
@@ -41,7 +42,7 @@ Read `AGENTS.md`, `docs/goals.md`, `docs/design.md`, `docs/architecture.md` and 
 
 ## Boundaries
 
-All application data and newspaper stories are fictional; no real service is contacted. The initial collection is a curated first edition, not an exhaustive design taxonomy. Speculative labels are explicitly identified. No third-party photos or fonts are bundled. The website uses system font fallbacks. Some advanced concepts (additional overlays, full design-token editing, graph and full WCAG audit) remain future enhancements; see `docs/goals.md`.
+All application data and newspaper stories are fictional; no real service is contacted. The expanded collection is not an exhaustive design taxonomy. Speculative labels are explicitly identified. No third-party photos are bundled. Giscardpunk uses a locally bundled VT323 terminal face under SIL OFL 1.1; its [licence and provenance](assets/fonts/vt323/README.md) are included. Other styles and the publication retain their existing system typography. Some advanced concepts (additional overlays, full design-token editing, graph and full WCAG audit) remain future enhancements; see `docs/goals.md`.
 
 ## Rights
 

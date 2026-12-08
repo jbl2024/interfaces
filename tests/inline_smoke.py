@@ -3,6 +3,8 @@ from playwright.sync_api import sync_playwright
 from bs4 import BeautifulSoup
 from urllib.parse import urlsplit,unquote
 R=Path(__file__).resolve().parents[1]; failures=[]; count=0
+import json
+STYLES=[s['id'] for s in json.loads((R/'assets/catalog.js').read_text().split(' = ',1)[1].rstrip(';\n'))['styles']]
 for f in R.rglob('*.html'):
  soup=BeautifulSoup(f.read_text(),'html.parser')
  for el in soup.find_all(['a','link','script','img','iframe']):
@@ -16,13 +18,15 @@ assert not failures,failures
 print(f'PASS: {count} local asset and navigation references across {len(list(R.rglob("*.html")))} HTML files')
 with sync_playwright() as p:
  b=p.chromium.launch(executable_path=__import__('shutil').which('chromium') or __import__('shutil').which('google-chrome'),args=['--no-sandbox']);page=b.new_page(viewport={'width':1440,'height':1000});page.set_default_timeout(2500);errors=[];page.on('pageerror',lambda e: errors.append(str(e)))
- css=(R/'assets/specimen.css').read_text();js=(R/'assets/apps.js').read_text();sitecss=(R/'assets/site.css').read_text();catalog=(R/'assets/catalog.js').read_text();sitejs=(R/'assets/site.js').read_text();
+ css=(R/'assets/specimen.css').read_text()+(R/'assets/studies.css').read_text()+(R/'assets/retro.css').read_text();profiles=(R/'assets/study-profiles.js').read_text();js=(R/'assets/apps.js').read_text();sitecss=(R/'assets/site.css').read_text();catalog=(R/'assets/catalog.js').read_text();sitejs=(R/'assets/site.js').read_text();
  def setup(style,app,component='button'):
   # Replace location query access only in test harness; normal entry points use URLSearchParams.
+  profile=json.loads(profiles.split(' = ',1)[1].rstrip(';\n')).get(style)
+  classes=style+(' study composition-'+profile['layout'] if profile else '')
   script=js.replace("new URLSearchParams(location.search).get('component')||'button'",repr(component))
-  page.set_content(f'<html lang="en"><head><style>{css}</style></head><body data-style="{style}" class="{style}" data-app="{app}"><main id="app" class="wrap"></main><script>{script}</script></body></html>')
+  page.set_content(f'<html lang="en"><head><style>{css}</style></head><body data-style="{style}" class="{classes}" data-app="{app}"><main id="app" class="wrap"></main><script>{profiles}</script><script>{script}</script></body></html>')
  def press(label):page.get_by_role('button',name=label,exact=True).click()
- for s in ['swiss','editorial','brutal','skeuo','retro','terminal']:
+ for s in STYLES:
   setup(s,'pulse');press('°F');assert '54°F' in page.locator('.metric').inner_text();press('Week');assert 'Week sample' in page.locator('.energy').inner_text();press('Hide travel notice');assert not page.get_by_text('Rail service: 15-minute delay (simulation).').count();press('Reset');assert '12°C' in page.locator('.metric').inner_text()
   setup(s,'archive');page.locator('[data-field=query]').fill('domestic');assert page.locator('.data-row').count()==1;press('The domestic machine');assert page.locator('.detail').is_visible();press('Save');assert page.get_by_role('button',name='Saved ✓',exact=True).is_visible();press('Show saved');assert page.locator('.data-row').count()==1
   setup(s,'daily');press('A new life for the public library');assert page.locator('.article-body').is_visible();press('Back to edition');assert page.locator('.article-list article').count()==4;press('Reset')
@@ -51,7 +55,7 @@ with sync_playwright() as p:
   page.set_content(str(soup)+f'<style>{sitecss}</style><script>{catalog}</script><script>{sitejs}</script>')
  load_site('styles.html');page.locator('#style-search').fill('Swiss');assert page.locator('#style-count').inner_text()=='1 style';load_site('search.html');page.locator('#global-search').fill('Giscardpunk');assert page.locator('#search-results article').count()>0
  load_site('index.html');page.set_viewport_size({'width':390,'height':844});load_site('index.html');assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+1');
- for s in ['swiss','editorial','brutal','skeuo','retro','terminal']:
+ for s in STYLES:
   for a in ['pulse','archive','daily']:
    setup(s,a);assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+1'),(s,a,page.evaluate('document.documentElement.scrollWidth'))
  assert not errors,errors

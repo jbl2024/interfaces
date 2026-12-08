@@ -16,7 +16,7 @@ Interfaces is the exhibition space, not the exhibition. It should resemble a con
 | Utility | Arial, Helvetica, sans-serif |
 | Technical | ui-monospace, Menlo, monospace |
 
-System fonts are an intentional offline choice. A future self-hosted type system may adopt Newsreader, Inter and IBM Plex Mono with verified redistribution terms. Use type hierarchy rather than a proliferation of card containers. Titles use fluid scale; article copy stays within a comfortable measure. Navigation uses compact uppercase labels and a double rule. Use spacing and fine rules to establish groups. Do not use cards where alignment suffices.
+System fonts are an intentional offline choice for the publication. Giscardpunk’s display uses locally bundled VT323 under SIL OFL 1.1, isolated in its specimen stylesheet; it is a terminal interpretation rather than an exact Minitel face. A future self-hosted type system may adopt Newsreader, Inter and IBM Plex Mono with verified redistribution terms. Use type hierarchy rather than a proliferation of card containers. Titles use fluid scale; article copy stays within a comfortable measure. Navigation uses compact uppercase labels and a double rule. Use spacing and fine rules to establish groups. Do not use cards where alignment suffices.
 
 ## 2. Layout and navigation
 
@@ -28,7 +28,7 @@ System fonts are an intentional offline choice. A future self-hosted type system
 
 ## 3. Homepage
 
-A front page, not a marketing hero. Featured monograph (Swiss), collection, three applications, comparative study and journal. Original graphic plates represent the languages rather than stock illustrations. Images are accompanied by descriptive alternative text. No external images or fonts.
+A front page, not a marketing hero. Featured monograph (Swiss), collection, three applications, comparative study and journal. Original graphic plates represent the languages rather than stock illustrations. Images are accompanied by descriptive alternative text. No external image or font requests.
 
 ## 4. Catalogue and monographs
 
@@ -36,7 +36,7 @@ Catalogue entries provide a visual plate, name, family and proposition. Filter b
 
 ## 5. Showroom
 
-Application contracts define the same data and tasks, but each style determines its own spatial and visual organisation. Use distinctive layouts: Swiss grid and hierarchy, newspaper lead and digest, Neo-Brutalist assertive graphic blocks, skeuomorphic object cues, Giscardpunk instrumentation, terminal textual sequences. Do not force identical DOM structures. Ensure content and task parity.
+Application contracts define the same data and tasks, but each style determines its own spatial and visual organisation. Use distinctive layouts: Swiss grid and hierarchy, newspaper lead and digest, Neo-Brutalist assertive graphic blocks, skeuomorphic object cues, Giscardpunk telematics services, terminal textual sequences. Do not force identical DOM structures. Ensure content and task parity.
 
 Controls select app, style and viewport. Standalone pages work directly. A reset restores canonical fixtures. All data are fictional. The design must never imply real telemetry, live journalism or actual search of an external collection.
 
@@ -76,3 +76,21 @@ Target WCAG 2.2 AA in canonical modern interfaces, subject to audit. Use semanti
 ## 11. Style-specific specifications
 
 See `styles/swiss.md`, `styles/editorial.md`, `styles/brutal.md`, `styles/skeuo.md`, `styles/retro.md`, `styles/terminal.md`. These define the specific visual and interaction grammar, sources and anti-patterns. Extend them when changing the relevant specimens.
+
+## 12. Expanded collection
+
+The collection now includes all 74 additions in the expansion brief. Apply the relevant `docs/styles/<id>.md` language, not a generic dashboard template. Composition systems are permitted to share primitives when the task relationship is equivalent; individual studies also define their own typography, reading hierarchy, material boundaries and control treatment.
+
+Use `collections.html` for thematic reading paths and the catalogue for combined family, collection and Visual DNA discovery. The seven DNA dimensions are subjective assessments of the software interpretations. Keep the rubric, numerical values, static tables and metadata consistent. Do not rank styles by an aggregate score.
+
+Operating-system and cinematic references use original graphics and contemporary native controls. No inert window decorations, fabricated telemetry, movie-brand assets or historical-emulation claims. Post-Dashboard may change Pulse section order based on the visible travel notice; all controls and shared fixtures remain available.
+
+## 13. Further desktop references
+
+Borland / Turbo Vision uses squared character-style frames, a persistent command strip and distinct reading/dialog surfaces. Its keyboard guide lists only native browser actions that work. Atari ST / GEM uses an outlined directory and information window on a green desktop. Windows 3.1 uses nested Program Manager-like groups, distinct from the Windows 95 interpretation. Early Amiga Workbench uses explicit drawers, with white work areas and orange selection on a blue surrounding desk. No title-bar control, system menu or storage indicator is drawn unless it performs a real application action.
+
+## 14. Giscardpunk telematics revision
+
+Giscardpunk now interprets domestic télématique rather than a generic instrument dashboard. Use the dedicated `assets/retro.css`: a warm terminal housing surrounds a character-led service screen, numbered contents, mosaic-like separators and readable inverse selection. The original analogue dial is removed. Function keys correspond to real actions; Contents is a section link and Guide is a native disclosure. No simulated telephone connection, paid service number or animation is introduced.
+
+VT323 is embedded locally, with original TTF bytes, SIL OFL 1.1, source metadata and a recorded hash. Keep the font isolated from the publication and the other styles. Its provenance must not be described as a Minitel character ROM.

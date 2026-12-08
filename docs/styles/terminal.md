@@ -35,3 +35,17 @@ Pulse presents readings as a status report. Archive becomes a query console with
 - [Computer History Museum — Video displays](https://www.computerhistory.org/revolution/input-output/14/349)
 - [Columbia University — Computing history](https://www.cc.columbia.edu/cu/computinghistory/index.html)
 - [Wikipedia — Text-based user interface](https://en.wikipedia.org/wiki/Text-based_user_interface)
+
+## Visual DNA
+
+Subjective editorial assessments (0–100), not objective measurements.
+
+| Dimension | Assessment |
+|---|---|
+| Structural rigidity | 90 |
+| Ornamentation | 5 |
+| Information density | 95 |
+| Physical materiality | 0 |
+| Visual expressiveness | 30 |
+| Geometric abstraction | 75 |
+| Chromatic richness | 10 |

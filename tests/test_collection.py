@@ -1,0 +1,81 @@
+"""Static collection integrity checks; no external test dependencies."""
+
+from html.parser import HTMLParser
+import json
+from pathlib import Path
+import unittest
+from urllib.parse import unquote, urlsplit
+import xml.etree.ElementTree as ET
+
+ROOT = Path(__file__).resolve().parents[1]
+CATALOG = json.loads((ROOT / 'assets/catalog.js').read_text().split(' = ', 1)[1].rstrip(';\n'))
+
+
+class Elements(HTMLParser):
+    def __init__(self, source):
+        super().__init__()
+        self.elements = []
+        self.feed(source)
+
+    def handle_starttag(self, tag, attrs):
+        self.elements.append((tag, dict(attrs)))
+
+
+class CollectionTests(unittest.TestCase):
+    def test_inventory_and_profiles(self):
+        styles = CATALOG['styles']
+        self.assertEqual(len(styles), 83)
+        self.assertEqual(len({s['id'] for s in styles}), 83)
+        profiles = json.loads((ROOT / 'assets/study-profiles.js').read_text().split(' = ', 1)[1].rstrip(';\n'))
+        self.assertEqual(set(profiles), {s['id'] for s in styles[6:]})
+        for style in styles:
+            with self.subTest(style=style['id']):
+                ident = style['id']
+                self.assertEqual(len(style['dna']), 7)
+                self.assertTrue(all(isinstance(n, int) and 0 <= n <= 100 for n in style['dna'].values()))
+                self.assertTrue(style['collections'])
+                for app in ['pulse', 'daily', 'archive', 'component']:
+                    self.assertTrue((ROOT / f'showroom/{app}-{ident}.html').is_file())
+                self.assertTrue((ROOT / f'docs/styles/{ident}.md').is_file())
+                ET.parse(ROOT / f'assets/{ident}.svg')
+                source = (ROOT / f'styles/{ident}.html').read_text()
+                for _, url in style['sources']:
+                    self.assertIn(url.replace('&', '&amp;'), source)
+                elements = Elements(source).elements
+                self.assertEqual(sum(tag == 'meter' for tag, _ in elements), 7)
+                self.assertEqual(sum(tag == 'th' and attrs.get('scope') == 'col' for tag, attrs in elements), 2)
+
+    def test_local_references(self):
+        failures = []
+        for page in ROOT.rglob('*.html'):
+            for tag, attrs in Elements(page.read_text()).elements:
+                for key in ['href', 'src']:
+                    url = attrs.get(key)
+                    if not url:
+                        continue
+                    parsed = urlsplit(url)
+                    if parsed.scheme or parsed.netloc or not parsed.path:
+                        continue
+                    target = page.parent / unquote(parsed.path)
+                    if not target.exists():
+                        failures.append((str(page.relative_to(ROOT)), url))
+        self.assertEqual(failures, [])
+
+    def test_every_style_is_discoverable(self):
+        expected = {s['id'] for s in CATALOG['styles']}
+        cards = Elements((ROOT / 'styles.html').read_text()).elements
+        self.assertEqual({a['data-style'] for tag, a in cards if tag == 'article' and 'data-style' in a}, expected)
+        for filename, ids in [('showroom.html', ['style-select']), ('laboratory.html', ['left-style', 'right-style']), ('specimens.html', ['component-style'])]:
+            source = (ROOT / filename).read_text()
+            for ident in ids:
+                section = source.split(f'<select id="{ident}">', 1)[1].split('</select>', 1)[0]
+                values = {a['value'] for tag, a in Elements(section).elements if tag == 'option'}
+                self.assertEqual(values - {'all'}, expected)
+        collection_links = {a['href'] for tag, a in Elements((ROOT / 'collections.html').read_text()).elements if tag == 'a' and a.get('href', '').startswith('styles/')}
+        self.assertEqual(collection_links, {f'styles/{ident}.html' for ident in expected})
+        search_urls = {entry['url'] for entry in CATALOG['search']}
+        self.assertTrue({f'styles/{ident}.html' for ident in expected}.issubset(search_urls))
+
+
+if __name__ == '__main__':
+    unittest.main()

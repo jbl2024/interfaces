@@ -6,7 +6,8 @@ from threading import Thread
 from functools import partial
 import shutil
 ROOT=Path(__file__).resolve().parents[1]
-STYLES=['swiss','editorial','brutal','skeuo','retro','terminal']
+import json
+STYLES=[s['id'] for s in json.loads((ROOT/'assets/catalog.js').read_text().split(' = ',1)[1].rstrip(';\n'))['styles']]
 class Quiet(SimpleHTTPRequestHandler):
  def log_message(self,*args): pass
 server=ThreadingHTTPServer(('127.0.0.1',0),partial(Quiet,directory=str(ROOT)))

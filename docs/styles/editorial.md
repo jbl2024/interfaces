@@ -34,3 +34,17 @@ The Daily becomes a proper front page with a lead and a secondary news column. P
 ## Sources
 - [Smashing Magazine — What Newspapers Can Teach Us About Web Design](https://www.smashingmagazine.com/2019/11/newspapers-teach-web-design/)
 - [Wikipedia — News design](https://en.wikipedia.org/wiki/News_design)
+
+## Visual DNA
+
+Subjective editorial assessments (0–100), not objective measurements.
+
+| Dimension | Assessment |
+|---|---|
+| Structural rigidity | 85 |
+| Ornamentation | 15 |
+| Information density | 90 |
+| Physical materiality | 30 |
+| Visual expressiveness | 55 |
+| Geometric abstraction | 55 |
+| Chromatic richness | 5 |
