@@ -22,6 +22,14 @@ Inspect typography, hierarchy, alignment, density, material cues and coherence. 
 
 ## Delivery verification
 
+### P2 priority styles: Braun, Xerox Star, HyperCard (8 December 2026)
+
+- Braun Functionalism: matte ivory appliance deck with inset shading and vent slots, dark LCD-style metric readout, engraved uppercase labels, mechanical keys with a 3px travel that collapses on press, orange reserved for the pressed switch, peak bar and warning dot. Record/story titles stay plain underlined text.
+- Xerox PARC / Star: monochrome desktop objects — document sheets with a black title strip and folded corner, boxed command buttons with hard offset shadows that collapse on press, boxed contents list, CSS-drawn document glyph on record rows, colour art blocks removed.
+- HyperCard: the stack/card model is now explicit in the applications. A new shared `card` action (resettable, replayed by the stage's action log) drives a `cards` composition: one card visible at a time, a "Card n of m" status, a working index with pressed states, and wrapping previous/next buttons. Pulse = 3 cards, The Daily = 4 story cards, Archive = record cards driven by search/category/sort. Palette moved to the review's `#fafafa / #181818 / #777777 / #ffffff` in the catalog, monograph swatches and guide; composition class renamed `composition-cards`.
+- Browser-verified in Chromium: all 12 affected specimen routes render with zero console/page errors; card navigation reaches "Card 3 of 3"; 0px horizontal overflow at 390px for all three styles; the nine previews (`*-braun`, `*-xerox-star`, `*-hypercard`) re-captured 9/9. Seven standard-library tests pass.
+- Not an emulation or accessibility audit; visual review remains separate.
+
 ### Frutiger Aero rework (8 December 2026)
 
 - The Frutiger Aero specimen now uses a layered original CSS scene: sky gradient with sun flare and bokeh orbs, a pale water band at the horizon, two grass hills, and a fixed original SVG leaf sprig. Content sits on translucent Aero-style glass panels (backdrop blur, white specular edge, cool shadow); the lead weather panel uses a saturated blue glass gradient with white glossy type and water droplets. Buttons, pressed states and nav pills are glossy gel capsules; chart bars are rounded with one warm peak accent. Text-only buttons (record titles, story headlines) stay plain links.

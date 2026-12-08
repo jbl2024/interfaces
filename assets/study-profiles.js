@@ -151,7 +151,7 @@ window.InterfacesStudies = {
   },
   "hypercard": {
     "name": "HyperCard",
-    "layout": "stack",
+    "layout": "cards",
     "titles": {
       "pulse": "The daily stack",
       "archive": "The record stack",
