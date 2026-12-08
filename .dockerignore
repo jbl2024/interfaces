@@ -1,0 +1,13 @@
+*
+!Dockerfile
+!*.html
+!assets/
+!assets/**
+!styles/
+!styles/**
+!journal/
+!journal/**
+!showroom/
+!showroom/**
+!docs/
+!docs/**

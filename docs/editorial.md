@@ -1,0 +1,33 @@
+# Editorial guidelines
+
+## Voice
+
+Write in English, with a precise independent-publication voice. Prefer concrete descriptions to abstract praise. Explain what a visual decision achieves, what assumptions it makes and where it fails. Use British spelling consistently where practical. Do not make claims of objective aesthetic superiority.
+
+## Taxonomy
+
+Distinguish historical movement, design tradition/philosophy, interface paradigm, contemporary aesthetic and speculative interpretation. A date may mark emergence, adoption or a reference period. State which. Do not conflate visual similarity with documented historical influence. Giscardpunk is an original speculative interpretation in this edition, not a historically certified movement.
+
+## Monograph checklist
+
+1. Definition, aliases where relevant, classification and period.
+2. Origins/context with named, attributable sources.
+3. Philosophy and underlying design assumptions.
+4. Visual grammar: type, geometry, composition, palette, materials, density.
+5. Interaction grammar: affordance, feedback, focus, navigation and state.
+6. Digital translation: concrete examples from the three apps.
+7. Strengths and limits; specific do/don't rules and misconceptions.
+8. Related languages, stating nature of relationship.
+9. References and implementation guidance, including live links.
+
+## Sources and assets
+
+Use primary institutional sources where available, then credible design publications. Verify links and accurately paraphrase. Do not present invented references as factual. Distinguish interpretation from established evidence. Original SVG plates and fictional app content are not historical reconstructions. Record rights for third-party images and fonts; do not hotlink essential assets. Public release requires an explicit licence decision.
+
+## Journal
+
+Each essay must have a clear argument and connect to a real specimen. Avoid generic trend roundups, listicles, superlatives, fake quotations and inflated prose. Do not simply repeat a monograph. Original editorial opinion does not require pretending to be historical evidence; factual claims do require verification.
+
+## Review
+
+Check title, classification, spelling, dates, source links, consistency between page and catalogue metadata, accessible image descriptions and links to specimens. Ask whether each paragraph provides information. Remove redundant filler and unsupported specificity.

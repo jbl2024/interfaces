@@ -1,0 +1,30 @@
+# OS and editor files
+.DS_Store
+._*
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Local environment settings (keep shareable examples)
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Optional Python browser-test environment and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Browser test artifacts
+/test-results/
+/playwright-report/
+/blob-report/
+
+# Local logs
+*.log

@@ -1,0 +1,28 @@
+{
+  "id": "terminal",
+  "name": "Terminal UI",
+  "family": "Digital archaeology",
+  "kind": "Interface paradigm",
+  "era": "1960s–present",
+  "colors": [
+    "#101c16",
+    "#bce9c7",
+    "#e8c477",
+    "#365445"
+  ],
+  "density": "High",
+  "related": [
+    "swiss",
+    "retro"
+  ],
+  "dos": [
+    "Align comparable values in columns.",
+    "Offer visible command hints and labelled controls.",
+    "Keep status messages meaningful and concise."
+  ],
+  "donts": [
+    "Imitate a hacker movie rather than a usable terminal.",
+    "Use green text as the only signal.",
+    "Require memorising commands for basic tasks."
+  ]
+}

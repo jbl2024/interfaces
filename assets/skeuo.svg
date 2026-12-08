@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-labelledby="title desc">
+<title id="title">The weather station</title><desc id="desc">Original skeuomorphic study: a brass-rimmed temperature meter and recessed energy display in a walnut instrument case.</desc>
+<defs>
+ <linearGradient id="wood" x2="1" y2=".3"><stop stop-color="#583824"/><stop offset=".35" stop-color="#a77347"/><stop offset="1" stop-color="#694129"/></linearGradient>
+ <pattern id="grain" width="140" height="12" patternUnits="userSpaceOnUse"><path d="M0 3Q35 0 70 3T140 3M0 9Q45 13 90 9T180 9" fill="none" stroke="#392315" stroke-opacity=".25"/></pattern>
+ <linearGradient id="metal" x2=".8" y2="1"><stop stop-color="#faf2d8"/><stop offset=".45" stop-color="#d5c6a4"/><stop offset="1" stop-color="#a49372"/></linearGradient>
+ <linearGradient id="brass" x2="1" y2="1"><stop stop-color="#fff3c5"/><stop offset=".35" stop-color="#94754a"/><stop offset=".65" stop-color="#e5cb90"/><stop offset="1" stop-color="#55402a"/></linearGradient>
+ <linearGradient id="glass" x2=".7" y2="1"><stop stop-color="#fff" stop-opacity=".6"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#7c775d" stop-opacity=".1"/></linearGradient>
+ <filter id="shadow" x="-20%" y="-20%" width="150%" height="160%"><feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#24190f" flood-opacity=".6"/></filter>
+</defs>
+<rect width="640" height="480" fill="#36352f"/>
+<rect x="30" y="29" width="580" height="418" rx="13" fill="url(#wood)" stroke="#382319" stroke-width="8" filter="url(#shadow)"/>
+<rect x="35" y="34" width="570" height="408" rx="10" fill="url(#grain)" stroke="#c79760" stroke-opacity=".5"/>
+<rect x="54" y="53" width="532" height="57" rx="4" fill="#302d27" stroke="#171612"/>
+<path d="M58 54h524" stroke="#ffffff50"/>
+<text x="75" y="89" font-family="Georgia,serif" font-style="italic" font-size="27" fill="#f5e8ce">Pulse</text>
+<text x="565" y="86" text-anchor="end" font-family="Arial,sans-serif" letter-spacing="2" font-size="10" fill="#e2d4b8">DOMESTIC INSTRUMENTS</text>
+<rect x="56" y="132" width="276" height="278" rx="7" fill="url(#metal)" stroke="#54412b" filter="url(#shadow)"/>
+<text x="194" y="159" text-anchor="middle" font-family="Arial,sans-serif" letter-spacing="2" font-size="10" fill="#4c4030">OUTSIDE TEMPERATURE</text>
+<circle cx="194" cy="265" r="91" fill="url(#brass)" stroke="#5d4830" filter="url(#shadow)"/>
+<circle cx="194" cy="265" r="82" fill="#40372c"/>
+<circle cx="194" cy="265" r="77" fill="#fbf4df" stroke="#b6a582" stroke-width="2"/>
+<g stroke="#6a5a43" stroke-width="2">
+<path d="M194 194v9M194 327v9M123 265h9M256 265h9M144 215l7 7M237 308l7 7M144 315l7-7M237 222l7-7"/>
+<circle cx="194" cy="265" r="68" fill="none" stroke-dasharray="1 8"/>
+</g>
+<text x="194" y="239" text-anchor="middle" font-family="Arial,sans-serif" font-size="8" letter-spacing="1" fill="#78694f">NORTHBANK</text>
+<text x="144" y="283" font-family="Georgia,serif" font-size="12" fill="#504431">0</text>
+<text x="240" y="283" font-family="Georgia,serif" font-size="12" fill="#504431">20</text>
+<path d="M190 278l17-69-9 70z" fill="#a13b28"/><circle cx="194" cy="265" r="6" fill="#5a4935" stroke="#d5c39c" stroke-width="2"/>
+<rect x="167" y="292" width="54" height="25" rx="2" fill="#d5ccb2" stroke="#a39676"/>
+<text x="194" y="310" text-anchor="middle" font-family="monospace" font-size="17" fill="#363728">12°C</text>
+<circle cx="194" cy="265" r="77" fill="url(#glass)"/>
+<rect x="147" y="370" width="47" height="26" rx="3" fill="#75412d" stroke="#4a2d21"/><text x="170" y="388" text-anchor="middle" font-family="Arial" font-size="12" fill="#fff4de">°C</text>
+<rect x="196" y="370" width="47" height="26" rx="3" fill="url(#metal)" stroke="#776345"/><text x="219" y="388" text-anchor="middle" font-family="Arial" font-size="12" fill="#302a22">°F</text>
+<rect x="352" y="132" width="232" height="278" rx="5" fill="url(#metal)" stroke="#54412b" filter="url(#shadow)"/>
+<text x="372" y="159" font-family="Arial" letter-spacing="2" font-size="10" fill="#4c4030">ENERGY / TODAY</text>
+<rect x="372" y="178" width="191" height="158" rx="3" fill="#6b6d54" stroke="#eee3c5"/>
+<rect x="377" y="183" width="181" height="148" rx="2" fill="#d5d9bb"/>
+<text x="389" y="215" font-family="monospace" font-size="22" fill="#343d2d">3.24 kWh</text>
+<path d="M390 310h153M390 286h153M390 262h153M390 238h153" stroke="#7c8665" stroke-opacity=".3"/>
+<path d="M396 310v-18m13 18v-24m13 24v-20m13 20v-35m13 35v-46m13 46v-57m13 57v-40m13 40v-32m13 32v-54m13 54v-67m13 67v-44m13 44v-32" stroke="#65714f" stroke-width="8"/>
+<circle cx="383" cy="370" r="6" fill="#63834b" stroke="#7c7058" stroke-width="3"/><circle cx="381" cy="368" r="2" fill="#d3e6af"/>
+<text x="400" y="374" font-family="Arial" font-size="11" fill="#39382a">Fictional sample</text>
+</svg>

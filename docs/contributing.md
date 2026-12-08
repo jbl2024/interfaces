@@ -1,0 +1,27 @@
+# Contributing
+
+## Add a style
+
+1. Research and classify the visual language. Write `docs/styles/<id>.md` with sources, principles, interaction grammar and anti-patterns.
+2. Add a static monograph in `styles/` using the existing editorial shell; add an original SVG plate in `assets/`.
+3. Add structured metadata and local search entries to `assets/catalog.js`; update `styles.html`, `timeline.html`, the showroom matrix and selector options, component list and lab selectors. Update `apps.js` style name registry.
+4. Add style CSS tokens and style-specific composition branches for the three reference apps. Add standalone app and component entry pages using relative paths.
+5. Test all core tasks, keyboard operation and narrow/desktop layouts. Add evidence and describe differences from other interpretations. Do not publish incomplete specimens as complete.
+
+## Add an application
+
+Define fictional fixtures, supported tasks, state transitions and reset. Add renderer branches for each supported style. Record unsupported combinations explicitly; do not add dead links. Expand the matrix, metadata and local search. Test parity across style implementations.
+
+## Add an article
+
+Create a static HTML article in `journal/`. Write a concrete argument linked to working examples. Add journal index and search entries. Update the homepage only if selected for editorial promotion. Keep the editorial shell unchanged.
+
+## Review checklist
+
+- No external runtime dependencies or missing local assets.
+- Real controls and deterministic state; no dead-end navigation.
+- Meaningful stylistic distinction in hierarchy, composition and interaction.
+- Factual claims attributed; original interpretations identified.
+- Responsive layout, visible keyboard focus and clear labels.
+- Documentation and search index updated.
+- Test results and any remaining limitations reported.

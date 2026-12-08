@@ -1,0 +1,28 @@
+{
+  "id": "editorial",
+  "name": "Newspaper Editorial",
+  "family": "Publishing",
+  "kind": "Design tradition",
+  "era": "Print tradition · digital adaptation",
+  "colors": [
+    "#faf7ee",
+    "#23201c",
+    "#75503a",
+    "#c8c0b4"
+  ],
+  "density": "High",
+  "related": [
+    "swiss",
+    "skeuo"
+  ],
+  "dos": [
+    "Edit the hierarchy before designing the grid.",
+    "Use rules to separate groups instead of boxing every item.",
+    "Allow mobile reading to flow in one clear column."
+  ],
+  "donts": [
+    "Use tiny text to mimic a physical newspaper.",
+    "Make every headline the same size.",
+    "Confuse a serif font with editorial composition."
+  ]
+}

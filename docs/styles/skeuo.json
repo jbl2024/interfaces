@@ -1,0 +1,28 @@
+{
+  "id": "skeuo",
+  "name": "Skeuomorphism",
+  "family": "Physical & industrial",
+  "kind": "Interface paradigm",
+  "era": "Graphical interfaces · 2000s–2010s revival",
+  "colors": [
+    "#d7cdb8",
+    "#292b27",
+    "#6b4c35",
+    "#f8f2e3"
+  ],
+  "density": "Medium",
+  "related": [
+    "retro",
+    "editorial"
+  ],
+  "dos": [
+    "Make depth correspond to affordance.",
+    "Provide real text labels and native controls.",
+    "Keep materials and lighting coherent."
+  ],
+  "donts": [
+    "Imitate leather stitching without a conceptual purpose.",
+    "Require dragging as the only way to operate a dial.",
+    "Make digital reading obey arbitrary physical constraints."
+  ]
+}

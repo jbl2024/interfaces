@@ -1,0 +1,46 @@
+# Interfaces — Volume 01
+
+An independent digital publication and functional design laboratory. Same function. Different forms. Different ways of seeing.
+
+## Open the website
+
+Extract the entire archive and open `index.html` in a modern browser. No installation, build, database, network API or backend is required. JavaScript is needed for interactive specimens and discovery tools; editorial content is ordinary HTML. Keep the directory structure intact.
+
+Alternatively run the site locally with Docker Compose and Make:
+
+```sh
+make serve
+```
+
+Open `http://localhost:8000/`. This is optional; the server does not run application logic.
+
+`make serve` is an alias for `make run`. Stop with Ctrl+C; use `make serve PORT=8080` to choose another port. To serve files directly without Docker, use any static web server, such as `python3 -m http.server 8000 --bind 127.0.0.1` with Python 3 installed.
+
+## Docker and Dokploy
+
+With Docker running and Compose installed, use `make run` to build the Nginx image and serve it at `http://localhost:8000/`. Compose runs in the foreground with automatic restart disabled. Ctrl+C stops the container; `make down` removes the containers and network. Use `make run PORT=8080` to choose another local port, or `make build` to build only. Local file edits require another build when using Docker; rerun `make run` to rebuild.
+
+In Dokploy, create an application connected to this repository, select **Dockerfile** as the build type, use the repository root as the build context and `Dockerfile` as the Dockerfile path, then deploy. Add your domain with path `/` and container port **80**. Dokploy handles HTTPS through its proxy; no host port mapping or environment variables are required. See the [Dokploy build settings](https://docs.dokploy.com/docs/core/applications/build-type) and [domain settings](https://docs.dokploy.com/docs/core/domains).
+
+The image serves the HTML, assets, specimens and linked style documentation directly. It has no application build step or backend.
+
+## What is included
+
+- Six researched introductory style monographs, original SVG plates and six Markdown style guides.
+- Three fictional applications (Pulse, The Daily, Archive), independently composed in six visual languages: 18 standalone application pages.
+- Twelve functional component categories across six styles (72 combinations).
+- Side-by-side comparison, subsequent action synchronisation, reset, viewport controls, grid overlay, left accent experiment and CSS export.
+- Four original editorial essays, local search, catalogue filtering, timeline and related-style links.
+- Documentation for design, goals, architecture, editorial standards, contribution and testing.
+
+## Start here for development
+
+Read `AGENTS.md`, `docs/goals.md`, `docs/design.md`, `docs/architecture.md` and `docs/editorial.md`. The static HTML files are the editable source of truth; there is no generated build output to regenerate. The catalogue metadata in `assets/catalog.js` must be updated when adding or changing pages.
+
+## Boundaries
+
+All application data and newspaper stories are fictional; no real service is contacted. The initial collection is a curated first edition, not an exhaustive design taxonomy. Speculative labels are explicitly identified. No third-party photos or fonts are bundled. The website uses system font fallbacks. Some advanced concepts (additional overlays, full design-token editing, graph and full WCAG audit) remain future enhancements; see `docs/goals.md`.
+
+## Rights
+
+The archive contains original example code, text and graphic plates; third-party sources are linked, not reproduced. A project owner should choose and add an explicit code and content licence before public distribution. External links remain subject to their own terms.

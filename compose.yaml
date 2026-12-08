@@ -1,0 +1,7 @@
+services:
+  site:
+    build: .
+    image: ${IMAGE:-interfaces:local}
+    ports:
+      - "127.0.0.1:${PORT:-8000}:80"
+    restart: "no"

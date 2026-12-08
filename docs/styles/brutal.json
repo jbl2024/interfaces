@@ -1,0 +1,28 @@
+{
+  "id": "brutal",
+  "name": "Neo-Brutalism",
+  "family": "Digital-native",
+  "kind": "Contemporary aesthetic",
+  "era": "2020s · contemporary web",
+  "colors": [
+    "#f5de78",
+    "#151515",
+    "#c7b5ee",
+    "#fffdf4"
+  ],
+  "density": "Medium",
+  "related": [
+    "swiss",
+    "terminal"
+  ],
+  "dos": [
+    "Give the primary action unmistakable weight.",
+    "Reserve the loudest colour for a clear purpose.",
+    "Keep borders, shadows and pressed states consistent."
+  ],
+  "donts": [
+    "Equate brutalism with broken usability.",
+    "Apply a heavy shadow to every line of text.",
+    "Use low contrast pastel combinations without checking readability."
+  ]
+}

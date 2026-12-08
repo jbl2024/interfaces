@@ -1,0 +1,28 @@
+{
+  "id": "swiss",
+  "name": "Swiss Style",
+  "family": "Modernism",
+  "kind": "Historical movement",
+  "era": "1950s–1960s",
+  "colors": [
+    "#f3f1e8",
+    "#171717",
+    "#b62920",
+    "#d6d3c8"
+  ],
+  "density": "Medium",
+  "related": [
+    "editorial",
+    "terminal"
+  ],
+  "dos": [
+    "Establish a repeatable grid and align edges.",
+    "Use type scale and spacing before adding surfaces.",
+    "Let an accent communicate a specific hierarchy."
+  ],
+  "donts": [
+    "Make every view a symmetric card grid.",
+    "Treat red and Helvetica as sufficient evidence of Swiss design.",
+    "Suppress focus or error states in the name of neutrality."
+  ]
+}

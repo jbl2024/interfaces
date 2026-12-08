@@ -1,0 +1,28 @@
+{
+  "id": "retro",
+  "name": "Giscardpunk",
+  "family": "Speculative futurism",
+  "kind": "Speculative interpretation",
+  "era": "Inspired by the 1970s",
+  "colors": [
+    "#e6dcc5",
+    "#292c28",
+    "#9b451e",
+    "#39433b"
+  ],
+  "density": "Medium",
+  "related": [
+    "skeuo",
+    "terminal"
+  ],
+  "dos": [
+    "Use a limited industrial palette with readable contrast.",
+    "Make display and control areas visually distinct.",
+    "Use rounded geometry deliberately, not everywhere."
+  ],
+  "donts": [
+    "Present Giscardpunk as a documented 1970s movement.",
+    "Mix every nostalgic technology trope in one view.",
+    "Use blinking indicators for ordinary information."
+  ]
+}
