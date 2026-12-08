@@ -162,6 +162,15 @@ class NavigationContractTests(unittest.TestCase):
         for id_ in ['lab-app', 'left-style', 'right-style']:
             self.assertIn(f'id="{id_}"', primary, id_)
 
+    def test_home_link_first_in_primary_nav(self):
+        for page in list(ROOT.glob('*.html')) + list((ROOT / 'styles').glob('*.html')) + list((ROOT / 'journal').glob('*.html')):
+            src = page.read_text()
+            m = re.search(r'<nav class="nav" aria-label="Primary navigation">(<a [^>]*>[^<]*</a>)', src)
+            self.assertIsNotNone(m, str(page))
+            self.assertIn('>Home</a>', m.group(1), str(page))
+            if page.name == 'index.html':
+                self.assertIn('aria-current="page"', m.group(1))
+
 
 class PreviewInventoryTests(unittest.TestCase):
     """Stage 08: real captures, correct dimensions, non-blank, referenced."""
