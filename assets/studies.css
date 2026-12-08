@@ -429,7 +429,7 @@
 .xerox-star .study-contents a:hover{background:#efefe8;text-decoration:none}
 .xerox-star .study-contents .section-number{font-family:var(--font-mono,monospace)}
 .xerox-star .object-field .data-row{border:2px solid #101410;background:#fff;box-shadow:4px 4px #101410;padding:12px 14px}
-.xerox-star .object-field .data-row h3:before{content:'';display:inline-block;width:18px;height:22px;border:2px solid #101410;background:linear-gradient(135deg,#fff 0 68%,#101410 68% 76%,#d4d4c9 76%);margin-right:10px;vertical-align:-6px}
+.xerox-star .object-field .data-row h2:before{content:'';display:inline-block;width:18px;height:22px;border:2px solid #101410;background:linear-gradient(135deg,#fff 0 68%,#101410 68% 76%,#d4d4c9 76%);margin-right:10px;vertical-align:-6px}
 .xerox-star .daily-document-layout .article-list article{position:relative;border:2px solid #101410;background:#fff;box-shadow:4px 4px #101410;padding:16px 18px}
 .xerox-star .daily-document-layout .article-list article::after{content:'';position:absolute;top:-2px;right:-2px;width:0;height:0;border-top:18px solid #d4d4c9;border-left:18px solid #101410}
 .xerox-star .art{display:none}
@@ -657,7 +657,7 @@
 .isotype .chart text{fill:#252a27}
 .isotype .energy-section::after{content:'Legend: one bar = one interval sample · 12 samples · values in kWh.';display:block;font-size:.72rem;color:#6b6f66;margin-top:8px}
 .isotype .weather-section .metric::after{content:' · one fixed reading';font-size:.32em;letter-spacing:0;color:#6b6f66}
-.isotype .data-row h3:before{content:'';display:inline-block;width:14px;height:14px;background:var(--accent);margin-right:10px;vertical-align:-2px}
+.isotype .data-row h2:before{content:'';display:inline-block;width:14px;height:14px;background:var(--accent);margin-right:10px;vertical-align:-2px}
 .isotype button{border:2px solid #252a27;background:#fff8e4;border-radius:0;padding:.5rem 1rem;font-weight:700;color:var(--fg)}
 .isotype button:hover:not(:disabled){filter:none;background:#f1e9cf}
 .isotype .actions button[aria-pressed=true],.isotype button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#fff}
@@ -957,7 +957,7 @@
 .atari-st .gem-readings>.study-section+.study-section{border-top:2px solid #111;margin-top:18px}
 .atari-st .gem-readings>.study-section:first-child{padding-top:0}
 .atari-st .gem-directory .data-row{border-bottom:1px dotted #111;padding:14px 0}
-.atari-st .data-row h3:before{content:'';display:inline-block;width:12px;height:17px;border:1px solid #111;margin-right:8px;vertical-align:middle;background:linear-gradient(#fff 0 4px,#111 4px 5px,#fff 5px 8px,#111 8px 9px,#fff 9px)}
+.atari-st .data-row h2:before{content:'';display:inline-block;width:12px;height:17px;border:1px solid #111;margin-right:8px;vertical-align:middle;background:linear-gradient(#fff 0 4px,#111 4px 5px,#fff 5px 8px,#111 8px 9px,#fff 9px)}
 .atari-st button,.atari-st select{border:2px solid #111;border-radius:0;background:#fff;color:#111;box-shadow:none}
 .atari-st button[aria-pressed=true]{background:#111;color:#fff}
 .atari-st .footer{background:#fff;border:2px solid #111;padding:12px}
@@ -982,7 +982,7 @@
 .windows31 .record-group .section-title,.windows31 .record-group .collection-section>.kicker{grid-column:1/-1}
 .windows31 .record-group .data-row{display:block;border:0;text-align:center;padding:12px 5px}
 .windows31 .record-group .data-row>button{margin-top:12px}
-.windows31 .record-group .data-row h3:before{content:'';display:block;width:30px;height:37px;margin:0 auto 12px;border:2px solid #111;background:repeating-linear-gradient(#fff 0 6px,#777 6px 7px,#fff 7px 10px);box-shadow:3px 3px #c0c0c0}
+.windows31 .record-group .data-row h2:before{content:'';display:block;width:30px;height:37px;margin:0 auto 12px;border:2px solid #111;background:repeating-linear-gradient(#fff 0 6px,#777 6px 7px,#fff 7px 10px);box-shadow:3px 3px #c0c0c0}
 .windows31 .text-button,.windows31 .article-list h2 button{background:none;border:0;box-shadow:none;padding:0;min-height:0;font:inherit}
 .windows31 button,.windows31 select{background:#c0c0c0;border:2px outset #eee;color:#111;border-radius:0;box-shadow:1px 1px #333}
 .windows31 input{background:#fff;border:2px inset #bbb}
