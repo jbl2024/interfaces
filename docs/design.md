@@ -20,7 +20,7 @@ System fonts are an intentional offline choice for the publication. Giscardpunkâ
 
 ## 2. Layout and navigation
 
-- Three scoped layout modes on `<body>`: `browse` (max width 1600px; home, catalogue, showroom, collections, timeline, search, specimens, journal index), `reading` (max 1240px; monographs, journal articles, About; prose measure 70ch), `workspace` (full available width; the Compare laboratory with a compact masthead and two-row toolbar). Same masthead, fonts and colours in all three.
+- Three scoped layout modes on `<body>`: `browse` (max width 1600px; home, catalogue, showroom, collections, timeline, search, specimens, journal index), `reading` (monographs, journal articles, About; prose measure 70ch), `workspace` (the Compare laboratory with a compact masthead and two-row toolbar). All three use the homepageâ€™s 1600px maximum shell width and shared horizontal padding, masthead, fonts and colours.
 - Responsive shell with fluid horizontal margins. Collapse columns progressively; at 320px there is no publication-level horizontal overflow.
 - Standalone specimens carry a neutral `spec-nav` shell in fixed paper/ink colours (never a style's tokens, fonts or textures); `?embed=1` removes it inside comparison panes and preview captures.
 - Global masthead and navigation remain consistent: four doors (Collection, Showroom, Compare, Journal) plus Search; legacy routes (Collections, Timeline, component Specimens) stay reachable from the Collection page and the footer. Standalone specimens are independent and provide an exit link.

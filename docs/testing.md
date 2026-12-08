@@ -290,3 +290,8 @@ Implemented the review's P0 tier plus its §12 AGENTS.md rules:
 - Archive, The Daily, Design System and standalone components carry Pulse’s enamel housing, recessed displays and tactile controls.
 - Direct-file Chrome checks pass at 390/768/1440px: one H1, no horizontal overflow or page errors; Archive/Daily search, empty results, categories, save/saved filtering, inspect/read/return and reset; Archive year sort; all interactive component categories and reset, including keyboard dialog Enter/Escape. All twelve standalone component routes fit at 390px. Narrow/wide screenshots inspected. Evidence: `braun-companions-verification-2026-12-08.json`.
 - Refreshed companion previews. Repository tests, JS syntax and whitespace checks pass. Comparison sync, HTTP/subdirectory, screen readers and cross-browser behaviour were not re-tested.
+
+### Shared publication width (8 December 2026)
+
+- Reading and workspace shells now share the homepage’s 1600px maximum width and horizontal padding. Article prose keeps its existing 70ch measure; specimen interiors are unchanged.
+- Direct-file Chrome checks: identical shell bounds and padding on home, Editorial monograph (with return query), About, Journal and Compare at 390/1440/1920px; no horizontal overflow. Narrow/wide monograph screenshots inspected. Eighteen repository tests and whitespace checks pass. No specimen interaction changes; application synchronisation and cross-browser behaviour were not re-tested.
