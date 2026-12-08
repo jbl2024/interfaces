@@ -232,7 +232,7 @@
 .art-deco{--bg:#182b2b;--fg:#f4e3b2;--surface:#223b39;--accent:#dcc586;--on-accent:#111820;--edge:#a8915d;--focus:#e5c779;--font:'Source Sans 3', Arial, Helvetica, sans-serif;--font-display:'Poiret One', Arial, Helvetica, sans-serif}
 .new-wave{--bg:#e8e4d7;--fg:#182326;--surface:#f6f1e5;--accent:#ac1f3a;--on-accent:#ffffff;--edge:#182326;--focus:#902f20;--font:'IBM Plex Sans Condensed', Arial, Helvetica, sans-serif;--font-display:'Space Grotesk', Arial, Helvetica, sans-serif}
 .memphis{--bg:#f8e6c6;--fg:#232428;--surface:#f7f2e6;--accent:#ad2664;--on-accent:#ffffff;--edge:#232428;--focus:#902f20;--font:'Space Grotesk', Arial, Helvetica, sans-serif;--font-display:'Fredoka', Arial, Helvetica, sans-serif}
-.ulm{--bg:#f6f4ea;--fg:#172b36;--surface:#f6f4ea;--accent:#005d83;--on-accent:#ffffff;--edge:#aebbc0;--focus:#902f20;--font:'IBM Plex Sans', Arial, Helvetica, sans-serif;--font-display:'Barlow', Arial, Helvetica, sans-serif}
+.ulm{--bg:#f5f5ef;--fg:#20282b;--surface:#ffffff;--accent:#146a91;--on-accent:#ffffff;--edge:#c8ccc4;--focus:#d66a28;--sign2:#d66a28;--font:'IBM Plex Sans', Arial, Helvetica, sans-serif;--font-display:'Barlow', Arial, Helvetica, sans-serif}
 .braun{--bg:#e3dfd4;--fg:#272b29;--surface:#f4f1e9;--accent:#b34b12;--on-accent:#ffffff;--edge:#a29e91;--focus:#902f20;--font:'IBM Plex Sans', Arial, Helvetica, sans-serif;--font-display:'Barlow', Arial, Helvetica, sans-serif}
 .olivetti{--bg:#ece5d9;--fg:#283933;--surface:#faf4e9;--accent:#ae2e24;--on-accent:#ffffff;--edge:#a8a393;--focus:#902f20;--font:'Figtree', Arial, Helvetica, sans-serif;--font-mono:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace}
 .high-tech{--bg:#eceddf;--fg:#162f3a;--surface:#f9f8ed;--accent:#b7291f;--on-accent:#ffffff;--edge:#64808a;--focus:#902f20;--font:'Barlow Condensed', Arial, Helvetica, sans-serif;--font-mono:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace}
@@ -267,15 +267,15 @@
 .punk-zine{--bg:#e7e5d7;--fg:#161716;--surface:#f8f6eb;--accent:#a11b31;--on-accent:#ffffff;--edge:#161716;--focus:#902f20;--font:'Special Elite', Arial, Helvetica, sans-serif;--font-display:'Archivo Black', Arial, Helvetica, sans-serif}
 .technical-manual{--bg:#f8f7ed;--fg:#26343c;--surface:#ffffff;--accent:#1e4b69;--on-accent:#ffffff;--edge:#9baab0;--focus:#902f20;--font:'IBM Plex Sans', Arial, Helvetica, sans-serif;--font-mono:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace}
 .archival-design{--bg:#e3d8bf;--fg:#3a3025;--surface:#fbf3dc;--accent:#744535;--on-accent:#ffffff;--edge:#b4a07c;--focus:#902f20;--font:'Libre Baskerville', Georgia, 'Times New Roman', serif;--font-mono:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace}
-.isotype{--bg:#f1ecda;--fg:#29302d;--surface:#fff8e4;--accent:#a43625;--on-accent:#ffffff;--edge:#8e9486;--focus:#902f20;--font:'Source Sans 3', Arial, Helvetica, sans-serif;--font-display:'Barlow', Arial, Helvetica, sans-serif}
+.isotype{--bg:#f4f2e7;--fg:#252a27;--surface:#fff8e4;--accent:#be4332;--on-accent:#ffffff;--edge:#c9c4ae;--focus:#902f20;--teal:#287a83;--font:'Source Sans 3', Arial, Helvetica, sans-serif;--font-display:'Barlow', Arial, Helvetica, sans-serif}
 .typographic-maximalism{--bg:#efe5cc;--fg:#221e25;--surface:#f7efd9;--accent:#7d214c;--on-accent:#ffffff;--edge:#221e25;--focus:#902f20;--font:'IBM Plex Sans', Arial, Helvetica, sans-serif;--font-display:'Unbounded', Arial, Helvetica, sans-serif}
 .arts-crafts{--bg:#eee3c5;--fg:#34432b;--surface:#f6eed5;--accent:#71402d;--on-accent:#ffffff;--edge:#7c845f;--focus:#902f20;--font:'Alegreya Sans', Arial, Helvetica, sans-serif;--font-display:'Alegreya', Georgia, 'Times New Roman', serif}
 .letterpress{--bg:#e9dfc6;--fg:#39382d;--surface:#eee7d6;--accent:#7f3425;--on-accent:#ffffff;--edge:#a99c7e;--focus:#902f20;--font:'Libre Caslon Text', Georgia, 'Times New Roman', serif;--font-display:'Alegreya', Georgia, 'Times New Roman', serif}
 .scientific-publishing{--bg:#f8f9f2;--fg:#243542;--surface:#ffffff;--accent:#245675;--on-accent:#ffffff;--edge:#a5b1b8;--focus:#902f20;--font:'IBM Plex Sans', Arial, Helvetica, sans-serif;--font-display:'STIX Two Text', Georgia, 'Times New Roman', serif;--font-mono:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace}
-.cartographic{--bg:#e6e5c9;--fg:#314d44;--surface:#f8f4dc;--accent:#9b4c29;--on-accent:#ffffff;--edge:#9aa88e;--focus:#902f20;--font:'Public Sans', Arial, Helvetica, sans-serif;--font-display:'IBM Plex Sans Condensed', Arial, Helvetica, sans-serif}
+.cartographic{--bg:#f0ead8;--fg:#303e42;--surface:#f8f4dc;--accent:#2f7191;--on-accent:#ffffff;--edge:#b9b29a;--focus:#b86b3d;--land:#b86b3d;--font:'Public Sans', Arial, Helvetica, sans-serif;--font-display:'IBM Plex Sans Condensed', Arial, Helvetica, sans-serif}
 .web-brutalism{--bg:#ffffff;--fg:#151515;--surface:#ffffff;--accent:#0000aa;--on-accent:#ffffff;--edge:#151515;--focus:#902f20;--font:var(--font)}
 .flat{--bg:#ecf1ed;--fg:#203d46;--surface:#ffffff;--accent:#006573;--on-accent:#ffffff;--edge:#a3b8bd;--focus:#902f20;--font:'Lato', Arial, Helvetica, sans-serif;}
-.material{--bg:#eff0e7;--fg:#29372d;--surface:#ffffff;--accent:#405b36;--on-accent:#ffffff;--edge:#a1b29d;--focus:#902f20;--font:'Roboto', Arial, Helvetica, sans-serif;}
+.material{--bg:#faf8ff;--fg:#1c1b22;--surface:#ffffff;--accent:#4c5daa;--on-accent:#ffffff;--edge:#e1e3f8;--focus:#4c5daa;--tonal:#e1e3f8;--font:'Roboto', Arial, Helvetica, sans-serif;--font-display:'Roboto', Arial, Helvetica, sans-serif;}
 .glass{--bg:#809aa6;--fg:#17343d;--surface:#f2fbff;--accent:#176074;--on-accent:#ffffff;--edge:#5c7f8e;--focus:#902f20;--font:'Manrope', Arial, Helvetica, sans-serif;--font-display:'Inter', Arial, Helvetica, sans-serif}
 .neumorphism{--bg:#d9dedb;--fg:#263c37;--surface:#e2e7e4;--accent:#235f53;--on-accent:#ffffff;--edge:#839b91;--focus:#902f20;--font:'Manrope', Arial, Helvetica, sans-serif;--font-display:'DM Sans', Arial, Helvetica, sans-serif}
 .clay{--bg:#e3d1ba;--fg:#403328;--surface:#f7e3c9;--accent:#955131;--on-accent:#ffffff;--edge:#b59072;--focus:#902f20;--font:'Nunito', Arial, Helvetica, sans-serif;--font-display:'Fredoka', Arial, Helvetica, sans-serif}
@@ -333,11 +333,26 @@
 .memphis .object-layout>.energy-section{border-radius:0 55px 0 0;background:#83bfc0}
 .memphis .object-layout>.systems-section{border-radius:0 0 40px 0;background:#f2c65c}
 .memphis .article-list article:nth-child(2n){border-bottom:8px solid var(--accent)}
+/* Ulm: semantic signage — pictogram tiles on a route line, sign bars on sections. */
 .ulm .bar{border-top:14px solid var(--accent);border-bottom:0;padding:16px 0}
 .ulm .brand{font-weight:400;letter-spacing:0}
 .ulm h1{font-weight:400;letter-spacing:-.05em}
-.ulm .section-number{background:var(--accent);color:white;padding:3px 8px;min-width:3em}
-.ulm .route-stops{border-left-width:3px}
+.ulm .study-contents{display:flex;flex-direction:column;gap:10px;padding:0}
+.ulm .study-contents a{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid #d8dcd4;padding:10px 14px;text-decoration:none;font-weight:600;color:var(--fg)}
+.ulm .study-contents a:hover{background:#eef3f5}
+.ulm .study-contents a::before{content:'';width:24px;height:24px;flex:0 0 auto;background:var(--accent)}
+.ulm .study-contents a[href="#weather"]::before{border-radius:50%}
+.ulm .study-contents a[href="#energy"]::before{background:var(--sign2);clip-path:polygon(62% 0,18% 56%,44% 56%,36% 100%,82% 42%,56% 42%)}
+.ulm .study-contents a[href="#systems"]::before{background-color:#20282b;background-image:repeating-linear-gradient(180deg,#f5f5ef 0 3px,transparent 3px 8px)}
+.ulm .section-number{background:var(--accent);color:#fff;padding:3px 8px;min-width:3em}
+.ulm .route-stops{border-left:3px solid var(--accent);padding-left:24px}
+.ulm .route-stops>.study-section>.section-title{display:flex;align-items:center;gap:10px;background:#20282b;color:#fff;padding:8px 12px;font-weight:600;letter-spacing:.04em}
+.ulm #weather>.section-title::before,.ulm .route-stops>.study-section#weather>.section-title::before{content:'';width:16px;height:16px;background:#fff;border-radius:50%}
+.ulm #energy>.section-title::before{content:'';width:16px;height:16px;background:#fff;clip-path:polygon(62% 0,18% 56%,44% 56%,36% 100%,82% 42%,56% 42%)}
+.ulm #systems>.section-title::before{content:'';width:16px;height:16px;background-image:repeating-linear-gradient(180deg,#20282b 0 3px,transparent 3px 7px);background-color:#fff}
+.ulm button{border:1px solid #20282b;background:#fff;border-radius:2px;padding:.5rem 1rem;font-weight:600;color:var(--fg)}
+.ulm button:hover:not(:disabled){filter:none;background:#eef3f5}
+.ulm .actions button[aria-pressed=true],.ulm button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#fff}
 .ulm .story-number{font-size:2rem;color:var(--accent)}
 /* Objects and architecture. */
 /* Braun: matte ivory appliance, engraved labels, LCD readout, one orange switch. */
@@ -628,11 +643,25 @@
 .archival-design .data-row{padding:20px;background:#fbf3dc;border:1px solid #b4a07c;margin-bottom:12px;box-shadow:0 2px 0 #c6b591}
 .archival-design .record-section{padding:22px;background:repeating-linear-gradient(0deg,transparent 0 29px,#b4a07c22 29px 30px),#fbf3dc;border:1px solid #b4a07c}
 .archival-design .story-number{font-family:var(--font-mono,ui-monospace,monospace);color:#744535;letter-spacing:.16em}
-.isotype .bar{border-top:12px solid #a43625;border-bottom:0}
-.isotype .section-number{background:#a43625;color:#fff8e4;padding:6px 8px}
-.isotype .story-number{font-size:3rem;border-left:15px solid #a43625;padding-left:16px}
+/* ISOTYPE: repeated comparable units, fixed legend, honest quantity encoding. */
+.isotype .bar{border-top:12px solid var(--accent);border-bottom:0}
+.isotype .module-layout{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;align-items:start}
+.isotype .module-layout>.study-section{background:var(--surface);border:2px solid #252a27;padding:20px}
+.isotype .section-title{font-weight:700;letter-spacing:.05em;text-transform:uppercase;font-size:.8rem;border-bottom:3px solid #252a27;padding-bottom:8px}
+.isotype .section-number{background:var(--accent);color:#fff8e4;padding:6px 8px}
+.isotype .story-number{font-size:3rem;border-left:15px solid var(--accent);padding-left:16px}
 .isotype .metric{font-weight:400}
-.isotype .chart rect{opacity:1}
+.isotype .chart{border:1px solid #252a27;background:#fff8e4;padding:8px}
+.isotype .chart rect{fill:#252a27;opacity:.85}
+.isotype .chart rect.peak{fill:var(--accent);opacity:1}
+.isotype .chart text{fill:#252a27}
+.isotype .energy-section::after{content:'Legend: one bar = one interval sample · 12 samples · values in kWh.';display:block;font-size:.72rem;color:#6b6f66;margin-top:8px}
+.isotype .weather-section .metric::after{content:' · one fixed reading';font-size:.32em;letter-spacing:0;color:#6b6f66}
+.isotype .data-row h3:before{content:'';display:inline-block;width:14px;height:14px;background:var(--accent);margin-right:10px;vertical-align:-2px}
+.isotype button{border:2px solid #252a27;background:#fff8e4;border-radius:0;padding:.5rem 1rem;font-weight:700;color:var(--fg)}
+.isotype button:hover:not(:disabled){filter:none;background:#f1e9cf}
+.isotype .actions button[aria-pressed=true],.isotype button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#fff}
+.isotype .text-button,.isotype .article-list h2 button{border:0;border-radius:0;background:none;padding:0;font-weight:700;color:inherit;text-decoration:underline;text-underline-offset:.2em}
 .typographic-maximalism .bar{border-bottom:8px solid #221e25}
 .typographic-maximalism .brand{font-size:3rem;letter-spacing:-.08em}
 .typographic-maximalism .study-heading h1{font-size:clamp(3rem,9vw,7rem);font-weight:900;max-width:10ch}
@@ -656,11 +685,26 @@
 .scientific-publishing .lab-figure .chart{border:1px solid #a5b1b8;padding:12px;max-height:230px}
 .scientific-publishing .lab-observations{font-family:var(--font-display,var(--font))}
 .scientific-publishing .article-body{font:1.1rem/1.7 var(--font-display,var(--font))}
-.cartographic .bar{border-top:6px double #314d44;border-bottom:1px solid #9aa88e}
-.cartographic .study-contents{padding:20px;background:#f8f4dc;border:1px solid #9aa88e}
-.cartographic .section-title{font-family:var(--font-mono,ui-monospace,monospace);letter-spacing:.12em}
-.cartographic .spatial-field{background-size:35px 35px}
-.cartographic .data-row{border:1px solid #9aa88e;background:#f8f4dc}
+/* Cartographic: graticule field, layer tints, map-label section titles, legend, scale bar. */
+.cartographic .bar{border-top:6px double #303e42;border-bottom:1px solid #b9b29a}
+.cartographic .study-contents{padding:20px;background:#f8f4dc;border:1px solid #b9b29a}
+.cartographic .spatial-field{position:relative;background-color:#ece5cd;background-image:linear-gradient(rgba(48,62,66,.14) 1px,transparent 1px),linear-gradient(90deg,rgba(48,62,66,.14) 1px,transparent 1px),linear-gradient(rgba(48,62,66,.3) 1px,transparent 1px),linear-gradient(90deg,rgba(48,62,66,.3) 1px,transparent 1px);background-size:35px 35px,35px 35px,175px 175px,175px 175px;border:1px solid #b9b29a}
+.cartographic .spatial-field::after{content:'';position:absolute;left:18px;bottom:14px;width:140px;height:7px;border-left:2px solid #303e42;border-right:2px solid #303e42;border-bottom:2px solid #303e42;opacity:.75;pointer-events:none}
+.cartographic .spatial-field .study-section{position:relative;border:1px solid var(--edge);box-shadow:2px 3px 0 rgba(48,62,66,.18);padding:18px}
+.cartographic #weather{background:#dcebf2;border-color:#2f7191}
+.cartographic #energy{background:#f3e2d4;border-color:#b86b3d}
+.cartographic #systems{background:#e4e7e5;border-color:#303e42}
+.cartographic .archive-spatial-layout #collection{background:#dcebf2;border-color:#2f7191}
+.cartographic .archive-spatial-layout #record{background:#f3e2d4;border-color:#b86b3d}
+.cartographic .section-title{display:inline-block;font-family:var(--font-display,var(--font));font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:.78rem;background:rgba(248,244,220,.92);border:1px solid currentColor;padding:3px 10px}
+.cartographic .map-legend{background:#f8f4dc;border:1px solid #b9b29a;padding:14px 16px;font-size:.8rem}
+.cartographic .map-legend .list li{display:flex;align-items:center;gap:8px;border:0;padding:.35rem 0}
+.cartographic .legend-swatch{display:inline-block;width:14px;height:14px;border:1px solid #303e42}
+.cartographic .data-row{border:1px solid #b9b29a;background:#f8f4dc}
+.cartographic button{border:1px solid #303e42;background:#f8f4dc;border-radius:4px;padding:.5rem 1rem;font-weight:600;color:#303e42}
+.cartographic .actions button[aria-pressed=true],.cartographic button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#fff}
+.cartographic .text-button,.cartographic .article-list h2 button{border:0;border-radius:0;background:none;padding:0;font-weight:700;color:inherit;text-decoration:underline;text-underline-offset:.2em}
+.cartographic .text-button:hover:not(:disabled),.cartographic .article-list h2 button:hover:not(:disabled){filter:none;background:none}
 /* Contemporary digital systems, deliberately lower in the catalogue. */
 .web-brutalism .wrap{max-width:none;padding:12px}
 .web-brutalism .bar{border:0;border-bottom:5px solid black}
@@ -674,11 +718,29 @@
 .flat .module-layout>.energy-section{background:#b6d3d4}
 .flat button{border:2px solid #006573;background:#fff;border-radius:0;box-shadow:none}
 .flat .article-list article{border-top:6px solid #006573}
-.material .sheet-main,.material .sheet-layout>aside,.material .desktop-window,.material .record-browser,.material .record-inspector{border:0;border-radius:16px;box-shadow:0 2px 4px #20301c26}
-.material .study-contents a{padding:10px 12px;border-radius:24px;background:#dce5d2;text-decoration:none}
-.material button{border:1px solid #82937b;border-radius:24px;padding:.6rem 1.2rem}
-.material .article-list article{border-bottom:1px solid #a1b29d}
-.material .section-title{font-weight:400;letter-spacing:0;text-transform:none;font-size:1rem}
+/* Material 3 interpretation: top app bar, nav rail, tonal surfaces, filled/tonal buttons, defined elevation. */
+.material .bar{background:#fff;border-bottom:1px solid var(--edge);border-radius:0;padding:14px 20px;box-shadow:0 1px 2px rgba(28,27,34,.08)}
+.material .brand{font-size:1.35rem;font-weight:500;letter-spacing:0}
+.material .study-contents{padding:12px;border-radius:16px;background:#eceef9;border-bottom:0}
+.material .study-contents a{display:block;padding:10px 14px;border-radius:999px;background:transparent;text-decoration:none;color:var(--fg);font-weight:500}
+.material .study-contents a:hover{background:#dfe2f5}
+.material .study-contents a[aria-current]{background:var(--accent);color:#fff}
+.material .study-section,.material .sheet-main,.material .sheet-layout>aside,.material .record-browser,.material .record-inspector{background:#fff;border:0;border-radius:16px;box-shadow:0 1px 2px rgba(28,27,34,.10),0 2px 6px rgba(28,27,34,.08);padding:20px}
+.material .section-title{font-weight:500;letter-spacing:0;text-transform:none;font-size:1.05rem;border-bottom:1px solid var(--edge);padding-bottom:10px}
+.material button{border:0;border-radius:999px;padding:.62rem 1.3rem;background:var(--tonal);color:#1c1b22;font-weight:500;box-shadow:none}
+.material button:hover:not(:disabled){filter:none;background:#d6d9f3}
+.material button:active:not(:disabled){transform:none;background:#c9cdf0}
+.material .actions button[aria-pressed=true],.material button[aria-pressed=true]{background:var(--accent);color:#fff}
+.material .filter input,.material .filter select,.material input:not([type=checkbox]):not([type=radio]):not([type=range]),.material select{border:1px solid var(--edge);border-radius:12px;background:#f7f7fd;padding:.6rem .8rem}
+.material .metric{font-weight:400;letter-spacing:-.03em}
+.material .chart rect{fill:var(--accent);opacity:.85;rx:4}
+.material .chart rect.peak{fill:#2f3a7a;opacity:1}
+.material .chart text{fill:#1c1b22}
+.material .article-list article{border:0;border-bottom:1px solid var(--edge);padding:14px 4px}
+.material .data-row{border-bottom:1px solid var(--edge)}
+.material .notice{background:var(--tonal);border-radius:12px;padding:.6rem .9rem}
+.material .text-button,.material .article-list h2 button{border:0;border-radius:0;background:none;padding:0;color:var(--accent);font-weight:500;text-decoration:none}
+.material .text-button:hover:not(:disabled),.material .article-list h2 button:hover:not(:disabled){filter:none;background:none;text-decoration:underline}
 .glass{background:radial-gradient(ellipse at 10% 10%,#c2d5cf,transparent 60%),#809aa6}
 .glass .sheet-main,.glass .sheet-layout>aside,.glass .record-browser,.glass .record-inspector,.glass .command-window{background:#f2fbfff0;border:1px solid #d5f1f3;border-radius:16px;box-shadow:0 5px 15px #1c3e4d22}
 .glass .bar{padding:16px;background:#ffffffa8;border:1px solid #d4ebed;border-radius:16px}
@@ -795,6 +857,10 @@
 .post-dashboard .priority-explanation{font:.8rem/1.5 ui-monospace,monospace;padding:12px 0}
 .post-dashboard .priority-layout.incident-visible>.systems-section{border-left:10px solid #a24327;padding-left:25px}
 .post-dashboard .priority-layout>.study-section:first-child .section-title{font-size:1rem}
+.post-dashboard .priority-layout .study-section{background:var(--surface);border:1px solid var(--edge);padding:20px;margin-bottom:16px}
+.post-dashboard .priority-layout.incident-visible>.systems-section{box-shadow:6px 6px 0 rgba(162,67,39,.25)}
+.post-dashboard .notice{background:#a24327;color:#fffef2;padding:.7rem 1rem;font-weight:600;border-radius:2px}
+.post-dashboard .text-button,.post-dashboard .article-list h2 button{border:0;background:none;padding:0;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:.2em}
 .technical-romanticism .bar{border-top:6px double #264249;border-bottom:1px solid #9aafb0}
 .technical-romanticism .brand{font:italic 1.9rem var(--font-display,var(--font));letter-spacing:0}
 .technical-romanticism .study-heading h1{font:400 clamp(2.5rem,5vw,4rem) var(--font-display,var(--font))}

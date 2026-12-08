@@ -22,6 +22,15 @@ Inspect typography, hierarchy, alignment, density, material cues and coherence. 
 
 ## Delivery verification
 
+### P2 priority styles: Ulm, ISOTYPE, Material, Post-Dashboard, Cartographic (8 December 2026)
+
+- Ulm School: signage-led wayfinding — pictogram tiles (sun / bolt / bars, drawn with CSS clip-path and gradients) on the contents route, dark sign-bar section titles, review palette `#f5f5ef/#20282b/#146a91/#d66a28`.
+- ISOTYPE: layout changed from the shared wayfinding route to a modules grid so it no longer duplicates Ulm; bordered unit cards, chart framed with an explicit legend line ("one bar = one interval sample"), unit-square markers on record rows, review palette `#f4f2e7/#252a27/#be4332/#287a83`.
+- Material Design: explicit Material 3 semantics — top app bar, tonal nav rail with filled active pill, white elevated cards (defined two-layer elevation), tonal vs filled pill buttons, rounded chart bars, review palette `#faf8ff/#1c1b22/#4c5daa/#e1e3f8` with Roboto.
+- Cartographic: graticule field (minor/major grid), per-layer tints (water/energy/systems), map-label section titles, a real legend element added to the map composition, decorative scale bar with an honest "not geography" note; review palette `#f0ead8/#303e42/#2f7191/#b86b3d`.
+- Post-Dashboard: priority model sharpened — incident notice as a red strip, lead section gets accent border and hard offset shadow, sections as document cards; DOM/visual order unchanged.
+- Catalog colours, monograph swatches and guide palette lines updated for the four repaletted styles. Browser-verified: 20 specimen routes clean (0 console/page errors), 0px overflow at 390px on all 15 app pages, 15 previews re-captured 15/15, 7 tests pass.
+
 ### P2 priority styles: Braun, Xerox Star, HyperCard (8 December 2026)
 
 - Braun Functionalism: matte ivory appliance deck with inset shading and vent slots, dark LCD-style metric readout, engraved uppercase labels, mechanical keys with a 3px travel that collapses on press, orange reserved for the pressed switch, peak bar and warning dot. Record/story titles stay plain underlined text.

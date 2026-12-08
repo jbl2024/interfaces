@@ -251,7 +251,7 @@ window.InterfacesStudies = {
   },
   "isotype": {
     "name": "Infographic Modernism / ISOTYPE",
-    "layout": "wayfinding",
+    "layout": "modules",
     "titles": {
       "pulse": "Northbank / conditions",
       "archive": "Collection / routes",

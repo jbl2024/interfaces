@@ -25,6 +25,7 @@ const contents=(entries)=>`<nav class="study-contents" aria-label="Contents">${e
 const studyHeading=(title,desc)=>`<div class="study-heading"><p class="kicker">${esc(study.name)} / original software interpretation</p><h1>${esc(study.titles?.[app]||title)}</h1><p>${desc}</p></div>`;
 const retroStrip=entries=>`<nav class="retro-command-strip" aria-label="Section commands">${entries.map(([id,label])=>`<a href="#${id}">${esc(label)}</a>`).join('')}</nav>`;
 const retroKeys=()=>'<p class="retro-key-guide">Tab: move focus · Enter: activate · Space: toggle</p>';
+const mapLegend=`<aside class="map-legend"><p class="kicker">Legend</p><ul class="list"><li><span class="legend-swatch" style="background:#2f7191"></span>Weather layer</li><li><span class="legend-swatch" style="background:#b86b3d"></span>Energy layer</li><li><span class="legend-swatch" style="background:#303e42"></span>Systems layer</li></ul><p class="small">Colours mark task layers in a schematic field, not geography.</p></aside>`;
 function studyPulse(weather,graph,systems){
  const w=section('weather','01 / Weather',weather,'weather-section');
  const e=section('energy','02 / Energy',graph,'energy-section');
@@ -67,7 +68,7 @@ function studyPulse(weather,graph,systems){
  case'book':body=`<div class="book-layout">${nav}${w}${e}${s}</div>`;break;
  case'register':body=`<div class="register-layout">${s}<div class="register-columns">${w}${e}</div></div>`;break;
  case'typewall':body=`<div class="typewall-layout">${w}<div class="typewall-data">${e}${s}</div></div>`;break;
- case'map':body=`<div class="spatial-layout">${nav}<div class="spatial-field">${w}${e}${s}</div></div><p class="small">Layout positions indicate task areas, not geographic locations.</p>`;break;
+ case'map':body=`<div class="spatial-layout">${nav}<div class="spatial-field">${w}${e}${s}</div>${mapLegend}</div><p class="small">Layout positions indicate task areas, not geographic locations.</p>`;break;
  case'sheets':body=`<div class="sheet-layout">${nav}<div class="sheet-main">${w}${e}</div><aside>${s}</aside></div>`;break;
  case'modules':body=`<div class="module-layout">${w}${e}${s}</div>`;break;
  case'cards':{const cards=[['Weather',w],['Systems',s],['Energy',e]];const i=((state.card%cards.length)+cards.length)%cards.length;
@@ -98,7 +99,7 @@ function studyArchive(rows,detail,f,count,items){
  case'marginalia':case'laboratory':case'register':body=`${controls}<div class="archive-register-layout"><div>${index}</div><aside>${record}</aside></div>`;break;
  case'quiet':case'handheld':case'ceremony':body=`<div class="archive-reading-layout">${controls}${record}${index}</div>`;break;
  case'stack':body=`${controls}<div class="archive-stack-layout">${index}${record}</div>`;break;
- case'map':body=`${controls}<div class="archive-spatial-layout">${index}${record}</div><p class="small">Record positions represent a collection layout, not geographic coordinates.</p>`;break;
+ case'map':body=`${controls}<div class="archive-spatial-layout">${index}${record}${mapLegend}</div><p class="small">Record positions represent a collection layout, not geographic coordinates.</p>`;break;
  case'montage':case'dispatch':case'typewall':body=`<div class="archive-dispatch-layout">${record}<div>${controls}${index}</div></div>`;break;
  case'cards':{const cards=items;if(!cards.length){body=`${controls}<p class="notice">No matching documents. Change the filters.</p>`;break;}
  const i=((state.card%cards.length)+cards.length)%cards.length;const d=cards[i];

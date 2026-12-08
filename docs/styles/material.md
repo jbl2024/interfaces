@@ -56,7 +56,7 @@ Subjective editorial assessment of these software implementations, not objective
 
 ## Palette
 
-`#eff0e7`, `#29372d`, `#405b36`, `#ffffff`
+`#faf8ff`, `#1c1b22`, `#4c5daa`, `#e1e3f8`
 
 ## Component guidance
 
