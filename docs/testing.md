@@ -22,6 +22,13 @@ Inspect typography, hierarchy, alignment, density, material cues and coherence. 
 
 ## Delivery verification
 
+### P2 priority styles: Swiss, Newspaper Editorial + stylesheet link fix (8 December 2026)
+
+- Bug fix: the 24 specimen pages of the six original styles (swiss, editorial, brutal, skeuo, retro, terminal) never linked `assets/studies.css`; the link is now added after `specimen.css` on all 24.
+- Swiss Style: Pulse now uses a 12-column grid with unequal spans (lead 5, energy 4, systems 3, collapsing to one column ≤760px); Archive rows align title and metadata in two columns; section titles are numbered (01 / …); red is reserved for the selection marker (a solid red square plus label on pressed controls) and the lead rule, not button fills.
+- Newspaper Editorial: The Daily is a broadsheet — column rule between article columns, larger lead headline and taller lead art, fine rules under each story; the travel notice is a typographic strip (2px top rule, bold) instead of a filled box; record detail gets a heavy top rule.
+- Browser-verified: all 24 affected routes clean (0 console/page errors), 0px overflow at 390px for swiss/editorial across the three apps, 6 previews re-captured 6/6, 7 tests pass.
+
 ### P2 priority styles: Ulm, ISOTYPE, Material, Post-Dashboard, Cartographic (8 December 2026)
 
 - Ulm School: signage-led wayfinding — pictogram tiles (sun / bolt / bars, drawn with CSS clip-path and gradients) on the contents route, dark sign-bar section titles, review palette `#f5f5ef/#20282b/#146a91/#d66a28`.
