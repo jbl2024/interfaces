@@ -25,8 +25,8 @@ class Elements(HTMLParser):
 class CollectionTests(unittest.TestCase):
     def test_inventory_and_profiles(self):
         styles = CATALOG['styles']
-        self.assertEqual(len(styles), 83)
-        self.assertEqual(len({s['id'] for s in styles}), 83)
+        self.assertEqual(len(styles), 84)
+        self.assertEqual(len({s['id'] for s in styles}), 84)
         profiles = json.loads((ROOT / 'assets/study-profiles.js').read_text().split(' = ', 1)[1].rstrip(';\n'))
         self.assertEqual(set(profiles), {s['id'] for s in styles[6:]})
         for style in styles:

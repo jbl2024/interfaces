@@ -1,6 +1,6 @@
 # Collections and Visual DNA
 
-The catalogue contains 83 implemented visual languages: the original six, all 74 additions from the expansion brief, and Borland / Turbo Vision, Atari ST / GEM and Windows 3.1. Every entry links to Pulse, The Daily, Archive and the twelve component categories. Classification describes the reference being interpreted; it does not certify the historical authenticity of the software.
+The catalogue contains 84 implemented visual languages: the original six, all 74 additions from the expansion brief, and Borland / Turbo Vision, Atari ST / GEM and Windows 3.1. Every entry links to Pulse, The Daily, Archive and the twelve component categories. Classification describes the reference being interpreted; it does not certify the historical authenticity of the software.
 
 ## Thematic collections
 
@@ -70,3 +70,7 @@ All plates are original vector composition studies. Operating-system, film, muse
 ## Further computer references
 
 Borland / Turbo Vision separates command strips, reading panes and dialogs. Atari ST / GEM separates a directory from an information window on an outlined green desktop. Windows 3.1 uses nested Program Manager-like groups, distinct from the Windows 95 specimen. The existing Amiga Workbench entry now explicitly interprets early Workbench drawers; it is not duplicated as a second generic Amiga style. All four keep the shared application actions and use original CSS and graphics.
+
+## Nosedive-inspired Pastel
+
+Added as a fiction-inspired interpretation, referencing the 2016 Black Mirror episode. Its seven DNA values are an initial, provisional single-assessor judgement of the software composition. The documented pastel/matte direction is separated from our original layouts. Its nearest contrast is Soft UI; the shared travel-notice scenario demonstrates the difference.

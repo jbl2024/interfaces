@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-08",
+  "style": "Nosedive-inspired Pastel",
+  "scope": "Four applications, single-component specimen, monograph and discovery integration",
+  "browser": "Chromium / installed Google Chrome",
+  "functionalAndResponsive": {
+    "style": "nosedive",
+    "errors": [],
+    "layouts": [
+      {
+        "app": "pulse",
+        "width": 1440,
+        "overflow": 0,
+        "h1": 1,
+        "emptyLinks": 0
+      },
+      {
+        "app": "pulse",
+        "width": 768,
+        "overflow": 0,
+        "h1": 1,
+        "emptyLinks": 0
+      },
+      {
+        "app": "pulse",
+        "width": 390,
+        "overflow": 0,
+        "h1": 1,
+        "emptyLinks": 0
+      },
+      {
+        "app": "daily",
+        "width": 1440,
+        "overflow": 0,
+        "h1": 1,
+        "emptyLinks": 0
+      },
+      {
+        "app": "daily",
+        "width": 768,
+        "overflow": 0,
+        "h1": 1,
+        "emptyLinks": 0
+      },
+      {
+        "app": "daily",
+        "width": 390,
+        "overflow": 0,
+        "h1": 1,
+        "emptyLinks": 0
+      },
+      {
+        "app": "archive",
+        "width": 1440,
+        "overflow": 0,
+        "h1": 1,
+        "emptyLinks": 0
+      },
+      {
+        "app": "archive",
+        "width": 768,
+        "overflow": 0,
+        "h1": 1,
+        "emptyLinks": 0
+      },
+      {
+        "app": "archive",
+        "width": 390,
+        "overflow": 0,
+        "h1": 1,
+        "emptyLinks": 0
+      },
+      {
+        "app": "system",
+        "width": 1440,
+        "overflow": 0,
+        "h1": 1,
+        "emptyLinks": 0
+      },
+      {
+        "app": "system",
+        "width": 768,
+        "overflow": 0,
+        "h1": 1,
+        "emptyLinks": 0
+      },
+      {
+        "app": "system",
+        "width": 390,
+        "overflow": 0,
+        "h1": 1,
+        "emptyLinks": 0
+      }
+    ],
+    "tasks": [
+      "pulse units / period / reset",
+      "daily open / return / save / search / empty / reset",
+      "archive inspect / save / search / category / sort / empty / reset",
+      "all twelve component categories / reset"
+    ],
+    "links": []
+  },
+  "keyboardContrastAndDiscovery": {
+    "checks": [
+      {
+        "app": "pulse",
+        "axe": []
+      },
+      {
+        "app": "daily",
+        "axe": []
+      },
+      {
+        "app": "archive",
+        "axe": []
+      },
+      {
+        "app": "system",
+        "axe": []
+      },
+      {
+        "app": "component",
+        "axe": []
+      },
+      {
+        "app": "monograph",
+        "axe": []
+      }
+    ],
+    "errors": []
+  },
+  "hostingAndMessageRegressions": {
+    "cases": [
+      {
+        "mode": "file",
+        "pair": "nosedive / soft-ui",
+        "result": "passed in both directions"
+      },
+      {
+        "mode": "file",
+        "pair": "nosedive / retro",
+        "result": "passed in both directions"
+      },
+      {
+        "mode": "file",
+        "pair": "nosedive / atompunk",
+        "result": "passed in both directions"
+      },
+      {
+        "mode": "HTTP subdirectory",
+        "pair": "nosedive / soft-ui",
+        "result": "passed in both directions"
+      },
+      {
+        "mode": "HTTP subdirectory",
+        "pair": "nosedive / retro",
+        "result": "passed in both directions"
+      },
+      {
+        "mode": "HTTP subdirectory",
+        "pair": "nosedive / atompunk",
+        "result": "passed in both directions"
+      }
+    ],
+    "httpApplications": 4,
+    "iframeHeight": {
+      "frame": 1178,
+      "content": 1178
+    },
+    "errors": [],
+    "external": []
+  },
+  "previewCaptures": {
+    "count": 4,
+    "viewport": [
+      1280,
+      800
+    ],
+    "savedDimensions": [
+      800,
+      500
+    ]
+  },
+  "standardLibraryTests": 7,
+  "limitations": [
+    "Cross-browser rendering is unverified.",
+    "Screen-reader and full accessibility audit are unverified.",
+    "axe-core 4.10.2 checks cover initial desktop states.",
+    "Visual DNA is a provisional single-assessor reading, not objective historical measurement."
+  ],
+  "revision": "Adapted from the user-supplied Nosedive Pulse screen study",
+  "exactReadings": "Today and Week: twelve exact values, matching totals within rounding; reset closes disclosure",
+  "visualReview": "Supplied reference and all four applications inspected at narrow and wide sizes"
+}

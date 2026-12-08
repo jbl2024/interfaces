@@ -59,7 +59,7 @@ button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}butto
 </style>
 </head>
 <body class="atompunk" data-style="atompunk" data-app="pulse">
-<nav class="spec-nav" aria-label="Specimen navigation"><a href="pulse-lcars.html" rel="prev">← LCARS-inspired Interfaces</a><a href="pulse-clinical-futurism.html" rel="next">Clinical Futurism →</a><a href="pulse-atompunk.html" aria-current="page">Pulse</a><a href="daily-atompunk.html">The Daily</a><a href="archive-atompunk.html">Archive</a><a href="system-atompunk.html">Design System</a><span class="pos">Atompunk · 40/83</span></nav>
+<nav class="spec-nav" aria-label="Specimen navigation"><a href="pulse-lcars.html" rel="prev">← LCARS-inspired Interfaces</a><a href="pulse-clinical-futurism.html" rel="next">Clinical Futurism →</a><a href="pulse-atompunk.html" aria-current="page">Pulse</a><a href="daily-atompunk.html">The Daily</a><a href="archive-atompunk.html">Archive</a><a href="system-atompunk.html">Design System</a><span class="pos">Atompunk · 40/84</span></nav>
 <main class="console" aria-label="Pulse Atomic Home Monitor, fictional instrument">
   <div class="shell">
     <header class="brand">
@@ -182,14 +182,20 @@ button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}butto
 /* Site integration: same postMessage contract as the apps.js specimens
    (laboratory synchronisation, scenarios, showroom stage height). */
 (()=>{
-  const origin=location.origin==='null'?'*':location.origin;
+  const origin=location.protocol==='file:'?'*':location.origin;
   const post=(type,data)=>{if(parent!==window)parent.postMessage(Object.assign({type},data),origin)};
   const report=()=>post('interfaces:height',{value:Math.ceil(Math.max(document.documentElement.scrollHeight,document.body?document.body.scrollHeight:0))});
   window.addEventListener('message',e=>{
+    if(e.source!==parent||(location.protocol==='file:'?e.origin!=='null':e.origin!==location.origin))return;
     const m=e.data;if(!m||typeof m!=='object')return;
     if(m.type==='interfaces:action'&&['reset','range','units','alerts'].includes(m.action)&&window.__atompunkDispatch){
-      window.__atompunkDispatch(m.action,m.value);report();post('interfaces:action',{action:m.action,value:m.value});
+      window.__atompunkDispatch(m.action,m.value);report();
     }
+  });
+  document.addEventListener('click',e=>{
+    const id=e.target.closest('button')?.id;
+    const actions={celsius:['units','c'],fahrenheit:['units','f'],range:['range',document.getElementById('range').getAttribute('aria-pressed')==='true'?'week':'today'],ack:['alerts',null],reset:['reset',null]};
+    if(actions[id]){const [action,value]=actions[id];post('interfaces:action',{action,value});report()}
   });
   window.addEventListener('resize',report);
   report();post('interfaces:ready',{});

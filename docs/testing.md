@@ -207,3 +207,17 @@ Implemented the review's P0 tier plus its §12 AGENTS.md rules:
 - Seven standard-library tests, JavaScript syntax and whitespace checks passed. Static discovery previews are regenerated for all four applications. Shared fixtures, local-file support, reset and the same-origin action contract are retained. The energy SVG now has a unit scale and accurate sample endpoints; component sorting reports actual ascending/descending order.
 
 - Final table-order follow-up: initial ascending order and both sort directions passed in all 83 Design System pages; affected previews recaptured at 1280×800 and resized to 800px.
+
+### Nosedive-inspired Pastel (8 December 2026)
+
+- Added a fiction-inspired pastel study with four application pages, a component specimen, monograph, eighteen-chapter guide and original SVG plate. The catalogue has 84 styles, 336 application specimens and 1,008 component combinations. Integrated selectors, catalogue/DNA row, showroom previews/matrix, component index, aliases, timeline, collection, counts and sitemap.
+- Direct-file Chromium: core tasks, search/empty states, save/reset and all twelve component categories passed. All four apps have one H1, no empty links or horizontal overflow at 390/768/1440px. Narrow/wide screenshots of every application were inspected; the lead-story composition and record-save alignment were refined after inspection.
+- Native keyboard units, story open/return, visible focus, modal Enter/Escape and focus return passed. Catalogue discovery, “Black Mirror” search, component iframe mounting, four no-JavaScript fallbacks and monograph reflow passed. axe-core 4.10.2 reports zero violations on all five specimen entries and the monograph in the tested desktop initial states.
+- Fixed direct-file message targets/origin validation and Atompunk's standalone action forwarding. Bidirectional comparison and HTTP/subdirectory results are recorded in `nosedive-verification-2026-12-08.json`.
+- Four 1280×800 previews captured and resized to 800×500. Seven standard-library tests, JavaScript syntax, local references and whitespace checks passed. Screen-reader and cross-browser checks remain unverified; no accessibility compliance is claimed.
+
+### Nosedive supplied-screen revision (8 December 2026)
+
+- Adapted the user-provided HTML study: continuous peach-to-lilac screen, white device rim, fine grain, thin system typography, ruled controls and profile-led Pulse. Extended the material to Daily, Archive and all twelve component categories; replaced the plate and four captured previews. The fixed 4.267 score is labelled fictional decoration and has no scoring action or effect on shared data.
+- Re-ran Chrome tasks and narrow/wide screenshot review for all four apps at 390/768/1440px: no horizontal overflow, one H1, no empty links or page errors. Native keyboard actions, modal focus return, discovery, no-JavaScript fallbacks and six bidirectional file/HTTP comparisons passed. axe-core reports zero violations in the six tested desktop initial pages; this does not establish accessibility compliance.
+- Checked Today/Week disclosure values against shared chart totals and reset closure. Seven repository tests, JS syntax and whitespace checks passed. Updated evidence: `nosedive-verification-2026-12-08.json`. Cross-browser and screen-reader testing remain unverified.

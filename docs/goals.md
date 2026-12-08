@@ -48,3 +48,7 @@ Every canonical style has an attributable introduction, visual and interaction g
 ## Additional computer-interface studies
 
 Borland / Turbo Vision, Atari ST / GEM and Windows 3.1 extend the collection to 83 styles, 332 application specimens and 996 component combinations. The existing Amiga Workbench interpretation now uses explicit drawer layouts. These studies preserve the domain contracts and modern keyboard access; they are not operating-system emulators.
+
+## Nosedive-inspired addition
+
+Nosedive-inspired Pastel adds one fiction-inspired study: 84 styles, 336 application specimens and 1,008 component combinations. It uses the four existing task contracts and adds no social-rating domain or external services.

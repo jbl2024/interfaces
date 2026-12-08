@@ -103,3 +103,5 @@ are covered by the unicode-range. Licenses, upstream URLs, font versions and fil
 Roboto Flex (§7.56) is substituted by Roboto; Open Sans (§7.55) by Lato; Noto Serif (§7.24) by the
 system serif; Web Brutalism keeps system fonts per §7.54. Substitutions are documented here rather than
 silently shipped.
+
+Nosedive-inspired Pastel uses the user-supplied system stack (Helvetica Neue / Clear Sans / Arial), without new embedded font assets. Availability and weight rendering depend on installed fonts; no episode typeface fidelity is claimed.

@@ -497,5 +497,9 @@ window.InterfacesStudies = {
       "archive": "Record groups",
       "daily": "The Daily"
     }
+  },
+  "nosedive": {
+    "name": "Nosedive-inspired Pastel",
+    "layout": "nosedive"
   }
 };

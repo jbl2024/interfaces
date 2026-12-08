@@ -6,7 +6,7 @@
     800
   ],
   "resizeMax": 800,
-  "captured": 332,
+  "captured": 4,
   "failed": 0,
   "note": "Static dev-time captures of fictional specimens; regenerate with --force after changing specimen rendering."
 }

@@ -95,3 +95,11 @@ The Design System now has a native twelve-section contents index, numbered compo
 The table component sorts numerical years in both directions and reports the current order. HyperCard's existing `card` action is now included in the child-frame message allowlist, so card-index navigation is forwarded in the laboratory. The supplied atompunk Pulse remains standalone. Visual DNA values have not been re-scored as part of this finishing pass; existing provisional assessments retain their documented limits.
 
 Per-style decisions and executed checks: `quality-review-2026-12-08.md` and `quality-checks-2026-12-08.json`.
+
+## Nosedive-inspired Pastel (8 December 2026)
+
+The 84th study uses `assets/nosedive.css` and a dedicated `nosedive` composition profile. Its Pulse, edition, catalogue and native component reference have independent task layouts. The selectors, contact sheets, matrix, static catalogue/DNA table, search aliases, thematic collection and timeline include the new study. Its typography follows the supplied system font stack; no dependencies or functional fixture domains were added.
+
+Direct-file messaging now tests `location.protocol === 'file:'`, because Chromium can expose `location.origin` as `file://` while serialising message origins as `null`. File frames use the wildcard target only in file mode and incoming shared-app messages still require the exact parent/source window. HTTP keeps the same-origin target and validation. Atompunk's standalone Pulse integration now forwards local button actions and does not echo remote actions, preserving bidirectional comparisons with the new study.
+
+Nosedive screen-study revision: Pulse follows the user-supplied framed profile screen, with a fixed explicitly fictional 4.267 decorative score. Shared readings and all semantic actions remain unchanged; an exact-values disclosure derives from the shared energy arrays. Daily, Archive and the component reference share the continuous screen material and understated controls while keeping their own task layouts.
