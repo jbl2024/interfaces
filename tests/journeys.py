@@ -138,6 +138,75 @@ def main():
         mob.goto(base + '/styles.html?q=memphis')
         assert mob.evaluate('document.documentElement.scrollWidth <= 390')
 
+
+        # Reviewer acceptance checklist (review §4): axis switches, return context, history, compare, keyboard.
+        page.goto(base + '/showroom.html?app=archive&collection=Forgotten+Computers')
+        page.locator('[data-app-section="archive"] .sheet-card[data-style="nextstep"] .sheet-thumb').click()
+        page.wait_for_url('**/showroom/archive-nextstep.html**')
+        assert 'return=' in page.url and 'Forgotten' in page.url  # return context carried
+        # switch style NeXTSTEP -> Macintosh without changing the application
+        page.locator('.spec-style-select').select_option('macintosh')
+        page.wait_for_url('**/showroom/archive-macintosh.html**')
+        assert 'archive-macintosh' in page.url and 'return=' in page.url
+        # switch application Archive -> Pulse without changing the style
+        page.locator('.spec-row-apps a', has_text='Pulse').click()
+        page.wait_for_url('**/showroom/pulse-macintosh.html**')
+        # open the monograph (style notes), then return to the filtered showroom
+        page.locator('.spec-links a', has_text='Style notes').click()
+        page.wait_for_url('**/styles/macintosh.html**')
+        page.locator('.back a').click()
+        page.wait_for_url('**/showroom.html**')
+        assert 'collection=Forgotten+Computers' in page.url and 'app=archive' in page.url
+        # browser Back restores the filtered list and scroll position
+        page.evaluate('window.scrollTo(0, 600)')
+        page.goto(base + '/styles/memphis.html')
+        page.go_back()
+        page.wait_for_timeout(400)
+        assert 'collection=Forgotten+Computers' in page.url
+        assert page.evaluate('window.scrollY') > 0  # scroll position restored
+        # preconfigured comparison: Memphis vs ISOTYPE, sync, scenario, reset
+        page.goto(base + '/laboratory.html?app=pulse&left=memphis&right=isotype')
+        lf, rf = page.frame_locator('#left-frame'), page.frame_locator('#right-frame')
+        rf.get_by_text('12°C', exact=True).wait_for()
+        lf.get_by_role('button', name='°F', exact=True).click()
+        rf.get_by_text('54°F', exact=True).wait_for()  # synchronised
+        page.locator('#lab-scenario').select_option('week')
+        lf.get_by_text('Week sample').first.wait_for()
+        rf.get_by_text('Week sample').first.wait_for()  # scenario applied to both
+        page.locator('#lab-reset').click()
+        rf.get_by_text('12°C', exact=True).wait_for()
+        # share URL restores configuration in a fresh tab
+        share_url = page.url
+        pg2 = browser.new_page(viewport={'width': 1440, 'height': 900})
+        pg2.goto(share_url)
+        assert pg2.locator('#left-style').input_value() == 'memphis'
+        assert pg2.locator('#right-style').input_value() == 'isotype'
+        pg2.frame_locator('#right-frame').get_by_text('12°C', exact=True).wait_for()
+        pg2.close()
+        # display modes at three widths
+        for w in (390, 768, 1440):
+            vp = browser.new_page(viewport={'width': w, 'height': 900})
+            vp.goto(base + '/laboratory.html?app=pulse&left=swiss&right=brutal')
+            vp.wait_for_timeout(300)
+            vp.locator('#view-left').click()
+            assert vp.locator('.compare.show-left').count() == 1
+            assert 'display=left' in vp.url
+            vp.close()
+        # keyboard: tab through the specimen toolbar, activate a link with Enter
+        page.goto(base + '/showroom/pulse-memphis.html')
+        page.keyboard.press('Tab')  # skip link
+        focused = []
+        for _ in range(12):
+            fid = page.evaluate('document.activeElement && (document.activeElement.className || document.activeElement.tagName)')
+            focused.append(str(fid))
+            if 'spec-style-select' in ' '.join(focused):
+                break
+            page.keyboard.press('Tab')
+        assert any('spec-style-select' in f for f in focused), focused
+        # embed mode: no publication nav inside the frame document
+        page.goto(base + '/showroom/pulse-memphis.html?embed=1')
+        assert page.locator('.spec-nav').count() == 0
+
         # Storage disabled: browse and deep links still work.
         ctx = browser.new_context(viewport={'width': 1440, 'height': 900}, storage_state=None)
         ctx.add_init_script('Object.defineProperty(window, "sessionStorage", { get() { throw new Error("blocked"); } });')

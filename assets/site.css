@@ -154,3 +154,7 @@ body.workspace .intro .action{margin-left:auto}
   .page-monograph .contents-rail{border-top:1px solid var(--rule);padding-top:.8rem}
   .page-monograph .contents-rail ul{display:flex;flex-wrap:wrap;gap:.3rem 1rem}
 }
+
+/* Thematic collections: curated selection first, full index behind a disclosure. */
+.collection-full-index{margin:1rem 0}
+.collection-full-index summary{cursor:pointer;font-size:.85rem;font-weight:bold}

@@ -421,8 +421,8 @@ if ($('hero-style')) {
 {
   const st = document.querySelector('.mast-stats');
   if (st && C.styles && C.styles.length) {
-    const langs = C.styles.length, appN = Object.keys(C.apps).length;
-    st.textContent = `${langs} design languages · ${langs * appN} working interfaces`;
+    const langs = C.styles.length;
+    st.textContent = `${langs} design languages · ${langs * 3} application specimens · ${langs} design systems`;
   }
 }
 
