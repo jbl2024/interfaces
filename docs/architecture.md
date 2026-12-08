@@ -24,7 +24,7 @@ No framework, bundler, dependency manager, runtime fetch or application server. 
 
 ## Navigation model
 
-Global navigation exposes four doors plus search: **Explore** (`styles.html`), **Showroom** (`showroom.html`), **Compare** (`laboratory.html`, titled “The laboratory”), **Journal** (`journal.html`) and **Search** (`search.html`). The masthead wordmark is the home link. Legacy destinations — Collections (the eight rooms), Timeline and the component Specimens book — remain as routes, linked from the Explore page and the footer of every page. `aria-current="page"` marks the active door. Visitors' context is Style × Object × Mode: changing one coordinate preserves the others, and meaningful navigation state lives in the URL (`?app=&style=&viewport=`, `?app=&left=&right=&width=&scenario=`, `?collection=&q=`).
+Global navigation exposes four doors plus search: **Collection** (`styles.html`), **Showroom** (`showroom.html`), **Compare** (`laboratory.html`, titled “The laboratory”), **Journal** (`journal.html`) and **Search** (`search.html`). The masthead wordmark is the home link. Legacy destinations — Collections (the eight rooms), Timeline and the component Specimens book — remain as routes, linked from the Collection page and the footer of every page. `aria-current="page"` marks the active door. Visitors' context is Style × Object × Mode: changing one coordinate preserves the others, and meaningful navigation state lives in the URL (`?app=&style=&viewport=`, `?app=&left=&right=&width=&scenario=`, `?collection=&q=`).
 
 ## Expanded collection composition
 

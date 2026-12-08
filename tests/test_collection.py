@@ -66,9 +66,7 @@ class CollectionTests(unittest.TestCase):
         # Four-door navigation model on every editorial page.
         for page in list(ROOT.glob('*.html')) + list((ROOT / 'styles').glob('*.html')) + list((ROOT / 'journal').glob('*.html')):
             src = page.read_text()
-            # The homepage labels the catalogue door "Collection" (homepage spec); other pages keep "Explore".
-            first = 'Collection' if page.name == 'index.html' else 'Explore'
-            for label in [first, 'Showroom', 'Compare', 'Journal', 'Search']:
+            for label in ['Collection', 'Showroom', 'Compare', 'Journal', 'Search']:
                 self.assertIn(f'>{label}</a>', src, msg=str(page))
         # DNA governance metadata.
         self.assertEqual(CATALOG['dnaMeta']['status'], 'provisional')

@@ -24,6 +24,8 @@ Inspect typography, hierarchy, alignment, density, material cues and coherence. 
 
 ### Homepage redesign (8 December 2026, interfaces-homepage-spec.md)
 
+- Follow-up: the catalogue door label "Collection" (introduced on the homepage by the spec) is now used on all 98 editorial pages for a consistent menu; the nav test expects "Collection" everywhere.
+
 - New composition on `index.html` (scoped to `body.home`): compact left-aligned masthead (wordmark left, catalogue counts right, tagline removed), single-row nav with the catalogue door labelled "Collection" on the homepage only, then four sections — 01 Working interfaces (h1 "Pulse", factual lede, existing left-style select, two equal 16:10 preview stages using the captured `assets/previews/pulse-<id>.png` with `object-fit: contain`, captions and "Open live specimen" links beneath each), 02 Applications (three text links), 03 From the collection (six original SVG plates in 4:3 contain stages with collection names and factual descriptions), 04 Journal (two entries with factual summaries). Promotional hero and lower comparison block removed; footer slogan replaced. Counts derived from the catalogue in `site.js`.
 - Selector behaviour verified in Chromium: left select updates preview image, caption, accessible name, live href and laboratory compare href; right preview unchanged; Swiss/Giscardpunk/Typographic Maximalism tested. Single page h1. 0px horizontal overflow at 1280/768/390/320; 0 console/page errors; at 1440×900 the masthead, controls and both preview stages fit the initial viewport. 7 tests pass (nav-label assertion updated for the homepage "Collection" label).
 
@@ -79,7 +81,7 @@ Inspect typography, hierarchy, alignment, density, material cues and coherence. 
 
 Implemented the review's P0 tier plus its §12 AGENTS.md rules:
 
-- Global navigation is now four doors plus search (Explore / Showroom / Compare / Journal / Search) on all 97 editorial pages, with `aria-current` preserved; legacy routes (Collections, Timeline, component Specimens) remain linked from the Explore page and every footer. Existing paths are unchanged.
+- Global navigation is now four doors plus search (Collection / Showroom / Compare / Journal / Search) on all 97 editorial pages, with `aria-current` preserved; legacy routes (Collections, Timeline, component Specimens) remain linked from the Collection page and every footer. Existing paths are unchanged.
 - `showroom.html` leads with a static contact sheet of all 249 application specimens (`assets/previews/<app>-<style>.png`, lazy-loaded, fixed dimensions) with per-card Open and Compare links; app tabs and a style filter enhance it via `site.js`; the live stage stores `app`, `style` and `viewport` in the URL; the 83 × 3 matrix is a collapsed alternate view whose links carry descriptive accessible names. Every `showroom/*.html` page has a static `<noscript>` fallback with a preview image, the fictional fixtures/tasks and links. Previews are captured by the dev-only `tools/capture_previews.py` (stdlib + headless Chrome CLI; 249/249 captured, 0 failures).
 - `laboratory.html` keeps app/left/right/scenario/swap/viewport/reset/sync/share first-view; grid overlay and the accent experiment moved into an Inspect panel; named scenario presets send the same allowlisted semantic actions to both frames; the status line reports readiness and sync mode.
 - Search groups results by kind and matches `aliases` in `catalog.js` (“Minitel” → Giscardpunk, “Dieter Rams” → Braun, “Win 3.1” → Windows 3.1).

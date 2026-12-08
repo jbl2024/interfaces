@@ -21,7 +21,7 @@ System fonts are an intentional offline choice for the publication. Giscardpunkâ
 ## 2. Layout and navigation
 
 - Responsive shell, max width 1320px, fluid horizontal margins. Editorial home uses an asymmetric two-column feature, collection of three columns and split editorial sections. Collapse to two columns then one on small screens.
-- Global masthead and navigation remain consistent: four doors (Explore, Showroom, Compare, Journal) plus Search; legacy routes (Collections, Timeline, component Specimens) stay reachable from the Explore page and the footer. Standalone specimens are independent and provide an exit link.
+- Global masthead and navigation remain consistent: four doors (Collection, Showroom, Compare, Journal) plus Search; legacy routes (Collections, Timeline, component Specimens) stay reachable from the Collection page and the footer. Standalone specimens are independent and provide an exit link.
 - Each primary article has a stable local HTML URL. Catalogue and lab selections are shareable through query parameters where supported by browser history.
 - Prefer native HTML links and forms. Ensure keyboard navigation, visible focus, semantic landmarks and skip link.
 - Motion is minimal; reduced-motion preference is respected. No parallax or scroll hijacking.
