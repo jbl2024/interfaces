@@ -51,7 +51,7 @@ are covered by the unicode-range. Licenses, upstream URLs, font versions and fil
 | HyperCard | IBM Plex Sans, Space Mono | IBM Plex Sans | — | Space Mono |
 | Cassette Futurism | Rajdhani, Share Tech Mono, VT323 | Share Tech Mono | Rajdhani | — |
 | Space Age Modernism | Jost, Michroma | Jost | Michroma | — |
-| Corporate Dystopian | IBM Plex Sans, Barlow Condensed | IBM Plex Sans | Barlow Condensed | — |
+| Corporate Dystopian | Local system stacks | Helvetica Neue / Arial | Same housing stack | Courier New / monospace |
 | Cyberpunk | Oxanium, Rajdhani, IBM Plex Mono | Rajdhani | Oxanium | IBM Plex Mono |
 | Solarpunk | Manrope, Fraunces | Manrope | Fraunces | — |
 | LCARS-inspired Interfaces | Barlow Condensed, Antonio | Barlow Condensed | Antonio | — |

@@ -115,3 +115,7 @@ The five Memphis entry points load `assets/memphis.css` last. `memphisPulse()` a
 ## Isotype supplied-plate revision (8 December 2026)
 
 The five Isotype entry points load `assets/isotype.css` last. Dedicated renderers in `apps.js` translate the supplied plate into the existing four applications and standalone components. `isotypePicto()` emits original inline SVG silhouettes and unique clip IDs; no runtime fetch is needed. Pulse keeps canonical raw readings as integer thousandths, groups them in threes and displays exact values beside equal-sized pictograms. Archive and Daily tally only visible results; native controls and all action messages remain shared. The completion demo updates its pictorial scale from the native range input. The publication shell is unchanged.
+
+## Corporate Dystopian supplied workstation (8 December 2026)
+
+The five Corporate Dystopian entry points load `assets/corporate-dystopian.css` last. `corporateFrame()` wraps dedicated application contents in the supplied housing/display/deck structure. Pulse, Archive, Daily and the control manual keep shared domain state, native demo handlers and frame messaging. `corporateValues()` preserves canonical readings as integer thousandths of kWh; the chart and visible matrix derive from the same values. Action and section-link keys have real destinations; no session, permission or telemetry state is introduced. The outer `.wrap` has no viewport-linked minimum height, avoiding iframe-height feedback.

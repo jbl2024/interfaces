@@ -1,0 +1,63 @@
+{
+  "browser": "Local Chrome / Playwright",
+  "checks": [
+    "file:///Users/jbl2024/jbl42/interfaces Pulse canonical fixtures, chart, matrix, keyboard and reset",
+    "file:///Users/jbl2024/jbl42/interfaces archive core tasks",
+    "file:///Users/jbl2024/jbl42/interfaces all 12 components and reset",
+    "file:///Users/jbl2024/jbl42/interfaces responsive and semantic checks",
+    "file:///Users/jbl2024/jbl42/interfaces archive bidirectional lab actions",
+    "file:///Users/jbl2024/jbl42/interfaces Pulse bidirectional lab actions",
+    "file:///Users/jbl2024/jbl42/interfaces stable showroom iframe height",
+    "http://127.0.0.1:58123/nested Pulse canonical fixtures, chart, matrix, keyboard and reset",
+    "http://127.0.0.1:58123/nested archive core tasks",
+    "http://127.0.0.1:58123/nested all 12 components and reset",
+    "http://127.0.0.1:58123/nested responsive and semantic checks",
+    "http://127.0.0.1:58123/nested archive bidirectional lab actions",
+    "http://127.0.0.1:58123/nested Pulse bidirectional lab actions",
+    "http://127.0.0.1:58123/nested stable showroom iframe height",
+    "all 12 standalone components at 390px"
+  ],
+  "axe": [
+    {
+      "base": "file:///Users/jbl2024/jbl42/interfaces",
+      "app": "pulse",
+      "violations": []
+    },
+    {
+      "base": "file:///Users/jbl2024/jbl42/interfaces",
+      "app": "daily",
+      "violations": []
+    },
+    {
+      "base": "file:///Users/jbl2024/jbl42/interfaces",
+      "app": "archive",
+      "violations": []
+    },
+    {
+      "base": "file:///Users/jbl2024/jbl42/interfaces",
+      "app": "system",
+      "violations": []
+    },
+    {
+      "base": "http://127.0.0.1:58123/nested",
+      "app": "pulse",
+      "violations": []
+    },
+    {
+      "base": "http://127.0.0.1:58123/nested",
+      "app": "daily",
+      "violations": []
+    },
+    {
+      "base": "http://127.0.0.1:58123/nested",
+      "app": "archive",
+      "violations": []
+    },
+    {
+      "base": "http://127.0.0.1:58123/nested",
+      "app": "system",
+      "violations": []
+    }
+  ],
+  "errors": []
+}
