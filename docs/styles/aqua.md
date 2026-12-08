@@ -40,6 +40,11 @@ Single source of truth: the custom-property block `.aqua` in `assets/studies.css
 
 ## Layout and composition
 
+**Supplied Pulse revision (8 December 2026):** only `pulse-aqua.html` loads `assets/aqua.css` last. `aquaPulse()` adapts the supplied `aqua-pulse.html`: original SVG ribbon wallpaper, pinstriped window, gel tabs, native radio units and notice checkbox, glossy service icons and table. System Lucida Grande / Lucida Sans Unicode / Lucida Sans / Verdana / Arial follow the reference; no Apple assets or font files are added. Companion applications retain their existing layouts.
+
+Close, Done and minimise hide the window and focus Open Pulse; restore returns focus to Zoom. Zoom changes the available window width. These window states are local presentation state; reset restores the default size and all canonical fixture controls. Units, periods, notice and reset keep shared semantic action messaging. Weekly readings use the canonical twelve illustrative intervals instead of the supplied seven-day series. Exact values derive from the same data as bar heights. The desktop has no viewport-linked minimum height, avoiding iframe-height feedback. The nearest contrast is Classic Macintosh: compare the same period task to see Aqua’s gel tab and colour readout against the earlier monochrome desktop study.
+
+
 **Collection finishing pass (8 December 2026):** pinstriped framing around white content wells, gel only on controls. The canonical finishing rules live in `assets/refinements.css`, linked after the existing specimen styles. The reference app has a working twelve-section index, numbered component headings and explicit reset. Shared fixture actions remain in `assets/apps.js`; the publication shell is unaffected.
 
 - Composition profile: `inspector` (entry `aqua` in `assets/study-profiles.js`).
@@ -113,7 +118,7 @@ Apply the glossy treatment to controls, not long text. Native controls, visible 
 
 ## Application translations
 
-Pulse distributes information across three named work windows. Archive separates document objects from inspection. The Daily places selection in a command area beside a reading window.
+Pulse uses a pinstriped household window with a weather group, tabbed energy pane and service register on a blue desktop. Archive separates document objects from inspection. The Daily places selection in a command area beside a reading window.
 
 The Design System page (`showroom/system-aqua.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
