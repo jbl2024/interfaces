@@ -22,6 +22,11 @@ Inspect typography, hierarchy, alignment, density, material cues and coherence. 
 
 ## Delivery verification
 
+### Homepage redesign (8 December 2026, interfaces-homepage-spec.md)
+
+- New composition on `index.html` (scoped to `body.home`): compact left-aligned masthead (wordmark left, catalogue counts right, tagline removed), single-row nav with the catalogue door labelled "Collection" on the homepage only, then four sections — 01 Working interfaces (h1 "Pulse", factual lede, existing left-style select, two equal 16:10 preview stages using the captured `assets/previews/pulse-<id>.png` with `object-fit: contain`, captions and "Open live specimen" links beneath each), 02 Applications (three text links), 03 From the collection (six original SVG plates in 4:3 contain stages with collection names and factual descriptions), 04 Journal (two entries with factual summaries). Promotional hero and lower comparison block removed; footer slogan replaced. Counts derived from the catalogue in `site.js`.
+- Selector behaviour verified in Chromium: left select updates preview image, caption, accessible name, live href and laboratory compare href; right preview unchanged; Swiss/Giscardpunk/Typographic Maximalism tested. Single page h1. 0px horizontal overflow at 1280/768/390/320; 0 console/page errors; at 1440×900 the masthead, controls and both preview stages fit the initial viewport. 7 tests pass (nav-label assertion updated for the homepage "Collection" label).
+
 ### P2 DNA re-scoring round v2 (8 December 2026)
 
 - The eleven P2-reworked styles were re-scored against their rendered specimens and now carry `version: 2, status: rescored` in the new `dnaMeta.review` map of `assets/catalog.js`, with a note per style; catalogue vectors, static monograph meter tables and guide DNA tables were updated together. The Ulm/ISOTYPE duplicated vector is broken. The showroom Inspect panel and the catalogue CSV export read the review map (`rescored v2` vs `provisional v1`).
