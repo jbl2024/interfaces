@@ -1,0 +1,21 @@
+{
+  "checks": [
+    {
+      "width": 390,
+      "tasks": "pass",
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "tasks": "pass",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "tasks": "pass",
+      "overflow": false
+    }
+  ],
+  "fileComparison": "pass",
+  "pageErrors": []
+}

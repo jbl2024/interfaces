@@ -156,3 +156,7 @@ Giscardpunk companions use `giscardArchive()`, `giscardDaily()` and `giscardSyst
 ## Bauhaus supplied composition (9 December 2026)
 
 All five entries load `assets/bauhaus.css` last. Dedicated Pulse, Archive, Daily and component renderers adapt the supplied geometric sheet while retaining shared fixtures, semantic actions, native demo handlers and comparison messaging. Pulse’s chart, exact table and peak use the canonical twelve-reading arrays; weekly data remains explicitly illustrative. System font fallbacks and original inline SVG/CSS require no network resources. Specimen navigation remains outside the sheet.
+
+## Editorial supplied edition (9 December 2026)
+
+All five editorial entries load `assets/editorial.css` last. Dedicated renderers adapt the supplied masthead, lead/deck hierarchy, ruled data desk and digest to all application contracts. `editorialChart()` and its exact table use canonical twelve-reading data; weekly data remains explicitly illustrative. Native filters, selection, saving, reset, component handlers and comparison messaging remain shared. System typography and original inline SVG/CSS require no external resources. The publication shell and neutral specimen navigation remain isolated.

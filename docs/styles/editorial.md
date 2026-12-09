@@ -3,7 +3,7 @@
 **Classification:** Design tradition · Print tradition · digital adaptation
 **Family:** Publishing · **Collections:** Foundations
 **Specimens:** `showroom/pulse-editorial.html` · `showroom/daily-editorial.html` · `showroom/archive-editorial.html` · `showroom/system-editorial.html` (all twelve component categories on one page) · `showroom/component-editorial.html?component=<category>`
-**Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.editorial`; canonical composition profile `base specimen layout` (`assets/study-profiles.js`).
+**Styles:** `assets/specimen.css` + `assets/studies.css` + `assets/refinements.css` + `assets/editorial.css`, scoped to `body.editorial`; canonical composition profile `base specimen layout` (`assets/study-profiles.js`).
 
 ## Overview
 
@@ -13,32 +13,37 @@ A way of arranging information through the language of publishing: mastheads, he
 
 ## Design tokens
 
-Single source of truth: the custom-property block `.editorial` in `assets/specimen.css`. Components must consume these variables, not hardcoded values.
+Current overrides live in `assets/editorial.css`, loaded after the legacy defaults in `assets/specimen.css`. Components must consume these variables, not hardcoded values.
 
 | Token | Value | Role |
 |---|---|---|
-| `--accent` | `#75503a` | Accent: selection, primary actions, emphasis |
+| `--accent` | `#8d3027` | Accent: selection, primary actions, emphasis |
 | `--bg` | `#faf7ee` | Page background |
-| `--edge` | `#b9afa0` | Borders, rules, separators |
+| `--edge` | `#c8c0b4` | Borders, rules, separators |
 | `--fg` | `#23201c` | Primary text and foreground |
-| `--focus` | `#75503a` | Keyboard focus ring colour |
-| `--font` | `'Source Sans 3', Arial, Helvetica, sans-serif` | Body font stack |
-| `--font-display` | `'Newsreader', Georgia, 'Times New Roman', serif` | Display / heading font stack |
+| `--focus` | `#286585` | Keyboard focus ring colour |
+| `--font` | `Georgia, 'Times New Roman', serif` | Body font stack |
+| `--font-display` | `var(--font)` | Display / heading font stack |
 | `--on-accent` | `white` | Text/icon colour on accent fills |
 | `--surface` | `#faf7ee` | Panel / raised surface |
 
-**Palette:** `#faf7ee`, `#23201c`, `#75503a`, `#c8c0b4`
+**Palette:** `#faf7ee`, `#23201c`, `#8d3027`, `#c8c0b4`
 
 ## Typography
 
-- **Body:** `--font` = `'Source Sans 3', Arial, Helvetica, sans-serif`
-- **Display/headings:** `--font-display` = `'Newsreader', Georgia, 'Times New Roman', serif`
+- **Body:** `--font` = `Georgia, 'Times New Roman', serif`
+- **Display/headings:** `--font-display` = `var(--font)`
 - Base sizes: finished specimens `16px/1.55`; individual reading surfaces retain style-specific measures (see `assets/specimen.css` / `assets/studies.css` `body` rules).
-- Faces are self-hosted WOFF2 (latin subset) under `assets/fonts/`, declared in `assets/fonts/fonts.css`; licences and provenance are in each family directory and `docs/fonts.md`. No font is fetched from the network at runtime.
+- The current study uses system serif reading faces and Arial utility labels. No font is fetched from the network at runtime.
 
 ## Layout and composition
 
-**Collection finishing pass (8 December 2026):** a broadsheet with genuine lead, digest and reading columns. The canonical finishing rules live in `assets/refinements.css`, linked after the existing specimen styles. The reference app has a working twelve-section index, numbered component headings and explicit reset. Shared fixture actions remain in `assets/apps.js`; the publication shell is unaffected.
+**Supplied revision (9 December 2026):** all five entries load `assets/editorial.css` last. Dedicated renderers adapt `editorial-pulse.html`: a centred serif masthead, section index, transport lead, weather column, energy data desk, service digest, ruled controls and fine/double rules. System Georgia / Times New Roman and Arial follow the reference; the original hatched weather symbol and service drawings remain inline SVG. No external assets or runtime dependency are added. The neutral navigation stays outside the edition.
+
+Pulse keeps the canonical twelve-reading arrays. Its weekly view is explicitly an illustrative interval sample rather than the supplied seven-day series. Bars, chart description, peak and exact readings derive from the same data; reset closes the disclosure. Archive, Daily and component layouts retain native task controls and share the same typographic hierarchy. The nearest contrast is Swiss: compare the same energy-period task to see the editorial headline/deck hierarchy against the Swiss numeric grid.
+
+
+**Earlier collection finishing pass (superseded by the supplied revision):** a broadsheet with genuine lead, digest and reading columns. The canonical finishing rules live in `assets/refinements.css`, linked after the existing specimen styles. The reference app has a working twelve-section index, numbered component headings and explicit reset. Shared fixture actions remain in `assets/apps.js`; the publication shell is unaffected.
 
 - Composition profile: `base specimen layout` — the original six styles use the base specimen layout in `assets/specimen.css`.
 - Base container: `.study .wrap` — `max-width:1180px;padding:clamp(16px,3vw,40px)` (mobile `padding:16px` under 520px).
@@ -110,7 +115,7 @@ Use legible links, section navigation and discreet utility controls. Keep the re
 
 ## Application translations
 
-The Daily becomes a proper front page with a lead and a secondary news column. Pulse reads as a daily briefing with a weather lead and a tabular digest. Archive behaves like an annotated bibliography.
+Pulse leads with the transport disruption beside weather, followed by an energy data desk and service digest. The Daily presents a lead story beside a secondary news column. Archive pairs an annotated bibliography with catalogue notes. Design System uses a reference edition with a numbered contents index and working studies.
 
 The Design System page (`showroom/system-editorial.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
