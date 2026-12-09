@@ -3,44 +3,49 @@
 **Classification:** Historical reference · 1919–1933 school reference
 **Family:** Modernism · **Collections:** Systems of Order
 **Specimens:** `showroom/pulse-bauhaus.html` · `showroom/daily-bauhaus.html` · `showroom/archive-bauhaus.html` · `showroom/system-bauhaus.html` (all twelve component categories on one page) · `showroom/component-bauhaus.html?component=<category>`
-**Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.bauhaus`; canonical composition profile `modules` (`assets/study-profiles.js`).
+**Styles:** `assets/specimen.css` + `assets/studies.css` + `assets/refinements.css` + `assets/bauhaus.css`, scoped to `body.bauhaus`; canonical composition profile `modules` (`assets/study-profiles.js`).
 
 ## Overview
 
 Elementary geometry, functional typography and a limited primary-colour palette.
 
-A contemporary software interpretation. Build from elementary parts. Use a large circular reading, a square energy plot and a narrow status strip.
+A contemporary software interpretation. Build from elementary parts. A yellow circular weather field, black energy plane and ruled service register give each task a distinct geometric role.
 
 Elementary geometry can give unlike tasks recognisable roles. Here the circle carries one weather reading, the square holds an energy plot and the narrow strip holds status. Shape establishes ownership before colour is applied.
 
 ## Design tokens
 
-Single source of truth: the custom-property block `.bauhaus` in `assets/studies.css`. Components must consume these variables, not hardcoded values.
+Current overrides live in `assets/bauhaus.css`, loaded after the legacy defaults in `assets/studies.css`. Components must consume these variables, not hardcoded values.
 
 | Token | Value | Role |
 |---|---|---|
-| `--accent` | `#b32c20` | Accent: selection, primary actions, emphasis |
-| `--bg` | `#f0e9d8` | Page background |
-| `--edge` | `#1c2023` | Borders, rules, separators |
-| `--fg` | `#1c2023` | Primary text and foreground |
-| `--focus` | `#902f20` | Keyboard focus ring colour |
-| `--font` | `'Barlow', Arial, Helvetica, sans-serif` | Body font stack |
-| `--font-display` | `'Jost', Arial, Helvetica, sans-serif` | Display / heading font stack |
+| `--accent` | `#b62e25` | Accent: selection, primary actions, emphasis |
+| `--bg` | `#eee8d9` | Page background |
+| `--edge` | `#202321` | Borders, rules, separators |
+| `--fg` | `#202321` | Primary text and foreground |
+| `--focus` | `#385c85` | Keyboard focus ring colour |
+| `--font` | `'Century Gothic', 'Avenir Next', 'Futura', Arial, sans-serif` | Body font stack |
+| `--font-display` | `var(--font)` | Display / heading font stack |
 | `--on-accent` | `#ffffff` | Text/icon colour on accent fills |
-| `--surface` | `#f8f2e4` | Panel / raised surface |
+| `--surface` | `#eee8d9` | Panel / raised surface |
 
-**Palette:** `#f0e9d8`, `#1c2023`, `#b32c20`, `#f8f2e4`
+**Palette:** `#eee8d9`, `#202321`, `#b62e25`, `#eee8d9`
 
 ## Typography
 
-- **Body:** `--font` = `'Barlow', Arial, Helvetica, sans-serif`
-- **Display/headings:** `--font-display` = `'Jost', Arial, Helvetica, sans-serif`
+- **Body:** `--font` = `'Century Gothic', 'Avenir Next', 'Futura', Arial, sans-serif`
+- **Display/headings:** `--font-display` = `var(--font)`
 - Base sizes: finished specimens `16px/1.55`; individual reading surfaces retain style-specific measures (see `assets/specimen.css` / `assets/studies.css` `body` rules).
-- Faces are self-hosted WOFF2 (latin subset) under `assets/fonts/`, declared in `assets/fonts/fonts.css`; licences and provenance are in each family directory and `docs/fonts.md`. No font is fetched from the network at runtime.
+- The current study uses system font fallbacks. The supplied original Pulse wordmark is inline SVG. No font is fetched from the network at runtime.
 
 ## Layout and composition
 
-**Collection finishing pass (8 December 2026):** circle, plane and linear counterpoint across tasks. The canonical finishing rules live in `assets/refinements.css`, linked after the existing specimen styles. The reference app has a working twelve-section index, numbered component headings and explicit reset. Shared fixture actions remain in `assets/apps.js`; the publication shell is unaffected.
+**Supplied revision (9 December 2026):** all five entry points load `assets/bauhaus.css` last. `bauhausPulse()` adapts `bauhaus-pulse.html`: an original lowercase SVG wordmark, a yellow circular weather field with black quarter and rain symbol, circular unit keys, a black electricity plane and a geometric service register. The circle’s readings scale to their own container. System Century Gothic / Avenir Next / Futura / Arial follow the reference. SVG symbols and CSS geometry require no downloaded assets. The neutral specimen navigation stays outside the sheet.
+
+All four apps retain shared state, fixtures and native actions. The weekly view keeps twelve illustrative intervals rather than the supplied seven-day series. Chart bars, peak and exact readings derive from the same array; reset closes the disclosure. Archive uses query/inspection beside a dark register. The Daily pairs a yellow edition disc with a dark lead and ruled digest. Design System and standalone components share numbered working modules. The nearest contrast is Swiss: compare the same period task to see Bauhaus’s circle and inverse energy plane against Swiss’s numeric grid on one paper surface.
+
+
+**Earlier collection finishing pass (superseded by the supplied revision):** circle, plane and linear counterpoint across tasks. The canonical finishing rules live in `assets/refinements.css`, linked after the existing specimen styles. The reference app has a working twelve-section index, numbered component headings and explicit reset. Shared fixture actions remain in `assets/apps.js`; the publication shell is unaffected.
 
 - Composition profile: `modules` (entry `bauhaus` in `assets/study-profiles.js`).
 - Base container: `.study .wrap` — `max-width:1180px;padding:clamp(16px,3vw,40px)` (mobile `padding:16px` under 520px).
@@ -97,7 +102,7 @@ Build from elementary parts. Geometry separates tasks; it must not replace label
 
 ## Visual grammar
 
-Use a large circular reading, a square energy plot and a narrow status strip.
+A yellow circular weather field, black energy plane and ruled service register give each task a distinct geometric role.
 
 ## Interaction
 
@@ -113,7 +118,7 @@ Geometry separates tasks; it must not replace labels. Native controls, visible k
 
 ## Application translations
 
-Pulse gives weather more area than the energy and status modules. Archive divides its collection field from inspection. The Daily gives the lead story a larger module than secondary stories.
+Pulse pairs a circular weather reading with a dark energy panel and a geometric service register. Archive separates query controls and blue inspection from a dark record register. The Daily pairs an edition disc with a lead reading panel and ruled digest. Design System uses a numbered index and working control studies.
 
 The Design System page (`showroom/system-bauhaus.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 

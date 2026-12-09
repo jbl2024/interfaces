@@ -152,3 +152,7 @@ Only Pulse loads `assets/swiss.css`; `swissPulse()` adapts the supplied twelve-c
 All five Giscardpunk entries load `assets/giscardpunk.css`, after `retro.css`. The canonical style ID and routes stay `retro`. `giscardPulse()` adapts the supplied amber register, separate seven-segment weather display and working unit knob. SVG digits and exact chart readings derive from shared state; the knob sends the existing units action. Reset and comparison messaging remain shared. Weekly data stays a twelve-interval illustrative sample. Native CSS/SVG texture and symbols are self-contained; neutral navigation retains its existing implementation.
 
 Giscardpunk companions use `giscardArchive()`, `giscardDaily()` and `giscardSystem()` with the same physical housing. Shared filters, record/story selection and saving remain native; component modules reuse the existing demo handlers. The standalone component route uses the same numbered module renderer.
+
+## Bauhaus supplied composition (9 December 2026)
+
+All five entries load `assets/bauhaus.css` last. Dedicated Pulse, Archive, Daily and component renderers adapt the supplied geometric sheet while retaining shared fixtures, semantic actions, native demo handlers and comparison messaging. Pulse’s chart, exact table and peak use the canonical twelve-reading arrays; weekly data remains explicitly illustrative. System font fallbacks and original inline SVG/CSS require no network resources. Specimen navigation remains outside the sheet.
