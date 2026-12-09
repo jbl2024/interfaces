@@ -168,3 +168,7 @@ All five LCARS entries load `assets/lcars.css` last. Dedicated renderers adapt t
 ## Punk Zine supplied third-generation copy (9 December 2026)
 
 All five entries load `assets/punk-zine.css` last. Dedicated renderers preserve the supplied stock, wear, halftone rail fragment, rough SVG filter, cutout masthead and torn paper composition. PNG bytes are extracted unchanged from `punk-zine-pulse-v3.html`; `assets/punk-zine/provenance.json` records source and hashes. Pulse draws its chart after layout and on resize, using the canonical twelve-reading arrays and the same exact table; weekly data remains explicitly illustrative. Pulse controls keep focus through shared state renders. Archive, Daily and component renderers retain native actions, fixtures and comparison messaging. Publication and neutral specimen navigation remain outside the textured sheet.
+
+## Solarpunk supplied almanac (9 December 2026)
+
+All five Solarpunk entries load `assets/solarpunk.css` last. Dedicated renderers preserve the supplied paper frame, leafy masthead, arched district illustration and hatched consumption chart. The district SVG is extracted unchanged; provenance records its source and hash. Pulse redraws after layout and on resize, using canonical twelve-reading data and an exact table. Week mode remains illustrative. Archive, Daily and component renderers retain native actions, fixtures and comparison messaging. The neutral navigation remains outside the textured sheet. System font stacks require no font downloads.

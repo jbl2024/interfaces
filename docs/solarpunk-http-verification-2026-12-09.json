@@ -1,0 +1,8 @@
+{
+  "subdirectory": "/nested/",
+  "appLoads": 4,
+  "pulseComparison": "pass",
+  "archiveComparison": "pass",
+  "pageErrors": [],
+  "externalRequests": []
+}

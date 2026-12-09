@@ -9,44 +9,35 @@
 
 Organic forms, ecological themes, natural colours and environmental information.
 
-A contemporary software interpretation. A local ecology of information. Warm reading surfaces and branching green section rules connect a calm common workspace.
+A contemporary software interpretation of a neighbourhood almanac: cream paper, green serif headings, a leafy seal and an illustrated ecological district.
 
 An ecological metaphor can organise information as a connected local system. Warm reading fields and branching section rules link weather, energy and shared status. The sample values remain fictional and carry no claim of measured sustainability.
 
 ## Design tokens
 
-Single source of truth: the custom-property block `.solarpunk` in `assets/studies.css`. Components must consume these variables, not hardcoded values.
+Canonical overrides: `assets/solarpunk.css`, loaded last by all five specimen entries. The supplied paper, ink, teal, fern, gold, clay, line and system font variables define this edition.
 
 | Token | Value | Role |
 |---|---|---|
-| `--accent` | `#326748` | Accent: selection, primary actions, emphasis |
-| `--bg` | `#e9e9cf` | Page background |
-| `--edge` | `#9aa789` | Borders, rules, separators |
-| `--fg` | `#234538` | Primary text and foreground |
-| `--focus` | `#902f20` | Keyboard focus ring colour |
-| `--font` | `'Manrope', Arial, Helvetica, sans-serif` | Body font stack |
-| `--font-display` | `'Fraunces', Georgia, 'Times New Roman', serif` | Display / heading font stack |
-| `--on-accent` | `#ffffff` | Text/icon colour on accent fills |
-| `--surface` | `#f8f5e1` | Panel / raised surface |
-
-**Palette:** `#e9e9cf`, `#234538`, `#326748`, `#f8f5e1`
+| `--paper` | `#f5efd9` | Almanac sheet |
+| `--ink` | `#214d3d` | Text and primary controls |
+| `--teal` | `#44796c` | Consumption readings |
+| `--fern` | `#7e965b` | Illustration foliage |
+| `--gold` | `#e4b85e` | Illustration accents |
+| `--clay` | `#a64e32` | Peak, delayed service and focus |
+| `--line` | `#acb69a` | Fine rules |
 
 ## Typography
 
-- **Body:** `--font` = `'Manrope', Arial, Helvetica, sans-serif`
-- **Display/headings:** `--font-display` = `'Fraunces', Georgia, 'Times New Roman', serif`
-- Base sizes: finished specimens `16px/1.55`; individual reading surfaces retain style-specific measures (see `assets/specimen.css` / `assets/studies.css` `body` rules).
-- Faces are self-hosted WOFF2 (latin subset) under `assets/fonts/`, declared in `assets/fonts/fonts.css`; licences and provenance are in each family directory and `docs/fonts.md`. No font is fetched from the network at runtime.
+System stacks from the supplied design: Iowan Old Style, Palatino Linotype, Palatino and Georgia for headings; Trebuchet MS and Arial for labels and body. Rendering varies with installed fonts. No fonts are preloaded by these entries or requested externally.
 
 ## Layout and composition
 
-**Collection finishing pass (8 December 2026):** branching section rules and warm collective reading surfaces. The canonical finishing rules live in `assets/refinements.css`, linked after the existing specimen styles. The reference app has a working twelve-section index, numbered component headings and explicit reset. Shared fixture actions remain in `assets/apps.js`; the publication shell is unaffected.
+**Supplied almanac revision (9 December 2026):** `solarpunk-pulse.html` supplies the double paper frame, leafy symbol, illustration, typography and chart treatment. The page has a 1260px maximum width, 900px intermediate breakpoint and 680px stacked layout. Dedicated renderers in `assets/apps.js` preserve independent application compositions. The shared neutral navigation stays outside the paper frame and its texture.
 
-- Composition profile: `environment` (entry `solarpunk` in `assets/study-profiles.js`).
-- Base container: `.study .wrap` — `max-width:1180px;padding:clamp(16px,3vw,40px)` (mobile `padding:16px` under 520px).
-- No style-specific container override; use the base `.wrap`.
-- Composition and reference-module geometry are refined in the style’s named block in `assets/refinements.css`; keep its task hierarchy when extending it.
-- Finishing breakpoints: 1050px, 800px and 650px in `assets/refinements.css`; reference modules reflow to two columns and then one. Original application breakpoints remain in the base stylesheets. Narrow layouts preserve native controls and complete text.
+Pulse pairs weather with the arched district scene, then electricity with services. Archive uses a collection and inspection column; The Daily uses an illustrated edition header and lead/digest hierarchy. The reference index leads to twelve numbered studies in a ruled two-column field guide that stacks on mobile. Standalone components use the same frame and controls.
+
+The original district SVG is extracted unchanged to `assets/solarpunk/district.svg`. Source, hash and supplied-asset licence limitations are recorded in `assets/solarpunk/provenance.json`. Its infrastructure is explicitly imagined. The energy fixture measures fictional consumption only; week mode keeps the canonical twelve illustrative readings, with no inferred generation or environmental impact.
 
 ## Components
 
@@ -65,10 +56,10 @@ All specimens implement the same twelve component categories (shared markup in `
 - **Disclosure** (`accordion`)
 - **Search** (`search`)
 
-- Per-component styling lives in `assets/specimen.css` / `assets/studies.css` under the `.solarpunk` scope.
+- Per-component overrides live in `assets/solarpunk.css` under the `.solarpunk #app` scope.
 - Verify any component visually on the Design System page: `showroom/system-solarpunk.html`.
 
-Use the same native control contracts as the other specimens: labelled inputs, explicit pressed states, a real dialog, observable progress, sortable rows and resettable notices. The composition class `composition-environment` describes a layout vocabulary, not a required DOM template. Canonical styling is in `assets/studies.css`; application composition is in `assets/apps.js`.
+Use the same native control contracts as the other specimens: labelled inputs, explicit pressed states, a real dialog, observable progress, sortable rows and resettable notices. The composition class `composition-environment` describes a layout vocabulary, not a required DOM template. Canonical overrides are in `assets/solarpunk.css`; application composition is in `assets/apps.js`.
 
 ## States and feedback
 
@@ -97,7 +88,7 @@ A local ecology of information. Do not present the fictional energy sample as me
 
 ## Visual grammar
 
-Warm reading surfaces and branching green section rules connect a calm common workspace.
+A double ruled paper frame holds a leafy masthead, arched district illustration, teal hatched readings and clay service notices.
 
 ## Interaction
 
@@ -113,13 +104,13 @@ Do not present the fictional energy sample as measured environmental impact. Nat
 
 ## Application translations
 
-Pulse gives weather the largest environmental field and groups secondary observations beside it. Archive exposes records and inspection together. The Daily retains a clear reading field within the environmental frame.
+Pulse pairs weather with an imagined district and a consumption register. Archive uses a ruled collection with an inspection column. The Daily pairs edition controls with the district illustration above lead and digest stories. Design System is a numbered field guide to twelve working component studies.
 
 The Design System page (`showroom/system-solarpunk.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-Organic framing needs a stable text measure and ordinary controls underneath it.
+The illustration needs room to breathe; narrow screens stack the almanac while keeping exact readings and controls available.
 
 ## Implementation acceptance
 
@@ -147,4 +138,4 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 - [Wikipedia — Solarpunk (reference context)](https://en.wikipedia.org/wiki/Solarpunk)
 
-All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.
+The supplied SVG and CSS are recorded in `assets/solarpunk/provenance.json`; no external fonts or historical screen assets are required. References supply context.
