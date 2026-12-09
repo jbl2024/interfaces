@@ -1,0 +1,46 @@
+[
+  {
+    "width": 390,
+    "weights": {
+      ".intro h1": {
+        "font": "\"Source Serif 4\", Georgia, \"Times New Roman\", serif",
+        "weight": "350"
+      },
+      ".intro .lede": {
+        "font": "\"Source Sans 3\", Arial, Helvetica, sans-serif",
+        "weight": "350"
+      },
+      ".article-copy>p": {
+        "font": "\"Source Serif 4\", Georgia, \"Times New Roman\", serif",
+        "weight": "350"
+      },
+      ".article-copy h2": {
+        "font": "\"Source Serif 4\", Georgia, \"Times New Roman\", serif",
+        "weight": "350"
+      }
+    },
+    "overflow": false
+  },
+  {
+    "width": 1440,
+    "weights": {
+      ".intro h1": {
+        "font": "\"Source Serif 4\", Georgia, \"Times New Roman\", serif",
+        "weight": "350"
+      },
+      ".intro .lede": {
+        "font": "\"Source Sans 3\", Arial, Helvetica, sans-serif",
+        "weight": "350"
+      },
+      ".article-copy>p": {
+        "font": "\"Source Serif 4\", Georgia, \"Times New Roman\", serif",
+        "weight": "350"
+      },
+      ".article-copy h2": {
+        "font": "\"Source Serif 4\", Georgia, \"Times New Roman\", serif",
+        "weight": "350"
+      }
+    },
+    "overflow": false
+  }
+]
