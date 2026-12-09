@@ -81,7 +81,7 @@ Canonical tokens live in CSS style classes (`--bg`, `--fg`, `--surface`, `--edge
 
 ## Deployment
 
-`make serve` uses `compose.dev.yaml` to mount the source read-only and run the optional Python standard-library server in `tools/dev_server.py`. Development HTML responses include a script that polls a local revision endpoint once per second and reloads after file changes. Source HTML and production responses contain no reload script. `make run` uses the Nginx production image through `compose.yaml`; both services run in the foreground with restart disabled.
+`make serve` uses `compose.dev.yaml` to mount the source read-only and run the optional Python standard-library server in `tools/dev_server.py`. Development HTML responses include a script that polls a local revision endpoint once per second and reloads after file changes. Source HTML and production responses contain no reload script. `make run` uses the Nginx production image through `compose.yaml`; both services run in the foreground with restart disabled. The production image enables gzip for HTML, CSS, JS, JSON, XML and SVG responses via `nginx/gzip.conf`, and serves `sitemap.xml` and `robots.txt` from the site root; the development server serves files uncompressed.
 
 Copy the entire folder as-is to a static host. Preserve paths. HTTP hosting makes clipboard and history behaviour more predictable; direct file mode is supported with graceful fallbacks. No server-side configuration beyond serving static files is needed. Deployment-dependent absolute canonical URLs, RSS and sitemap can be added when a public domain is selected.
 
@@ -183,3 +183,7 @@ All five entries load `assets/constructivism.css` last. Dedicated renderers pres
 
 
 Pulse preview sizing: canonical captures now use a 1280×800 base viewport and full document height, scaled to 800px wide. Homepage frames follow the image’s intrinsic ratio rather than imposing 16:25. Complete specimen content stays visible without a long unused background. Other application previews retain their 1280×2000 viewport sample. Pulse capture uses the optional development Playwright installation already used for browser checks.
+
+## Clinical Futurism supplied light table (9 December 2026)
+
+All five entries load `assets/clinical-futurism.css` last. Dedicated renderers preserve the supplied pale desk, cloud backdrop, dark cyan instruments, circular humidity scale and coral advisory. Provenance records the source and hash; 100 static dial graduation marks are baked from the supplied generator. Pulse redraws after layout and on resize, keeping canonical twelve-reading arrays across chart, strip and exact table. Week mode remains illustrative. Unit/period controls retain focus through shared state renders. Archive, Daily and component actions and comparison messages remain shared. System typography needs no font downloads. The neutral navigation remains outside the scene.

@@ -3,6 +3,8 @@
 !*.html
 !README.md
 !AGENTS.md
+!sitemap.xml
+!robots.txt
 !assets/
 !assets/**
 !styles/
@@ -13,3 +15,5 @@
 !showroom/**
 !docs/
 !docs/**
+!nginx/
+!nginx/**
