@@ -9,44 +9,36 @@
 
 Diagonal composition, bold geometric shapes and directional typography.
 
-A contemporary software interpretation. Direction establishes priority. An offset red headline band directs the eye into a dense black news column.
+A contemporary software interpretation of a printed domestic bulletin: a halftone rail montage, angled red transit notice, heavy condensed headings and a dark consumption register.
 
 A directional composition asks the reader to enter at a particular point. Here the system brief leads, while measurements sit in a secondary column. The news interpretation uses unequal headline weight rather than treating every story as equally important.
 
 ## Design tokens
 
-Single source of truth: the custom-property block `.constructivism` in `assets/studies.css`. Components must consume these variables, not hardcoded values.
+Canonical overrides: `assets/constructivism.css`, loaded last by all five specimen entries. The supplied paper, ink, red and system typography define this edition.
 
 | Token | Value | Role |
 |---|---|---|
-| `--accent` | `#ae261e` | Accent: selection, primary actions, emphasis |
-| `--bg` | `#ece0c8` | Page background |
-| `--edge` | `#171719` | Borders, rules, separators |
-| `--fg` | `#171719` | Primary text and foreground |
-| `--focus` | `#902f20` | Keyboard focus ring colour |
-| `--font` | `'PT Sans', Arial, Helvetica, sans-serif` | Body font stack |
-| `--font-display` | `'Oswald', Arial, Helvetica, sans-serif` | Display / heading font stack |
-| `--on-accent` | `#ffffff` | Text/icon colour on accent fills |
-| `--surface` | `#f7ecd5` | Panel / raised surface |
-
-**Palette:** `#ece0c8`, `#171719`, `#ae261e`, `#f7ecd5`
+| `--paper` | `#e9dfc7` | Bulletin sheet |
+| `--ink` | `#201e1a` | Type and dark registers |
+| `--red` | `#b72b23` | Directional framing and status |
+| `--light` | `#f8efd9` | Inverse type and controls |
+| `--rule` | `#817767` | Fine separators |
+| `--focus` | `#23618b` | Dashed keyboard outline on paper |
 
 ## Typography
 
-- **Body:** `--font` = `'PT Sans', Arial, Helvetica, sans-serif`
-- **Display/headings:** `--font-display` = `'Oswald', Arial, Helvetica, sans-serif`
-- Base sizes: finished specimens `16px/1.55`; individual reading surfaces retain style-specific measures (see `assets/specimen.css` / `assets/studies.css` `body` rules).
-- Faces are self-hosted WOFF2 (latin subset) under `assets/fonts/`, declared in `assets/fonts/fonts.css`; licences and provenance are in each family directory and `docs/fonts.md`. No font is fetched from the network at runtime.
+The supplied display stack is Impact, Arial Black and Liberation Sans Narrow; the reading stack is Arial. Heavy condensed display headings contrast with upright sans-serif paragraphs, labels and buttons. Installed fonts determine rendering. No specimen font preloads or external font requests are needed.
 
 ## Layout and composition
 
-**Collection finishing pass (8 December 2026):** an agitational headline and a disciplined register. The canonical finishing rules live in `assets/refinements.css`, linked after the existing specimen styles. The reference app has a working twelve-section index, numbered component headings and explicit reset. Shared fixture actions remain in `assets/apps.js`; the publication shell is unaffected.
+**Supplied revision (9 December 2026):** `constructivism-pulse.html` supplies the heavy masthead, rail montage, slanted red transit notice, grain and dark energy register. Dedicated renderers in `assets/apps.js` preserve independent application compositions; the neutral navigation stays outside the printed sheet.
 
-- Composition profile: `dispatch` (entry `constructivism` in `assets/study-profiles.js`).
-- Base container: `.study .wrap` — `max-width:1180px;padding:clamp(16px,3vw,40px)` (mobile `padding:16px` under 520px).
-- Style-specific container rules: `.constructivism .study-heading h1{text-transform:uppercase;max-width:9ch;font-weight:900}`
-- Style-specific grids: `.constructivism .daily-montage-layout .article-list{grid-template-columns:1.6fr 1fr}`; `.constructivism .daily-montage-layout .article-list{grid-template-columns:minmax(0,1fr)}`
-- Finishing breakpoints: 1050px, 800px and 650px in `assets/refinements.css`; reference modules reflow to two columns and then one. Original application breakpoints remain in the base stylesheets. Narrow layouts preserve native controls and complete text.
+The sheet has an 1180px maximum width, 850px intermediate breakpoint and 620px stacked layout. Pulse leads with the transit bulletin and puts weather/services beside the energy register. At narrow widths, weather, energy and services follow in that order. Archive uses a red search brief, paper collection and dark inspection column. The Daily uses an angled lead and dark dispatch column. The component reference has a red numbered index and two-column ruled studies that stack below 620px. Standalone components use the same frame and controls.
+
+The rail montage is extracted without drawing changes to `assets/constructivism/rail.svg`, with the SVG namespace added for standalone loading. `assets/constructivism/provenance.json` records its source, hash and licence limitations. It is an illustration, not an archival photograph. Week mode retains the canonical twelve illustrative readings, not a seven-day aggregate.
+
+Contrast scenario: compare Pulse with Swiss and the transit notice visible. This version leads with the disruption montage and red bulletin; Swiss distributes the same weather, energy and service fixture through its typographic grid. This is a comparison of these implementations, not a claim of historical influence.
 
 ## Components
 
@@ -65,10 +57,10 @@ All specimens implement the same twelve component categories (shared markup in `
 - **Disclosure** (`accordion`)
 - **Search** (`search`)
 
-- Per-component styling lives in `assets/specimen.css` / `assets/studies.css` under the `.constructivism` scope.
+- Canonical component overrides live in `assets/constructivism.css`, scoped to `.constructivism #app`.
 - Verify any component visually on the Design System page: `showroom/system-constructivism.html`.
 
-Use the same native control contracts as the other specimens: labelled inputs, explicit pressed states, a real dialog, observable progress, sortable rows and resettable notices. The composition class `composition-dispatch` describes a layout vocabulary, not a required DOM template. Canonical styling is in `assets/studies.css`; application composition is in `assets/apps.js`.
+Use the same native control contracts as the other specimens: labelled inputs, explicit pressed states, a real dialog, observable progress, sortable rows and resettable notices. The composition class `composition-dispatch` describes a layout vocabulary, not a required DOM template. Canonical overrides are in `assets/constructivism.css`; application composition is in `assets/apps.js`.
 
 ## States and feedback
 
@@ -97,7 +89,7 @@ Direction establishes priority. Angle the framing, never paragraphs or form fiel
 
 ## Visual grammar
 
-An offset red headline band directs the eye into a dense black news column.
+Oversized upright display type, diagonal red framing, converging tracks, coarse paper grain and square controls establish a directional hierarchy. Pale hatched bars sit inside a dark energy field.
 
 ## Interaction
 
@@ -113,7 +105,7 @@ Angle the framing, never paragraphs or form fields. Native controls, visible key
 
 ## Application translations
 
-Pulse leads with system conditions rather than the largest number. Archive places the inspection brief beside the query and list. The Daily favours a lead story with secondary dispatches.
+Pulse leads with the rail disruption montage above weather, a service list and the dark energy register. Archive pairs a red search brief with a collection register and dark inspection column. The Daily gives its lead story a slanted red field beside dark secondary dispatches. Design System uses a red numbered index and twelve ruled component studies.
 
 The Design System page (`showroom/system-constructivism.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
@@ -147,4 +139,4 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 - [Wikipedia — Constructivism (art) (reference context)](https://en.wikipedia.org/wiki/Constructivism_(art))
 
-All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.
+Supplied SVG/CSS provenance is recorded in `assets/constructivism/provenance.json`. References supply context; no historical screen assets or external fonts are required.

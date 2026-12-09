@@ -176,3 +176,7 @@ All five Solarpunk entries load `assets/solarpunk.css` last. Dedicated renderers
 ## Frutiger Aero supplied home centre (9 December 2026)
 
 All five entries load `assets/frutiger-aero.css` last. Dedicated renderers preserve the supplied glass rim, landscape, humidity orb, gel switches and service illustrations. The landscape SVG bakes the supplied seeded grass generator into a reusable local image; provenance records source and hash. Pulse redraws its chart after layout and on resize, keeping canonical twelve-reading arrays and exact values. Week mode stays explicitly illustrative. Focus survives unit/period renders. Native Archive/Daily/component actions and comparison messages remain shared. System typography needs no font downloads. The neutral specimen navigation remains outside the glossy shell.
+
+## Constructivism supplied domestic bulletin (9 December 2026)
+
+All five entries load `assets/constructivism.css` last. Dedicated renderers preserve the supplied masthead, angled red framing, paper grain, rail montage and dark energy register. The extracted SVG has recorded source and hash. Pulse redraws after layout and on resize, keeping canonical twelve-reading data and exact values. Week mode stays explicitly illustrative. Unit/period controls preserve focus through shared state renders. Archive, Daily and component actions and comparison messages remain shared. System typography needs no font downloads. The neutral navigation remains outside the textured sheet.
