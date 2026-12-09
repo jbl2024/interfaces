@@ -160,3 +160,7 @@ All five entries load `assets/bauhaus.css` last. Dedicated Pulse, Archive, Daily
 ## Editorial supplied edition (9 December 2026)
 
 All five editorial entries load `assets/editorial.css` last. Dedicated renderers adapt the supplied masthead, lead/deck hierarchy, ruled data desk and digest to all application contracts. `editorialChart()` and its exact table use canonical twelve-reading data; weekly data remains explicitly illustrative. Native filters, selection, saving, reset, component handlers and comparison messaging remain shared. System typography and original inline SVG/CSS require no external resources. The publication shell and neutral specimen navigation remain isolated.
+
+## LCARS supplied operations console (9 December 2026)
+
+All five LCARS entries load `assets/lcars.css` last. Dedicated renderers adapt the supplied coloured rail, elbows and readout zones to all application contracts. `lcarsChart()` and its exact register use the canonical twelve-reading arrays; weekly data remains explicitly illustrative. Rail anchors update selection on clicks and hash navigation, while reset selects overview. Domain state, native demo handlers and comparison messaging remain shared. Original inline SVG/CSS and existing self-hosted fonts require no external requests. The neutral specimen navigation stays outside the console.

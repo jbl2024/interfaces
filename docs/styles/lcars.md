@@ -3,7 +3,7 @@
 **Classification:** Speculative interpretation · Fictional and speculative reference
 **Family:** Speculative futurism · **Collections:** Futures That Never Happened
 **Specimens:** `showroom/pulse-lcars.html` · `showroom/daily-lcars.html` · `showroom/archive-lcars.html` · `showroom/system-lcars.html` (all twelve component categories on one page) · `showroom/component-lcars.html?component=<category>`
-**Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.lcars`; canonical composition profile `ribbon` (`assets/study-profiles.js`).
+**Styles:** `assets/specimen.css` + `assets/studies.css` + `assets/refinements.css` + `assets/lcars.css`, scoped to `body.lcars`; canonical composition profile `ribbon` (`assets/study-profiles.js`).
 
 ## Overview
 
@@ -15,32 +15,37 @@ Continuous bands can connect navigation and content without a conventional menu 
 
 ## Design tokens
 
-Single source of truth: the custom-property block `.lcars` in `assets/studies.css`. Components must consume these variables, not hardcoded values.
+Current overrides live in `assets/lcars.css`, loaded after the legacy defaults in `assets/studies.css`. Components must consume these variables, not hardcoded values.
 
 | Token | Value | Role |
 |---|---|---|
-| `--accent` | `#e9b46b` | Accent: selection, primary actions, emphasis |
-| `--bg` | `#10151f` | Page background |
-| `--edge` | `#b98dba` | Borders, rules, separators |
-| `--fg` | `#f6e5c7` | Primary text and foreground |
-| `--focus` | `#e5c779` | Keyboard focus ring colour |
-| `--font` | `'Barlow Condensed', Arial, Helvetica, sans-serif` | Body font stack |
-| `--font-display` | `'Antonio', Arial, Helvetica, sans-serif` | Display / heading font stack |
-| `--on-accent` | `#111820` | Text/icon colour on accent fills |
-| `--surface` | `#171d2a` | Panel / raised surface |
+| `--accent` | `#ffbf69` | Accent: selection, primary actions, emphasis |
+| `--bg` | `#080808` | Page background |
+| `--edge` | `#625477` | Borders, rules, separators |
+| `--fg` | `#ffe4b2` | Primary text and foreground |
+| `--focus` | `#ffffff` | Keyboard focus ring colour |
+| `--font` | `var(--cond)` | Body font stack |
+| `--font-display` | `var(--cond)` | Display / heading font stack |
+| `--on-accent` | `#080808` | Text/icon colour on accent fills |
+| `--surface` | `#080808` | Panel / raised surface |
 
-**Palette:** `#10151f`, `#f6e5c7`, `#e9b46b`, `#171d2a`
+**Palette:** `#080808`, `#ffe4b2`, `#ffbf69`, `#080808`
 
 ## Typography
 
-- **Body:** `--font` = `'Barlow Condensed', Arial, Helvetica, sans-serif`
-- **Display/headings:** `--font-display` = `'Antonio', Arial, Helvetica, sans-serif`
+- **Body:** `--font` = `var(--cond)`
+- **Display/headings:** `--font-display` = `var(--cond)`
 - Base sizes: finished specimens `16px/1.55`; individual reading surfaces retain style-specific measures (see `assets/specimen.css` / `assets/studies.css` `body` rules).
 - Faces are self-hosted WOFF2 (latin subset) under `assets/fonts/`, declared in `assets/fonts/fonts.css`; licences and provenance are in each family directory and `docs/fonts.md`. No font is fetched from the network at runtime.
 
 ## Layout and composition
 
-**Collection finishing pass (8 December 2026):** broad task elbows carry real navigation. The canonical finishing rules live in `assets/refinements.css`, linked after the existing specimen styles. The reference app has a working twelve-section index, numbered component headings and explicit reset. Shared fixture actions remain in `assets/apps.js`; the publication shell is unaffected.
+**Supplied revision (9 December 2026):** all five entries load `assets/lcars.css` last. Dedicated renderers adapt `lcars-pulse.html`: a black console, coloured upper/lower elbows, segmented rail, large cream/amber readouts, lilac/blue bars and explicit functional zones. Antonio / Barlow Condensed and the supplied system fallbacks use the existing self-hosted fonts; the chart uses narrow sans-serif fallbacks. All shapes and the weather drawing are original CSS/inline SVG. No external assets or runtime dependency are added. The neutral specimen navigation remains outside the console.
+
+Pulse keeps the canonical twelve-reading arrays; weekly data remains explicitly illustrative instead of adopting the supplied seven-day series. Chart bars, peak and exact register derive from the same array; reset closes the disclosure and selects the overview rail link. Genuine rail anchors reflect current selection after clicks and hash navigation. Archive separates query, register and inspection. The Daily uses selection/reading-list zones beside a bulletin. Design System and standalone components share native working modules and rail section links. The nearest contrast is Terminal UI: compare the same energy-period task to see LCARS’s continuous coloured navigation bands against a text-command hierarchy.
+
+
+**Earlier collection finishing pass (superseded by the supplied revision):** broad task elbows carry real navigation. The canonical finishing rules live in `assets/refinements.css`, linked after the existing specimen styles. The reference app has a working twelve-section index, numbered component headings and explicit reset. Shared fixture actions remain in `assets/apps.js`; the publication shell is unaffected.
 
 - Composition profile: `ribbon` (entry `lcars` in `assets/study-profiles.js`).
 - Base container: `.study .wrap` — `max-width:1180px;padding:clamp(16px,3vw,40px)` (mobile `padding:16px` under 520px).
@@ -113,7 +118,7 @@ Rail segments are real labelled anchors, not decorative numerical buttons. Nativ
 
 ## Application translations
 
-Pulse connects its three sections to a continuous labelled navigation rail. Archive connects query, collection and inspection along the same rail. The Daily keeps navigation alongside its reading surface.
+Pulse connects atmosphere, energy, systems and transit advisory to a continuous labelled rail. Archive connects query, collection and inspection zones. The Daily pairs selection and reading-list controls with a bulletin register. Design System links its twelve working studies from the same rail.
 
 The Design System page (`showroom/system-lcars.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
