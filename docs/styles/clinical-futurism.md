@@ -9,45 +9,48 @@
 
 Sparse scientific displays, precise alignment and restrained status indicators.
 
-A contemporary software interpretation. Precision is the visual atmosphere. Sparse cyan measurements, fine coordinate rules and translucent framing support isolated data.
+A contemporary software interpretation of a light-table terminal: a pale instrument desk around a dark cyan screen, circular humidity scale, coordinate rules and coral travel advisory.
 
-An isolated reading field and precise annotation can suggest a future laboratory without decorative complexity. Here energy is treated as a labelled figure, with observations alongside it. Transparency belongs to the frame while content stays legible.
+Oblivion is the direct visual reference for the supplied light-table implementation: a pale desk surrounds dark instrument fields, circular readings and fine cyan annotation. Clinical Futurism is this site’s descriptive label for a contemporary interpretation, not a formally defined film-design movement. The household readings remain fictional.
+
+### Science-fiction references
+
+Oblivion is the supplied implementation’s direct reference. The Martian and 2001: A Space Odyssey are editorial comparisons for screen graphics and production design.
+
+**Oblivion (2013).** GMUNK’s project breakdown documents Vika’s Light Table, including weather, resource and drone-monitoring screens. Compare the separation of instruments, circular scales and fine linework with this specimen. [GMUNK — Oblivion GFX / Light Table UI](https://gmunk.com/Oblivion-GFX).
+
+**The Martian (2015).** Territory Studio describes white research-facility surroundings paired with white and blue display typography on dark grey screens in the Hab. This is a useful comparison for legible scientific readouts within a clean physical setting. [Territory Studio — The Martian](https://territorystudio.com/project/the-martian/).
+
+**2001: A Space Odyssey (1968).** The white Space Station Five lobby offers a production-design comparison for the pale architectural frame around technology. This comparison concerns the surrounding space, rather than a match for the cyan interface graphics. [Production Designers Collective — Connecting the Dots: 2001: A Space Odyssey](https://www.productiondesignerscollective.org/Connecting-The-Dots-2001-A-Space-Odyssey/).
 
 ## Design tokens
 
-Single source of truth: the custom-property block `.clinical-futurism` in `assets/studies.css`. Components must consume these variables, not hardcoded values.
+Canonical overrides: `assets/clinical-futurism.css`, loaded last by all five specimen entries. The supplied desk, screen, cyan and coral palette and system typography define this edition.
 
 | Token | Value | Role |
 |---|---|---|
-| `--accent` | `#176b7e` | Accent: selection, primary actions, emphasis |
-| `--bg` | `#eaf3f3` | Page background |
-| `--edge` | `#87aeb6` | Borders, rules, separators |
-| `--fg` | `#193d47` | Primary text and foreground |
-| `--focus` | `#902f20` | Keyboard focus ring colour |
-| `--font` | `'Space Grotesk', Arial, Helvetica, sans-serif` | Body font stack |
-| `--font-mono` | `'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace` | Monospace stack |
-| `--on-accent` | `#ffffff` | Text/icon colour on accent fills |
-| `--surface` | `#f9ffff` | Panel / raised surface |
-
-**Palette:** `#eaf3f3`, `#193d47`, `#176b7e`, `#f9ffff`
+| `--ink` | `#172a31` | Chassis text |
+| `--screen` | `#071419` | Display field |
+| `--cyan` | `#83d6ea` | Instruments and controls |
+| `--bright` | `#d9f4f8` | Screen text |
+| `--dim` | `#8ba9b2` | Secondary labels |
+| `--line` | `#31505b` | Fine rules |
+| `--red` | `#ff917d` | Peak and travel advisory |
+| `--paper` | `#e8eeed` | Exterior desk |
 
 ## Typography
 
-- **Body:** `--font` = `'Space Grotesk', Arial, Helvetica, sans-serif`
-- **Display/headings:** `--font-display` = `None`
-- **Monospace:** `'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace`
-- Base sizes: finished specimens `16px/1.55`; individual reading surfaces retain style-specific measures (see `assets/specimen.css` / `assets/studies.css` `body` rules).
-- Faces are self-hosted WOFF2 (latin subset) under `assets/fonts/`, declared in `assets/fonts/fonts.css`; licences and provenance are in each family directory and `docs/fonts.md`. No font is fetched from the network at runtime.
+The supplied system stacks use Avenir Next, Segoe UI and Arial for readings/body; SFMono-Regular, Consolas and Liberation Mono for labels/registers. Installed fonts determine rendering. No specimen font preloads or external font requests are needed. Large lightweight measures contrast with compact monospaced annotations.
 
 ## Layout and composition
 
-**Collection finishing pass (8 December 2026):** isolated observations and fine cyan coordinate rules. The canonical finishing rules live in `assets/refinements.css`, linked after the existing specimen styles. The reference app has a working twelve-section index, numbered component headings and explicit reset. Shared fixture actions remain in `assets/apps.js`; the publication shell is unaffected.
+**Supplied revision (9 December 2026):** `oblivion-pulse-v2.html` supplies the light-table chassis, cloud backdrop, dark dotted screen, circular humidity instrument, diagnostic symbols and coral advisory. Dedicated renderers in `assets/apps.js` preserve independent application compositions; the neutral navigation stays outside the scene. The supplied visual reference is a contemporary fictional study, not a medical device or an emulation.
 
-- Composition profile: `laboratory` (entry `clinical-futurism` in `assets/study-profiles.js`).
-- Base container: `.study .wrap` — `max-width:1180px;padding:clamp(16px,3vw,40px)` (mobile `padding:16px` under 520px).
-- No style-specific container override; use the base `.wrap`.
-- Composition and reference-module geometry are refined in the style’s named block in `assets/refinements.css`; keep its task hierarchy when extending it.
-- Finishing breakpoints: 1050px, 800px and 650px in `assets/refinements.css`; reference modules reflow to two columns and then one. Original application breakpoints remain in the base stylesheets. Narrow layouts preserve native controls and complete text.
+The page has a 1510px maximum width, 1050px intermediate breakpoint and 620px stacked layout. Pulse places weather, energy and services in three regions; services span the two-column tablet display. Archive uses query, register and inspection columns, with inspection below at tablet widths. The Daily separates edition controls from a lead/digest reading area. The reference places a component index beside two columns of ruled studies. At narrow widths the index becomes two columns and the studies stack. Standalone components retain the same chassis and native controls.
+
+The supplied SVG and CSS remain inline or in the dedicated stylesheet. The humidity dial’s 100 static graduation marks are baked from the supplied generator. `assets/clinical-futurism/provenance.json` records source, hash and licence limitations. Week mode retains the canonical twelve illustrative readings, not seven daily aggregates; chart, sample strip and exact table use the same values.
+
+Contrast scenario: compare Pulse with LCARS while showing the travel notice. This interpretation encloses weather, energy and services in a pale instrument desk; LCARS links readout zones with a continuous coloured navigation rail. Both retain the same fictional tasks and measurements.
 
 ## Components
 
@@ -66,10 +69,10 @@ All specimens implement the same twelve component categories (shared markup in `
 - **Disclosure** (`accordion`)
 - **Search** (`search`)
 
-- Per-component styling lives in `assets/specimen.css` / `assets/studies.css` under the `.clinical-futurism` scope.
+- Canonical component overrides live in `assets/clinical-futurism.css`, scoped to `.clinical-futurism #app`.
 - Verify any component visually on the Design System page: `showroom/system-clinical-futurism.html`.
 
-Use the same native control contracts as the other specimens: labelled inputs, explicit pressed states, a real dialog, observable progress, sortable rows and resettable notices. The composition class `composition-laboratory` describes a layout vocabulary, not a required DOM template. Canonical styling is in `assets/studies.css`; application composition is in `assets/apps.js`.
+Use the same native control contracts as the other specimens: labelled inputs, explicit pressed states, a real dialog, observable progress, sortable rows and resettable notices. The composition class `composition-laboratory` describes a layout vocabulary, not a required DOM template. Canonical overrides are in `assets/clinical-futurism.css`; application composition is in `assets/apps.js`.
 
 ## States and feedback
 
@@ -79,11 +82,11 @@ Use the same native control contracts as the other specimens: labelled inputs, e
 
 ## Colour variants (dark/light)
 
-This style defines a **single light colour scheme** (tokens above). No `prefers-color-scheme` switching is implemented in the specimens; do not add a dark/light variant without an explicit project decision. The publication shell around specimens stays monochrome and is not themed per style.
+This style defines a **single fixed scheme: a light chassis and dark cyan display** (tokens above). No `prefers-color-scheme` switching is implemented in the specimens; do not add a dark/light variant without an explicit project decision. The publication shell around specimens stays monochrome and is not themed per style.
 
 ## Motion
 
-- No style-specific transitions or animations. The global `@media (prefers-reduced-motion: reduce)` rule disables animation and smooth scrolling; every state change must also be observable through text or a status region, not motion alone.
+- Supplied controls have brief filter/background transitions when reduced motion is not requested; the dedicated reduced-motion rule disables them. The global `@media (prefers-reduced-motion: reduce)` rule disables animation and smooth scrolling; every state change must also be observable through text or a status region, not motion alone.
 
 ## Accessibility
 
@@ -98,7 +101,7 @@ Precision is the visual atmosphere. State the sample's units and avoid invented 
 
 ## Visual grammar
 
-Sparse cyan measurements, fine coordinate rules and translucent framing support isolated data.
+A pale layered chassis encloses a dark dotted display. Fine cyan rules separate instruments, sample registers and diagnostic symbols; coral marks the peak and delayed rail service.
 
 ## Interaction
 
@@ -114,7 +117,7 @@ State the sample's units and avoid invented diagnostic conclusions. Native contr
 
 ## Application translations
 
-Pulse treats energy as a labelled figure with observations beside it. Archive uses a collection register and inspection column. The Daily separates edition context from the reading column.
+Pulse places atmosphere, consumption and service diagnostics in three instrument regions. Archive separates query controls, the collection register and record inspection. The Daily pairs a lead reading field with secondary dispatches. Design System places a numbered index beside twelve working control studies.
 
 The Design System page (`showroom/system-clinical-futurism.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
@@ -146,6 +149,10 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
+- [GMUNK — Oblivion GFX / Light Table UI](https://gmunk.com/Oblivion-GFX)
+- [Territory Studio — The Martian](https://territorystudio.com/project/the-martian/)
+- [Production Designers Collective — Connecting the Dots: 2001: A Space Odyssey](https://www.productiondesignerscollective.org/Connecting-The-Dots-2001-A-Space-Odyssey/)
+
 - [Wikipedia — Scientific visualization (reference context)](https://en.wikipedia.org/wiki/Scientific_visualization)
 
-All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.
+Supplied inline SVG/CSS provenance is recorded in `assets/clinical-futurism/provenance.json`. References supply context; no external fonts or historical screen assets are required.
