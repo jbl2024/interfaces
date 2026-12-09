@@ -49,4 +49,4 @@ All application data and newspaper stories are fictional; no real service is con
 
 ## Rights
 
-The archive contains original example code, text and graphic plates; third-party sources are linked, not reproduced. A project owner should choose and add an explicit code and content licence before public distribution. External links remain subject to their own terms.
+The archive contains original example code, text and graphic plates; third-party sources are linked, not reproduced. A project owner should choose and add an explicit code and content licence before public distribution. External links remain subject to their own terms. The journal essay illustration `assets/journal/scifi-hero.webp` is original artwork created for this edition (provenance in `assets/journal/README.md`).
