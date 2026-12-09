@@ -1,0 +1,14 @@
+{
+  "toggleAllFour": "pass",
+  "exclusiveSwitch": "pass",
+  "URLReloadBack": "pass",
+  "manualFilterClearsHighlight": "pass",
+  "keyboardEnterSpace": "pass",
+  "searchPreserved": "pass",
+  "clear": "pass",
+  "widths": [
+    390,
+    1440
+  ],
+  "pageErrors": []
+}

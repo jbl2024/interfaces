@@ -405,3 +405,15 @@ Chrome checks at 390, 768 and 1440px verified image proportions, no horizontal o
 ## Homepage collection text alignment — 9 December 2026
 
 Collection cards share image, label, title and description tracks within each desktop/tablet row. Screenshots keep their intrinsic proportions and align at the bottom of the image track. Single-column mobile cards keep the natural document flow. Chrome checks at 390, 768 and 1440px verified text positions, image bottom alignment, intrinsic ratios and no horizontal overflow; collection screenshots were visually inspected. Evidence: `home-alignment-verification-2026-12-09.json`. Uses native CSS subgrid; other browser engines were not exercised in this check.
+
+## Collection hierarchy and card copy — 9 December 2026
+
+The default curated collection has eight static headings and 85 cards, with stronger style names and concise descriptions sourced from catalogue `cardDescription` fields. Existing uniform cropped previews are preserved. Search, family/collection filters and alternative sorting hide the headings; clearing filters restores the grouped curated view. Card-only filtering/random selection excludes the new heading elements. Search replaces URL state; discrete filters/sorts push state; popstate reapplies without writing history.
+
+Chrome checks at 390, 768 and 1440px exercised default grouping, search/empty state, disabled random selection, family and collection filters, name sorting, clear and browser Back. Verified no horizontal overflow, existing cropped-image treatment, and all 85 cards/eight headings without JavaScript. Evidence: `collection-hierarchy-verification-2026-12-09.json`. Desktop visual review, all 18 repository tests, JS syntax and whitespace checks passed. Other browser engines and a full accessibility audit were not exercised in this check.
+
+## Advanced preset toggles — 9 December 2026
+
+The four collection browse presets are exclusive toggle buttons with `aria-pressed` and inverse ink/paper active styling. Clicking the active preset resets its advanced constraints; switching presets first clears density and DNA constraints, preserving primary search/family/collection filters. Highlighting derives from exact control values, so URL reload/Back, manual changes and Clear stay consistent.
+
+Chrome exercised all four on/off toggles, exclusive switching, active styling, reload/Back, manual DNA change, Enter/Space activation, preservation of search and Clear. No overflow at 390/1440px or page errors. Evidence: `preset-toggle-verification-2026-12-09.json`. All 18 repository tests and whitespace checks passed.

@@ -29,6 +29,8 @@ const retVal = () => R ? R.sanitizeReturn(P().get('return')) : null;
 /* ---------- Collection (styles.html) ---------- */
 if ($('style-grid')) {
   let collBooted = false;
+  const cards = [...$('style-grid').querySelectorAll(':scope > article[data-style]')];
+  const groupHeadings = [...$('style-grid').querySelectorAll(':scope > [data-collection-heading]')];
   const dnaKeys = ['structure', 'ornament', 'density', 'material', 'expression', 'geometry', 'colour'];
   const ids = ['style-search', 'family', 'density', 'collection', ...dnaKeys.map(k => 'dna-' + k), 'style-sort'];
   const defaults = { 'style-search': '', family: 'All', density: 'All', collection: 'All', 'style-sort': 'curated' };
@@ -36,10 +38,10 @@ if ($('style-grid')) {
   const urlKey = id => id === 'style-search' ? 'q' : id === 'style-sort' ? 'sort' : id;
   const readParams = () => { const p = P(); const v = {}; ids.forEach(id => { const el = $(id); if (!el) return; const raw = p.get(urlKey(id)); if (el.tagName === 'SELECT') pick(id, raw, defaults[id]); else el.value = raw || ''; }); return v; };
   const inBand = (value, band) => band === 'all' || (band === 'low' ? value <= 33 : band === 'medium' ? value >= 34 && value <= 66 : value >= 67);
-  function filter() {
+  function filter({ replace = false, writeURL = true } = {}) {
     let n = 0;
     const term = $('style-search').value.toLowerCase(), family = $('family').value, density = $('density').value, collection = $('collection')?.value || 'All';
-    [...$('style-grid').children].forEach((el, i) => {
+    cards.forEach((el, i) => {
       const s = byId.get(el.dataset.style) || styles[i];
       const matches = el.dataset.search.toLowerCase().includes(term)
         && (family === 'All' || family === s.family)
@@ -52,8 +54,9 @@ if ($('style-grid')) {
     $('style-count').textContent = `${n} style${n === 1 ? '' : 's'}`;
     $('random-style').disabled = n === 0;
     const pairs = {}; ids.forEach(id => { if ($(id) && $(id).value !== defaults[id]) pairs[urlKey(id)] = $(id).value; });
-    setURL(pairs, $('style-search')?.dataset.lastEvent === 'input' || !collBooted);
+    if (writeURL) setURL(pairs, replace || !collBooted);
     advancedSummary();
+    syncPresetButtons();
     decorateCollectionLinks();
     applySort();
   }
@@ -74,24 +77,41 @@ if ($('style-grid')) {
   }
   function applySort() {
     const sel = $('style-sort'); if (!sel) return;
-    const mode = sel.value, grid = $('style-grid'), rows = [...grid.children];
+    const mode = sel.value, grid = $('style-grid'), rows = cards;
     let sorted = rows;
     if (mode === 'name') sorted = [...rows].sort((a, b) => byId.get(a.dataset.style).name.localeCompare(byId.get(b.dataset.style).name));
     else if (mode === 'recent') sorted = [...rows].sort((a, b) => (byId.get(b.dataset.style).date || 0) - (byId.get(a.dataset.style).date || 0));
     else if (mode === 'similar') { const ref = byId.get(P().get('style') || 'swiss'); const dist = st => Math.sqrt(dnaKeys.reduce((t, k) => t + (st.dna[k] - ref.dna[k]) ** 2, 0)); sorted = [...rows].sort((a, b) => dist(byId.get(a.dataset.style)) - dist(byId.get(b.dataset.style))); }
-    sorted.forEach(el => grid.append(el));
+    const grouped = mode === 'curated' && ids.every(id => !$(id) || $(id).value === defaults[id]);
+    groupHeadings.forEach(h => { h.hidden = !grouped; });
+    if (grouped) {
+      groupHeadings.forEach(h => {
+        grid.append(h);
+        sorted.filter(el => byId.get(el.dataset.style).collection === h.dataset.collectionHeading).forEach(el => grid.append(el));
+      });
+    } else sorted.forEach(el => grid.append(el));
     const tbl = document.querySelector('.dna-comparison tbody');
     if (tbl) sorted.forEach(el => { const row = tbl.querySelector('[data-dna-style="' + el.dataset.style + '"]'); if (row) tbl.append(row); });
   }
   const PRESETS = { 'dense-mono': { density: 'High', 'dna-colour': 'low' }, physical: { 'dna-material': 'high' }, loose: { 'dna-structure': 'low', 'dna-expression': 'high' }, colourful: { 'dna-colour': 'high' } };
+  const presetFields = ['density', ...dnaKeys.map(k => 'dna-' + k)];
+  const activePreset = () => Object.keys(PRESETS).find(key =>
+    presetFields.every(id => $(id).value === (PRESETS[key][id] || defaults[id]))
+  );
+  function syncPresetButtons() {
+    const active = activePreset();
+    document.querySelectorAll('[data-preset]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.preset === active)));
+  }
   document.querySelectorAll('[data-preset]').forEach(b => b.addEventListener('click', () => {
-    Object.entries(PRESETS[b.dataset.preset] || {}).forEach(([k, v]) => { const el = $(k); if (el) el.value = v; });
-    $('style-search').dataset.lastEvent = 'preset'; filter();
+    const turnOff = activePreset() === b.dataset.preset;
+    presetFields.forEach(id => { $(id).value = defaults[id]; });
+    if (!turnOff) Object.entries(PRESETS[b.dataset.preset]).forEach(([id, value]) => { $(id).value = value; });
+    filter();
   }));
-  ids.forEach(id => $(id)?.addEventListener('input', () => { $(id).dataset.lastEvent = 'input'; filter(); }));
+  ids.forEach(id => $(id)?.addEventListener('input', () => { $(id).dataset.lastEvent = 'input'; filter({ replace: id === 'style-search' }); }));
   $('style-sort')?.addEventListener('change', () => { $('style-sort').dataset.lastEvent = 'change'; applySort(); filter(); });
   $('clear-filters')?.addEventListener('click', () => { ids.forEach(id => { if ($(id)) $(id).value = defaults[id]; }); filter(); $('style-search').focus(); });
-  $('random-style').onclick = () => { const visible = [...$('style-grid').children].filter(el => !el.hidden); if (visible.length) { const el = visible[Math.floor(Math.random() * visible.length)]; location.href = 'styles/' + el.dataset.style + '.html'; } };
+  $('random-style').onclick = () => { const visible = cards.filter(el => !el.hidden); if (visible.length) { const el = visible[Math.floor(Math.random() * visible.length)]; location.href = 'styles/' + el.dataset.style + '.html'; } };
   $('dna-csv')?.addEventListener('click', () => {
     const head = ['style', 'name', ...dnaKeys, 'status', 'version'].join(',');
     const rev = (C.dnaMeta || {}).review || {};
@@ -99,7 +119,7 @@ if ($('style-grid')) {
     const blob = new Blob([head + '\n' + lines.join('\n') + '\n'], { type: 'text/csv' });
     const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'interfaces-visual-dna.csv'; a.click(); URL.revokeObjectURL(a.href);
   });
-  window.addEventListener('popstate', () => { readParams(); filter(); });
+  window.addEventListener('popstate', () => { readParams(); filter({ writeURL: false }); });
   readParams(); filter(); collBooted = true;
 }
 

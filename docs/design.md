@@ -103,3 +103,9 @@ VT323 is embedded locally, with original TTF bytes, SIL OFL 1.1, source metadata
 
 
 Pulse preview sizing: canonical captures now use a 1280×800 base viewport and full document height, scaled to 800px wide. Homepage frames follow the image’s intrinsic ratio rather than imposing 16:25. Complete specimen content stays visible without a long unused background. Other application previews retain their 1280×2000 viewport sample. Pulse capture uses the optional development Playwright installation already used for browser checks.
+
+
+Collection hierarchy: the unfiltered curated view groups all styles under the eight existing collection headings in the order used by `collections.html`. Member order follows the curated catalogue order. Search, filters and alternative sorts show a flat result grid. Uniform cropped preview areas remain intentional. Style names use a stronger serif hierarchy; concise card descriptions live in `cardDescription` in `assets/catalog.js` and are also rendered in the static HTML.
+
+
+Advanced browse presets are mutually exclusive toggles. The active preset uses inverse ink/paper styling and `aria-pressed=true`; clicking it again restores default advanced constraints. Switching presets replaces density/DNA constraints while preserving primary filters. Exact control values determine the highlight, including after URL restoration or manual changes.

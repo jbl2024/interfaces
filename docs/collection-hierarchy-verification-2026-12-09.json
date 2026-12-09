@@ -1,0 +1,30 @@
+{
+  "checks": [
+    {
+      "width": 390,
+      "groups": 8,
+      "cards": 85,
+      "searchFiltersSortHistory": "pass",
+      "uniformCroppedImages": true,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "groups": 8,
+      "cards": 85,
+      "searchFiltersSortHistory": "pass",
+      "uniformCroppedImages": true,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "groups": 8,
+      "cards": 85,
+      "searchFiltersSortHistory": "pass",
+      "uniformCroppedImages": true,
+      "overflow": false
+    }
+  ],
+  "noJavaScript": "85 cards and 8 headings",
+  "pageErrors": []
+}
