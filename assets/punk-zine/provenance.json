@@ -1,0 +1,23 @@
+{
+  "source": "User-provided punk-zine-pulse-v3.html",
+  "received": "2026-12-09",
+  "description": "Original supplied copier textures and halftone rail illustration. Extracted without pixel modification from embedded PNG data. No archival-photo claim is made.",
+  "licence": "No separate licence supplied; retained as part of the user-authorized implementation.",
+  "assets": [
+    {
+      "file": "wear.png",
+      "bytes": 43107,
+      "sha256": "9d3f51a91b6e8bfe5809fb863666fd1d335cbe776829dcd23eecbf2ecad9f4ff"
+    },
+    {
+      "file": "stock.png",
+      "bytes": 357851,
+      "sha256": "7cfa906a024d0f28dfd44753888a653208fad0e05f91a3c64f6aa0b0d9e3f724"
+    },
+    {
+      "file": "rail.png",
+      "bytes": 41553,
+      "sha256": "24493f5636e6e9a71900904245a7623f943d05409cf6de5bda6d986a2d76f0ca"
+    }
+  ]
+}

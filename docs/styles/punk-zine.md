@@ -3,7 +3,7 @@
 **Classification:** Design tradition · Reference tradition / contemporary interpretation
 **Family:** Publishing · **Collections:** Against the Grid
 **Specimens:** `showroom/pulse-punk-zine.html` · `showroom/daily-punk-zine.html` · `showroom/archive-punk-zine.html` · `showroom/system-punk-zine.html` (all twelve component categories on one page) · `showroom/component-punk-zine.html?component=<category>`
-**Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.punk-zine`; canonical composition profile `typewall` (`assets/study-profiles.js`).
+**Styles:** `assets/specimen.css` + `assets/studies.css` + `assets/refinements.css` + `assets/punk-zine.css`, scoped to `body.punk-zine`; canonical composition profile `typewall` (`assets/study-profiles.js`).
 
 ## Overview
 
@@ -15,32 +15,39 @@ An assembled page can make the presence of different voices visible. Headline st
 
 ## Design tokens
 
-Single source of truth: the custom-property block `.punk-zine` in `assets/studies.css`. Components must consume these variables, not hardcoded values.
+Current overrides live in `assets/punk-zine.css`, loaded after the legacy defaults in `assets/studies.css`. Components must consume these variables, not hardcoded values.
 
 | Token | Value | Role |
 |---|---|---|
-| `--accent` | `#a11b31` | Accent: selection, primary actions, emphasis |
-| `--bg` | `#e7e5d7` | Page background |
-| `--edge` | `#161716` | Borders, rules, separators |
-| `--fg` | `#161716` | Primary text and foreground |
-| `--focus` | `#902f20` | Keyboard focus ring colour |
-| `--font` | `'Special Elite', Arial, Helvetica, sans-serif` | Body font stack |
-| `--font-display` | `'Archivo Black', Arial, Helvetica, sans-serif` | Display / heading font stack |
+| `--accent` | `#b52220` | Accent: selection, primary actions, emphasis |
+| `--bg` | `#333333` | Page background |
+| `--edge` | `#131313` | Borders, rules, separators |
+| `--fg` | `#131313` | Primary text and foreground |
+| `--focus` | `#b52220` | Keyboard focus ring colour |
+| `--font` | `var(--mono)` | Body font stack |
+| `--font-display` | `'Arial Black', Arial, sans-serif` | Display / heading font stack |
 | `--on-accent` | `#ffffff` | Text/icon colour on accent fills |
-| `--surface` | `#f8f6eb` | Panel / raised surface |
+| `--surface` | `#f3f2e9` | Panel / raised surface |
 
-**Palette:** `#e7e5d7`, `#161716`, `#a11b31`, `#f8f6eb`
+**Palette:** `#333333`, `#131313`, `#b52220`, `#f3f2e9`
 
 ## Typography
 
-- **Body:** `--font` = `'Special Elite', Arial, Helvetica, sans-serif`
-- **Display/headings:** `--font-display` = `'Archivo Black', Arial, Helvetica, sans-serif`
+- **Body:** `--font` = `var(--mono)`
+- **Display/headings:** `--font-display` = `'Arial Black', Arial, sans-serif`
 - Base sizes: finished specimens `16px/1.55`; individual reading surfaces retain style-specific measures (see `assets/specimen.css` / `assets/studies.css` `body` rules).
-- Faces are self-hosted WOFF2 (latin subset) under `assets/fonts/`, declared in `assets/fonts/fonts.css`; licences and provenance are in each family directory and `docs/fonts.md`. No font is fetched from the network at runtime.
+- The current study uses system font fallbacks matching the supplied composition. No font is fetched from the network at runtime.
 
 ## Layout and composition
 
-**Collection finishing pass (8 December 2026):** pasted headings, photocopied figures and an operable document. The canonical finishing rules live in `assets/refinements.css`, linked after the existing specimen styles. The reference app has a working twelve-section index, numbered component headings and explicit reset. Shared fixture actions remain in `assets/apps.js`; the publication shell is unaffected.
+**Supplied revision (9 December 2026):** all five entries load `assets/punk-zine.css` last. `punkPulse()` preserves the composition of `punk-zine-pulse-v3.html`: mismatched letter cutouts, torn black headline strip, halftone rail illustration, offset red delay note, weather scrap, copied service panel and pen-circled meter peak. The supplied stock/wear/rail PNGs are extracted without pixel changes into `assets/punk-zine/`; `provenance.json` records their source, hashes and licence status. The rail fragment is labelled an illustration, not an archival photograph. The supplied rough SVG filter remains local to each specimen. No historical-reference claims or external assets are added.
+
+Courier Prime / Courier New and Arial/Arial Black/Georgia fallbacks follow the reference; no additional fonts are loaded. Archive uses alternating pasted record strips beside an offset inspection panel. The Daily uses a cutout lead with an existing original line illustration and separate reading scrap. Design System and standalone components keep native controls on working paper scraps. The neutral navigation stays outside the textured sheet.
+
+The week view retains the canonical twelve illustrative readings rather than the supplied seven-day series. Exact values, bar heights and peak use the same array; reset closes the disclosure. Pulse redraws its chart after layout and on resize, and keeps focus on its unit/period/reset controls. The nearest contrast is Newspaper Editorial: compare the same period task to see Punk Zine’s pasted fragments and pen marks against an aligned headline/deck/data desk.
+
+
+**Earlier collection finishing pass (superseded by the supplied revision):** pasted headings, photocopied figures and an operable document. The canonical finishing rules live in `assets/refinements.css`, linked after the existing specimen styles. The reference app has a working twelve-section index, numbered component headings and explicit reset. Shared fixture actions remain in `assets/apps.js`; the publication shell is unaffected.
 
 - Composition profile: `typewall` (entry `punk-zine` in `assets/study-profiles.js`).
 - Base container: `.study .wrap` — `max-width:1180px;padding:clamp(16px,3vw,40px)` (mobile `padding:16px` under 520px).
@@ -113,7 +120,7 @@ Keep the reading surface clean and the tab order predictable. Native controls, v
 
 ## Application translations
 
-Pulse sets energy against a separate weather-and-status column. Archive gives the selected record an offset position. The Daily uses varied headline placement while retaining a normal reading order.
+Pulse leads with a halftone rail collage and a red delay annotation above weather, service and meter scraps. Archive stacks alternating record clippings beside a copied inspection panel. The Daily pastes a lead headline over an illustrated fragment and reading scrap. Design System uses a cuttings index and twelve working scraps.
 
 The Design System page (`showroom/system-punk-zine.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
