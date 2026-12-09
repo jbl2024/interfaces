@@ -1,0 +1,8 @@
+{
+  "source": "User-provided frutiger-aero-pulse.html",
+  "received": "2026-12-09",
+  "file": "landscape.svg",
+  "sha256": "bd33dd60cbaa0b2ab82b4385aa9b83c27670a2e9b9b1b634677ad8ab93a6d5d7",
+  "description": "Supplied SVG landscape with its seeded 4200 grass paths precomputed from the supplied generator. Decorative illustration, not live weather imagery.",
+  "licence": "No separate licence supplied; retained for the user-authorized implementation."
+}

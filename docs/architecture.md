@@ -172,3 +172,7 @@ All five entries load `assets/punk-zine.css` last. Dedicated renderers preserve 
 ## Solarpunk supplied almanac (9 December 2026)
 
 All five Solarpunk entries load `assets/solarpunk.css` last. Dedicated renderers preserve the supplied paper frame, leafy masthead, arched district illustration and hatched consumption chart. The district SVG is extracted unchanged; provenance records its source and hash. Pulse redraws after layout and on resize, using canonical twelve-reading data and an exact table. Week mode remains illustrative. Archive, Daily and component renderers retain native actions, fixtures and comparison messaging. The neutral navigation remains outside the textured sheet. System font stacks require no font downloads.
+
+## Frutiger Aero supplied home centre (9 December 2026)
+
+All five entries load `assets/frutiger-aero.css` last. Dedicated renderers preserve the supplied glass rim, landscape, humidity orb, gel switches and service illustrations. The landscape SVG bakes the supplied seeded grass generator into a reusable local image; provenance records source and hash. Pulse redraws its chart after layout and on resize, keeping canonical twelve-reading arrays and exact values. Week mode stays explicitly illustrative. Focus survives unit/period renders. Native Archive/Daily/component actions and comparison messages remain shared. System typography needs no font downloads. The neutral specimen navigation remains outside the glossy shell.

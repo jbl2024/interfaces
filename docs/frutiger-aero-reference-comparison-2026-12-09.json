@@ -1,0 +1,10 @@
+[
+  {
+    "width": 390,
+    "maximumLandmarkDifferencePx": 10.5
+  },
+  {
+    "width": 1440,
+    "maximumLandmarkDifferencePx": 0
+  }
+]

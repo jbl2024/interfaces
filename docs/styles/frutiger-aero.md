@@ -9,44 +9,34 @@
 
 Glossy surfaces, translucency, nature imagery and optimistic technology motifs.
 
-A contemporary software interpretation. The environment surrounds the reading. Blue glass-like surfaces and original leaf forms place weather in an optimistic landscape.
+A contemporary software interpretation of a glossy home information centre: a sky, lake and grass landscape, translucent humidity orb, blue gel switches and illustrated service icons.
 
-The environmental frame can make weather feel connected to an imagined surrounding world. Original leaf forms and blue glossy framing surround opaque reading areas. The interpretation examines that optimistic consumer-software vocabulary without importing stock nature photography.
+The environmental frame connects household readings to an imagined surrounding world. A supplied SVG landscape and glossy framing surround the weather and opaque workspace. This contemporary interpretation uses the optimistic consumer-software vocabulary without importing stock nature photography.
 
 ## Design tokens
 
-Single source of truth: the custom-property block `.frutiger-aero` in `assets/studies.css`. Components must consume these variables, not hardcoded values.
+Canonical overrides: `assets/frutiger-aero.css`, loaded last by all five specimen entries. The supplied palette, gloss and system font stack define this edition.
 
 | Token | Value | Role |
 |---|---|---|
-| `--accent` | `#0b6fb8` | Accent: selection, primary actions, emphasis |
-| `--bg` | `#4aa8e0` | Page background |
-| `--edge` | `#7db9d9` | Borders, rules, separators |
-| `--fg` | `#0b3d5c` | Primary text and foreground |
-| `--focus` | `#d95f02` | Keyboard focus ring colour |
-| `--font` | `'Selawik','Segoe UI',Arial,Helvetica,sans-serif` | Body font stack |
-| `--font-display` | `'Selawik','Segoe UI',Arial,Helvetica,sans-serif` | Display / heading font stack |
-| `--on-accent` | `#ffffff` | Text/icon colour on accent fills |
-| `--surface` | `#eaf7ff` | Panel / raised surface |
-
-**Palette:** `#4aa8e0`, `#7ec850`, `#0b4f7a`, `#eaf7ff`, `#bfe9ff`
+| `--ink` | `#163e55` | Text |
+| `--blue` | `#147db6` | Actions and chart |
+| `--green` | `#417a16` | Peak and status |
+| `--muted` | `#426478` | Secondary labels |
+| `--line` | `#b3d2db` | Rules |
+| `--focus` | `#073e76` | Keyboard outline |
 
 ## Typography
 
-- **Body:** `--font` = `'Selawik','Segoe UI',Arial,Helvetica,sans-serif`
-- **Display/headings:** `--font-display` = `'Selawik','Segoe UI',Arial,Helvetica,sans-serif`
-- Base sizes: finished specimens `16px/1.55`; individual reading surfaces retain style-specific measures (see `assets/specimen.css` / `assets/studies.css` `body` rules).
-- Faces are self-hosted WOFF2 (latin subset) under `assets/fonts/`, declared in `assets/fonts/fonts.css`; licences and provenance are in each family directory and `docs/fonts.md`. No font is fetched from the network at runtime.
+The supplied system stack is Segoe UI, Trebuchet MS and Arial. Installed fonts determine rendering; no specimen font preloads or external font requests are needed. Large lightweight temperatures and totals contrast with compact labels and medium-weight section headings.
 
 ## Layout and composition
 
-**Collection finishing pass (8 December 2026):** coherent glass work surfaces, even in the component reference. The canonical finishing rules live in `assets/refinements.css`, linked after the existing specimen styles. The reference app has a working twelve-section index, numbered component headings and explicit reset. Shared fixture actions remain in `assets/apps.js`; the publication shell is unaffected.
+**Supplied revision (9 December 2026):** `frutiger-aero-pulse.html` supplies the rounded glass rim, silver-blue masthead, sky/lake/grass scene, humidity orb, fluted chart bars and service icons. Dedicated renderers in `assets/apps.js` preserve independent application compositions. The neutral navigation stays outside the desktop shell.
 
-- Composition profile: `environment` (entry `frutiger-aero` in `assets/study-profiles.js`).
-- Base container: `.study .wrap` — `max-width:1180px;padding:clamp(16px,3vw,40px)` (mobile `padding:16px` under 520px).
-- No style-specific container override; use the base `.wrap`.
-- Composition and reference-module geometry are refined in the style’s named block in `assets/refinements.css`; keep its task hierarchy when extending it.
-- Finishing breakpoints: 1050px, 800px and 650px in `assets/refinements.css`; reference modules reflow to two columns and then one. Original application breakpoints remain in the base stylesheets. Narrow layouts preserve native controls and complete text.
+The main shell has a 1120px maximum width, 760px stacked workspace breakpoint and 390px compact adjustments. Pulse preserves the two weather fields at narrow widths while its lower workspace stacks. Archive uses landscape search controls and a collection/inspection workspace. The Daily uses an illustrated lead with a real story-count orb and a three-column digest that stacks. The component reference has a landscape index above two-column glossy control windows, stacking below 760px. Standalone components retain the same control-window treatment.
+
+The landscape SVG includes 4200 grass paths precomputed from the supplied seeded generator. It is a reusable local image, with no runtime grass generation. `assets/frutiger-aero/provenance.json` records its source, hash and licence limitations. The scene is decorative; fictional readings do not describe the picture. Week mode retains the canonical twelve illustrative intervals, not a seven-day aggregate.
 
 ## Components
 
@@ -65,10 +55,10 @@ All specimens implement the same twelve component categories (shared markup in `
 - **Disclosure** (`accordion`)
 - **Search** (`search`)
 
-- Per-component styling lives in `assets/specimen.css` / `assets/studies.css` under the `.frutiger-aero` scope.
+- Canonical component overrides live in `assets/frutiger-aero.css`, scoped to `.frutiger-aero #app`.
 - Verify any component visually on the Design System page: `showroom/system-frutiger-aero.html`.
 
-Use the same native control contracts as the other specimens: labelled inputs, explicit pressed states, a real dialog, observable progress, sortable rows and resettable notices. The composition class `composition-environment` describes a layout vocabulary, not a required DOM template. Canonical styling is in `assets/studies.css`; application composition is in `assets/apps.js`.
+Use the same native control contracts as the other specimens: labelled inputs, explicit pressed states, a real dialog, observable progress, sortable rows and resettable notices. The composition class `composition-environment` describes a layout vocabulary, not a required DOM template. Canonical overrides are in `assets/frutiger-aero.css`; application composition is in `assets/apps.js`.
 
 ## States and feedback
 
@@ -97,7 +87,7 @@ The environment surrounds the reading. Opaque reading surfaces preserve text cla
 
 ## Visual grammar
 
-Layered CSS gradients build the scene: a bright sky with a sun flare and soft bokeh orbs, a pale water band at the horizon and two green hills. Content sits on translucent glass panels (backdrop blur, white specular top edge, cool drop shadow); the lead panel uses a saturated blue glass gradient with white glossy type. Buttons and pressed states are gel pills with a top highlight; chart bars are rounded with a single warm peak accent.
+A rounded glass rim surrounds a silver-blue masthead, bright landscape and opaque workspace. Blue fluted chart bars turn green at the peak; service lamps repeat the glossy material.
 
 ## Interaction
 
@@ -113,7 +103,7 @@ Opaque reading surfaces preserve text clarity beneath translucent framing. Nativ
 
 ## Application translations
 
-Pulse gives weather the largest environmental field and groups secondary observations beside it. Archive exposes records and inspection together. The Daily retains a clear reading field within the environmental frame.
+Pulse places weather and a humidity orb over the landscape, above an electricity plot and connected services. Archive uses landscape search controls and a collection/inspection workspace. The Daily places the lead story over the scene with a story-count orb and a digest below. Design System groups twelve working studies in glossy control windows.
 
 The Design System page (`showroom/system-frutiger-aero.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
@@ -147,4 +137,4 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 - [Wikipedia — Frutiger Aero (reference context)](https://en.wikipedia.org/wiki/Frutiger_Aero)
 
-All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.
+Supplied SVG/CSS provenance is recorded in `assets/frutiger-aero/provenance.json`. References supply context; no external fonts or historical screen assets are required.
