@@ -3,10 +3,18 @@
   "browser": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
   "viewport": [
     1280,
-    800
+    2000
   ],
-  "resizeMax": 800,
+  "pulseCapture": {
+    "viewport": [
+      1280,
+      800
+    ],
+    "fullPage": true,
+    "outputWidth": 800
+  },
+  "resizeMax": 1250,
   "captured": 340,
   "failed": 0,
-  "note": "Static dev-time captures of fictional specimens in clean embed mode (?embed=1, no publication nav) at the canonical 1280x800 viewport; regenerate with --force after changing specimen rendering."
+  "note": "Static embedded captures of fictional specimens. Pulse uses a 1280x800 base viewport and captures the full document, downscaled to 800px wide with natural height. Other apps use the 1280x2000 viewport sample, downscaled to 800x1250. Regenerate after rendering changes; Pulse capture requires development Playwright."
 }

@@ -396,24 +396,37 @@ if ($('component-grid')) {
   update(); specBooted = true;
 }
 
-/* ---------- Homepage comparison hero ---------- */
-if ($('hero-style')) {
-  const sel = $('hero-style'), img = $('hero-img'), cap = $('hero-cap'), live = $('hero-live'), cmp = $('hero-compare'), link = $('hero-link');
-  const rightMatch = (cmp.getAttribute('href') || '').match(/[?&]right=([^&]+)/);
-  const rightStyle = rightMatch ? decodeURIComponent(rightMatch[1]) : null;
-  const rightFig = $('hero-right'), rightImg = $('hero-right-img'), rightCap = $('hero-right-cap'), rightLive = $('hero-right-live');
+/* ---------- Homepage comparison hero: two independent style selectors ---------- */
+if ($('hero-left') && $('hero-right')) {
+  const cmp = $('hero-compare');
+  const panes = ['left', 'right'].map(side => ({
+    sel: $('hero-' + side),
+    img: $('hero-' + side + '-img'),
+    cap: $('hero-' + side + '-cap'),
+    live: $('hero-' + side + '-live'),
+    link: $('hero-' + side + '-link')
+  }));
   const upd = () => {
-    const s = sel.value, n = name(s);
-    img.src = 'assets/previews/pulse-' + s + '.png';
-    img.alt = 'Pulse rendered in ' + n + ' — static preview';
-    cap.textContent = n;
-    live.href = 'showroom/pulse-' + s + '.html';
-    live.setAttribute('aria-label', 'Open Pulse in ' + n);
-    link.href = 'showroom/pulse-' + s + '.html';
-    link.setAttribute('aria-label', 'Open Pulse in ' + n);
-    cmp.href = 'laboratory.html?' + q(rightStyle ? { app: 'pulse', left: s, right: rightStyle } : { app: 'pulse', left: s });
+    const sides = panes.map(p => p.sel.value);
+    panes.forEach(p => {
+      const s = p.sel.value, n = name(s);
+      p.img.src = 'assets/previews/pulse-' + s + '.png';
+      p.img.alt = 'Pulse rendered in ' + n + ' — static preview';
+      p.cap.textContent = n;
+      p.live.href = 'showroom/pulse-' + s + '.html';
+      p.live.setAttribute('aria-label', 'Open Pulse in ' + n);
+      p.link.href = 'showroom/pulse-' + s + '.html';
+      p.link.setAttribute('aria-label', 'Open Pulse in ' + n);
+    });
+    cmp.href = 'laboratory.html?' + q({ app: 'pulse', left: sides[0], right: sides[1] });
   };
-  sel.addEventListener('change', upd);
+  panes.forEach(p => {
+    p.img.addEventListener('load', () => {
+      p.img.width = p.img.naturalWidth;
+      p.img.height = p.img.naturalHeight;
+    });
+    p.sel.addEventListener('change', upd);
+  });
   upd();
 }
 

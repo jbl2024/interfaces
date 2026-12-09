@@ -185,11 +185,15 @@ class PreviewInventoryTests(unittest.TestCase):
                 data = f.read_bytes()
                 self.assertEqual(data[:8], b'\x89PNG\r\n\x1a\n', str(f))
                 w, h = struct.unpack('>II', data[16:24])
-                self.assertEqual((w, h), (800, 500), str(f))
+                if app == 'pulse':
+                    self.assertEqual(w, 800, str(f))
+                    self.assertGreaterEqual(h, 500, str(f))
+                else:
+                    self.assertEqual((w, h), (800, 1250), str(f))
                 self.assertGreater(len(data), 10000, f'{f} looks blank/empty')
         manifest = __import__('json').loads((prev / 'manifest.json').read_text())
         self.assertEqual(manifest['captured'], 340)
-        self.assertEqual(manifest['viewport'], [1280, 800])
+        self.assertEqual(manifest['viewport'], [1280, 2000])
 
 
 if __name__ == '__main__':

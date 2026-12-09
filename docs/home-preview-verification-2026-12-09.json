@@ -1,0 +1,24 @@
+{
+  "checks": [
+    {
+      "width": 390,
+      "overflow": false,
+      "imageRatios": "natural",
+      "selectors": "pass"
+    },
+    {
+      "width": 768,
+      "overflow": false,
+      "imageRatios": "natural",
+      "selectors": "pass"
+    },
+    {
+      "width": 1440,
+      "overflow": false,
+      "imageRatios": "natural",
+      "selectors": "pass"
+    }
+  ],
+  "noJavaScript": "pass",
+  "pageErrors": []
+}

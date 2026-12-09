@@ -1,0 +1,29 @@
+{
+  "checks": [
+    {
+      "width": 390,
+      "columns": 1,
+      "textAlignment": "pass",
+      "imageBottomAlignment": "pass",
+      "naturalImageRatios": "pass",
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "columns": 2,
+      "textAlignment": "pass",
+      "imageBottomAlignment": "pass",
+      "naturalImageRatios": "pass",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "columns": 3,
+      "textAlignment": "pass",
+      "imageBottomAlignment": "pass",
+      "naturalImageRatios": "pass",
+      "overflow": false
+    }
+  ],
+  "pageErrors": []
+}

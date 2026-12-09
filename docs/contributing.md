@@ -33,3 +33,6 @@ Create a static HTML article in `journal/`. Write a concrete argument linked to 
 ## Collection and assessment consistency
 
 When adding a study, update `collections.html`, its collection and DNA metadata, the static DNA table in the monograph and its Markdown guide, every selector, the component index and the showroom availability matrix. Every style must expose four real applications (including the all-components Design System page) and all twelve component categories. Keep reference context distinct from original interpretation; related Wikipedia pages must not be presented as dedicated histories of new descriptive names. See `classification.md`.
+
+
+Pulse preview sizing: canonical captures now use a 1280×800 base viewport and full document height, scaled to 800px wide. Homepage frames follow the image’s intrinsic ratio rather than imposing 16:25. Complete specimen content stays visible without a long unused background. Other application previews retain their 1280×2000 viewport sample. Pulse capture uses the optional development Playwright installation already used for browser checks.

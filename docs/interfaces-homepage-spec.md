@@ -37,24 +37,26 @@ The page should have a distinct rhythm: a large pair of interface specimens, the
  | Collection    Showroom    Compare    Journal                       Search |
  +--------------------------------------------------------------------------+
  |                                                                          |
- | 01 / WORKING INTERFACES                          Open showroom ->         |
+ | 01 / COMPARE                                      Open showroom ->         |
  | Pulse                                                                    |
  | Personal dashboard. The same fictional data in two design languages.      |
  |                                                                          |
- | Left style [ Swiss Style                         v ]  Compare in lab -> |
+ | Left style [ Her-inspired Warm    v ]   Right style [ ISOTYPE        v ] |
  | +-----------------------------------+ +--------------------------------+ |
  | |                                   | |                                | |
- | |           COMPLETE SWISS          | |        COMPLETE NEO-BRUTAL     | |
- | |           APPLICATION VIEW        | |        APPLICATION VIEW        | |
+ | |      COMPLETE HER APPLICATION     | |    COMPLETE ISOTYPE VIEW       | |
+ | |      VIEW                         | |                                | |
  | |                                   | |                                | |
  | +-----------------------------------+ +--------------------------------+ |
- | Swiss Style                           Neo-Brutalism                       |
+ | Her-inspired Warm Computing           Infographic Modernism / ISOTYPE  |
  | Open live specimen ->                 Open live specimen ->               |
  |                                                                          |
+ | Compare live ->                                                          |
  +--------------------------------------------------------------------------+
  | 02 / APPLICATIONS                                 All applications ->    |
- | 01  Pulse              02  The Daily            03  Archive              |
- | Personal dashboard     Fictional newspaper      Searchable digital library|
+ | 01 Pulse         02 The Daily     03 Archive       04 Design System     |
+ | Personal        Fictional        Searchable       Component             |
+ | dashboard       newspaper        digital library  reference             |
  +--------------------------------------------------------------------------+
  |                                                                          |
  | 03 / FROM THE COLLECTION                         All 83 styles ->        |
@@ -97,7 +99,7 @@ Use a single main alignment system across masthead, navigation, previews, galler
 | Comparison plate | 6 + 6 columns |
 | Featured collection | 4 + 4 + 4 columns |
 | Journal | 6 + 6 columns |
-| Vertical section spacing | 32px desktop, 24px mobile |
+| Vertical rhythm | 32px navigation to content, 40px between sections, 20px heading to content, 10px preview to caption; 24px mobile |
 | Section rules | 1px, flush with container edges |
 
 Use native CSS Grid or the existing layout utilities. Do not add a framework or replace the site's global CSS system.
@@ -118,7 +120,7 @@ Use native CSS Grid or the existing layout utilities. Do not add a framework or 
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 24px;
 }
-.home-section { margin-block-start: 32px; border-block-start: 1px solid var(--rule); }
+.home-section { margin-block-start: 40px; border-block-start: 1px solid var(--rule); }
 @media (max-width: 899px) {
   .home-collection { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .home-comparison { gap: 16px; }
@@ -200,14 +202,14 @@ This replaces the entire current hero. The existing two Pulse previews already p
 
 ### Exact content
 
-- Section label: `01 / Working interfaces`
+- Section label: `01 / Compare`
 - Right-aligned section link: `Open showroom` → `/showroom.html`
 - Main heading (`h1`): `Pulse`
 - Description: `A personal dashboard. The same fictional data in two design languages.`
-- Label on existing selector: `Left style`
-- Comparison action: `Compare in laboratory`
-- Default left caption: `Swiss Style`
-- Default right caption: `Neo-Brutalism`
+- Selector labels: `Left style` and `Right style`, each placed directly above its own preview
+- Comparison action, below both previews: `Compare live`
+- Default left caption: `Her-inspired Warm Computing`
+- Default right caption: `Infographic Modernism / ISOTYPE`
 - Each specimen action: `Open live specimen`
 
 Do not create a replacement slogan. Do not repeat the style and application totals here. Do not place a giant heading beside the previews. The two previews occupy the full content width under the heading and controls.
@@ -215,37 +217,39 @@ Do not create a replacement slogan. Do not repeat the style and application tota
 ### Desktop placement
 
 ```text
- 01 / WORKING INTERFACES                                  Open showroom ->
+ 01 / COMPARE                                         Open showroom ->
  Pulse
  A personal dashboard. The same fictional data in two design languages.
 
- Left style [ Swiss Style             v ]               Compare in laboratory ->
+ Left style [ Her-inspired Warm Computing v ]  Right style [ ISOTYPE v ]
  +------------------------------------+  +------------------------------------+
  |                                    |  |                                    |
  |       full application preview     |  |       full application preview     |
  |                                    |  |                                    |
  +------------------------------------+  +------------------------------------+
- Swiss Style                             Neo-Brutalism
+ Her-inspired Warm Computing             Infographic Modernism / ISOTYPE
  Open live specimen ->                   Open live specimen ->
+
+ Compare live ->
 ```
 
-At desktop sizes, both figures have equal width and equal preview-stage height. Captions and links belong immediately underneath their respective previews, not in an unrelated toolbar. Set figure margins to zero. The controls line may wrap if necessary; never shrink the select until its contents are unreadable.
+At desktop sizes, both figures have equal width and equal preview-stage height. Each style selector sits directly above its own preview; captions and links belong immediately underneath their respective previews; the comparison action sits below both. Set figure margins to zero. The selectors may wrap on narrow screens; never shrink a select until its contents are unreadable.
 
 ### Preview rendering: fix the clipping, not the applications
 
 The current screenshot cuts off application headings and right-hand content. Do not solve this by adding `overflow: hidden` to an already undersized viewport. A preview must show a complete, recognisable composition.
 
-**Preferred implementation:** use actual captured screenshots of the existing Pulse specimens at a consistent desktop viewport (e.g. 1280 × 800 CSS pixels). Preserve aspect ratio. Reuse accurate screenshots if they are already available. If absent, generating local image assets from the running specimens is an asset-production task, not a new feature or runtime service. A screenshot is a preview, not a substitute for the working application.
+**Preferred implementation:** use actual captured screenshots of the existing Pulse specimens at the canonical 1280 × 2000 CSS-pixel capture viewport, tall enough to preserve complete Pulse compositions (tallest measured 1937 px). Preserve aspect ratio. Reuse accurate screenshots if they are already available. If absent, generating local image assets from the running specimens is an asset-production task, not a new feature or runtime service. A screenshot is a preview, not a substitute for the working application.
 
 - Capture the same default fixture state for both styles; wait for local fonts and application rendering before capture.
 - Include application navigation and primary content. Exclude the outer Interfaces publication chrome; do not edit the images to make the application appear more capable than it is.
-- Use WebP or the project's existing image format. Reserve a consistent `16 / 10` preview stage and use `object-fit: contain`. Where full-page images differ in height, preserve the complete captured image and use a neutral surround rather than cropping.
-- Preserve the existing dynamic left-style selector. Every selectable style must have a matching accurate preview before replacing the current dynamic renderer with images. If capturing the complete set of Pulse screenshots is not practical, keep the existing preview renderer and apply the iframe sizing approach below. Never substitute a different style's image.
+- Use the project's existing image format. Reserve a consistent `16 / 25` preview stage (the capture ratio) and use `object-fit: contain`; never crop. Where full-page images differ in height, preserve the complete captured image and use a neutral surround rather than cropping.
+- Preserve the dynamic style selectors on both sides. Every selectable style must have a matching accurate preview; never substitute a different style's image. If capturing the complete set of Pulse screenshots is not practical, keep the existing preview renderer and apply the iframe sizing approach below. Never substitute a different style's image.
 - The first two previews should load immediately; lower-page plates can be lazy loaded. Provide dimensions/aspect ratio to avoid layout shift.
 
 ```css
 .preview-stage {
-  aspect-ratio: 16 / 10;
+  aspect-ratio: 16 / 25;
   background: var(--preview-surround, #e9e7df);
   border: 1px solid var(--rule);
   display: grid;
@@ -263,27 +267,25 @@ For preview-only iframes, prevent accidental focus and scrolling traps and provi
 
 ### Behaviour contract
 
-Reuse the homepage's existing catalogue and selection logic. The observed default specimen is `/showroom/pulse-swiss.html` and the existing compare URL is `/laboratory.html?app=pulse&left=swiss`. Preserve the existing right-hand comparison style and current query-parameter conventions.
+Reuse the homepage's existing catalogue and selection logic. Both previews default to Pulse: left `her`, right `isotype`; the comparison action is `/laboratory.html?app=pulse&left=her&right=isotype`. Keep the current query-parameter conventions (`app`, `left`, `right`).
 
 ```text
  initial load
      |
-     +-- left = Swiss Style; right = Neo-Brutalism
+     +-- left = Her-inspired Warm Computing; right = Infographic Modernism / ISOTYPE
      |
      v
- existing left-style select changes
+ either style select changes
      |
-     +-- resolve selected style using current catalogue
-     +-- update left preview and its accessible label
-     +-- update left caption
-     +-- update left live-specimen href
-     +-- update comparison href (same application, selected left style)
+     +-- resolve the selected style using the current catalogue
+     +-- update only that side's preview, accessible label, caption and live-specimen href
+     +-- update the comparison href so it carries both selected style ids
      |
      v
- right preview and right caption remain unchanged
+ the other side's preview and caption remain unchanged
 ```
 
-Do not introduce a second style selector or application selector here: those controls already exist in the laboratory and showroom. If the visitor selects Neo-Brutalism on the left, preserve that valid selection and permit identical previews rather than silently changing the right-hand style. The laboratory is where visitors can change both sides.
+Both selectors list all 85 styles and are fully independent: changing one never changes the other, and identical selections on both sides are permitted. Do not introduce an application selector here: the application controls already exist in the laboratory and showroom.
 
 Use native anchors for navigation, a labelled native select for style choice, and meaningful accessible names for the repeated specimen links (e.g. `Open Pulse in Swiss Style`). The preview may itself link to the same full specimen if it is a static image. Do not nest interactive elements inside anchors.
 
@@ -291,30 +293,32 @@ If JavaScript is unavailable, the default captions and links must remain usable.
 
 ## 6. Applications: a compact index, not feature cards
 
-Place the existing three application entries directly after the comparison plate. This is the second section, so visitors can understand that the collection is not only about dashboards.
+Place the existing four application entries directly after the comparison plate. This is the second section, so visitors can understand that the collection is not only about dashboards.
 
 ```text
  02 / APPLICATIONS                                         All applications ->
  -----------------------------------------------------------------------------
- 01 Pulse                  02 The Daily                03 Archive
- Personal dashboard        Fictional newspaper         Searchable digital library
+ 01 Pulse            02 The Daily       03 Archive      04 Design System
+ Personal dashboard  Fictional newspaper  Searchable     Component reference
+                                    digital library
 ```
 
-Use three aligned text columns with visible labels. Each title is a link to its existing application-specific showroom route. Do not add a screenshot or separate button here; the primary comparison already provides visual evidence. Preserve direct specimen access through the showroom rather than duplicating Swiss default links in every entry. The homepage retains all three application destinations.
+Use four equal text columns on desktop, two on tablets and one on narrow screens, with visible labels. Each title is a link to its existing application-specific showroom route. Do not add a screenshot or separate button here; the primary comparison already provides visual evidence. Preserve direct specimen access through the showroom rather than duplicating Swiss default links in every entry. The homepage retains all four application destinations.
 
 | Title | Description | Existing destination |
 |---|---|---|
 | Pulse | Personal dashboard | `showroom.html?app=pulse` |
 | The Daily | Fictional newspaper | `showroom.html?app=daily` |
 | Archive | Searchable digital library | `showroom.html?app=archive` |
+| Design System | Component reference | `showroom.html?app=system` |
 
 Section link `All applications` points to `showroom.html`. On small screens, use a vertical list with one thin rule per row. No coloured cards, pictograms or additional interaction logic.
 
 ## 7. From the collection: six curated plates
 
-Retain the six existing featured entries and their order. The opening comparison uses actual application views; this section serves a different purpose: discovery of visual languages and their monographs. Keep the existing original graphic plates here. Do not mix them into the opening software comparison or label them as screenshots.
+Feature six curated entries, chosen for contrast and not repeated in the opening comparison: Atompunk, Memphis Design, Punk Zine, Apple Aqua, Solarpunk and Constructivism. The opening comparison uses actual application views; this section serves discovery of visual languages and their monographs. Use the captured Pulse preview screenshots here (the same canonical PNGs as the showroom and monographs); do not mix monograph SVG plates into the homepage.
 
-Each entry consists of an existing graphic plate, the collection name, the style name and a concrete one-sentence description. Use the same image stage dimensions for every plate, preserving its original aspect ratio. Link to the existing monograph. No separate call-to-action button is needed.
+Each entry consists of a captured Pulse preview, the collection name, the style name and a concrete one-sentence description from the catalogue. Use the same `16 / 25` stage with `object-fit: contain` for every entry so complete compositions show without cropping. Link to the existing monograph. No separate call-to-action button is needed.
 
 ```text
  +--------------------------+  +--------------------------+  +--------------------------+
@@ -327,18 +331,18 @@ Each entry consists of an existing graphic plate, the collection name, the style
  -------------------------------------------------------------------------------
 ```
 
-Use a 4:3 stage, `object-fit: contain`, no rounded corners, no shadow and no coloured container behind the text. If existing plates are 4:3, show them at their natural ratio. Align the metadata and titles in each row; do not truncate long names such as Infographic Modernism / ISOTYPE. Use a single native link for the image and title or reuse the current linked-entry structure. Keep keyboard focus clear.
+Use the `16 / 25` capture stage with `object-fit: contain`, no rounded corners, no shadow and no coloured container behind the text. Align the metadata and titles in each row; do not truncate long names such as Infographic Modernism / ISOTYPE. Use a single native link for the image and title or reuse the current linked-entry structure. Keep keyboard focus clear.
 
 ### Final copy and destinations
 
 | Style | Collection | Description | Existing monograph |
 |---|---|---|---|
-| Swiss Style | Foundations | Asymmetric grids, sans-serif typography and restrained colour. | `styles/swiss.html` |
-| Infographic Modernism / ISOTYPE | The Printed Interface | Repeated visual units and labelled quantities make information comparable. | `styles/isotype.html` |
-| Giscardpunk | Futures That Never Happened | A speculative French domestic telematics terminal with a character-based display and labelled function keys. | `styles/retro.html` |
-| Borland / Turbo Vision | Forgotten Computers | Text-mode windows, menus and dialogs in a character-based workspace. | `styles/borland.html` |
-| Punk Zine | Against the Grid | Collage, irregular composition and expressive typography drawn from DIY publishing. | `styles/punk-zine.html` |
-| Memphis Design | Against the Grid | Asymmetric geometry, contrasting colours and playful patterns. | `styles/memphis.html` |
+| Atompunk | Futures That Never Happened | Atomic-age industrial forms, analogue instrumentation and mid-century futurism. | `styles/atompunk.html` |
+| Memphis Design | Against the Grid | Asymmetric geometry, saturated colours and contrasting patterns. | `styles/memphis.html` |
+| Punk Zine | Against the Grid | Photocopy-inspired textures, collage and deliberately irregular typography. | `styles/punk-zine.html` |
+| Apple Aqua | Forgotten Computers | Glossy controls, layered translucent surfaces and early Mac OS X styling. | `styles/aqua.html` |
+| Solarpunk | Futures That Never Happened | Organic forms, ecological themes, natural colours and environmental information. | `styles/solarpunk.html` |
+| Constructivism | Against the Grid | Diagonal composition, bold geometric shapes and directional typography. | `styles/constructivism.html` |
 
 These are editorial replacements for the current aphorisms, not new style definitions. Keep the existing canonical style names and collection labels. Where the current rendered plate does not demonstrate a particular characteristic, the monograph supplies its context; do not fabricate visual evidence.
 
@@ -384,16 +388,15 @@ The content order does not change with viewport width. The opening specimens alw
  | Collection  Showroom  Compare  |
  | Journal     Search             |
  +--------------------------------+
- | 01 / WORKING INTERFACES         |
+ | 01 / COMPARE                   |
  | Pulse                          |
  | A personal dashboard. ...      |
  | Left style                     |
- | [ Swiss Style              v ] |
- | Compare in laboratory ->       |
+ | [ Her-inspired Warm      v ]   |
  | +----------------------------+ |
- | | Complete Swiss preview     | |
+ | | Complete Her preview       | |
  | +----------------------------+ |
- | Swiss Style                    |
+ | Her-inspired Warm Computing    |
  | Open live specimen ->          |
  | +----------------------------+ |
  | | Complete Neo-Brutal preview | |
@@ -429,8 +432,8 @@ The mobile previews are overview images or scaled desktop frames, not a promise 
 |---|---|
 | Wordmark and publication identity | Retain, compact and left-align |
 | Main navigation and search link | Retain existing targets; rename Explore to Collection on homepage |
-| Style selector | Retain current functionality |
-| Two Pulse previews | Retain, display side by side at a consistent aspect ratio |
+| Two style selectors (left/right) | Each independently updates its own preview, caption, live link; the compare link carries both ids |
+| Two Pulse previews | Retain, side by side in equal `16 / 25` stages with `object-fit: contain` (complete compositions, no cropping) |
 | Live specimen action | Retain; associate it with the relevant preview |
 | Compare action | Retain existing laboratory destination and selected style |
 | Three reference applications | Retain; make them a simple navigation index |
@@ -517,14 +520,14 @@ The implementation is complete when the following conditions are satisfied. Thes
 - [ ] The promotional hero and redundant lower comparison section are absent.
 - [ ] The opening heading is `Pulse`; the introductory copy is factual and brief.
 - [ ] Both default comparison previews are visible directly beneath the header and controls.
-- [ ] The three applications, six featured styles, two articles and existing footer links remain present.
+- [ ] The four applications, six featured styles, two articles and existing footer links remain present.
 - [ ] All collection counts are correct, and no placeholder text, fictional statistics about the project or generic marketing slogans remain.
 - [ ] There is one page-level `h1`; subsequent sections use logical headings.
 
 ### Layout and visual verification
 
 - [ ] At 1440 × 900, the masthead, controls and both complete default preview stages fit in the initial viewport, assuming default browser zoom and standard text size.
-- [ ] At 1280 × 800, the two preview stages remain equal in width, with no narrow crop of either specimen.
+- [ ] At 1280 × 800 and 1440 × 900, the two preview stages remain equal in width and show complete specimen compositions (the capture viewport is 1280 × 2000), with no crop of either specimen.
 - [ ] At 768px width, the collection uses two columns and the comparison remains usable.
 - [ ] At 390px and 320px widths, the page uses a single content column where required and does not scroll horizontally.
 - [ ] At 200% zoom, text and controls wrap rather than overlap, disappear or become clipped.
@@ -533,10 +536,10 @@ The implementation is complete when the following conditions are satisfied. Thes
 
 ### Existing functionality
 
-- [ ] Default left style is Swiss Style and right style is Neo-Brutalism, consistent with the current homepage.
-- [ ] Changing left style updates its preview, caption, accessible name, live href and comparison href consistently.
-- [ ] Test Swiss Style, Giscardpunk, Borland / Turbo Vision and at least one long-named style; verify the selected style actually matches the rendered preview.
-- [ ] The right-hand style remains unchanged by the left selector.
+- [ ] Default left style is Her-inspired Warm Computing and right style is Infographic Modernism / ISOTYPE.
+- [ ] Changing either selector updates only its own preview, caption, accessible name and live href, and the comparison href carries both selected style ids.
+- [ ] Test both selectors with Swiss Style, Giscardpunk, Borland / Turbo Vision and at least one long-named style; verify the selected style actually matches the rendered preview.
+- [ ] The other side remains unchanged when one selector changes; identical selections on both sides are permitted.
 - [ ] Both specimen links open the correct existing application. The comparison link preserves the selected style and application.
 - [ ] Pulse, The Daily and Archive open their respective existing showroom views.
 - [ ] Every featured style links to its correct monograph; collections, journal, search and footer links work.
