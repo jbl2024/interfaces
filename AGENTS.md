@@ -37,7 +37,7 @@ Use the repository Makefile. Run `make help` for the command list. A design uses
 5. Share domain fixtures and action contracts, not a mandatory presentation structure. A style is more than colours, fonts and border radius. Preserve equivalent tasks and data across all interpretations.
 6. No inert controls, fake search, dummy charts, unexplained icons or pretend live data. All fictional data must be labelled. Make all state changes observable and resettable.
 7. Use semantic native elements, visible focus, explicit labels, meaningful status and keyboard access. Respect reduced motion. Do not claim accessibility compliance without an audit.
-8. No tracking, login, telemetry or network APIs. No unsolicited dependencies. Prefer original graphics and licensed assets with recorded provenance.
+8. No tracking, login, telemetry or network APIs. No unsolicited dependencies. Prefer original graphics and licensed assets with recorded provenance. Exception (owner decision): Substack publishing stays manual — `tools/substack_export.py` only exports Markdown/assets locally (Substack's terms prohibit automated publishing; the official API is read-only), is excluded from the Docker image and adds no dependency.
 9. Keep changes scoped. Do not rewrite unrelated pages or introduce speculative abstractions. Update documentation and metadata when behaviour changes.
 10. Run browser checks, test narrow and wide layouts, verify links and report unresolved issues. Visual quality is a separate acceptance criterion from passing tests.
 

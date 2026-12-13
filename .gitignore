@@ -34,3 +34,6 @@ __pycache__/
 
 # Local captures of unpublished designs
 /drafts/*/previews/
+
+# Substack export scratch output
+/substack-export/

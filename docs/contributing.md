@@ -54,6 +54,14 @@ Run `make generate` — it builds `dist/` (essay page, alias, `journal.html` ind
 
 `legacy` creates a refresh alias with a complete static article fallback, `noindex,follow` and a relative canonical link. Aliases are excluded from the sitemap and catalogue. Keep old route files so bookmarks continue to open the article on the hosted site. Keep image provenance beside the article assets, and record licences. The two newest essays are promoted on the homepage automatically. Keep the editorial shell unchanged.
 
+## Export an essay for Substack (dev-only, local files only)
+
+Substack's Terms of Use prohibit automated access and credential sharing, and the official Developer API (terms updated 2026-01-08) is read-only — there is no supported way to create or publish posts programmatically, and tools driving undocumented endpoints risk the account. So publishing is manual: export locally, paste into Substack's own editor.
+
+Run `make substack ARGS="dark-mode"` (or `uv run --locked python -m tools.substack_export dark-mode`). It writes `substack-export/` (gitignored): `<slug>.md` (Substack-ready Markdown — relative links made absolute, figures flattened to `![alt](url)` images, hero first), `<slug>.meta.json` (title, subtitle, slug, canonical URL) and `<slug>-assets/` (every referenced image). No network call is made and no credentials are involved.
+
+In the Substack editor: set title and subtitle from the meta file, paste the Markdown body (Substack converts pasted Markdown and re-hosts `![alt](url)` images), optionally upload images from the assets folder instead of relying on the deployed URLs, set the canonical URL to the Interfaces article page, and publish. The exporter is excluded from the Docker build context and adds no dependency.
+
 ## Review checklist
 
 - No external runtime dependencies or missing local assets.

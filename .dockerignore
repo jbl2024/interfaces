@@ -26,4 +26,6 @@
 !templates/
 !templates/**
 assets/catalog.js
+# Optional dev-only Substack exporter (local files only, no API; not part of the site)
+tools/substack_export.py
 **/.DS_Store
