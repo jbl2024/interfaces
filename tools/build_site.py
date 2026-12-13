@@ -122,7 +122,7 @@ def article(source, meta):
     return ''.join(fragments), contents
 
 
-def render(root, templates, meta, source, apps, number, count):
+def render(root, templates, meta, source, apps, number):
     key = meta['id']
     body, contents = article(source, meta)
     plates = []
@@ -141,7 +141,7 @@ def render(root, templates, meta, source, apps, number, count):
     fields = {k: escape(meta[k]) for k in ('id', 'name', 'kind', 'era', 'family', 'tag', 'intro')}
     day = date.fromisoformat(meta['revision'])
     return templates['monograph'].substitute(
-        fields, number=f'{number:02}', count=count, applications=count * (len(apps)-1),
+        fields, number=f'{number:02}',
         family_query=quote_plus(meta['family']), collections=escape(', '.join(meta['collections'])),
         revision=f'{day.day} {day:%B %Y}', plates=''.join(plates),
         contents=contents, article=body, palette=palette)
@@ -160,6 +160,15 @@ def search_entries(meta, apps):
         if 'applicationAliases' in meta:
             entry['aliases'] = meta['applicationAliases']
         yield entry
+
+
+def render_header(template, route, count, applications):
+    section = Path(route).parent.name
+    prefix = '../' if section else ''
+    current = {'styles': 'styles.html', 'journal': 'journal.html'}.get(section, route)
+    header = template.substitute(prefix=prefix, count=count, applications=applications).strip()
+    href = f'<a href="{prefix}{current}"'
+    return header.replace(href, f'{href} aria-current="page"')
 
 
 def generate(root=ROOT):
@@ -181,7 +190,7 @@ def generate(root=ROOT):
             meta = json.loads((folder / 'metadata.json').read_text())
             validate(meta, key)
             page = render(root, templates, meta, (folder / 'article.md').read_text(),
-                          data['apps'], number, len(order))
+                          data['apps'], number)
             require(set(meta['related']) <= set(order), 'unknown related style')
             ids = re.findall(r' id="([^"]+)"', page)
             require(len(ids) == len(set(ids)), 'duplicate HTML id')
@@ -199,6 +208,15 @@ def generate(root=ROOT):
             raise ValueError(f'{key}: {exc}') from exc
     journal_outputs, journal_search = build_journal.generate(root, templates['journal'])
     outputs.update(journal_outputs)
+    # Journal generation has already populated the home and Journal index shells.
+    for path in root.glob('*.html'):
+        if path.name not in outputs:
+            outputs[path.name] = path.read_text()
+    for route, page in outputs.items():
+        if '<!-- publication-header -->' in page:
+            header = render_header(templates['navigation'], route, len(order),
+                                   len(order) * (len(data['apps']) - 1))
+            outputs[route] = page.replace('<!-- publication-header -->', header)
     data['search'] = search + journal_search + data['search']
     require(len({row['url'] for row in data['search']}) == len(data['search']),
             'duplicate search URL')

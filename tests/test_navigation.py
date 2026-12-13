@@ -174,17 +174,36 @@ class NavigationContractTests(unittest.TestCase):
         for id_ in ['lab-app', 'left-style', 'right-style']:
             self.assertIn(f'id="{id_}"', primary, id_)
 
-    def test_home_link_first_in_primary_nav(self):
-        # Editorial pages (root shells plus generated styles/ and journal/);
-        # standalone showroom specimens use the spec-nav instead.
-        pages = {p.relative_to(ROOT).as_posix(): p.read_text() for p in ROOT.glob('*.html')}
-        pages.update({k: v for k, v in OUTPUTS.items() if k.endswith('.html')})
-        for rel, src in pages.items():
-            m = re.search(r'<nav class="nav" aria-label="Primary navigation">(<a [^>]*>[^<]*</a>)', src)
-            self.assertIsNotNone(m, rel)
-            self.assertIn('>Home</a>', m.group(1), rel)
-            if rel == 'index.html':
-                self.assertIn('aria-current="page"', m.group(1))
+    def test_publication_header_matches_home(self):
+        def header(src):
+            match = re.search(r'<header class="publication-header">.*?</header>', src, re.S)
+            self.assertIsNotNone(match)
+            return match.group().replace('href="../', 'href="').replace(' aria-current="page"', '')
+
+        home = header(OUTPUTS['index.html'])
+        self.assertIn(f'{len(STYLE_IDS)} design languages', home)
+        for route, src in OUTPUTS.items():
+            if route.endswith('.html'):
+                self.assertEqual(header(src), home, route)
+
+    def test_shared_navigation(self):
+        destinations = ['index.html', 'styles.html', 'showroom.html',
+                        'laboratory.html', 'journal.html', 'search.html']
+        for route, src in OUTPUTS.items():
+            if not route.endswith('.html'):
+                continue
+            with self.subTest(route=route):
+                menus = re.findall(r'<nav class="nav" aria-label="Primary navigation">(.*?)</nav>', src, re.S)
+                self.assertEqual(len(menus), 1)
+                elements = Elements(menus[0]).elements
+                links = [attrs for tag, attrs in elements if tag == 'a']
+                prefix = '../' if '/' in route else ''
+                self.assertEqual([link['href'] for link in links], [prefix + d for d in destinations])
+                current = [link['href'] for link in links if link.get('aria-current') == 'page']
+                section = route.split('/')[0] + '.html' if prefix else route
+                self.assertEqual(current, [prefix + section] if section in destinations else [])
+                self.assertIn('class="nav-search"', menus[0])
+                self.assertIn('aria-hidden="true"', menus[0])
 
 
 class PreviewInventoryTests(unittest.TestCase):

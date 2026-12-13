@@ -505,3 +505,9 @@ Font decision (13 December 2026): the specimen uses the system stack `'Courier N
 ## Homepage — 13 December 2026
 
 Chrome opened the built homepage locally at 320, 390, 768 and 1440 CSS pixels, with JavaScript disabled at 320. All ten images decoded, local link targets existed and the page had no horizontal overflow. Tab, Enter and Tab moved from the skip link to the collection action with visible focus. Reviewed 390 and 1440 screenshots and confirmed Compare live selected Her and ISOTYPE in the Pulse laboratory. External subscription and other browsers were not tested.
+
+## Shared navigation — 13 December 2026
+
+Chrome served the built site under /dist/ and checked all eleven root pages, the Swiss monograph and the dark mode essay at 320, 390, 768, 1024 and 1440px. Verified masthead edge alignment, row count, type size and weight, link gaps, icon dimensions and absence of page overflow. At 1440px all six links received visible keyboard focus in order. Reviewed header screenshots at desktop, tablet and phone widths. Journeys A–E passed against dist/ using a temporary copy of tests/journeys.py with the server root adjusted, including comparison synchronisation and storage-blocked navigation. Other browser engines were not tested.
+
+Chrome also compared the complete header, wordmark, statistics, navigation and six link rectangles and computed fonts against Home across the same 13 pages at 320, 390, 560, 561, 768, 850, 851, 1024, 1440 and 1920px. All matched with JavaScript enabled and disabled. The static suite compares every published editorial header with Home, allowing relative paths and active links to vary.

@@ -425,15 +425,9 @@ if ($('component-grid')) {
   update(); specBooted = true;
 }
 
-/* ---------- Masthead counts from the catalogue ---------- */
-{
-  const st = document.querySelector('.mast-stats');
-  if (st && C.styles && C.styles.length) {
-    const langs = C.styles.length;
-    document.querySelectorAll("[data-style-count]").forEach(el => { el.textContent = langs; });
-    st.textContent = `${langs} design languages · ${langs * 3} application specimens · ${langs} design systems`;
-  }
-}
+document.querySelectorAll('[data-style-count]').forEach(el => {
+  el.textContent = C.styles.length;
+});
 
 /* ---------- Search (search.html) ---------- */
 if ($('global-search')) {
