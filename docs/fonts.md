@@ -34,7 +34,7 @@ are covered by the unicode-range. Licenses, upstream URLs, font versions and fil
 | High-Tech Architecture | Barlow Condensed, IBM Plex Mono | Barlow Condensed | — | IBM Plex Mono |
 | Architectural Brutalism | Archivo, Barlow Condensed | Barlow Condensed | Archivo | — |
 | Instrumentation Design | Barlow Condensed, IBM Plex Mono | Barlow Condensed | — | IBM Plex Mono |
-| Japanese Functional Minimalism | Zen Kaku Gothic New, Noto Serif JP | Zen Kaku Gothic New | Noto Serif JP | — |
+| Japanese Functional Minimalism | [M PLUS 1p](../assets/fonts/mplus1p/README.md) | M PLUS 1p | M PLUS 1p | — |
 | Xerox PARC / Star | IBM Plex Sans, IBM Plex Mono | IBM Plex Sans | — | IBM Plex Mono |
 | Classic Macintosh | Pixelify Sans, IBM Plex Sans | IBM Plex Sans | Pixelify Sans | — |
 | NeXTSTEP | Arimo, IBM Plex Mono | Arimo | — | IBM Plex Mono |

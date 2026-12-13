@@ -208,6 +208,9 @@ def main():
     for w in (400, 600, 700):
         css_out.append("@font-face{font-family:'Selawik';font-style:normal;font-weight:%d;font-display:swap;"
                        "src:url('selawik/selawik-%d.woff2') format('woff2');unicode-range:%s}" % (w, w, LATIN_URANGE))
+    for w in (400, 500, 700):
+        css_out.append("@font-face{font-family:'M PLUS 1p';font-style:normal;font-weight:%d;font-display:swap;"
+                       "src:url('mplus1p/mplus1p-%d.woff2') format('woff2')}" % (w, w))
     CSS_OUT.write_text('\n'.join(css_out) + '\n')
     # README provenance
     lines = ['# Bundled specimen fonts', '',
