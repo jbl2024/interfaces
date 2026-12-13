@@ -43,7 +43,7 @@ are covered by the unicode-range. Licenses, upstream URLs, font versions and fil
 | Frutiger Aero | Segoe UI, Selawik | Selawik | Selawik | — |
 | Y2K Futurism | Michroma, Space Grotesk | Space Grotesk | Michroma | — |
 | Windows 95 | Arimo, IBM Plex Mono | Arimo | — | IBM Plex Mono |
-| Amiga Workbench | Pixelify Sans, IBM Plex Mono | Pixelify Sans | — | IBM Plex Mono |
+| Amiga Workbench | system monospace (Courier New) | system (Courier New) | — | — |
 | OS/2 Warp | Arimo, IBM Plex Sans | Arimo | IBM Plex Sans | — |
 | Apple Aqua | Arimo, Nunito Sans | Arimo | Nunito Sans | — |
 | MS-DOS TUI | VT323, IBM Plex Mono | IBM Plex Mono | VT323 | IBM Plex Mono |

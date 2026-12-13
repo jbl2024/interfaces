@@ -1,17 +1,17 @@
 {
   "id": "amiga",
-  "cardDescription": "Outlined drawers, compact windows and bitmap graphics.",
+  "cardDescription": "Workbench screen bar, striped window titlebars, desktop icons and orange selection.",
   "name": "Amiga Workbench",
   "family": "Digital archaeology",
   "kind": "Interface paradigm",
   "era": "Workbench 1.x colour-interface reference",
   "date": 0,
-  "tag": "High-contrast desktop surfaces, compact windows and distinctive bitmap graphics",
+  "tag": "Blue Workbench desktop with striped window titlebars, gadgets and desktop icons",
   "colors": [
-    "#2455a3",
-    "#111111",
-    "#a24c04",
-    "#ffffff"
+    "#0055aa",
+    "#ffffff",
+    "#000000",
+    "#ff8800"
   ],
   "density": "High",
   "dna": {
@@ -28,9 +28,9 @@
     "Forgotten Computers"
   ],
   "fonts": {
-    "body": "Pixelify Sans",
+    "body": "system",
     "display": null,
-    "mono": "IBM Plex Mono"
+    "mono": null
   },
   "guidance": [
     [

@@ -1,24 +1,24 @@
-An early Amiga Workbench interpretation: a blue desktop, white drawer windows and orange selection. Task groups behave as drawers rather than a generic workstation grid.
+An Amiga Workbench 1.3 interpretation: a blue desktop with a screen bar and gadgets, white-striped window titlebars, desktop icons on the right and orange selection. Task groups behave as Workbench windows rather than a generic workstation grid.
 
 ## Origins & context {#origins-context-1}
 
-Workbench 1.x used a blue-and-orange colour scheme. This interpretation makes its drawer metaphor explicit: shared commands sit above separate status, measurement and record drawers. Modern labels and keyboard activation replace historical pixel sizing and mouse-only assumptions.
+Workbench 1.x used a blue-and-orange colour scheme with a screen bar, window gadgets and striped titlebars. This interpretation ports that desktop chrome directly: a top screen bar with depth and close gadgets, desktop icons for each task window, and windows with striped titlebars and resize feet. Modern labels and keyboard activation replace historical pixel sizing and mouse-only assumptions.
 
 ## Philosophy {#philosophy-2}
 
-Contrasting work areas remain separate. Drawer boundaries explain task ownership, while orange selection distinguishes the control being used.
+Contrasting work areas remain separate windows on one desktop. Window boundaries explain task ownership, while orange selection distinguishes the active window and control.
 
 ## Visual grammar {#visual-grammar-3}
 
-Use blue surroundings, white outlined drawers, compact white title strips and orange selected controls. Separate the drawer interior from the desktop, and keep black text on the white work surface.
+Use a blue desktop, white window borders, striped white titlebars with close/depth/back gadgets, desktop icons on the right and orange for the active window, peak readings and selected toggles. Black text sits on the white titlebars and screen bar; window interiors keep the desktop blue.
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Drawer names are headings; section commands lead to actual content. Titles open records with a single activation, keyboard focus stays visible, and the complete fixtures remain resettable. No decorative disk gauges, memory counters or inactive window gadgets are shown.
+Window titles are headings; desktop icons lead to their windows. Titles open records with a single activation, keyboard focus stays visible as a dashed orange outline, and the complete fixtures remain resettable. No decorative disk gauges, memory counters or inactive window gadgets are shown.
 
 ## Digital translation {#digital-translation-5}
 
-Pulse gives status its own drawer above separate weather and energy drawers. Archive places a collection drawer beside a record-information drawer. The Daily presents its edition as a field of labelled story objects inside a reading drawer.
+Pulse shows status and weather windows beside an active energy window with a bar chart and readings table. Archive places a find window and record inspector beside the collection window. The Daily pairs a reading-list window with the edition window. The Design System lays out the twelve component studies as Workbench windows.
 
 ## Strengths & limitations {#strengths-limitations-6}
 

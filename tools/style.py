@@ -237,7 +237,7 @@ def apply_changes(root, stage, original):
 def stage_checkout(root, stage):
     for folder in ('assets', 'content', 'templates', 'showroom', 'docs', 'tools', 'tests'):
         shutil.copytree(root / folder, stage / folder, ignore=shutil.ignore_patterns('__pycache__', '.DS_Store'))
-    for path in [*root.glob('*.html'), *(root / f for f in build_site.PUBLIC_FILES)]:
+    for path in (p for p in root.iterdir() if p.is_file()):
         shutil.copy2(path, stage / path.name)
 
 

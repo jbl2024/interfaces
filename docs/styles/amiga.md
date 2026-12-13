@@ -7,11 +7,9 @@
 
 ## Overview
 
-High-contrast desktop surfaces, compact windows and distinctive bitmap graphics.
+Blue Workbench desktop with striped window titlebars, gadgets and desktop icons.
 
-An early Amiga Workbench interpretation: a blue desktop, white drawer windows and orange selection. Task groups behave as drawers rather than a generic workstation grid.
-
-Workbench 1.x used a blue-and-orange colour scheme. This interpretation makes its drawer metaphor explicit: shared commands sit above separate status, measurement and record drawers. Modern labels and keyboard activation replace historical pixel sizing and mouse-only assumptions.
+An Amiga Workbench 1.3 interpretation: a blue desktop with a screen bar and gadgets, white-striped window titlebars, desktop icons on the right and orange selection. Task groups behave as Workbench windows rather than a generic workstation grid.
 
 ## Design tokens
 
@@ -19,35 +17,34 @@ Single source of truth: the custom-property block `.amiga` in `assets/studies.cs
 
 | Token | Value | Role |
 |---|---|---|
-| `--accent` | `#a24c04` | Accent: selection, primary actions, emphasis |
-| `--bg` | `#2455a3` | Page background |
-| `--edge` | `#111111` | Borders, rules, separators |
-| `--fg` | `#111111` | Primary text and foreground |
-| `--focus` | `#e5c779` | Keyboard focus ring colour |
-| `--font` | `'Pixelify Sans', Arial, Helvetica, sans-serif` | Body font stack |
-| `--font-mono` | `'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace` | Monospace stack |
-| `--on-accent` | `#ffffff` | Text/icon colour on accent fills |
-| `--surface` | `#f0eee2` | Panel / raised surface |
+| `--accent` | `#ff8800` | Accent: selection, primary actions, emphasis |
+| `--bg` | `#0055aa` | Page background |
+| `--edge` | `#ffffff` | Borders, rules, separators |
+| `--fg` | `#ffffff` | Primary text and foreground |
+| `--focus` | `#ff8800` | Keyboard focus ring colour |
+| `--font` | `'Courier New',monospace` | Body font stack |
+| `--font-display` | `'Courier New',monospace` | Display / heading font stack |
+| `--font-mono` | `'Courier New',monospace` | Monospace stack |
+| `--on-accent` | `#000000` | Text/icon colour on accent fills |
+| `--surface` | `#ffffff` | Panel / raised surface |
 
 **Palette:** `#2455a3`, `#111111`, `#a24c04`, `#ffffff`
 
 ## Typography
 
-- **Body:** `--font` = `'Pixelify Sans', Arial, Helvetica, sans-serif`
-- **Display/headings:** `--font-display` = `None`
-- **Monospace:** `'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace`
-- Base sizes: finished specimens `16px/1.55`; individual reading surfaces retain style-specific measures (see `assets/specimen.css` / `assets/studies.css` `body` rules).
+- **Body:** `--font` = `'Courier New',monospace`
+- **Display/headings:** `--font-display` = `'Courier New',monospace`
+- **Monospace:** `'Courier New',monospace`
+- Base sizes: specimen body `15px/1.5`; study display text `1.1rem/1.7` (see `assets/specimen.css` / `assets/studies.css` `body` rules).
 - Faces are self-hosted WOFF2 (latin subset) under `assets/fonts/`, declared in `assets/fonts/fonts.css`; licences and provenance are in each family directory and `docs/fonts.md`. No font is fetched from the network at runtime.
 
 ## Layout and composition
-
-**Collection finishing pass (8 December 2026):** orange selection belongs inside white drawers. The canonical finishing rules live in `assets/refinements.css`, linked after the existing specimen styles. The reference app has a working twelve-section index, numbered component headings and explicit reset. Shared fixture actions remain in `assets/apps.js`; the publication shell is unaffected.
 
 - Composition profile: `workbench` (entry `amiga` in `assets/study-profiles.js`).
 - Base container: `.study .wrap` — `max-width:1180px;padding:clamp(16px,3vw,40px)` (mobile `padding:16px` under 520px).
 - No style-specific container override; use the base `.wrap`.
 - Style-specific grids: `.amiga .workbench-files .collection-section{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}`; `.amiga .workbench-edition .article-list{display:grid;grid-template-columns:1.3fr 1fr;gap:24px}`
-- Finishing breakpoints: 1050px, 800px and 650px in `assets/refinements.css`; reference modules reflow to two columns and then one. Original application breakpoints remain in the base stylesheets. Narrow layouts preserve native controls and complete text.
+- Breakpoints: 520px and 850px media queries in the stylesheets; narrow layouts collapse grids to one column.
 
 ## Components
 
@@ -69,7 +66,6 @@ All specimens implement the same twelve component categories (shared markup in `
 - Per-component styling lives in `assets/specimen.css` / `assets/studies.css` under the `.amiga` scope.
 - Verify any component visually on the Design System page: `showroom/system-amiga.html`.
 
-Use the same native control contracts as the other specimens: labelled inputs, explicit pressed states, a real dialog, observable progress, sortable rows and resettable notices. The composition class `composition-workbench` describes a layout vocabulary, not a required DOM template. Canonical styling is in `assets/studies.css`; application composition is in `assets/apps.js`.
 
 ## States and feedback
 
@@ -114,7 +110,7 @@ Drawer names are headings; section commands lead to actual content. Titles open 
 
 ## Application translations
 
-Pulse gives status its own drawer above separate weather and energy drawers. Archive places a collection drawer beside a record-information drawer. The Daily presents its edition as a field of labelled story objects inside a reading drawer.
+Pulse shows status and weather windows beside an active energy window with a bar chart and readings table. Archive places a find window and record inspector beside the collection window. The Daily pairs a reading-list window with the edition window. The Design System lays out the twelve component studies as Workbench windows.
 
 The Design System page (`showroom/system-amiga.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 

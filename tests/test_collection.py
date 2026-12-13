@@ -162,6 +162,17 @@ class CollectionTests(unittest.TestCase):
         locs = [urlsplit(loc).path.lstrip('/') for loc in re.findall(r'<loc>([^<]+)</loc>', sitemap)]
         self.assertEqual(sorted(locs), sorted(make_sitemap.routes(ROOT)))
 
+    def test_amiga_workbench_specimen_wiring(self):
+        # The Workbench 1.3 implementation: dedicated stylesheet linked by every
+        # amiga specimen shell, and dedicated renderers dispatched in apps.js.
+        self.assertTrue((ROOT / 'assets/amiga.css').is_file())
+        for page in ['pulse-amiga.html', 'daily-amiga.html', 'archive-amiga.html',
+                     'system-amiga.html', 'component-amiga.html']:
+            self.assertIn('../assets/amiga.css', (ROOT / 'showroom' / page).read_text(), page)
+        apps = (ROOT / 'assets/apps.js').read_text()
+        for fn in ['amigaPulse', 'amigaArchive', 'amigaDaily', 'amigaSystem']:
+            self.assertIn(f'return {fn}(', apps)
+
     def test_every_style_is_discoverable(self):
         expected = {s['id'] for s in CATALOG['styles']}
         cards = Elements((ROOT / 'styles.html').read_text()).elements
