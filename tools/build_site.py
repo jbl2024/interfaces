@@ -212,6 +212,8 @@ def generate(root=ROOT):
     for path in root.glob('*.html'):
         if path.name not in outputs:
             outputs[path.name] = path.read_text()
+    if 'index.html' in outputs:
+        outputs['index.html'] = outputs['index.html'].replace('{{style_count}}', str(len(order)))
     for route, page in outputs.items():
         if '<!-- publication-header -->' in page:
             header = render_header(templates['navigation'], route, len(order),

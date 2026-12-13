@@ -425,10 +425,6 @@ if ($('component-grid')) {
   update(); specBooted = true;
 }
 
-document.querySelectorAll('[data-style-count]').forEach(el => {
-  el.textContent = C.styles.length;
-});
-
 /* ---------- Search (search.html) ---------- */
 if ($('global-search')) {
   const field = $('global-search'), results = $('search-results');

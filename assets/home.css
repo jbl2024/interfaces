@@ -11,11 +11,9 @@ img{display:block;width:100%;height:auto}
 .eyebrow,.section-label,.textlink{font:11px/1.4 var(--mono);letter-spacing:.025em;text-transform:uppercase}
 .skip{position:absolute;left:1rem;top:-5rem;background:var(--ink);color:white;padding:10px;z-index:5}
 .skip:focus{top:1rem}
-.intro{padding:53px 0 46px;max-width:890px}
-.intro .eyebrow{color:var(--muted);margin:0 0 16px}
-.intro h1{font:400 clamp(37px,5vw,68px)/1.04 var(--serif);letter-spacing:-.05em;margin:0 0 20px;text-wrap:balance}
-.intro p{font-size:18px;line-height:1.55;max-width:710px;margin:0 0 12px}
-.intro .second{font:400 18px/1.5 var(--serif);color:var(--muted)}
+.intro{padding:44px 0 40px;max-width:890px}
+.intro h1{font:400 clamp(37px,5vw,64px)/1.04 var(--serif);letter-spacing:-.05em;margin:0 0 18px;text-wrap:balance}
+.intro p{font-size:18px;line-height:1.55;max-width:710px;margin:0 0 14px;color:#353630}
 .actions{display:flex;align-items:center;gap:24px;flex-wrap:wrap;margin-top:24px}
 .solid{display:inline-block;background:var(--ink);color:var(--paper);padding:12px 17px;text-decoration:none;font-size:13px;line-height:1.35}
 .solid:hover{background:#41413b}
@@ -65,7 +63,6 @@ img{display:block;width:100%;height:auto}
 .footer a:hover{text-decoration:underline}
 
 @media(min-width:1200px){
-.intro{padding-top:58px;padding-bottom:50px}
 .section{padding-bottom:45px;margin-bottom:16px}
 }
 
@@ -82,7 +79,6 @@ img{display:block;width:100%;height:auto}
 .intro{padding:36px 0 32px}
 .intro h1{font-size:42px;margin-bottom:15px}
 .intro p{font-size:16px}
-.intro .second{font-size:16px}
 .actions{gap:16px}
 .section-head{padding-bottom:17px;font-size:10px}
 .home-journal,.compare-grid{grid-template-columns:1fr;gap:26px}
