@@ -28,7 +28,7 @@ Single source of truth: the custom-property block `.amiga` in `assets/studies.cs
 | `--on-accent` | `#000000` | Text/icon colour on accent fills |
 | `--surface` | `#ffffff` | Panel / raised surface |
 
-**Palette:** `#2455a3`, `#111111`, `#a24c04`, `#ffffff`
+**Palette:** `#0055aa`, `#ffffff`, `#000000`, `#ff8800`
 
 ## Typography
 
@@ -43,7 +43,7 @@ Single source of truth: the custom-property block `.amiga` in `assets/studies.cs
 - Composition profile: `workbench` (entry `amiga` in `assets/study-profiles.js`).
 - Base container: `.study .wrap` — `max-width:1180px;padding:clamp(16px,3vw,40px)` (mobile `padding:16px` under 520px).
 - No style-specific container override; use the base `.wrap`.
-- Style-specific grids: `.amiga .workbench-files .collection-section{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}`; `.amiga .workbench-edition .article-list{display:grid;grid-template-columns:1.3fr 1fr;gap:24px}`
+- No style-specific grid-template rules; use the base single-column flow.
 - Breakpoints: 520px and 850px media queries in the stylesheets; narrow layouts collapse grids to one column.
 
 ## Components

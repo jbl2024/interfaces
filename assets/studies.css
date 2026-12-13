@@ -508,12 +508,7 @@
 .windows95 .section-title{background:#000080;color:white;padding:6px}
 .windows95 button,.windows95 select{border:2px outset white;background:#c0c0c0;color:black}
 .windows95 .study-heading,.windows95 .footer{color:white}
-.amiga .bar{background:white;border:2px solid #111;padding:8px;color:#111}
-.amiga .brand{font:700 1.4rem ui-monospace,monospace;letter-spacing:0}
-.amiga .section-title{background:#2455a3;color:white;padding:6px}
-.amiga .workstation-panes>.study-section,.amiga .workstation-status{border:3px outset white}
-.amiga .study-heading,.amiga .footer{color:white}
-.amiga button{border:2px solid #111;background:#f0eee2;color:#111}
+.amiga .footer{color:white}
 .os2 .bar{background:linear-gradient(90deg,#16465f,#507e91);color:white;border:3px outset #c4d2d3;padding:10px}
 .os2 .document-sheets>.study-section{border:3px outset #e8eee8}
 .os2 .object-field .data-row{border:2px outset #eff4ef;background:#d3d9d4}
@@ -990,31 +985,15 @@
 .windows31 .footer{background:#c0c0c0;padding:12px;border:2px outset #eee}
 .windows31 .specimen{background:#c0c0c0;border:3px outset #eee}
 .windows31 .specimen dialog{background:#c0c0c0;border:4px ridge #eee;box-shadow:3px 3px #333}
-/* Early Amiga Workbench: separate drawers and a blue surrounding desk. */
-.amiga .workbench-drawer{background:#fff;border:2px solid #111;padding:8px 20px 20px;box-shadow:3px 3px #13336c;margin-bottom:24px;min-width:0}
-.amiga .retro-command-strip{background:#fff;color:#111;border:2px solid #111;font:700 .85rem/1.5 ui-monospace,Menlo,monospace}
-.amiga .workbench-drawers,.amiga .workbench-record-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:24px;align-items:start}
-.amiga .workbench-drawer .section-title,.amiga .retro-window-title{background:#fff;color:#111;text-align:center;border-bottom:2px solid #111;padding:8px 0;letter-spacing:0;text-transform:none;font:700 .85rem/1.5 ui-monospace,Menlo,monospace}
-.amiga .status-drawer .list{display:flex;gap:20px;flex-wrap:wrap}
-.amiga .status-drawer .list li{border:0}
-.amiga .workbench-files .collection-section{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
-.amiga .workbench-files .section-title,.amiga .workbench-files .collection-section>.kicker{grid-column:1/-1}
-.amiga .workbench-files .data-row{display:block;border:1px solid #2455a3;padding:18px;background:#fff}
-.amiga .workbench-files .data-row>button{margin-top:12px}
-.amiga .workbench-edition .article-list{display:grid;grid-template-columns:1.3fr 1fr;gap:24px}
-.amiga .workbench-edition .article-list article{border-top:4px solid #2455a3;padding:22px 0}
-.amiga .specimen{background:#fff;border:2px solid #111;box-shadow:3px 3px #13336c}
-.amiga .specimen dialog{background:#fff;border:2px solid #111;box-shadow:3px 3px #13336c}
 @media(max-width:650px){
- .borland .borland-desktop,.atari-st .gem-desktop,.windows31 .program-group-layout,.windows31 .record-group .collection-section,.windows31 .program-reading .article-list,.amiga .workbench-drawers,.amiga .workbench-record-layout,.amiga .workbench-files .collection-section,.amiga .workbench-edition .article-list{grid-template-columns:minmax(0,1fr)}
- .windows31 .record-group .section-title,.windows31 .record-group .collection-section>.kicker,.amiga .workbench-files .section-title,.amiga .workbench-files .collection-section>.kicker{grid-column:auto}
+ .borland .borland-desktop,.atari-st .gem-desktop,.windows31 .program-group-layout,.windows31 .record-group .collection-section,.windows31 .program-reading .article-list{grid-template-columns:minmax(0,1fr)}
+ .windows31 .record-group .section-title,.windows31 .record-group .collection-section>.kicker{grid-column:auto}
  .borland .borland-query{margin:0 0 24px}
  .borland .borland-dialog,.borland .borland-editor{padding:8px 14px 18px;box-shadow:4px 4px 0 #0006}
  .atari-st .gem-window{padding:18px}
  .atari-st .gem-window .section-title,.atari-st .retro-window-title{margin:0 0 18px}
  .windows31 .program-manager{padding:8px}
  .windows31 .program-group{padding:8px 12px 18px}
- .amiga .status-drawer .list{display:block}
  .study .retro-key-guide{overflow-wrap:break-word}
 }
 .borland .borland-dialog .state.warn::before{background:#a23520}

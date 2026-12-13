@@ -132,7 +132,7 @@ const amigaIconFind=`<svg viewBox="0 0 60 46" aria-hidden="true"><path d="M5 10h
 const amigaScreen=left=>`<header class="screen"><span>${esc(left)}</span><span class="screen-date">08 DEC 2026 / SIMULATION</span><span class="screen-end" aria-hidden="true"><span class="gadget depth"></span><span class="gadget back"></span></span></header>`;
 const amigaWin=(id,title,body,active=false,cls='')=>`<section class="window${active?' active':''}${cls?' '+cls:''}" id="${id}"><header class="titlebar"><span class="gadget close" aria-hidden="true"></span><h2 class="wtitle">${esc(title)}</h2><span class="stripe" aria-hidden="true"></span><span class="gadget depth" aria-hidden="true"></span><span class="gadget back" aria-hidden="true"></span></header><div class="content">${body}</div><div class="window-foot" aria-hidden="true"><span class="arrow">←</span><span class="track"></span><span class="arrow">→</span><span class="corner"></span></div></section>`;
 const amigaDesk=entries=>`<nav class="desk-icons" aria-label="Desktop drawers">${entries.map(([id,label,icon])=>`<a class="desk-icon" href="#${id}">${icon}<span>${esc(label)}</span></a>`).join('')}</nav>`;
-const amigaShell=(left,title,sub,desk,windows,footExtra='')=>`${amigaScreen(left)}<div class="desktop"><div class="desk-grid"><div class="workspace" id="pulse"><header class="intro"><div><h1>${esc(title)}</h1><p>${esc(sub)}</p></div><div class="meta">Workbench 1.3<br>Fictional dataset</div></header><div class="windows">${windows}</div></div>${amigaDesk(desk)}</div><footer class="footer"><span class="disclaimer">Amiga Workbench 1.3 / Original software interpretation · fictional data</span>${footExtra}${btn('Reset','reset')}<a href="../showroom.html" target="_top">Exit specimen ↗</a></footer></div>`;
+const amigaShell=(left,title,sub,desk,windows,footExtra='')=>`${amigaScreen(left)}<div class="desktop"><div class="desk-grid"><div class="workspace" id="${app}"><header class="intro"><div><h1>${esc(title)}</h1><p>${esc(sub)}</p></div><div class="meta">Workbench 1.3<br>Fictional dataset</div></header><div class="windows">${windows}</div></div>${amigaDesk(desk)}</div><footer class="footer"><span class="disclaimer">Amiga Workbench 1.3 / Original software interpretation · fictional data</span>${footExtra}${btn('Reset','reset')}<a href="../${returnTo||'showroom.html?app='+(appNames[app]?app:'system')}" target="_top">Exit specimen ↗</a></footer></div>`;
 const amigaTgl=(label,action,value,pressed)=>`<button type="button" class="toggle" data-action="${action}" data-value="${esc(value)}" aria-pressed="${pressed}">${esc(label)}</button>`;
 function amigaChartBlock(day){
  const vals=day?energy:energy.map((x,i)=>x*(1.4+(i%3)*.2));
@@ -154,7 +154,7 @@ function amigaPulse(){
 }
 function amigaArchive(rows,detail,f,count,items){
  const query=amigaWin('query','Find',`<p class="section-label">Search and selection</p>${f}`);
- const collection=amigaWin('collection','Collection drawer',`<p class="section-label">The collection</p>${count}${rows}`,true,'workbench-files');
+ const collection=amigaWin('collection','Collection drawer',`<p class="section-label">The collection</p>${count}${rows}`,true);
  const record=amigaWin('record','Information',`<p class="section-label">Record inspector</p>${detail}`);
  return amigaShell('Workbench · Archive','Archive:Collection','Six fictional records · search, inspect, keep',
   [['query','Find',amigaIconFind],['collection','Collection',amigaIconPulse],['record','Information',amigaIconStatus]],

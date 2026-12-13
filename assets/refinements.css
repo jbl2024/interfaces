@@ -427,13 +427,9 @@
 .windows95 .reference-mast{color:white;border-color:#c0c0c0}
 .windows95 .reference-index{background:#c0c0c0;color:#111;border:3px outset #ddd;padding:18px}
 /* 28 — Amiga: orange selection belongs inside white drawers. */
-.amiga .workbench-drawer{background:#fff;color:#111;border:2px solid #111;padding:22px;box-shadow:3px 3px #0e2b55}
-.amiga .study-heading{background:#fff;color:#111;border:2px solid #111;max-width:none;padding:26px}
-.amiga .study-heading h1{font:500 clamp(2.4rem,5vw,4rem)/1.1 var(--font-display,var(--font));letter-spacing:0}
 .amiga .system-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
 .amiga .component-demo{background:#fff;color:#111;border:2px solid #111;padding:22px;box-shadow:3px 3px #0e2b55}
 .amiga .component-demo>h2{font-family:var(--font-display,var(--font));font-size:1.2rem;border-bottom:2px solid #111;padding-bottom:12px}
-.amiga .reference-mast{background:#fff;color:#111;border:2px solid #111;padding:26px}
 .amiga .reference-index{background:#fff;color:#111;border:2px solid #111;padding:18px}
 /* 29 — OS/2: object field, teal frames and a warm selection plane. */
 .os2 .document-sheets>.study-section,.os2 .record-browser,.os2 .record-inspector,.os2 .command-window,.os2 .desktop-window{background:#d3d9d4;color:#172a36;border:3px outset #edf2eb;padding:24px}
@@ -1331,7 +1327,7 @@
 .instrumentation .article-list h2 button{color:#f2e5c4;background:none;border:0;box-shadow:none;padding:0}
 .cassette .article-list h2 button{color:#d4e4b7;background:none;border:0;box-shadow:none;padding:0}
 .nextstep .query-section,.unix-workstation .query-section{background:var(--surface);color:var(--fg);border:3px outset #ddd;padding:24px}
-.nextstep .system-specimen>.small,.unix-workstation .system-specimen>.small,.windows95 .system-specimen>.small,.amiga .system-specimen>.small{color:#fff}
+.nextstep .system-specimen>.small,.unix-workstation .system-specimen>.small,.windows95 .system-specimen>.small{color:#fff}
 .os2 .study-heading,.os2 .reference-mast{background:#d3d9d4;color:#172a36;border:3px outset #edf2eb;padding:26px}
 .os2 .query-section,.os2 .daily-document-layout~p{background:#d3d9d4;color:#172a36;border:3px outset #edf2eb;padding:24px}
 .os2 .study-contents{background:#d3d9d4;color:#172a36;border:3px outset #edf2eb;padding:18px}

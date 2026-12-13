@@ -43,7 +43,7 @@ are covered by the unicode-range. Licenses, upstream URLs, font versions and fil
 | Frutiger Aero | Segoe UI, Selawik | Selawik | Selawik | — |
 | Y2K Futurism | Michroma, Space Grotesk | Space Grotesk | Michroma | — |
 | Windows 95 | Arimo, IBM Plex Mono | Arimo | — | IBM Plex Mono |
-| Amiga Workbench | system monospace (Courier New) | system (Courier New) | — | — |
+| Amiga Workbench | Pixelify Sans, IBM Plex Mono | system (Courier New) | — | — |
 | OS/2 Warp | Arimo, IBM Plex Sans | Arimo | IBM Plex Sans | — |
 | Apple Aqua | Arimo, Nunito Sans | Arimo | Nunito Sans | — |
 | MS-DOS TUI | VT323, IBM Plex Mono | IBM Plex Mono | VT323 | IBM Plex Mono |
@@ -101,8 +101,10 @@ are covered by the unicode-range. Licenses, upstream URLs, font versions and fil
 | Windows 3.1 | Arimo, IBM Plex Mono | Arimo | — | IBM Plex Mono |
 
 Roboto Flex (§7.56) is substituted by Roboto; Open Sans (§7.55) by Lato; Noto Serif (§7.24) by the
-system serif; Web Brutalism keeps system fonts per §7.54. Substitutions are documented here rather than
-silently shipped.
+system serif; Web Brutalism keeps system fonts per §7.54; Amiga Workbench substitutes the system
+monospace stack (Courier New) for its §7 suggestion — Pixelify Sans stays bundled for Classic Macintosh
+and Atari ST, and Topaz is not bundled because its licence is unconfirmed. Substitutions are documented
+here rather than silently shipped.
 
 Nosedive-inspired Pastel uses the user-supplied system stack (Helvetica Neue / Clear Sans / Arial), without new embedded font assets. Availability and weight rendering depend on installed fonts; no episode typeface fidelity is claimed.
 
