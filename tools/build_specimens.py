@@ -9,11 +9,10 @@ opens standalone specimens without a build because the snapshots are checked
 in; `make check` fails when they drift from src/.
 
 Assembly rules:
-- JS: src/shared/js/<NNNN>[-desc].js slices are concatenated in number order.
-  Slices numbered >= 9000 are the tail and are appended after the per-style
-  renderer.js files (so style code sits inside the single strict IIFE before
-  the boot slice closes it). src/styles/<id>/renderer.js files are discovered
-  in catalogue ID order between the head slices and the tail.
+- JS: src/shared/js/<NNNN>[-desc].js slices are plain statements (each file is
+  individually parseable) wrapped by the assembler in the single strict IIFE:
+  JS_OPEN + head slices + renderer.js files (catalogue ID order) + tail slices
+  (numbers >= 9000) + JS_CLOSE. Slices must not contain the wrapper themselves.
 - CSS: for each bundle (specimen, studies, refinements), fragments named
   <bundle>.<NNNN>[-desc].css are collected from src/shared/css/ and every
   src/styles/<id>/, sorted by number across both locations, and concatenated.
@@ -34,6 +33,10 @@ TAIL_NUMBER = 9000
 # Exceptional dedicated sheets whose public filename differs from the style id.
 EXTRA_COPIES = {'retro/giscardpunk.css': 'assets/giscardpunk.css'}
 JS_NAME = re.compile(r'^(\d{4})(?:-([a-z0-9][a-z0-9-]*))?\.js$')
+# The single strict IIFE wrapper around the concatenated JS (kept out of the
+# slices so every source file parses standalone).
+JS_OPEN = "/* Shared fixtures and action contracts; visual composition lives in each renderer. */\n(()=>{'use strict';\n"
+JS_CLOSE = '})();\n'
 CSS_NAME = re.compile(r'^(' + '|'.join(CSS_BUNDLES) + r')\.(\d{4})(?:-([a-z0-9][a-z0-9-]*))?\.css$')
 ID = re.compile(r'^[a-z0-9-]+$')
 IGNORED = {'.DS_Store', 'Thumbs.db'}
@@ -92,12 +95,18 @@ def assemble(root=ROOT, extra_ids=frozenset()):
     head = [p for n, p in slices if n < TAIL_NUMBER]
     tail = [p for n, p in slices if n >= TAIL_NUMBER]
     require(head and tail, 'src/shared/js needs at least one head slice (<9000) and one tail slice (>=9000)')
-    parts = [p.read_text() for p in head]
+    parts = [JS_OPEN]
+    for p in head:
+        body = p.read_text()
+        require('(()=>{' not in body and not body.rstrip('\n').endswith('})();'),
+                f'slice {p.name} must not contain the IIFE wrapper')
+        parts.append(body)
     for sid in ids:
         renderer = styles_dir / sid / 'renderer.js'
         if renderer.is_file():
             parts.append(renderer.read_text())
     parts.extend(p.read_text() for p in tail)
+    parts.append(JS_CLOSE)
     outputs['assets/apps.js'] = ''.join(parts)
 
     # --- CSS bundles: fragments sorted by number across shared/ and style dirs ---

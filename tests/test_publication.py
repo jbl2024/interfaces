@@ -5,7 +5,7 @@ import re
 from tempfile import TemporaryDirectory
 import unittest
 
-from tools import build_site
+from tools import build_site, build_specimens
 from tools.dev_server import revision
 
 
@@ -88,7 +88,8 @@ class PublicationTests(unittest.TestCase):
             self.assertFalse((dist / 'templates').exists())
             self.assertTrue((dist / 'assets/catalog.js').exists())
             # Specimen snapshots are assembled from src/ into dist only here.
-            self.assertEqual((dist / 'assets/apps.js').read_text(), '/* head */\n/* tail */\n')
+            self.assertEqual((dist / 'assets/apps.js').read_text(),
+                             build_specimens.JS_OPEN + '/* head */\n/* tail */\n' + build_specimens.JS_CLOSE)
             self.assertEqual((dist / 'assets/specimen.css').read_text(), '/* specimen */\n')
             self.assertEqual((dist / 'assets/swiss.css').read_text(), '/* swiss */\n')
             self.assertFalse((root / 'assets/apps.js').exists())

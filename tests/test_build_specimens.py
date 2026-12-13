@@ -73,6 +73,17 @@ class ParityTests(unittest.TestCase):
             os.chdir(elsewhere)
         self.assertEqual(first, third)
 
+    def test_every_js_source_file_parses_standalone(self):
+        node = shutil.which('node')
+        if not node:
+            self.skipTest('node not available')
+        files = sorted((ROOT / 'src/shared/js').glob('*.js')) + \
+                sorted((ROOT / 'src/styles').glob('*/renderer.js'))
+        self.assertTrue(files)
+        for path in files:
+            result = subprocess.run([node, '--check', str(path)], capture_output=True, text=True)
+            self.assertEqual(result.returncode, 0, f'{path}: {result.stderr[:200]}')
+
     def test_assembled_apps_js_is_valid_javascript(self):
         node = shutil.which('node')
         if not node:
@@ -91,7 +102,7 @@ class AssemblyTests(unittest.TestCase):
                              renderer={'alpha': '/* alpha renderer */\n',
                                        'beta': '/* beta renderer */\n'})
             apps = build_specimens.assemble(root)['assets/apps.js']
-            self.assertEqual(apps, '/* head */\n/* alpha renderer */\n/* beta renderer */\n/* tail */\n')
+            self.assertEqual(apps, build_specimens.JS_OPEN + '/* head */\n/* alpha renderer */\n/* beta renderer */\n/* tail */\n' + build_specimens.JS_CLOSE)
 
     def test_css_fragments_sort_by_number_across_shared_and_style_dirs(self):
         with TemporaryDirectory() as temp:
