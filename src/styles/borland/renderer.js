@@ -53,7 +53,7 @@ function turboSystem(){
 }
 // Classic Macintosh desktop, adapted from the supplied Pulse document.
 
-styles.borland={state:()=>({events:['Readings loaded']}),component:()=>{return turboSystem();},pulse:()=>{return turboPulse();},system:()=>{return turboSystem();}};
+registerStyle("borland",{state:()=>({events:['Readings loaded']}),component:()=>{return turboSystem();},pulse:()=>{return turboPulse();},system:()=>{return turboSystem();}});
 
 styles.borland.onAction=action=>{
  if(app==='pulse'){

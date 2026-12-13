@@ -17,7 +17,7 @@ function editorialDaily(items,detail,f){const story=(d,i)=>`<article class="ed-s
 function editorialComponent(c,label,i){return `<section class="component-demo ed-module" data-component="${c}" id="component-${c}"><div class="section-label">Study ${String(i+1).padStart(2,'0')}</div><h2>${label}</h2><div class="component-body">${componentHTML[c]()}</div></section>`;}
 function editorialSystem(only=null){const entries=only===null?componentOrder:[componentOrder[only]];return editorialFrame(only===null?'Design system':entries[0][1],'A reference edition of working controls',`${only===null?`<nav class="ed-component-index" aria-label="Component index">${componentOrder.map(([c,label],i)=>`<a href="#component-${c}"><span>${String(i+1).padStart(2,'0')}</span>${label}</a>`).join('')}</nav>`:''}<div class="ed-modules">${entries.map(([c,label],i)=>editorialComponent(c,label,only===null?i:only)).join('')}</div>`,true);}
 
-styles.editorial={component:()=>{return editorialSystem(Math.max(0,componentOrder.findIndex(([c])=>c===category)));},pulse:()=>{return editorialPulse();},system:()=>{return editorialSystem();}};
+registerStyle("editorial",{component:()=>{return editorialSystem(Math.max(0,componentOrder.findIndex(([c])=>c===category)));},pulse:()=>{return editorialPulse();},system:()=>{return editorialSystem();}});
 styles.editorial.barTag=app=>app==='daily'?'h1':'div';
 styles.editorial.archive=ctx=>editorialArchive(ctx.rows,ctx.detail,ctx.f,ctx.count);
 styles.editorial.daily=ctx=>editorialDaily(ctx.items,ctx.detail,ctx.f);

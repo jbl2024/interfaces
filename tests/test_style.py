@@ -211,14 +211,14 @@ class WorkflowTests(unittest.TestCase):
         key = 'zz-test-draft'
         style.new_style(self.root, key, 'Sample Design', self.catalog)
         (self.root / 'drafts/zz-test-draft/renderer.js').write_text(
-            '/* draft renderer */\nstyles["zz-test-draft"]={};\n')
+            '/* draft renderer */\nregisterStyle("zz-test-draft",{});\n')
         fake = FakeCapture(self.root)
         with mock.patch.object(style.subprocess, 'run', fake):
             style.run(self.root, 'style-previews', key)
         cap = fake.at_capture
         self.assertIsNotNone(cap['apps.js'], 'capture must see assembled apps.js')
         self.assertIn('/* draft renderer */', cap['apps.js'])
-        self.assertIn('styles["zz-test-draft"]={};', cap['apps.js'])
+        self.assertIn('registerStyle("zz-test-draft",{});', cap['apps.js'])
         self.assertEqual(cap['style.css'], (self.root / 'drafts/zz-test-draft/style.css').read_text(),
                          'capture must see the draft CSS assembled from src/, not a stale/missing snapshot')
         self.assertFalse(cap['dist_exists'], 'no full publication build before capture')
@@ -308,6 +308,29 @@ class WorkflowTests(unittest.TestCase):
                          (self.root / 'src/styles/swiss/style.css').read_text())
         self.assertFalse((self.root / 'assets/apps.js').exists(),
                          'dist-only build must not write checkout snapshots')
+
+    def test_concurrent_source_edit_aborts_apply_of_generated_assets(self):
+        # Reviewer finding 1: editing a src/ input while capture runs must
+        # abort the apply, so generated assets can never diverge from sources.
+        from unittest import mock
+        key = 'swiss'
+        before = (self.root / 'assets/apps.js').read_text()
+        src_file = self.root / 'src/styles/swiss/style.css'
+        src_before = src_file.read_text()
+
+        class MutatingCapture(FakeCapture):
+            def __call__(self, cmd, cwd=None, check=False, **kw):
+                if any('capture_previews.py' in str(c) for c in cmd):
+                    src_file.write_text(src_before + '/* edited during capture */\n')
+                return super().__call__(cmd, cwd=cwd, check=check, **kw)
+
+        fake = MutatingCapture(self.root)
+        with mock.patch.object(style.subprocess, 'run', fake):
+            with self.assertRaisesRegex(ValueError, 'src/styles/swiss/style.css changed during staging'):
+                style.run(self.root, 'style-previews', key)
+        # the concurrent edit is preserved and no stale generated asset lands
+        self.assertEqual(src_file.read_text(), src_before + '/* edited during capture */\n')
+        self.assertEqual((self.root / 'assets/apps.js').read_text(), before)
 
     def test_direct_capture_fails_clearly_on_stale_or_missing_snapshot(self):
         from tools import capture_previews

@@ -3,6 +3,7 @@
 
 ;/* src/shared/js/0010-setup.js */
 const styles=Object.create(null);
+function registerStyle(id,renderer){if(Object.hasOwn(styles,id))throw new Error('Duplicate renderer: '+id);styles[id]=renderer;}
 const root=document.querySelector('#app');if(!root)return;
 const style=document.body.dataset.style, app=document.body.dataset.app, category=new URLSearchParams(location.search).get('component')||'button';
 const names={swiss:'Swiss Style',editorial:'Newspaper Editorial',brutal:'Neo-Brutalism',skeuo:'Skeuomorphism',retro:'Giscardpunk',terminal:'Terminal UI'};
@@ -176,7 +177,7 @@ function swissPulse(){return `<div class="sheet">
 <footer class="footer"><span>Pulse / Household information</span><span>Fictional data · Swiss Style</span></footer>
 </div>`;}
 
-styles.swiss={pulse:()=>{return swissPulse();}};
+registerStyle("swiss",{pulse:()=>{return swissPulse();}});
 styles.swiss.archive=ctx=>bar('Archive'+(style==='terminal'?'_DB':''),'COLLECTION / 06 RECORDS')+`<h1>Collection.</h1>${ctx.f}${ctx.count}<div class="archive-layout"><div>${ctx.rows}</div><aside>${ctx.detail}</aside></div>`+footer();
 styles.swiss.daily=ctx=>bar('The Daily'+(style==='terminal'?'_TXT':''),'FICTIONAL EDITION / 01')+`<h1>Edition 01.</h1>${ctx.f}${ctx.detail||ctx.list}`+footer();
 })();
@@ -201,7 +202,7 @@ function editorialDaily(items,detail,f){const story=(d,i)=>`<article class="ed-s
 function editorialComponent(c,label,i){return `<section class="component-demo ed-module" data-component="${c}" id="component-${c}"><div class="section-label">Study ${String(i+1).padStart(2,'0')}</div><h2>${label}</h2><div class="component-body">${componentHTML[c]()}</div></section>`;}
 function editorialSystem(only=null){const entries=only===null?componentOrder:[componentOrder[only]];return editorialFrame(only===null?'Design system':entries[0][1],'A reference edition of working controls',`${only===null?`<nav class="ed-component-index" aria-label="Component index">${componentOrder.map(([c,label],i)=>`<a href="#component-${c}"><span>${String(i+1).padStart(2,'0')}</span>${label}</a>`).join('')}</nav>`:''}<div class="ed-modules">${entries.map(([c,label],i)=>editorialComponent(c,label,only===null?i:only)).join('')}</div>`,true);}
 
-styles.editorial={component:()=>{return editorialSystem(Math.max(0,componentOrder.findIndex(([c])=>c===category)));},pulse:()=>{return editorialPulse();},system:()=>{return editorialSystem();}};
+registerStyle("editorial",{component:()=>{return editorialSystem(Math.max(0,componentOrder.findIndex(([c])=>c===category)));},pulse:()=>{return editorialPulse();},system:()=>{return editorialSystem();}});
 styles.editorial.barTag=app=>app==='daily'?'h1':'div';
 styles.editorial.archive=ctx=>editorialArchive(ctx.rows,ctx.detail,ctx.f,ctx.count);
 styles.editorial.daily=ctx=>editorialDaily(ctx.items,ctx.detail,ctx.f);
@@ -211,11 +212,11 @@ styles.editorial.daily=ctx=>editorialDaily(ctx.items,ctx.detail,ctx.f);
 /* Private scope for the brutal renderer: only the styles registry is exported. */
 (() => {
 /* brutal: application renderers owned by this style. */
-styles.brutal={
+registerStyle("brutal",{
   pulse:ctx=>bar('Pulse'+(style==='terminal'?'_SYS':''),'08 DEC 2026 / SIMULATION')+`<h1>YOUR DAY / 01</h1><div class="pulse-layout"><section class="lead">${ctx.weather}</section>${ctx.systems}${ctx.graph}</div>`+footer(),
   archive:ctx=>bar('Archive'+(style==='terminal'?'_DB':''),'COLLECTION / 06 RECORDS')+`<h1>FIND STUFF.</h1><div class="lead">${ctx.f}${ctx.count}</div><div class="archive-layout">${ctx.detail}${ctx.rows}</div>`+footer(),
   daily:ctx=>bar('The Daily'+(style==='terminal'?'_TXT':''),'FICTIONAL EDITION / 01')+`<div class="lead"><h1>NEWS / NOW</h1><p>Four stories. One edition.</p></div>${ctx.f}${ctx.detail||ctx.list}`+footer()
-};
+});
 })();
 
 ;/* src/styles/skeuo/renderer.js */
@@ -239,7 +240,7 @@ function skeuoSystem(){const blocks=componentOrder.map(([c,label],i)=>`<section 
 function skeuoComponent(category){const i=Math.max(0,componentOrder.findIndex(([id])=>id===category)),[c,label]=componentOrder[i];const inner=`<div class="specimen single-module"><div class="component-demo" data-component="${c}" id="component-${c}"><h2><span class="component-number" aria-hidden="true">${String(i+1).padStart(2,'0')}</span>${label}</h2><div class="component-body">${(componentHTML[c]||componentHTML.button)()}</div></div><div class="actions reference-reset"><button type="button" data-demo="reset">Reset component</button></div><p class="small">Fictional component data · local demonstration.</p><p class="small"><a href="../specimens.html?style=skeuo&amp;component=${encodeURIComponent(c)}" target="_top">Exit specimen ↗</a></p></div>`;return skeuoShell(skeuoMast(label,'COMPONENT REFERENCE','WORKING EXAMPLE · FICTIONAL','MODEL C–01','08 DEC 2026 / SIMULATION'),inner,('COMPONENT / '+label).toUpperCase(),'INTERFACES · SKEUOMORPHISM')}
 function lcdChart(vals,max,titles,ticks){const left=41,right=465,base=114,top=24,pitch=(right-left)/vals.length,w=Math.min(38,pitch*.72),peak=Math.max(...vals),cid='lc'+(++skeuoClip);const bars=vals.map((v,i)=>{const h=v/max*(base-top),x=+(left+i*pitch+(pitch-w)/2).toFixed(2);let segs='';for(let y=109;y>top;y-=6){segs+=`<rect x="${x}" y="${y}" width="${w.toFixed(2)}" height="4.6" fill="currentColor" style="opacity:.075"/><rect x="${x}" y="${y}" width="${w.toFixed(2)}" height="4.6" fill="currentColor" style="opacity:${v===peak?.98:.77}" clip-path="url(#${cid}-${i})"/>`}return `<g><title>${titles[i]}: ${v.toFixed(2)} kWh</title><clipPath id="${cid}-${i}"><rect x="${x}" y="${(base-h).toFixed(2)}" width="${w.toFixed(2)}" height="${h.toFixed(2)}"/></clipPath>${segs}</g>`}).join('');const grid=[0,1,2,3].map(i=>{const y=+(base-i*(base-top)/3).toFixed(1);return `<path d="M${left} ${y}H${right}" stroke="currentColor" stroke-opacity=".23" stroke-width=".7" stroke-dasharray="2 3"/><text x="33" y="${y+3}" text-anchor="end">${(max*i/3).toFixed(1)}</text>`}).join('');const xlab=ticks.map(([p,t])=>{const x=+(left+p*pitch).toFixed(1);return `<text x="${x}" y="130" text-anchor="middle">${t}</text>`}).join('');return `<svg class="chart" viewBox="0 0 480 143" role="img" aria-label="Energy consumption in kWh: ${vals.map(v=>v.toFixed(2)).join(', ')}">${grid}${bars}${xlab}</svg>`}
 
-styles.skeuo={archive:()=>{return skeuoArchive();},component:()=>{return skeuoComponent(category);},daily:()=>{return skeuoDaily();},pulse:()=>{return skeuoPulse();},system:()=>{return skeuoSystem();}};
+registerStyle("skeuo",{archive:()=>{return skeuoArchive();},component:()=>{return skeuoComponent(category);},daily:()=>{return skeuoDaily();},pulse:()=>{return skeuoPulse();},system:()=>{return skeuoSystem();}});
 })();
 
 ;/* src/styles/retro/renderer.js */
@@ -268,7 +269,7 @@ function giscardPulse(){return `<div class="instrument"><header class="mast"><di
 <div class="deck" aria-label="Terminal controls"><section class="control-group"><span class="control-label" id="units-label">Temperature unit</span><div class="knob-wrap" role="group" aria-labelledby="units-label"><button class="knob" id="knob" data-action="units" data-value="${state.units==='c'?'f':'c'}" aria-label="Switch to ${state.units==='c'?'Fahrenheit':'Celsius'}" aria-pressed="${state.units==='f'}"><span class="needle" aria-hidden="true"></span></button><div class="knob-labels"><button class="unit-pick" data-action="units" data-value="c" aria-pressed="${state.units==='c'}">°C</button><button class="unit-pick" data-action="units" data-value="f" aria-pressed="${state.units==='f'}">°F</button></div></div></section><section class="control-group"><span class="control-label" id="period-controls">Energy register</span><div class="keys" role="group" aria-labelledby="period-controls"><button class="key" data-action="range" data-value="today" aria-pressed="${state.range==='today'}">TODAY<small>Day</small></button><button class="key" data-action="range" data-value="week" aria-pressed="${state.range==='week'}">WEEK<small>Sample</small></button></div></section><section class="control-group"><span class="control-label" id="function-controls">Functions</span><div class="keys" role="group" aria-labelledby="function-controls"><button id="noticeToggle" data-action="alerts" class="key" aria-pressed="${state.alerts}" aria-controls="notice">NOTICE<small id="noticeState">${state.alerts?'Visible':'Hidden'}</small></button><button id="reset" data-action="reset" class="key reset">RESET<small>Defaults</small></button></div></section></div>
 <footer class="foot"><div class="ribbon"><span class="stripes" aria-hidden="true"></span><span>Pulse / Domestic information</span></div><span>Speculative design study · Fictional data</span></footer></div>`;}
 
-styles.retro={component:()=>{return giscardSystem(Math.max(0,componentOrder.findIndex(([c])=>c===category)));},pulse:()=>{return giscardPulse();},system:()=>{return giscardSystem();}};
+registerStyle("retro",{component:()=>{return giscardSystem(Math.max(0,componentOrder.findIndex(([c])=>c===category)));},pulse:()=>{return giscardPulse();},system:()=>{return giscardSystem();}});
 styles.retro.archive=ctx=>giscardArchive(ctx.rows,ctx.detail,ctx.f,ctx.count);
 styles.retro.daily=ctx=>giscardDaily(ctx.items,ctx.detail,ctx.f);
 styles.retro.specimenClass=()=>' telematic-terminal';
@@ -278,11 +279,11 @@ styles.retro.specimenClass=()=>' telematic-terminal';
 /* Private scope for the terminal renderer: only the styles registry is exported. */
 (() => {
 /* terminal: application renderers owned by this style. */
-styles.terminal={
+registerStyle("terminal",{
   pulse:ctx=>bar('Pulse'+(style==='terminal'?'_SYS':''),'08 DEC 2026 / SIMULATION')+`<h1>status --daily</h1><div class="pulse-layout"><section class="lead">${ctx.weather}</section>${ctx.systems}${ctx.graph}</div><p class="small">Use labelled controls to change units and reporting period.</p>`+footer(),
   archive:ctx=>bar('Archive'+(style==='terminal'?'_DB':''),'COLLECTION / 06 RECORDS')+`<h1>archive --query</h1>${ctx.f}${ctx.count}<div class="archive-layout">${ctx.rows}${ctx.detail}</div><p class="small">Select a record title to inspect it. Saved records are session-local.</p>`+footer(),
   daily:ctx=>bar('The Daily'+(style==='terminal'?'_TXT':''),'FICTIONAL EDITION / 01')+`<h1>bulletin --edition 01</h1>${ctx.f}<p class="kicker" role="status">${ctx.items.length} dispatches</p>${ctx.detail||ctx.list}`+footer()
-};
+});
 })();
 
 ;/* src/styles/bauhaus/renderer.js */
@@ -305,7 +306,7 @@ function bauhausDaily(items,detail,f){const story=(d,i)=>`<article class="bh-sto
 function bauhausComponent(c,label,i){return `<section class="component-demo bh-module" data-component="${c}" id="component-${c}">${bauhausSection(label,String(i+1).padStart(2,'0'))}<div class="component-body">${componentHTML[c]()}</div></section>`;}
 function bauhausSystem(only=null){const entries=only===null?componentOrder:[componentOrder[only]];return bauhausFrame(only===null?'design system':entries[0][1],'working<br>control studies',`<div class="bh-manual">${only===null?`<nav class="bh-index" aria-label="Component index">${componentOrder.map(([c,label],i)=>`<a href="#component-${c}"><span>${String(i+1).padStart(2,'0')}</span>${label}</a>`).join('')}</nav>`:''}<div class="bh-modules">${entries.map(([c,label],i)=>bauhausComponent(c,label,only===null?i:only)).join('')}</div></div>`,true);}
 
-styles.bauhaus={component:()=>{return bauhausSystem(Math.max(0,componentOrder.findIndex(([c])=>c===category)));},pulse:()=>{return bauhausPulse();},system:()=>{return bauhausSystem();}};
+registerStyle("bauhaus",{component:()=>{return bauhausSystem(Math.max(0,componentOrder.findIndex(([c])=>c===category)));},pulse:()=>{return bauhausPulse();},system:()=>{return bauhausSystem();}});
 styles.bauhaus.archive=ctx=>bauhausArchive(ctx.rows,ctx.detail,ctx.f,ctx.count);
 styles.bauhaus.daily=ctx=>bauhausDaily(ctx.items,ctx.detail,ctx.f);
 })();
@@ -326,7 +327,7 @@ function constructDaily(items,detail,f){const story=(d,i)=>`<article class="cons
 function constructComponent(c,label,i){return `<section class="component-demo construct-module" data-component="${c}" id="component-${c}">${constructHeading(label,String(i+1).padStart(2,'0'))}<div class="component-body">${componentHTML[c]()}</div></section>`;}
 function constructSystem(only=null){const entries=only===null?componentOrder:[componentOrder[only]];return constructFrame(only===null?'Design system':entries[0][1],'Working component studies',`${only===null?`<nav class="construct-index" aria-label="Component index">${componentOrder.map(([c,label],i)=>`<a href="#component-${c}"><span>${String(i+1).padStart(2,'0')}</span>${label}</a>`).join('')}</nav>`:''}<div class="construct-modules">${entries.map(([c,label],i)=>constructComponent(c,label,only===null?i:only)).join('')}</div>`,true);}
 
-styles.constructivism={component:()=>{return constructSystem(Math.max(0,componentOrder.findIndex(([c])=>c===category)));},pulse:()=>{return constructPulse();},system:()=>{return constructSystem();}};
+registerStyle("constructivism",{component:()=>{return constructSystem(Math.max(0,componentOrder.findIndex(([c])=>c===category)));},pulse:()=>{return constructPulse();},system:()=>{return constructSystem();}});
 
 styles.constructivism.draw=focus=>{if(app==='pulse'){constructDrawChart();if(focus?.id){const next=document.getElementById(focus.id);if(next&&root.contains(next))next.focus();}}};
 styles.constructivism.onResize=()=>{if(app==='pulse')constructDrawChart();};
@@ -371,7 +372,7 @@ function decoDaily(items,detail,f){const story=(d,i)=>`<article class="deco-stor
 function decoComponent(c,label,i){return `<section class="component-demo deco-module" data-component="${c}" id="component-${c}"><p class="deco-byline">Study ${String(i+1).padStart(2,'0')}</p><h2 class="section-title">${label}</h2><div class="component-body">${componentHTML[c]()}</div></section>`;}
 function decoSystem(only=null){const entries=only===null?componentOrder:[componentOrder[only]];return decoFrame(only===null?'Design system':entries[0][1],'Working control studies',`${only===null?`<nav class="deco-index" aria-label="Component index">${componentOrder.map(([c,label],i)=>`<a href="#component-${c}"><span>${String(i+1).padStart(2,'0')}</span>${label}</a>`).join('')}</nav>`:''}<div class="deco-modules">${entries.map(([c,label],i)=>decoComponent(c,label,only===null?i:only)).join('')}</div>`,true);}
 
-styles["art-deco"]={component:()=>{return decoSystem(Math.max(0,componentOrder.findIndex(([c])=>c===category)));},pulse:()=>{return decoPulse();},system:()=>{return decoSystem();}};
+registerStyle("art-deco",{component:()=>{return decoSystem(Math.max(0,componentOrder.findIndex(([c])=>c===category)));},pulse:()=>{return decoPulse();},system:()=>{return decoSystem();}});
 styles["art-deco"].footer=()=>'';
 styles["art-deco"].bar=()=>'';
 styles["art-deco"].daily=ctx=>{const entries=ctx.items.map((d,i)=>`<article id="story-${d[0]}">${['bauhaus','constructivism','memphis','olivetti','arts-crafts','luxury-editorial','letterpress','corporate-memphis'].includes(style)?folioIllustration(d[0]):''}<p class="story-number">${String(i+1).padStart(2,'0')}</p><p class="kicker">${d[1]} / ${d[3]}</p><h2><button data-action="select" data-value="${d[0]}">${d[2]}</button></h2><p>${d[4]}</p>${btn(saved(d[0])?'Saved ✓':'Save story','save',d[0],saved(d[0]))}</article>`).join('')||'<p class="notice">No matching stories.</p>';const list=`<div class="article-list">${entries}</div>`;const nav=contents(ctx.items.map(d=>['story-'+d[0],d[2]]));const count=`<p class="kicker" role="status">${ctx.items.length} stories / ${state.saved.length} saved</p>`;let body='';return bar('The Daily','FICTIONAL EDITION / 01')+decoDaily(ctx.items,ctx.detail,ctx.f)+footer();};
@@ -421,7 +422,7 @@ const memphisComponentHTML=c=>c==='progress'?`<label for="memphis-completion">Co
 const memphisComponent=(c,label,i)=>`<section class="component-demo memphis-object object-${c}" data-component="${c}" id="component-${c}" aria-labelledby="object-title-${c}"><h2 id="object-title-${c}"><span class="component-number" aria-hidden="true">${String(i+1).padStart(2,'0')}</span>${label}</h2><div class="component-body">${memphisComponentHTML(c)}</div></section>`;
 function memphisSystem(){return `<div class="specimen system-specimen memphis-workshop">${memphisObjectHeading('working objects.','Twelve studies to press, select, adjust and open. Native controls; fictional data.','03')}<nav class="object-directory" aria-label="Component index">${componentOrder.map(([c,label],i)=>`<a href="#component-${c}"><span>${String(i+1).padStart(2,'0')}</span>${label}</a>`).join('')}</nav><div class="memphis-object-assembly">${componentOrder.map(([c,label],i)=>memphisComponent(c,label,i)).join('')}</div><div class="workshop-plinth"><span>Twelve objects / local demonstration</span><button type="button" data-demo="reset">Reset components</button><a href="../specimens.html?style=memphis" target="_top">Exit to component specimens ↗</a></div></div>`;}
 
-styles.memphis={component:()=>{{const i=Math.max(0,componentOrder.findIndex(([c])=>c===category)),[c,label]=componentOrder[i];return `<div class="specimen memphis-single-object">${memphisObjectHeading(label,'A working component / fictional data','03')}${memphisComponent(c,label,i)}<div class="workshop-plinth"><button type="button" data-demo="reset">Reset component</button><a href="../specimens.html?style=memphis&amp;component=${encodeURIComponent(c)}" target="_top">Exit specimen ↗</a></div></div>`;}},pulse:()=>{return memphisPulse();},system:()=>{return memphisSystem();}};
+registerStyle("memphis",{component:()=>{{const i=Math.max(0,componentOrder.findIndex(([c])=>c===category)),[c,label]=componentOrder[i];return `<div class="specimen memphis-single-object">${memphisObjectHeading(label,'A working component / fictional data','03')}${memphisComponent(c,label,i)}<div class="workshop-plinth"><button type="button" data-demo="reset">Reset component</button><a href="../specimens.html?style=memphis&amp;component=${encodeURIComponent(c)}" target="_top">Exit specimen ↗</a></div></div>`;}},pulse:()=>{return memphisPulse();},system:()=>{return memphisSystem();}});
 styles.memphis.archive=ctx=>{const index=section('collection','Collection / 06 fictional fixtures',ctx.count+ctx.rows,'collection-section');let inspected=ctx.detail;const record=section('record','Record inspector',inspected,'record-section');const controls=section('query','Search and selection',ctx.f,'query-section');const nav=contents([['query','Query'],['collection','Collection'],['record','Record']]);let body='';return bar('Archive','COLLECTION / 06 RECORDS')+memphisArchive(ctx.detail,ctx.f,ctx.count,ctx.items)+footer();};
 })();
 
@@ -451,7 +452,7 @@ function braunPulse(){return `<div class="instrument">
 </article>
 <div class="technical"><details id="exact-data"><summary>Exact consumption readings</summary><table><thead><tr><th scope="col" id="table-period">Interval</th><th scope="col">Energy (kWh)</th></tr></thead><tbody id="reading-table">${energyValues().map((v,i)=>`<tr><th scope="row">Interval ${i+1}</th><td>${v.toFixed(3).replace(/0$/,'')}</td></tr>`).join('')}</tbody><tfoot><tr><th scope="row">Total</th><td id="table-total">${energyTotal()}</td></tr></tfoot></table></details></div></div>`;}
 
-styles.braun={component:()=>{{const i=Math.max(0,componentOrder.findIndex(([c])=>c===category));return braunSystem(i);}},pulse:()=>{return braunPulse();},system:()=>{return braunSystem();}};
+registerStyle("braun",{component:()=>{{const i=Math.max(0,componentOrder.findIndex(([c])=>c===category));return braunSystem(i);}},pulse:()=>{return braunPulse();},system:()=>{return braunSystem();}});
 styles.braun.footer=()=>'';
 styles.braun.bar=()=>'';
 styles.braun.daily=ctx=>{const entries=ctx.items.map((d,i)=>`<article id="story-${d[0]}">${['bauhaus','constructivism','memphis','olivetti','arts-crafts','luxury-editorial','letterpress','corporate-memphis'].includes(style)?folioIllustration(d[0]):''}<p class="story-number">${String(i+1).padStart(2,'0')}</p><p class="kicker">${d[1]} / ${d[3]}</p><h2><button data-action="select" data-value="${d[0]}">${d[2]}</button></h2><p>${d[4]}</p>${btn(saved(d[0])?'Saved ✓':'Save story','save',d[0],saved(d[0]))}</article>`).join('')||'<p class="notice">No matching stories.</p>';const list=`<div class="article-list">${entries}</div>`;const nav=contents(ctx.items.map(d=>['story-'+d[0],d[2]]));const count=`<p class="kicker" role="status">${ctx.items.length} stories / ${state.saved.length} saved</p>`;let body='';return bar('The Daily','FICTIONAL EDITION / 01')+braunDaily(ctx.items,ctx.detail,ctx.f)+footer();};
@@ -486,7 +487,7 @@ function olivettiDaily(items,detail,f){const stories=items.map((d,i)=>`<article 
 function olivettiComponent(c,label,i){return `<section class="component-demo olivetti-module" data-component="${c}" id="component-${c}"><header class="reporthead"><h2>${label}</h2><span class="serial">${String(i+1).padStart(2,'0')}</span></header><div class="component-body">${componentHTML[c]()}</div></section>`;}
 function olivettiSystem(only=null){const entries=only===null?componentOrder:[componentOrder[only]];return olivettiFrame(only===null?'design system':entries[0][1],'Control reference',`<nav class="olivetti-index" aria-label="Component index">${entries.map(([c,label],i)=>`<a href="#component-${c}"><span class="serial">${String((only===null?i:only)+1).padStart(2,'0')}</span>${label}</a>`).join('')}</nav>`,`<div class="olivetti-modules">${entries.map(([c,label],i)=>olivettiComponent(c,label,only===null?i:only)).join('')}</div>`,true);}
 
-styles.olivetti={component:()=>{return olivettiSystem(Math.max(0,componentOrder.findIndex(([c])=>c===category)));},pulse:()=>{return olivettiPulse();},system:()=>{return olivettiSystem();}};
+registerStyle("olivetti",{component:()=>{return olivettiSystem(Math.max(0,componentOrder.findIndex(([c])=>c===category)));},pulse:()=>{return olivettiPulse();},system:()=>{return olivettiSystem();}});
 styles.olivetti.footer=()=>'';
 styles.olivetti.bar=()=>'';
 styles.olivetti.daily=ctx=>{const entries=ctx.items.map((d,i)=>`<article id="story-${d[0]}">${['bauhaus','constructivism','memphis','olivetti','arts-crafts','luxury-editorial','letterpress','corporate-memphis'].includes(style)?folioIllustration(d[0]):''}<p class="story-number">${String(i+1).padStart(2,'0')}</p><p class="kicker">${d[1]} / ${d[3]}</p><h2><button data-action="select" data-value="${d[0]}">${d[2]}</button></h2><p>${d[4]}</p>${btn(saved(d[0])?'Saved ✓':'Save story','save',d[0],saved(d[0]))}</article>`).join('')||'<p class="notice">No matching stories.</p>';const list=`<div class="article-list">${entries}</div>`;const nav=contents(ctx.items.map(d=>['story-'+d[0],d[2]]));const count=`<p class="kicker" role="status">${ctx.items.length} stories / ${state.saved.length} saved</p>`;let body='';return bar('The Daily','FICTIONAL EDITION / 01')+olivettiDaily(ctx.items,ctx.detail,ctx.f)+footer();};
@@ -497,9 +498,9 @@ styles.olivetti.archive=ctx=>{const index=section('collection','Collection / 06 
 /* Private scope for the instrumentation renderer: only the styles registry is exported. */
 (() => {
 /* instrumentation: study-fallback renderers owned by this style. */
-styles.instrumentation={
+registerStyle("instrumentation",{
   pulseWeather:()=>{const temp=state.units==='c'?'12°C':'54°F';return `<p class="kicker">Outside temperature / Northbank</p>${weatherGauge(temp)}<p>Light rain · 82% humidity</p><div class="actions" role="group" aria-label="Temperature units">${btn('°C','units','c',state.units==='c')}${btn('°F','units','f',state.units==='f')}</div><p class="small">Fixed sample · dial scale in °C</p>`;}
-};
+});
 })();
 
 ;/* src/styles/japanese-minimalism/renderer.js */
@@ -574,7 +575,7 @@ function jpSystem(){
    metal faceplate, glazed analogue dial, recessed LCD and annunciator lamps.
    Same fixtures and data-action contract as every other interpretation. */
 
-styles["japanese-minimalism"]={component:()=>{return jpSystem();},pulse:()=>{return jpPulse();},system:()=>{return jpSystem();}};
+registerStyle("japanese-minimalism",{component:()=>{return jpSystem();},pulse:()=>{return jpPulse();},system:()=>{return jpSystem();}});
 
 styles["japanese-minimalism"].onAction=action=>{if(action==='reset')jpExpanded=true;};
 styles["japanese-minimalism"].archive=ctx=>jpLibrary(ctx.items,ctx.f,ctx.detail,ctx.rows);
@@ -677,7 +678,7 @@ function macSystem(){
 }
 // Japanese Functional Minimalism. Compact numbered sections from the supplied Pulse study.
 
-styles.macintosh={component:()=>{return macSystem();},pulse:()=>{return macPulse();},system:()=>{return macSystem();}};
+registerStyle("macintosh",{component:()=>{return macSystem();},pulse:()=>{return macPulse();},system:()=>{return macSystem();}});
 
 styles.macintosh.onAction=action=>{if(action==='reset'||action==='select'||action==='field')macZoom=false;};
 styles.macintosh.archive=ctx=>macDesktop('Archive · Document collection',[
@@ -715,7 +716,7 @@ function aeroDaily(items,detail,f){const story=(d)=>`<article class="aero-story"
 function aeroComponent(c,label,i){return `<section class="component-demo aero-module" data-component="${c}" id="component-${c}"><div class="aero-module-title"><span>${String(i+1).padStart(2,'0')}</span>${aeroHeading(label)}</div><div class="component-body">${componentHTML[c]()}</div></section>`;}
 function aeroSystem(only=null){const entries=only===null?componentOrder:[componentOrder[only]];return aeroFrame(only===null?'Design system':entries[0][1],'Controls and interaction reference',`${only===null?aeroBanner('Explore the controls',`<nav class="aero-index" aria-label="Component index">${componentOrder.map(([c,label],i)=>`<a href="#component-${c}"><span>${String(i+1).padStart(2,'0')}</span>${label}</a>`).join('')}</nav>`):''}<div class="aero-modules">${entries.map(([c,label],i)=>aeroComponent(c,label,only===null?i:only)).join('')}</div>`,true);}
 
-styles["frutiger-aero"]={component:()=>{return aeroSystem(Math.max(0,componentOrder.findIndex(([c])=>c===category)));},pulse:()=>{return aeroPulse();},system:()=>{return aeroSystem();}};
+registerStyle("frutiger-aero",{component:()=>{return aeroSystem(Math.max(0,componentOrder.findIndex(([c])=>c===category)));},pulse:()=>{return aeroPulse();},system:()=>{return aeroSystem();}});
 
 styles["frutiger-aero"].draw=focus=>{if(app==='pulse'){aeroDrawChart();if(focus?.id){const next=document.getElementById(focus.id);if(next&&root.contains(next))next.focus();}}};
 styles["frutiger-aero"].onResize=()=>{if(app==='pulse')aeroDrawChart();};
@@ -780,7 +781,7 @@ function amigaSystem(only=null){
  return amigaShell('Workbench · Design System','System:Workbench','Twelve working component studies',[['system','Components',amigaIconStatus]],`<div class="left-stack">${win}</div>`);
 }
 
-styles.amiga={component:()=>{{const i=Math.max(0,componentOrder.findIndex(([c])=>c===category));return amigaSystem(i);}},pulse:()=>{return amigaPulse();},system:()=>{return amigaSystem();}};
+registerStyle("amiga",{component:()=>{{const i=Math.max(0,componentOrder.findIndex(([c])=>c===category));return amigaSystem(i);}},pulse:()=>{return amigaPulse();},system:()=>{return amigaSystem();}});
 styles.amiga.daily=ctx=>amigaDaily(ctx.items,ctx.detail,ctx.f);
 styles.amiga.archive=ctx=>{const index=section('collection','Collection / 06 fictional fixtures',ctx.count+ctx.rows,'collection-section');let inspected=ctx.detail;const record=section('record','Record inspector',inspected,'record-section');const controls=section('query','Search and selection',ctx.f,'query-section');const nav=contents([['query','Query'],['collection','Collection'],['record','Record']]);let body='';return bar('Archive','COLLECTION / 06 RECORDS')+amigaArchive(ctx.rows,ctx.detail,ctx.f,ctx.count,ctx.items)+footer();};
 })();
@@ -808,7 +809,7 @@ function aquaPulse(){return `<div class="desktop">
 <div class="reopen" id="reopen" ${aquaWindow.hidden?'':'hidden'}><span id="reopen-label">${aquaWindow.hidden==='minimize'?'Pulse is minimized.':'Pulse is closed.'}</span><button class="button primary" id="restore" data-aqua-window="restore">Open Pulse</button></div>
 </div>`;}
 
-styles.aqua={pulse:()=>{return aquaPulse();}};
+registerStyle("aqua",{pulse:()=>{return aquaPulse();}});
 
 styles.aqua.onReset=()=>{aquaWindow={hidden:'',zoom:false};};
 styles.aqua.onWindowControl=action=>{if(action==='zoom')aquaWindow.zoom=!aquaWindow.zoom;else aquaWindow.hidden=action==='restore'?'':action;render();root.querySelector(aquaWindow.hidden?'#restore':'#zoom')?.focus();};
@@ -845,7 +846,7 @@ function corporateSystem(){return `<div class="corporate-manual"><nav id="corpor
    (screen bar, gadgets, striped titlebars, desk icons, resize feet); state
    stays JS-driven via data-action so fixtures and laboratory sync are shared. */
 
-styles["corporate-dystopian"]={component:()=>{{const i=Math.max(0,componentOrder.findIndex(([c])=>c===category)),[c,label]=componentOrder[i];return `<div id="corporate-index" class="specimen corporate-single">${corporateComponent(c,label,i)}</div>`;}},pulse:()=>{return corporatePulse();},system:()=>{return corporateSystem();}};
+registerStyle("corporate-dystopian",{component:()=>{{const i=Math.max(0,componentOrder.findIndex(([c])=>c===category)),[c,label]=componentOrder[i];return `<div id="corporate-index" class="specimen corporate-single">${corporateComponent(c,label,i)}</div>`;}},pulse:()=>{return corporatePulse();},system:()=>{return corporateSystem();}});
 
 styles["corporate-dystopian"].wrap=content=>corporateFrame(content);
 styles["corporate-dystopian"].footer=()=>'';
@@ -875,7 +876,7 @@ function solarDaily(items,detail,f){const story=(d,i)=>`<article class="solar-st
 function solarComponent(c,label,i){return `<section class="component-demo solar-module" data-component="${c}" id="component-${c}">${solarSection(label,String(i+1).padStart(2,'0')+' / Study')}<div class="component-body">${componentHTML[c]()}</div></section>`;}
 function solarSystem(only=null){const entries=only===null?componentOrder:[componentOrder[only]];return solarFrame(only===null?'Design system':entries[0][1],'A field guide to working controls',`${only===null?`<nav class="solar-index" aria-label="Component index">${componentOrder.map(([c,label],i)=>`<a href="#component-${c}"><span>${String(i+1).padStart(2,'0')}</span>${label}</a>`).join('')}</nav>`:''}<div class="solar-modules">${entries.map(([c,label],i)=>solarComponent(c,label,only===null?i:only)).join('')}</div>`,true);}
 
-styles.solarpunk={component:()=>{return solarSystem(Math.max(0,componentOrder.findIndex(([c])=>c===category)));},pulse:()=>{return solarPulse();},system:()=>{return solarSystem();}};
+registerStyle("solarpunk",{component:()=>{return solarSystem(Math.max(0,componentOrder.findIndex(([c])=>c===category)));},pulse:()=>{return solarPulse();},system:()=>{return solarSystem();}});
 
 styles.solarpunk.draw=focus=>{if(app==='pulse'){solarDrawChart();if(focus?.id){const next=document.getElementById(focus.id);if(next&&root.contains(next))next.focus();}}};
 styles.solarpunk.onResize=()=>{if(app==='pulse')solarDrawChart();};
@@ -907,7 +908,7 @@ function lcarsDaily(items,detail,f){const story=(d,i)=>`<article class="lc-story
 function lcarsComponent(c,label,i){return `<section class="component-demo lc-module" data-component="${c}" id="component-${c}"><div class="module-head"><h2>${label}</h2><span class="code">${String(i+1).padStart(2,'0')} / CONTROL</span></div><div class="component-body">${componentHTML[c]()}</div></section>`;}
 function lcarsSystem(only=null){const entries=only===null?componentOrder:[componentOrder[only]];return lcarsFrame(only===null?'Design system':entries[0][1],'Working control register',entries.map(([c,label])=>['component-'+c,label]),`<div class="lc-modules">${entries.map(([c,label],i)=>lcarsComponent(c,label,only===null?i:only)).join('')}</div>`,true);}
 
-styles.lcars={component:()=>{return lcarsSystem(Math.max(0,componentOrder.findIndex(([c])=>c===category)));},pulse:()=>{return lcarsPulse();},system:()=>{return lcarsSystem();}};
+registerStyle("lcars",{component:()=>{return lcarsSystem(Math.max(0,componentOrder.findIndex(([c])=>c===category)));},pulse:()=>{return lcarsPulse();},system:()=>{return lcarsSystem();}});
 
 styles.lcars.onReset=()=>{lcarsActive='#main';};
 styles.lcars.afterRender=()=>{lcarsSelectRail();};
@@ -922,7 +923,7 @@ styles.lcars.daily=ctx=>lcarsDaily(ctx.items,ctx.detail,ctx.f);
 (() => {
 function atomicFrame(body){const titles={daily:['THE DAILY','PUBLIC INFORMATION RECEIVER','D-57'],archive:['ARCHIVE','COLLECTION REFERENCE CONSOLE','R-57'],system:['DESIGN SYSTEM','CONTROL & MATERIAL REFERENCE','S-57'],component:['COMPONENT','CONTROL REFERENCE','C-57']},[title,subtitle,model]=titles[app]||titles.component;return `<div class="console"><div class="shell"><header class="brand"><div class="brandmark"><svg class="atom"  viewBox="0 0 90 72" aria-hidden="true"><g transform="translate(45 36)" fill="none" stroke="#fff0c9" stroke-width="2.4"><ellipse rx="38" ry="13" transform="rotate(-25)"/><ellipse rx="38" ry="13" transform="rotate(35)"/><ellipse rx="31" ry="12" transform="rotate(95)"/><circle r="5" fill="#ffd898" stroke="none"/><circle cx="31" cy="-20" r="3.5" fill="#fff0c9" stroke="none"/></g></svg><div><h1 class="wordmark">${title}</h1><small>${subtitle}</small></div></div><div class="model">All-electric <strong>MODEL ${model}</strong><span class="serial">SERIES 01 · DOMESTIC INSTRUMENTS</span></div></header><div class="face"><div class="toprail"><span class="screw" aria-hidden="true"></span><span>Household information service</span><span class="date">EDITION 01 / DEMO</span><span class="screw" aria-hidden="true"></span></div>${body.replace(/<h1 class="kicker specimen-title">.*?<\/h1>/,'')}</div><div class="bottom-label"><span>INTERFACES / ATOMPUNK STUDY</span><span>${model}</span></div></div></div><p class="outside">FICTIONAL DATA · FUNCTIONAL CONTROLS · LOCAL DEMONSTRATION</p>`}
 
-styles.atompunk={wrap:content=>atomicFrame(content)};
+registerStyle("atompunk",{wrap:content=>atomicFrame(content)});
 styles.atompunk.systemHeader=()=>`<h1 class="kicker specimen-title">${names[style]} / Design system</h1>`;
 styles.atompunk.daily=ctx=>{const entries=ctx.items.map((d,i)=>`<article id="story-${d[0]}">${['bauhaus','constructivism','memphis','olivetti','arts-crafts','luxury-editorial','letterpress','corporate-memphis'].includes(style)?folioIllustration(d[0]):''}<p class="story-number">${String(i+1).padStart(2,'0')}</p><p class="kicker">${d[1]} / ${d[3]}</p><h2><button data-action="select" data-value="${d[0]}">${d[2]}</button></h2><p>${d[4]}</p>${btn(saved(d[0])?'Saved ✓':'Save story','save',d[0],saved(d[0]))}</article>`).join('')||'<p class="notice">No matching stories.</p>';const list=`<div class="article-list">${entries}</div>`;const nav=contents(ctx.items.map(d=>['story-'+d[0],d[2]]));const count=`<p class="kicker" role="status">${ctx.items.length} stories / ${state.saved.length} saved</p>`;let body='';return bar('The Daily','FICTIONAL EDITION / 01')+`<section class="atomic-module atomic-controls"><h2>01 / Edition selection</h2>${ctx.f}${count}</section><section class="atomic-edition reading-surface" aria-label="Edition stories">${ctx.detail?ctx.detail.replaceAll('h1>','h2>'):list}</section>`+footer();};
 styles.atompunk.archive=ctx=>{const index=section('collection','Collection / 06 fictional fixtures',ctx.count+ctx.rows,'collection-section');let inspected=ctx.detail;const record=section('record','Record inspector',inspected,'record-section');const controls=section('query','Search and selection',ctx.f,'query-section');const nav=contents([['query','Query'],['collection','Collection'],['record','Record']]);let body='';return bar('Archive','COLLECTION / 06 RECORDS')+`<section class="atomic-module atomic-controls"><h2>01 / Search and selection</h2>${ctx.f}</section><div class="atomic-records"><div class="atomic-module">${index}</div><aside class="atomic-module atomic-inspector">${record}</aside></div>`+footer();};
@@ -971,7 +972,7 @@ function clinicalDaily(items,detail,f){const story=(d)=>`<article class="clinica
 function clinicalComponent(c,label,i){return `<section class="component-demo clinical-module" data-component="${c}" id="component-${c}">${clinicalHead(label,String(i+1).padStart(2,'0')+' / UI')}<div class="component-body">${componentHTML[c]()}</div></section>`;}
 function clinicalSystem(only=null){const entries=only===null?componentOrder:[componentOrder[only]];return clinicalFrame(only===null?'Design system':entries[0][1],'Controls / reference',`<div class="clinical-reference-layout">${only===null?`<nav class="clinical-index" aria-label="Component index">${componentOrder.map(([c,label],i)=>`<a href="#component-${c}"><span>${String(i+1).padStart(2,'0')}</span>${label}</a>`).join('')}</nav>`:''}<div class="clinical-modules">${entries.map(([c,label],i)=>clinicalComponent(c,label,only===null?i:only)).join('')}</div></div>`,true);}
 
-styles["clinical-futurism"]={component:()=>{return clinicalSystem(Math.max(0,componentOrder.findIndex(([c])=>c===category)));},pulse:()=>{return clinicalPulse();},system:()=>{return clinicalSystem();}};
+registerStyle("clinical-futurism",{component:()=>{return clinicalSystem(Math.max(0,componentOrder.findIndex(([c])=>c===category)));},pulse:()=>{return clinicalPulse();},system:()=>{return clinicalSystem();}});
 
 styles["clinical-futurism"].draw=focus=>{if(app==='pulse'){clinicalDrawChart();if(focus?.id){const next=document.getElementById(focus.id);if(next&&root.contains(next))next.focus();}}};
 styles["clinical-futurism"].onResize=()=>{if(app==='pulse')clinicalDrawChart();};
@@ -1000,7 +1001,7 @@ function punkDaily(items,detail,f){const story=(d,i)=>`<article class="pz-story"
 function punkComponent(c,label,i){return `<section class="component-demo pz-module" data-component="${c}" id="component-${c}"><h2><small>${String(i+1).padStart(2,'0')} / WORKING SCRAP</small><span>${label}</span></h2><div class="component-body">${componentHTML[c]()}</div></section>`;}
 function punkSystem(only=null){const entries=only===null?componentOrder:[componentOrder[only]];return punkFrame(only===null?'Design system':entries[0][1],only===null?'SYSTEM':'TYPE','Control<br>cuttings',`${only===null?`<nav class="pz-index" aria-label="Component index">${componentOrder.map(([c,label],i)=>`<a href="#component-${c}"><b>${String(i+1).padStart(2,'0')}</b>${label}</a>`).join('')}</nav>`:''}<div class="pz-modules">${entries.map(([c,label],i)=>punkComponent(c,label,only===null?i:only)).join('')}</div>`,true);}
 
-styles["punk-zine"]={component:()=>{return punkSystem(Math.max(0,componentOrder.findIndex(([c])=>c===category)));},pulse:()=>{return punkPulse();},system:()=>{return punkSystem();}};
+registerStyle("punk-zine",{component:()=>{return punkSystem(Math.max(0,componentOrder.findIndex(([c])=>c===category)));},pulse:()=>{return punkPulse();},system:()=>{return punkSystem();}});
 
 styles["punk-zine"].draw=focus=>{if(app==='pulse'){punkDrawChart();if(focus?.id){const next=document.getElementById(focus.id);if(next&&root.contains(next))next.focus();}}};
 styles["punk-zine"].onResize=()=>{if(app==='pulse')punkDrawChart();};
@@ -1043,7 +1044,7 @@ const isotypeProgressUnits=value=>Array.from({length:10},(_,i)=>isotypePicto('un
 function isotypeComponent(c,label,i){const content=c==='progress'?`<label for="isotype-completion">Completion</label><input id="isotype-completion" class="demo-range" type="range" min="0" max="100" value="45"><div class="isotype-progress-units" aria-hidden="true">${isotypeProgressUnits(45)}</div><p class="unit-legend">One block = 10 percentage points. Ten positions = 100%.</p><progress class="demo-progress" aria-label="Completion" value="45" max="100"></progress><p class="demo-status" role="status">45%</p>`:(componentHTML[c]||componentHTML.button)().replace('<dialog class="demo-dialog">','<dialog class="demo-dialog" aria-labelledby="isotype-dialog-title">').replace('<h2>Confirm selection</h2>','<h2 id="isotype-dialog-title">Confirm selection</h2>');return `<section class="component-demo isotype-component" data-component="${c}" id="component-${c}" aria-labelledby="isotype-component-${c}"><h2 id="isotype-component-${c}"><span class="component-number">${String(i+1).padStart(2,'0')}</span>${label}</h2><div class="component-body">${content}</div></section>`;}
 function isotypeSystem(){return `${isotypeSymbols()}${isotypeHeading('Control reference','Twelve working component categories · fictional data','04')}<div class="specimen system-specimen isotype-reference"><nav class="isotype-index" aria-label="Component index">${componentOrder.map(([c,label],i)=>`<a href="#component-${c}"><span>${String(i+1).padStart(2,'0')}</span>${label}</a>`).join('')}</nav><div class="isotype-control-register">${componentOrder.map(([c,label],i)=>isotypeComponent(c,label,i)).join('')}</div><footer class="foot"><span>Native controls / twelve categories</span><button type="button" data-demo="reset">Reset components</button><a href="../specimens.html?style=isotype" target="_top">Exit to component specimens ↗</a></footer></div>`;}
 
-styles.isotype={component:()=>{{const i=Math.max(0,componentOrder.findIndex(([c])=>c===category)),[c,label]=componentOrder[i];return `${isotypeSymbols()}${isotypeHeading(label,'A working component / fictional data','04')}<div class="specimen isotype-single">${isotypeComponent(c,label,i)}<footer class="foot"><button type="button" data-demo="reset">Reset component</button><a href="../specimens.html?style=isotype&amp;component=${encodeURIComponent(c)}" target="_top">Exit specimen ↗</a></footer></div>`;}},pulse:()=>{return isotypePulse();},system:()=>{return isotypeSystem();}};
+registerStyle("isotype",{component:()=>{{const i=Math.max(0,componentOrder.findIndex(([c])=>c===category)),[c,label]=componentOrder[i];return `${isotypeSymbols()}${isotypeHeading(label,'A working component / fictional data','04')}<div class="specimen isotype-single">${isotypeComponent(c,label,i)}<footer class="foot"><button type="button" data-demo="reset">Reset component</button><a href="../specimens.html?style=isotype&amp;component=${encodeURIComponent(c)}" target="_top">Exit specimen ↗</a></footer></div>`;}},pulse:()=>{return isotypePulse();},system:()=>{return isotypeSystem();}});
 
 styles.isotype.onDemoRange=(t,sc)=>{const units=sc.querySelector('.isotype-progress-units');if(units)units.innerHTML=isotypeProgressUnits(Number(t.value));};
 styles.isotype.daily=ctx=>{const entries=ctx.items.map((d,i)=>`<article id="story-${d[0]}">${['bauhaus','constructivism','memphis','olivetti','arts-crafts','luxury-editorial','letterpress','corporate-memphis'].includes(style)?folioIllustration(d[0]):''}<p class="story-number">${String(i+1).padStart(2,'0')}</p><p class="kicker">${d[1]} / ${d[3]}</p><h2><button data-action="select" data-value="${d[0]}">${d[2]}</button></h2><p>${d[4]}</p>${btn(saved(d[0])?'Saved ✓':'Save story','save',d[0],saved(d[0]))}</article>`).join('')||'<p class="notice">No matching stories.</p>';const list=`<div class="article-list">${entries}</div>`;const nav=contents(ctx.items.map(d=>['story-'+d[0],d[2]]));const count=`<p class="kicker" role="status">${ctx.items.length} stories / ${state.saved.length} saved</p>`;let body='';return bar('The Daily','FICTIONAL EDITION / 01')+isotypeDaily(ctx.items,ctx.detail,ctx.f)+footer();};
@@ -1106,7 +1107,7 @@ function turboSystem(){
 }
 // Classic Macintosh desktop, adapted from the supplied Pulse document.
 
-styles.borland={state:()=>({events:['Readings loaded']}),component:()=>{return turboSystem();},pulse:()=>{return turboPulse();},system:()=>{return turboSystem();}};
+registerStyle("borland",{state:()=>({events:['Readings loaded']}),component:()=>{return turboSystem();},pulse:()=>{return turboPulse();},system:()=>{return turboSystem();}});
 
 styles.borland.onAction=action=>{
  if(app==='pulse'){
@@ -1122,7 +1123,7 @@ styles.borland.daily=ctx=>turboDesktop([['edition',ctx.detail?'Reader':'Bulletin
 /* Private scope for the nosedive renderer: only the styles registry is exported. */
 (() => {
 /* Nosedive-inspired Pastel: system bar and masthead variants. */
-styles.nosedive={bar:(brand,desc)=>app==='pulse'?`<header class="systembar"><a class="brand" href="../styles/nosedive.html" target="_top" aria-label="Pulse — Nosedive style guide"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><circle cx="16" cy="16" r="13"/><path d="M9 17c3-7 6-7 8-2s4 4 6 0" stroke-linecap="round"/></svg> PULSE</a><span>08 DEC 2026 · FICTIONAL</span></header>`:`<header class="nosedive-mast"><a class="nosedive-brand" href="../styles/nosedive.html" target="_top"><span class="nosedive-monogram" aria-hidden="true">n.</span><span>${brand}<small>Nosedive-inspired study</small></span></a><p>${desc}<span>Fictional data · local demonstration</span></p></header>`};
+registerStyle("nosedive",{bar:(brand,desc)=>app==='pulse'?`<header class="systembar"><a class="brand" href="../styles/nosedive.html" target="_top" aria-label="Pulse — Nosedive style guide"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><circle cx="16" cy="16" r="13"/><path d="M9 17c3-7 6-7 8-2s4 4 6 0" stroke-linecap="round"/></svg> PULSE</a><span>08 DEC 2026 · FICTIONAL</span></header>`:`<header class="nosedive-mast"><a class="nosedive-brand" href="../styles/nosedive.html" target="_top"><span class="nosedive-monogram" aria-hidden="true">n.</span><span>${brand}<small>Nosedive-inspired study</small></span></a><p>${desc}<span>Fictional data · local demonstration</span></p></header>`});
 styles.nosedive.pulse=ctx=>{const w=section('weather','01 / Weather',ctx.weather,'weather-section');const e=section('energy','02 / Energy',ctx.graph,'energy-section');const s=section('systems','03 / Systems',ctx.systems,'systems-section');const nav=contents([['weather','Weather'],['energy','Energy'],['systems','Systems']]);let body='';return bar('Pulse','08 DEC 2026 / SIMULATION')+`    <section class="profile" aria-label="Fictional household profile">
       <div class="avatar" aria-hidden="true"><svg viewBox="0 0 80 80" fill="none"><circle cx="40" cy="40" r="40" fill="#eac5c5"/><circle cx="40" cy="31" r="14" fill="#fff0e8" stroke="#b48c9a" stroke-width=".8"/><path d="M13 80v-5c0-15 12-27 27-27s27 12 27 27v5" fill="#fff0e8" stroke="#b48c9a" stroke-width=".8"/></svg></div>
       <div><h1>Northbank</h1><p class="location">Home profile · Fictional screen study</p></div>
@@ -1140,7 +1141,7 @@ styles.nosedive.archive=ctx=>{const index=section('collection','Collection / 06 
 ;/* src/styles/her/renderer.js */
 /* Private scope for the her renderer: only the styles registry is exported. */
 (() => {
-styles.her={wrap:content=>herFrame(content)};
+registerStyle("her",{wrap:content=>herFrame(content)});
 styles.her.footer=()=>`<footer class="screen-footer"><span>Local demonstration · fictional data</span><button type="button" class="text-button" data-action="reset">Reset</button></footer>`;
 styles.her.bar=(brand,desc)=>`<header class="screen-header"><a class="wordmark" href="../styles/her.html" target="_top" aria-label="${brand} — Her style guide"><svg viewBox="0 0 64 36" aria-hidden="true"><path d="M3 19C13 2 24 3 35 19S53 33 61 14M3 17C13 34 24 33 35 17S53 3 61 22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>${brand.toLowerCase()}.</a><div class="date">${app==='pulse'?'Tuesday, 8 December 2026':desc}</div></header>`;
 styles.her.pulse=ctx=>{const w=section('weather','01 / Weather',ctx.weather,'weather-section');const e=section('energy','02 / Energy',ctx.graph,'energy-section');const s=section('systems','03 / Systems',ctx.systems,'systems-section');const nav=contents([['weather','Weather'],['energy','Energy'],['systems','Systems']]);let body='';return bar('Pulse','08 DEC 2026 / SIMULATION')+`<div class="workspace">

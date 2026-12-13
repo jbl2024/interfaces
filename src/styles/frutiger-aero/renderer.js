@@ -23,7 +23,7 @@ function aeroDaily(items,detail,f){const story=(d)=>`<article class="aero-story"
 function aeroComponent(c,label,i){return `<section class="component-demo aero-module" data-component="${c}" id="component-${c}"><div class="aero-module-title"><span>${String(i+1).padStart(2,'0')}</span>${aeroHeading(label)}</div><div class="component-body">${componentHTML[c]()}</div></section>`;}
 function aeroSystem(only=null){const entries=only===null?componentOrder:[componentOrder[only]];return aeroFrame(only===null?'Design system':entries[0][1],'Controls and interaction reference',`${only===null?aeroBanner('Explore the controls',`<nav class="aero-index" aria-label="Component index">${componentOrder.map(([c,label],i)=>`<a href="#component-${c}"><span>${String(i+1).padStart(2,'0')}</span>${label}</a>`).join('')}</nav>`):''}<div class="aero-modules">${entries.map(([c,label],i)=>aeroComponent(c,label,only===null?i:only)).join('')}</div>`,true);}
 
-styles["frutiger-aero"]={component:()=>{return aeroSystem(Math.max(0,componentOrder.findIndex(([c])=>c===category)));},pulse:()=>{return aeroPulse();},system:()=>{return aeroSystem();}};
+registerStyle("frutiger-aero",{component:()=>{return aeroSystem(Math.max(0,componentOrder.findIndex(([c])=>c===category)));},pulse:()=>{return aeroPulse();},system:()=>{return aeroSystem();}});
 
 styles["frutiger-aero"].draw=focus=>{if(app==='pulse'){aeroDrawChart();if(focus?.id){const next=document.getElementById(focus.id);if(next&&root.contains(next))next.focus();}}};
 styles["frutiger-aero"].onResize=()=>{if(app==='pulse')aeroDrawChart();};

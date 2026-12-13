@@ -54,7 +54,7 @@ function amigaSystem(only=null){
  return amigaShell('Workbench · Design System','System:Workbench','Twelve working component studies',[['system','Components',amigaIconStatus]],`<div class="left-stack">${win}</div>`);
 }
 
-styles.amiga={component:()=>{{const i=Math.max(0,componentOrder.findIndex(([c])=>c===category));return amigaSystem(i);}},pulse:()=>{return amigaPulse();},system:()=>{return amigaSystem();}};
+registerStyle("amiga",{component:()=>{{const i=Math.max(0,componentOrder.findIndex(([c])=>c===category));return amigaSystem(i);}},pulse:()=>{return amigaPulse();},system:()=>{return amigaSystem();}});
 styles.amiga.daily=ctx=>amigaDaily(ctx.items,ctx.detail,ctx.f);
 styles.amiga.archive=ctx=>{const index=section('collection','Collection / 06 fictional fixtures',ctx.count+ctx.rows,'collection-section');let inspected=ctx.detail;const record=section('record','Record inspector',inspected,'record-section');const controls=section('query','Search and selection',ctx.f,'query-section');const nav=contents([['query','Query'],['collection','Collection'],['record','Record']]);let body='';return bar('Archive','COLLECTION / 06 RECORDS')+amigaArchive(ctx.rows,ctx.detail,ctx.f,ctx.count,ctx.items)+footer();};
 })();

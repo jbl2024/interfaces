@@ -27,7 +27,7 @@ function corporateSystem(){return `<div class="corporate-manual"><nav id="corpor
    (screen bar, gadgets, striped titlebars, desk icons, resize feet); state
    stays JS-driven via data-action so fixtures and laboratory sync are shared. */
 
-styles["corporate-dystopian"]={component:()=>{{const i=Math.max(0,componentOrder.findIndex(([c])=>c===category)),[c,label]=componentOrder[i];return `<div id="corporate-index" class="specimen corporate-single">${corporateComponent(c,label,i)}</div>`;}},pulse:()=>{return corporatePulse();},system:()=>{return corporateSystem();}};
+registerStyle("corporate-dystopian",{component:()=>{{const i=Math.max(0,componentOrder.findIndex(([c])=>c===category)),[c,label]=componentOrder[i];return `<div id="corporate-index" class="specimen corporate-single">${corporateComponent(c,label,i)}</div>`;}},pulse:()=>{return corporatePulse();},system:()=>{return corporateSystem();}});
 
 styles["corporate-dystopian"].wrap=content=>corporateFrame(content);
 styles["corporate-dystopian"].footer=()=>'';

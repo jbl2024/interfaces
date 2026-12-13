@@ -69,7 +69,7 @@ function jpSystem(){
    metal faceplate, glazed analogue dial, recessed LCD and annunciator lamps.
    Same fixtures and data-action contract as every other interpretation. */
 
-styles["japanese-minimalism"]={component:()=>{return jpSystem();},pulse:()=>{return jpPulse();},system:()=>{return jpSystem();}};
+registerStyle("japanese-minimalism",{component:()=>{return jpSystem();},pulse:()=>{return jpPulse();},system:()=>{return jpSystem();}});
 
 styles["japanese-minimalism"].onAction=action=>{if(action==='reset')jpExpanded=true;};
 styles["japanese-minimalism"].archive=ctx=>jpLibrary(ctx.items,ctx.f,ctx.detail,ctx.rows);

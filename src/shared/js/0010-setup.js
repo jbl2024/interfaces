@@ -1,4 +1,5 @@
 const styles=Object.create(null);
+function registerStyle(id,renderer){if(Object.hasOwn(styles,id))throw new Error('Duplicate renderer: '+id);styles[id]=renderer;}
 const root=document.querySelector('#app');if(!root)return;
 const style=document.body.dataset.style, app=document.body.dataset.app, category=new URLSearchParams(location.search).get('component')||'button';
 const names={swiss:'Swiss Style',editorial:'Newspaper Editorial',brutal:'Neo-Brutalism',skeuo:'Skeuomorphism',retro:'Giscardpunk',terminal:'Terminal UI'};

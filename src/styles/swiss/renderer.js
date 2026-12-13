@@ -8,7 +8,7 @@ function swissPulse(){return `<div class="sheet">
 <footer class="footer"><span>Pulse / Household information</span><span>Fictional data · Swiss Style</span></footer>
 </div>`;}
 
-styles.swiss={pulse:()=>{return swissPulse();}};
+registerStyle("swiss",{pulse:()=>{return swissPulse();}});
 styles.swiss.archive=ctx=>bar('Archive'+(style==='terminal'?'_DB':''),'COLLECTION / 06 RECORDS')+`<h1>Collection.</h1>${ctx.f}${ctx.count}<div class="archive-layout"><div>${ctx.rows}</div><aside>${ctx.detail}</aside></div>`+footer();
 styles.swiss.daily=ctx=>bar('The Daily'+(style==='terminal'?'_TXT':''),'FICTIONAL EDITION / 01')+`<h1>Edition 01.</h1>${ctx.f}${ctx.detail||ctx.list}`+footer();
 })();

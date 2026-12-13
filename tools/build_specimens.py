@@ -20,6 +20,8 @@ Assembly rules:
   <bundle>.<NNNN>[-desc].css are collected from src/shared/css/ and every
   src/styles/<id>/, sorted by number across both locations, and concatenated.
   Duplicate numbers are rejected; gaps are allowed.
+- Registration: each renderer.js must call registerStyle("<id>", …) exactly once;
+  duplicate ids throw at load and mismatched ids are rejected here.
 - Copies: src/styles/<id>/style.css is emitted as assets/<id>.css, byte for
   byte. EXTRA_COPIES preserves exceptional public filenames explicitly.
 - Only catalogue IDs (plus an explicit extra_ids allowlist for a staged draft)
@@ -103,9 +105,8 @@ def assemble(root=ROOT, extra_ids=frozenset()):
         renderer = styles_dir / sid / 'renderer.js'
         if renderer.is_file():
             body = renderer.read_text()
-            key = f'styles["{sid}"]' if '-' in sid else f'styles.{sid}'
-            require(re.search(re.escape(key) + r'\s*=', body) is not None,
-                    f'src/styles/{sid}/renderer.js must register {key}')
+            require(re.search(r'registerStyle\(\s*["\']' + re.escape(sid) + r'["\']', body) is not None,
+                    f'src/styles/{sid}/renderer.js must call registerStyle("{sid}", …)')
             segments.append((f'src/styles/{sid}/renderer.js', renderer))
     segments += [(f'src/shared/js/{p.name}', p) for p in tail]
     js = JS_OPEN

@@ -27,7 +27,9 @@ def make_root(temp, ids=('alpha', 'beta'), renderer=None, style_css=True,
     (root / 'content/catalog.json').write_text(json.dumps({'order': list(ids)}))
     js = root / 'src/shared/js'
     js.mkdir(parents=True)
-    (js / '0010-head.js').write_text('/* head */\n')
+    (js / '0010-head.js').write_text(
+        'const styles=Object.create(null);\n'
+        'function registerStyle(id,r){if(Object.hasOwn(styles,id))throw new Error("Duplicate renderer: "+id);styles[id]=r;}\n')
     (js / '9990-tail.js').write_text('/* tail */\n')
     css = root / 'src/shared/css'
     css.mkdir(parents=True)
@@ -99,13 +101,15 @@ class AssemblyTests(unittest.TestCase):
     def test_renderer_js_sits_between_head_and_tail_in_id_order(self):
         with TemporaryDirectory() as temp:
             root = make_root(temp, ids=('alpha', 'beta'),
-                             renderer={'alpha': '/* alpha renderer */\nstyles.alpha={};\n',
-                                       'beta': '/* beta renderer */\nstyles.beta={};\n'})
+                             renderer={'alpha': '/* alpha renderer */\nregisterStyle("alpha",{});\n',
+                                       'beta': '/* beta renderer */\nregisterStyle("beta",{});\n'})
             apps = build_specimens.assemble(root)['assets/apps.js']
             expected = (build_specimens.JS_OPEN
-                        + '\n;/* src/shared/js/0010-head.js */\n/* head */\n'
-                        + '\n;/* src/styles/alpha/renderer.js */\n/* alpha renderer */\nstyles.alpha={};\n'
-                        + '\n;/* src/styles/beta/renderer.js */\n/* beta renderer */\nstyles.beta={};\n'
+                        + '\n;/* src/shared/js/0010-head.js */\n'
+                        + 'const styles=Object.create(null);\n'
+                        + 'function registerStyle(id,r){if(Object.hasOwn(styles,id))throw new Error("Duplicate renderer: "+id);styles[id]=r;}\n'
+                        + '\n;/* src/styles/alpha/renderer.js */\n/* alpha renderer */\nregisterStyle("alpha",{});\n'
+                        + '\n;/* src/styles/beta/renderer.js */\n/* beta renderer */\nregisterStyle("beta",{});\n'
                         + '\n;/* src/shared/js/9990-tail.js */\n/* tail */\n'
                         + '\n;/* end of specimen slices */\n' + build_specimens.JS_CLOSE)
             self.assertEqual(apps, expected)
@@ -117,9 +121,9 @@ class AssemblyTests(unittest.TestCase):
         # merge into different (here: throwing) semantics.
         with TemporaryDirectory() as temp:
             root = make_root(temp, ids=('alpha',),
-                             renderer={'alpha': '(globalThis.seamHit = true);\nstyles.alpha={};'})
+                             renderer={'alpha': '(globalThis.seamHit = true);\nregisterStyle("alpha",{});'})
             (root / 'src/shared/js/0010-head.js').write_text(
-                'var styles=Object.create(null);globalThis.seamValue = 41 // trailing')
+                'const styles=Object.create(null);function registerStyle(id,r){styles[id]=r;}globalThis.seamValue = 41 // trailing')
             (root / 'src/shared/js/9990-tail.js').write_text('/* tail, no newline */')
             apps = build_specimens.assemble(root)['assets/apps.js']
             self.assertIn('\n;/* src/shared/js/0010-head.js */\n', apps)
@@ -183,8 +187,8 @@ class AssemblyTests(unittest.TestCase):
     def test_renderer_must_register_its_own_style_id(self):
         with TemporaryDirectory() as temp:
             root = make_root(temp, ids=('alpha',),
-                             renderer={'alpha': 'styles.beta={pulse:()=>"x"};\n'})
-            with self.assertRaisesRegex(ValueError, r'must register styles\.alpha'):
+                             renderer={'alpha': 'registerStyle("beta",{pulse:()=>"x"});\n'})
+            with self.assertRaisesRegex(ValueError, r'must call registerStyle'):
                 build_specimens.assemble(root)
 
     def test_staged_draft_allowed_via_extra_ids_only(self):
@@ -260,8 +264,8 @@ class DispatchTests(unittest.TestCase):
         # the method matching the app, and fall back per app otherwise.
         with TemporaryDirectory() as temp:
             root = make_root(temp, ids=('alpha',), renderer={
-                'alpha': "styles.alpha={pulse(){document.title='dedicated-pulse'},"
-                         "daily(){document.title='dedicated-daily'}};\n"})
+                'alpha': "registerStyle(\"alpha\",{pulse(){document.title='dedicated-pulse'},"
+                         "daily(){document.title='dedicated-daily'}});\n"})
             for stub in (root / 'src/shared/js').glob('*.js'):
                 stub.unlink()
             for path in sorted((ROOT / 'src/shared/js').glob('*.js')):
@@ -279,8 +283,8 @@ class DispatchTests(unittest.TestCase):
         # the build loudly instead of silently never dispatching.
         with TemporaryDirectory() as temp:
             root = make_root(temp, ids=('alpha',), renderer={
-                'alpha': "styles.wrong={pulse(){document.title='must-not-run'}};\n"})
-            with self.assertRaisesRegex(ValueError, 'must register styles\\.alpha'):
+                'alpha': "registerStyle(\"wrong\",{pulse(){document.title='must-not-run'}});\n"})
+            with self.assertRaisesRegex(ValueError, 'must call registerStyle'):
                 build_specimens.assemble(root)
 
     def test_partial_renderer_falls_back_per_app(self):
@@ -288,7 +292,7 @@ class DispatchTests(unittest.TestCase):
         # component on the shared composition; boot completes for all five.
         with TemporaryDirectory() as temp:
             root = make_root(temp, ids=('alpha',), renderer={
-                'alpha': "styles.alpha={pulse(){document.title='dedicated-pulse'}};\n"})
+                'alpha': "registerStyle(\"alpha\",{pulse(){document.title='dedicated-pulse'}});\n"})
             for stub in (root / 'src/shared/js').glob('*.js'):
                 stub.unlink()
             for path in sorted((ROOT / 'src/shared/js').glob('*.js')):
@@ -298,6 +302,16 @@ class DispatchTests(unittest.TestCase):
             self.assertIn('boot combos=5 failures=0', result.stdout)
             self.assertIn('TITLE alpha/pulse dedicated-pulse', result.stdout)
             self.assertNotIn('TITLE alpha/daily', result.stdout)
+
+    def test_duplicate_registration_throws_at_load(self):
+        with TemporaryDirectory() as temp:
+            root = make_root(temp, ids=('alpha',), renderer={
+                'alpha': 'registerStyle("alpha",{});registerStyle("alpha",{});\n'})
+            apps = Path(temp) / 'apps.js'
+            apps.write_text(build_specimens.assemble(root)['assets/apps.js'])
+            result = subprocess.run([self._node(), str(apps)], capture_output=True, text=True)
+            self.assertNotEqual(result.returncode, 0)
+            self.assertIn('Duplicate renderer: alpha', result.stderr)
 
     def test_every_renderer_registers_into_styles_object(self):
         ids = json.loads((ROOT / 'content/catalog.json').read_text())['order']
@@ -309,25 +323,18 @@ class DispatchTests(unittest.TestCase):
             if not p.is_file() or sid in legacy_inline:
                 continue
             text = p.read_text()
-            if '-' in sid:
-                pattern = r'styles\s*\[\s*"' + re.escape(sid) + r'"\s*\]\s*=\s*\{'
-            else:
-                pattern = r'styles\s*\.\s*' + re.escape(sid) + r'\s*=\s*\{'
-            self.assertRegex(text, pattern, sid)
-        # the registry exists exactly once, in shared setup
+            self.assertRegex(text, r'registerStyle\(\s*["\']' + re.escape(sid) + r'["\']', sid)
+        # the registry and registerStyle exist exactly once, in shared setup
         setup = (ROOT / 'src/shared/js/0010-setup.js').read_text()
         self.assertEqual(len(re.findall(r'const\s+styles\s*=\s*Object\.create\(null\)', setup)), 1)
+        self.assertEqual(len(re.findall(r'function\s+registerStyle\s*\(', setup)), 1)
 
     def test_hook_assignments_have_a_registry_entry(self):
         # styles.x.hook=... without styles.x={...} in the same file throws at load.
         for path in sorted((ROOT / 'src/styles').glob('*/renderer.js')):
             text = path.read_text()
             sid = path.parent.name
-            if '-' in sid:
-                hook = re.compile(r'styles\s*\[\s*"' + re.escape(sid) + r'"\s*\]\s*\.[A-Za-z]+\s*=')
-                entry = re.compile(r'styles\s*\[\s*"' + re.escape(sid) + r'"\s*\]\s*=\s*\{')
-            else:
-                hook = re.compile(r'styles\s*\.\s*' + re.escape(sid) + r'\s*\.[A-Za-z]+\s*=')
-                entry = re.compile(r'styles\s*\.\s*' + re.escape(sid) + r'\s*=\s*\{')
+            hook = re.compile(r'styles\s*(?:\[\s*["\']' + re.escape(sid) + r'["\']\s*\]|\.' + re.escape(sid) + r')\s*\.[A-Za-z]+\s*=')
+            entry = re.compile(r'registerStyle\(\s*["\']' + re.escape(sid) + r'["\']')
             if hook.search(text):
-                self.assertRegex(text, entry, f'{path}: hook without registry entry')
+                self.assertRegex(text, entry, f'{path}: hook without registerStyle call')

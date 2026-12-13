@@ -93,7 +93,7 @@ function macSystem(){
 }
 // Japanese Functional Minimalism. Compact numbered sections from the supplied Pulse study.
 
-styles.macintosh={component:()=>{return macSystem();},pulse:()=>{return macPulse();},system:()=>{return macSystem();}};
+registerStyle("macintosh",{component:()=>{return macSystem();},pulse:()=>{return macPulse();},system:()=>{return macSystem();}});
 
 styles.macintosh.onAction=action=>{if(action==='reset'||action==='select'||action==='field')macZoom=false;};
 styles.macintosh.archive=ctx=>macDesktop('Archive · Document collection',[

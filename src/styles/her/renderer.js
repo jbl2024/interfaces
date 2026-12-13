@@ -1,6 +1,6 @@
 /* Private scope for the her renderer: only the styles registry is exported. */
 (() => {
-styles.her={wrap:content=>herFrame(content)};
+registerStyle("her",{wrap:content=>herFrame(content)});
 styles.her.footer=()=>`<footer class="screen-footer"><span>Local demonstration · fictional data</span><button type="button" class="text-button" data-action="reset">Reset</button></footer>`;
 styles.her.bar=(brand,desc)=>`<header class="screen-header"><a class="wordmark" href="../styles/her.html" target="_top" aria-label="${brand} — Her style guide"><svg viewBox="0 0 64 36" aria-hidden="true"><path d="M3 19C13 2 24 3 35 19S53 33 61 14M3 17C13 34 24 33 35 17S53 3 61 22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>${brand.toLowerCase()}.</a><div class="date">${app==='pulse'?'Tuesday, 8 December 2026':desc}</div></header>`;
 styles.her.pulse=ctx=>{const w=section('weather','01 / Weather',ctx.weather,'weather-section');const e=section('energy','02 / Energy',ctx.graph,'energy-section');const s=section('systems','03 / Systems',ctx.systems,'systems-section');const nav=contents([['weather','Weather'],['energy','Energy'],['systems','Systems']]);let body='';return bar('Pulse','08 DEC 2026 / SIMULATION')+`<div class="workspace">

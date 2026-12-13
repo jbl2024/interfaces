@@ -217,7 +217,29 @@ def checkout_files(stage):
     yield stage / 'sitemap.xml'
 
 
-def apply_changes(root, stage, original):
+def source_inputs(root):
+    """Every root file that generated outputs are derived from (src/, content/,
+    templates/, public assets, root shells). Recorded before staging so a
+    concurrent edit to any of them aborts the apply instead of publishing
+    generated assets that no longer match their sources."""
+    state = {}
+    for folder in ('src', 'content', 'templates', 'assets', 'showroom', 'docs'):
+        for path in (root / folder).rglob('*'):
+            if path.is_file():
+                state[path.relative_to(root)] = path.stat().st_mtime_ns
+    for path in list(root.glob('*.html')) + [root / 'sitemap.xml']:
+        if path.is_file():
+            state[path.relative_to(root)] = path.stat().st_mtime_ns
+    return state
+
+
+def apply_changes(root, stage, original, inputs=None):
+    # Guard the source inputs first: if any of them changed in the root while
+    # the stage was being captured/built, the generated outputs in the stage
+    # are stale and must not be applied.
+    for rel, mtime in (inputs or {}).items():
+        require((root / rel).stat().st_mtime_ns == mtime,
+                f'{rel} changed during staging. Retry after reviewing it.')
     # Limit writes to files actually changed by this command. Editing another
     # page during Chrome capture must never cause it to be replaced.
     changes = []
@@ -296,6 +318,7 @@ def run(root, action, key):
         stage = Path(tmp).resolve()
         stage_checkout(root, stage)
         original = {p.relative_to(stage): p.stat().st_mtime_ns for p in checkout_files(stage)}
+        inputs = source_inputs(root)
         if unpublished:
             prepare(stage, draft, key, catalog, register)
         # Assemble the staged specimen sources and write only those public
@@ -318,7 +341,7 @@ def run(root, action, key):
         if register:
             subprocess.run([sys.executable, 'tools/make_sitemap.py'], cwd=stage, check=True)
         subprocess.run([sys.executable, '-m', 'unittest', 'discover', '-s', 'tests'], cwd=stage, check=True)
-        apply_changes(root, stage, original)
+        apply_changes(root, stage, original, inputs)
     build_site.build(root)
     print(f'Updated {key}. Review the changes before committing.')
 

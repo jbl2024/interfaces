@@ -20,7 +20,7 @@ function aquaPulse(){return `<div class="desktop">
 <div class="reopen" id="reopen" ${aquaWindow.hidden?'':'hidden'}><span id="reopen-label">${aquaWindow.hidden==='minimize'?'Pulse is minimized.':'Pulse is closed.'}</span><button class="button primary" id="restore" data-aqua-window="restore">Open Pulse</button></div>
 </div>`;}
 
-styles.aqua={pulse:()=>{return aquaPulse();}};
+registerStyle("aqua",{pulse:()=>{return aquaPulse();}});
 
 styles.aqua.onReset=()=>{aquaWindow={hidden:'',zoom:false};};
 styles.aqua.onWindowControl=action=>{if(action==='zoom')aquaWindow.zoom=!aquaWindow.zoom;else aquaWindow.hidden=action==='restore'?'':action;render();root.querySelector(aquaWindow.hidden?'#restore':'#zoom')?.focus();};
