@@ -33,11 +33,36 @@ class JournalPublicationTests(unittest.TestCase):
                 self.assertNotIn('/'+entry['legacyUrl']+'<', sitemap)
 
     def test_index_is_newest_first_and_complete(self):
-        src = (ROOT / 'journal.html').read_text()
+        src = ''.join(OUTPUTS[build_journal.index_url(offset // 12 + 1)]
+                      for offset in range(0, len(ENTRIES), 12))
         dates = re.findall(r'<time datetime="([^"]+)">', src)
         self.assertEqual(dates, sorted((e['published'] for e in ENTRIES), reverse=True))
         for entry in ENTRIES:
             self.assertEqual(src.count(f'href="{entry["url"]}"'), 1)
+            if entry.get('thumbnail'):
+                self.assertIn(f'src="{entry["thumbnail"]}"', src)
+        self.assertEqual(src.count('class="journal-entry"'), len(ENTRIES))
+        if len(ENTRIES) <= 12:
+            self.assertNotIn('journal-pagination', src)
+
+    def test_month_spanning_pages_and_unillustrated_entry(self):
+        shell = (ROOT / 'journal.html').read_text()
+        entries = [dict(slug=f'essay-{day}', title=f'Essay {day}', category='Review',
+                        published=f'2026-01-{day:02}', url=f'journal/essay-{day}.html',
+                        description='Summary') for day in range(13, 0, -1)]
+        entries.append(dict(entries[0], published='2025-12-31', slug='older', url='journal/older.html'))
+        pages = dict(build_journal.index_pages(shell, entries))
+        first, second = pages['journal.html'], pages['journal-page-2.html']
+        for page in [first, second]:
+            self.assertIn('January 2026<span>13 essays</span>', page)
+            self.assertNotIn('<img', page)
+        self.assertEqual(first.count('class="journal-entry"'), 12)
+        self.assertEqual(second.count('class="journal-entry"'), 2)
+        self.assertIn('December 2025<span>1 essay</span>', second)
+        self.assertIn('href="journal-page-2.html">Next', first)
+        self.assertIn('href="journal.html">← Previous', second)
+        for entry in entries:
+            self.assertEqual((first + second).count(f'href="{entry["url"]}"'), 1)
 
     def test_homepage_promotes_new_essay_without_illustration(self):
         template = Template((ROOT / 'templates/journal.html.tmpl').read_text())

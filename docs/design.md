@@ -59,6 +59,8 @@ Twelve categories: actions, form validation, selection, binary state, navigation
 
 Original essays should advance an argument and refer to concrete showroom examples. No filler or marketing. Search includes style descriptions, names, essays, apps and components. The timeline orders approximate historical reference periods and explicitly marks speculative inspiration; it is not a chronology of precise invention. Related styles are editorial connections unless direct influence is documented.
 
+The Journal index lists essays by month. Each row links its original illustration, title and description as one keyboard target. At 768px and above, the text shares a common left edge even when a row has no illustration. On phones the artwork sits above the text. The introduction and closing note link to Substack.
+
 Search opens with six example queries. All groups matching documents by language, with one preview and only the matched specimen rows. Style previews show the first 16:10 desktop viewport of the Pulse capture. Application and system matches retain their complete screenshots. The rows stop at 720px while section rules span the page. A linked parent title provides context even when the monograph did not match. Design systems sit outside the application list. Filtered results use smaller individual previews. Journal illustrations retain their original proportions without a border. Article results show editorial category, publication date and an excerpt when the query would otherwise be absent from the title and description. A light beige mark identifies matching text.
 
 ## 9. Do and do not

@@ -201,6 +201,8 @@ class NavigationContractTests(unittest.TestCase):
                 self.assertEqual([link['href'] for link in links], [prefix + d for d in destinations])
                 current = [link['href'] for link in links if link.get('aria-current') == 'page']
                 section = route.split('/')[0] + '.html' if prefix else route
+                if re.fullmatch(r'journal-page-\d+\.html', route):
+                    section = 'journal.html'
                 self.assertEqual(current, [prefix + section] if section in destinations else [])
                 self.assertIn('class="nav-search"', menus[0])
                 self.assertIn('aria-hidden="true"', menus[0])

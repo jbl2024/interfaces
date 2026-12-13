@@ -172,6 +172,8 @@ def render_header(template, route, count, applications):
     section = Path(route).parent.name
     prefix = '../' if section else ''
     current = {'styles': 'styles.html', 'journal': 'journal.html'}.get(section, route)
+    if re.fullmatch(r'journal-page-\d+\.html', route):
+        current = 'journal.html'
     header = template.substitute(prefix=prefix, count=count, applications=applications).strip()
     href = f'<a href="{prefix}{current}"'
     return header.replace(href, f'{href} aria-current="page"')

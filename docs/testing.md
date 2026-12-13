@@ -523,3 +523,7 @@ Chrome checked the built site under a subdirectory at 320, 390, 768, 1024, 1440 
 Search refinements passed at the same six widths in Chrome. Amiga returned seven matches, one design language and two essays with highlighted body excerpts. Checked 220×110 Journal artwork, the 720px row limit, weight 500, accented matching and retention of the Dark mode description for a title match. Reviewed desktop and phone screenshots. After an initial reload timeout, the isolated history check and the full run both passed with a larger local test server connection queue.
 
 At 390 and 1440px in Chrome, clicked an Amiga thumbnail in each of the five filters and verified the destination matched its title. Tab from Sort reached the first title directly. A blocked image removed its thumbnail link and retained the title link.
+
+## Illustrated Journal index — 13 December 2026
+
+Chrome with JavaScript disabled checked 320, 390, 768, 1024, 1440 and 1920px. Verified no horizontal overflow, intact titles and 2:1 artwork, top alignment from 768px and stacked rows below. Reviewed 390, 768 and 1440px screenshots. Tab reached one focused link per essay between the two Substack links. Clicking images, a title and a description opened the four original essays. Checked both Substack hrefs locally without subscribing. A generator test covers 14 text-only entries, a split month and a year boundary. Checksums matched the prior homepage, Collection, Search, individual essay and alias HTML. Other browser engines and assistive technologies were not tested.
