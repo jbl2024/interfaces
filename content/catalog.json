@@ -242,51 +242,6 @@
       "aliases": "AI artificial intelligence AI slop coding agents software creation programming Thomson TO8 Amiga Motorola 68000 product management innovation aluminium photography"
     },
     {
-      "title": "Grids and visual hierarchy",
-      "kind": "Journal",
-      "description": "Why a modular grid can support unequal emphasis without losing alignment.",
-      "url": "journal/2026-12-08-grids-and-visual-hierarchy.html",
-      "published": "2026-12-08",
-      "slug": "grids-and-visual-hierarchy",
-      "legacyUrl": "journal/grid.html"
-    },
-    {
-      "title": "When an interface needs a card",
-      "kind": "Journal",
-      "description": "Containers clarify independent objects; alignment may work better for related data.",
-      "url": "journal/2026-12-08-when-an-interface-needs-a-card.html",
-      "published": "2026-12-08",
-      "slug": "when-an-interface-needs-a-card",
-      "legacyUrl": "journal/cards.html"
-    },
-    {
-      "title": "Physical metaphors in software",
-      "kind": "Journal",
-      "description": "How switches, knobs and recessed displays communicate what users can do.",
-      "url": "journal/2026-12-08-physical-metaphors.html",
-      "published": "2026-12-08",
-      "slug": "physical-metaphors",
-      "legacyUrl": "journal/objects.html"
-    },
-    {
-      "title": "Designing speculative retro interfaces",
-      "kind": "Journal",
-      "description": "Using historical industrial design to shape modern software without reproducing obsolete hardware.",
-      "url": "journal/2026-12-08-speculative-retro-interfaces.html",
-      "published": "2026-12-08",
-      "slug": "speculative-retro-interfaces",
-      "legacyUrl": "journal/future.html"
-    },
-    {
-      "title": "Same function, different forms: the families of interface design",
-      "kind": "Journal",
-      "description": "Eighty-five visual languages on one shared set of tasks: a map of the design currents behind the collection.",
-      "url": "journal/2026-12-08-interface-design-families.html",
-      "published": "2026-12-08",
-      "slug": "interface-design-families",
-      "legacyUrl": "journal/families.html"
-    },
-    {
       "title": "Giscardpunk, or the future we were supposed to have",
       "kind": "Journal",
       "description": "The French 1970s imagined the future in orange, beige and concrete — and built it. What the Minitel and its dedicated keys still teach us about interfaces that know what they are for.",
