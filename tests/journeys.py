@@ -32,7 +32,10 @@ class Quiet(SimpleHTTPRequestHandler):
 
 
 def main():
-    server = ThreadingHTTPServer(('127.0.0.1', 0), partial(Quiet, directory=str(ROOT)))
+    # Publication journeys run against the built dist/ (generated styles/ and
+    # journal/ pages exist only there); fall back to the checkout for file-mode.
+    serve = ROOT / 'dist' if (ROOT / 'dist' / 'styles').is_dir() else ROOT
+    server = ThreadingHTTPServer(('127.0.0.1', 0), partial(Quiet, directory=str(serve)))
     Thread(target=server.serve_forever, daemon=True).start()
     base = f'http://127.0.0.1:{server.server_port}'
     errors = []
