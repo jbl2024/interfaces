@@ -99,10 +99,40 @@ class AssemblyTests(unittest.TestCase):
     def test_renderer_js_sits_between_head_and_tail_in_id_order(self):
         with TemporaryDirectory() as temp:
             root = make_root(temp, ids=('alpha', 'beta'),
-                             renderer={'alpha': '/* alpha renderer */\n',
-                                       'beta': '/* beta renderer */\n'})
+                             renderer={'alpha': '/* alpha renderer */\nstyles.alpha={};\n',
+                                       'beta': '/* beta renderer */\nstyles.beta={};\n'})
             apps = build_specimens.assemble(root)['assets/apps.js']
-            self.assertEqual(apps, build_specimens.JS_OPEN + '/* head */\n/* alpha renderer */\n/* beta renderer */\n/* tail */\n' + build_specimens.JS_CLOSE)
+            expected = (build_specimens.JS_OPEN
+                        + '\n;/* src/shared/js/0010-head.js */\n/* head */\n'
+                        + '\n;/* src/styles/alpha/renderer.js */\n/* alpha renderer */\nstyles.alpha={};\n'
+                        + '\n;/* src/styles/beta/renderer.js */\n/* beta renderer */\nstyles.beta={};\n'
+                        + '\n;/* src/shared/js/9990-tail.js */\n/* tail */\n'
+                        + '\n;/* end of specimen slices */\n' + build_specimens.JS_CLOSE)
+            self.assertEqual(apps, expected)
+
+    def test_js_seams_survive_line_comment_missing_newline_and_paren(self):
+        # head ends in a trailing line comment with no final newline; the
+        # renderer starts with a parenthesised expression; the tail has no
+        # final newline. Without the "\n;/* src */\n" seams the segments would
+        # merge into different (here: throwing) semantics.
+        with TemporaryDirectory() as temp:
+            root = make_root(temp, ids=('alpha',),
+                             renderer={'alpha': '(globalThis.seamHit = true);\nstyles.alpha={};'})
+            (root / 'src/shared/js/0010-head.js').write_text(
+                'var styles=Object.create(null);globalThis.seamValue = 41 // trailing')
+            (root / 'src/shared/js/9990-tail.js').write_text('/* tail, no newline */')
+            apps = build_specimens.assemble(root)['assets/apps.js']
+            self.assertIn('\n;/* src/shared/js/0010-head.js */\n', apps)
+            self.assertIn('\n;/* src/styles/alpha/renderer.js */\n', apps)
+            self.assertIn('\n;/* end of specimen slices */\n', apps)
+            node = shutil.which('node')
+            if not node:
+                self.skipTest('node not available')
+            path = Path(temp) / 'apps.js'
+            path.write_text(apps + '\nif(globalThis.seamValue!==41||globalThis.seamHit!==true)process.exit(1)\n')
+            result = subprocess.run([node, str(path)], capture_output=True, text=True)
+            self.assertEqual(result.returncode, 0,
+                             f'seams failed to keep segments separate: {result.stderr[:300]}')
 
     def test_css_fragments_sort_by_number_across_shared_and_style_dirs(self):
         with TemporaryDirectory() as temp:
@@ -150,6 +180,13 @@ class AssemblyTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, 'missing src/shared/js'):
                 build_specimens.assemble(root)
 
+    def test_renderer_must_register_its_own_style_id(self):
+        with TemporaryDirectory() as temp:
+            root = make_root(temp, ids=('alpha',),
+                             renderer={'alpha': 'styles.beta={pulse:()=>"x"};\n'})
+            with self.assertRaisesRegex(ValueError, r'must register styles\.alpha'):
+                build_specimens.assemble(root)
+
     def test_staged_draft_allowed_via_extra_ids_only(self):
         with TemporaryDirectory() as temp:
             root = make_root(temp, ids=('alpha',), extra_files={'styles/draft/style.css': '/* draft */\n'})
@@ -176,19 +213,94 @@ if __name__ == '__main__':
 
 
 class DispatchTests(unittest.TestCase):
-    """The shared applications slice dispatches through the private styles
-    registry; dedicated branches live in src/styles/<id>/renderer.js footers."""
+    """Dispatch goes through the private styles registry — verified by executing
+    the assembled apps.js in node (tests/boot_harness.js), not by matching
+    minified source strings."""
 
-    def test_applications_heads_use_lookup_not_style_chains(self):
-        app = (ROOT / 'src/shared/js/0040-applications.js').read_text()
-        for fn, key in [('pulse', 'pulse'), ('archive', 'archive'), ('daily', 'daily'),
-                        ('system', 'system'), ('specimen', 'component')]:
-            head = re.search(r'function ' + fn + r'\(\)\{(.{0,90})', app, re.S).group(1)
-            self.assertIn(f'const r=styles[style];if(r&&r.{key})return r.{key}();', head, fn)
+    @staticmethod
+    def _node():
+        node = shutil.which('node')
+        if not node:
+            raise unittest.SkipTest('node not available')
+        return node
+
+    def _boot(self, root, ids):
+        with TemporaryDirectory() as temp:
+            apps = Path(temp) / 'apps.js'
+            apps.write_text(build_specimens.assemble(root)['assets/apps.js'])
+            # the real shared slices read window.InterfacesStudies (normally
+            # assets/study-profiles.js); give the harness the real profiles
+            profiles = Path(temp) / 'study-profiles.js'
+            profiles.write_text((ROOT / 'assets/study-profiles.js').read_text())
+            catalog = Path(temp) / 'catalog.json'
+            catalog.write_text(json.dumps({'order': list(ids)}))
+            result = subprocess.run(
+                [self._node(), str(ROOT / 'tests/boot_harness.js'), str(apps), str(catalog)],
+                capture_output=True, text=True)
+            return result
+
+    def test_assembled_apps_js_boots_every_style_and_app(self):
+        ids = json.loads((ROOT / 'content/catalog.json').read_text())['order']
+        with TemporaryDirectory() as temp:
+            apps = Path(temp) / 'apps.js'
+            apps.write_text(build_specimens.assemble(ROOT)['assets/apps.js'])
+            shutil.copy2(ROOT / 'assets/study-profiles.js', Path(temp) / 'study-profiles.js')
+            catalog = Path(temp) / 'catalog.json'
+            catalog.write_text(json.dumps({'order': ids}))
+            result = subprocess.run(
+                [self._node(), str(ROOT / 'tests/boot_harness.js'), str(apps), str(catalog)],
+                capture_output=True, text=True)
+        self.assertEqual(result.returncode, 0,
+                         f'assembled apps.js failed to boot:\n{result.stdout[-2000:]}')
+        self.assertIn(f'boot combos={len(ids) * 5} failures=0', result.stdout)
+
+    def test_dispatch_routes_each_app_to_the_registered_method(self):
+        # Real shared slices + a probe style whose renderer records the called
+        # method in document.title; the real dispatch code must call exactly
+        # the method matching the app, and fall back per app otherwise.
+        with TemporaryDirectory() as temp:
+            root = make_root(temp, ids=('alpha',), renderer={
+                'alpha': "styles.alpha={pulse(){document.title='dedicated-pulse'},"
+                         "daily(){document.title='dedicated-daily'}};\n"})
+            for stub in (root / 'src/shared/js').glob('*.js'):
+                stub.unlink()
+            for path in sorted((ROOT / 'src/shared/js').glob('*.js')):
+                shutil.copy2(path, root / 'src/shared/js' / path.name)
+            result = self._boot(root, ('alpha',))
+            self.assertEqual(result.returncode, 0, result.stdout[-2000:])
+            self.assertIn('TITLE alpha/pulse dedicated-pulse', result.stdout)
+            self.assertIn('TITLE alpha/daily dedicated-daily', result.stdout)
+            self.assertNotIn('TITLE alpha/archive', result.stdout)
+            self.assertNotIn('TITLE alpha/system', result.stdout)
+            self.assertNotIn('TITLE alpha/component', result.stdout)
+
+    def test_wrong_registration_is_rejected_at_assembly(self):
+        # Negative control: a renderer registering a different style id fails
+        # the build loudly instead of silently never dispatching.
+        with TemporaryDirectory() as temp:
+            root = make_root(temp, ids=('alpha',), renderer={
+                'alpha': "styles.wrong={pulse(){document.title='must-not-run'}};\n"})
+            with self.assertRaisesRegex(ValueError, 'must register styles\\.alpha'):
+                build_specimens.assemble(root)
+
+    def test_partial_renderer_falls_back_per_app(self):
+        # A renderer that only overrides pulse leaves daily/archive/system/
+        # component on the shared composition; boot completes for all five.
+        with TemporaryDirectory() as temp:
+            root = make_root(temp, ids=('alpha',), renderer={
+                'alpha': "styles.alpha={pulse(){document.title='dedicated-pulse'}};\n"})
+            for stub in (root / 'src/shared/js').glob('*.js'):
+                stub.unlink()
+            for path in sorted((ROOT / 'src/shared/js').glob('*.js')):
+                shutil.copy2(path, root / 'src/shared/js' / path.name)
+            result = self._boot(root, ('alpha',))
+            self.assertEqual(result.returncode, 0, result.stdout[-2000:])
+            self.assertIn('boot combos=5 failures=0', result.stdout)
+            self.assertIn('TITLE alpha/pulse dedicated-pulse', result.stdout)
+            self.assertNotIn('TITLE alpha/daily', result.stdout)
 
     def test_every_renderer_registers_into_styles_object(self):
-        import json as _json
-        ids = _json.loads((ROOT / 'content/catalog.json').read_text())['order']
+        ids = json.loads((ROOT / 'content/catalog.json').read_text())['order']
         # atompunk keeps its legacy inline path (atomicFrame via the shared
         # study renderers), so it has a renderer.js but no registry footer.
         legacy_inline = {'atompunk'}
@@ -196,25 +308,26 @@ class DispatchTests(unittest.TestCase):
             p = ROOT / 'src/styles' / sid / 'renderer.js'
             if not p.is_file() or sid in legacy_inline:
                 continue
-            footer = p.read_text()
-            key = f'styles["{sid}"]' if '-' in sid else f'styles.{sid}'
-            self.assertIn(key + '={', footer, sid)
+            text = p.read_text()
+            if '-' in sid:
+                pattern = r'styles\s*\[\s*"' + re.escape(sid) + r'"\s*\]\s*=\s*\{'
+            else:
+                pattern = r'styles\s*\.\s*' + re.escape(sid) + r'\s*=\s*\{'
+            self.assertRegex(text, pattern, sid)
         # the registry exists exactly once, in shared setup
         setup = (ROOT / 'src/shared/js/0010-setup.js').read_text()
-        self.assertEqual(setup.count('const styles=Object.create(null);'), 1)
+        self.assertEqual(len(re.findall(r'const\s+styles\s*=\s*Object\.create\(null\)', setup)), 1)
 
     def test_hook_assignments_have_a_registry_entry(self):
         # styles.x.hook=... without styles.x={...} in the same file throws at load.
         for path in sorted((ROOT / 'src/styles').glob('*/renderer.js')):
             text = path.read_text()
             sid = path.parent.name
-            key = f'styles["{sid}"]' if '-' in sid else f'styles.{sid}'
-            if re.search(re.escape(key) + r'\.[A-Za-z]+=', text):
-                self.assertIn(key + '={', text, f'{path}: hook without registry entry')
-
-    def test_assembled_apps_js_dispatches_through_registry(self):
-        apps = build_specimens.assemble(ROOT)['assets/apps.js']
-        self.assertIn('const styles=Object.create(null);', apps)
-        self.assertIn('if(r&&r.pulse)return r.pulse();', apps)
-        self.assertIn('styles.braun={', apps)
-        self.assertIn('styles["art-deco"]={', apps)
+            if '-' in sid:
+                hook = re.compile(r'styles\s*\[\s*"' + re.escape(sid) + r'"\s*\]\s*\.[A-Za-z]+\s*=')
+                entry = re.compile(r'styles\s*\[\s*"' + re.escape(sid) + r'"\s*\]\s*=\s*\{')
+            else:
+                hook = re.compile(r'styles\s*\.\s*' + re.escape(sid) + r'\s*\.[A-Za-z]+\s*=')
+                entry = re.compile(r'styles\s*\.\s*' + re.escape(sid) + r'\s*=\s*\{')
+            if hook.search(text):
+                self.assertRegex(text, entry, f'{path}: hook without registry entry')

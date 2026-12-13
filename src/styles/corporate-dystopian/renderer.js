@@ -1,3 +1,5 @@
+/* Private scope for the corporate-dystopian renderer: only the styles registry is exported. */
+(() => {
 const corporateValues=()=>(state.range==='today'?energy:energy.map((v,i)=>v*(1.4+(i%3)*.2))).map(v=>Math.round(v*1000));
 const corporateExact=v=>(v/1000).toFixed(3).replace(/(\.\d{2})0$/,'$1');
 const corporateTotal=()=>(corporateValues().reduce((a,b)=>a+b,0)/1000).toFixed(2);
@@ -28,3 +30,8 @@ function corporateSystem(){return `<div class="corporate-manual"><nav id="corpor
 styles["corporate-dystopian"]={component:()=>{{const i=Math.max(0,componentOrder.findIndex(([c])=>c===category)),[c,label]=componentOrder[i];return `<div id="corporate-index" class="specimen corporate-single">${corporateComponent(c,label,i)}</div>`;}},pulse:()=>{return corporatePulse();},system:()=>{return corporateSystem();}};
 
 styles["corporate-dystopian"].wrap=content=>corporateFrame(content);
+styles["corporate-dystopian"].footer=()=>'';
+styles["corporate-dystopian"].bar=()=>'';
+styles["corporate-dystopian"].daily=ctx=>{const entries=ctx.items.map((d,i)=>`<article id="story-${d[0]}">${['bauhaus','constructivism','memphis','olivetti','arts-crafts','luxury-editorial','letterpress','corporate-memphis'].includes(style)?folioIllustration(d[0]):''}<p class="story-number">${String(i+1).padStart(2,'0')}</p><p class="kicker">${d[1]} / ${d[3]}</p><h2><button data-action="select" data-value="${d[0]}">${d[2]}</button></h2><p>${d[4]}</p>${btn(saved(d[0])?'Saved ✓':'Save story','save',d[0],saved(d[0]))}</article>`).join('')||'<p class="notice">No matching stories.</p>';const list=`<div class="article-list">${entries}</div>`;const nav=contents(ctx.items.map(d=>['story-'+d[0],d[2]]));const count=`<p class="kicker" role="status">${ctx.items.length} stories / ${state.saved.length} saved</p>`;let body='';return bar('The Daily','FICTIONAL EDITION / 01')+corporateDaily(ctx.items,ctx.detail,ctx.f)+footer();};
+styles["corporate-dystopian"].archive=ctx=>{const index=section('collection','Collection / 06 fictional fixtures',ctx.count+ctx.rows,'collection-section');let inspected=ctx.detail;const record=section('record','Record inspector',inspected,'record-section');const controls=section('query','Search and selection',ctx.f,'query-section');const nav=contents([['query','Query'],['collection','Collection'],['record','Record']]);let body='';return bar('Archive','COLLECTION / 06 RECORDS')+corporateArchive(ctx.rows,ctx.detail,ctx.f,ctx.count)+footer();};
+})();

@@ -1,3 +1,5 @@
+/* Private scope for the memphis renderer: only the styles registry is exported. */
+(() => {
 function memphisPulse(){return `
   <div class="mast"><span>Interfaces / Memphis study</span><span>Domestic information · Object 01</span></div>
   <header class="identity">
@@ -15,10 +17,10 @@ function memphisPulse(){return `
     </section>
     <section class="module energy" aria-labelledby="energy-title">
       <div class="module-heading"><h2 id="energy-title">Electricity</h2><span class="index">02 / Energy</span></div>
-      <div class="energy-top"><div><div id="energy-value" class="energy-value" aria-live="polite">${herEnergyTotal()}<small>kWh</small></div><div id="energy-period" class="energy-period">${state.range==='today'?'Consumed today':'Week sample · illustrative intervals'}</div></div><div class="ranges" role="group" aria-label="Energy period"><button class="range" type="button" data-action="range" data-value="today" aria-pressed="${state.range==='today'}">Today</button><button class="range" type="button" data-action="range" data-value="week" aria-pressed="${state.range==='week'}">Week</button></div></div>
+      <div class="energy-top"><div><div id="energy-value" class="energy-value" aria-live="polite">${energyTotal()}<small>kWh</small></div><div id="energy-period" class="energy-period">${state.range==='today'?'Consumed today':'Week sample · illustrative intervals'}</div></div><div class="ranges" role="group" aria-label="Energy period"><button class="range" type="button" data-action="range" data-value="today" aria-pressed="${state.range==='today'}">Today</button><button class="range" type="button" data-action="range" data-value="week" aria-pressed="${state.range==='week'}">Week</button></div></div>
       <div class="chart-board"><div class="chart-label"><b>Consumption</b><span id="chart-caption">12 illustrative intervals · kWh</span></div>${herChart().replace('class="graph"','class="chart"')}</div>
       <div class="energy-bottom"><span><span aria-hidden="true" style="display:inline-block;width:10px;height:10px;background:#c84239;outline:1px solid #fff2d6;margin-right:5px"></span>Peak interval</span><span id="intervals">12 readings · simulated</span></div>
-      <details class="readings"><summary>Numerical readings</summary><table><thead><tr><th scope="col">Interval</th><th scope="col">kWh</th></tr></thead><tbody id="readings">${herEnergyValues().map((v,i)=>`<tr><td>Interval ${i+1}</td><td>${v.toFixed(2)}</td></tr>`).join('')}</tbody></table></details>
+      <details class="readings"><summary>Numerical readings</summary><table><thead><tr><th scope="col">Interval</th><th scope="col">kWh</th></tr></thead><tbody id="readings">${energyValues().map((v,i)=>`<tr><td>Interval ${i+1}</td><td>${v.toFixed(2)}</td></tr>`).join('')}</tbody></table></details>
     </section>
     <div class="base-stripe" aria-hidden="true"></div>
     <div class="services">
@@ -39,3 +41,5 @@ const memphisComponent=(c,label,i)=>`<section class="component-demo memphis-obje
 function memphisSystem(){return `<div class="specimen system-specimen memphis-workshop">${memphisObjectHeading('working objects.','Twelve studies to press, select, adjust and open. Native controls; fictional data.','03')}<nav class="object-directory" aria-label="Component index">${componentOrder.map(([c,label],i)=>`<a href="#component-${c}"><span>${String(i+1).padStart(2,'0')}</span>${label}</a>`).join('')}</nav><div class="memphis-object-assembly">${componentOrder.map(([c,label],i)=>memphisComponent(c,label,i)).join('')}</div><div class="workshop-plinth"><span>Twelve objects / local demonstration</span><button type="button" data-demo="reset">Reset components</button><a href="../specimens.html?style=memphis" target="_top">Exit to component specimens ↗</a></div></div>`;}
 
 styles.memphis={component:()=>{{const i=Math.max(0,componentOrder.findIndex(([c])=>c===category)),[c,label]=componentOrder[i];return `<div class="specimen memphis-single-object">${memphisObjectHeading(label,'A working component / fictional data','03')}${memphisComponent(c,label,i)}<div class="workshop-plinth"><button type="button" data-demo="reset">Reset component</button><a href="../specimens.html?style=memphis&amp;component=${encodeURIComponent(c)}" target="_top">Exit specimen ↗</a></div></div>`;}},pulse:()=>{return memphisPulse();},system:()=>{return memphisSystem();}};
+styles.memphis.archive=ctx=>{const index=section('collection','Collection / 06 fictional fixtures',ctx.count+ctx.rows,'collection-section');let inspected=ctx.detail;const record=section('record','Record inspector',inspected,'record-section');const controls=section('query','Search and selection',ctx.f,'query-section');const nav=contents([['query','Query'],['collection','Collection'],['record','Record']]);let body='';return bar('Archive','COLLECTION / 06 RECORDS')+memphisArchive(ctx.detail,ctx.f,ctx.count,ctx.items)+footer();};
+})();

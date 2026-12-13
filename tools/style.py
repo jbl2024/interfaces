@@ -13,7 +13,7 @@ import sys
 from tempfile import TemporaryDirectory
 import xml.etree.ElementTree as ET
 
-from tools import build_site
+from tools import build_site, build_specimens
 from tools.build_site import ROOT, require
 
 
@@ -133,7 +133,9 @@ def indexes(stage, meta, catalog):
     aliases = meta['aliases']
     terms = escape(' '.join([meta['name'], meta['family'], meta['tag'], *meta['collections'],
                              aliases if isinstance(aliases, str) else ' '.join(aliases)]).lower())
-    selects = {'index': ['hero-left', 'hero-right'], 'showroom': ['style-select'],
+    # index.html has no style selects since the homepage redesign; the remaining
+    # shells carry the hand-maintained selects.
+    selects = {'showroom': ['style-select'],
                'laboratory': ['left-style', 'right-style'], 'specimens': ['component-style']}
     # Journal pages are generated from content/journal/; only root pages carry
     # hand-maintained selects and indexes.
@@ -296,11 +298,12 @@ def run(root, action, key):
         original = {p.relative_to(stage): p.stat().st_mtime_ns for p in checkout_files(stage)}
         if unpublished:
             prepare(stage, draft, key, catalog, register)
-            # Assemble the staged sources (draft ID allowlist) so the public
-            # snapshot exists before capture reads the checkout by file URL.
-            os.environ['INTERFACES_SPECIMEN_EXTRA_IDS'] = key
-            build_site.build(stage, update=True)
-            os.environ.pop('INTERFACES_SPECIMEN_EXTRA_IDS', None)
+        # Assemble the staged specimen sources and write only those public
+        # outputs into the stage, so capture reads fresh CSS/JS by file URL —
+        # never a full publication build and never the stale committed snapshot.
+        for name, content in build_specimens.assemble(
+                stage, extra_ids={key} if unpublished else frozenset()).items():
+            build_site.write(stage / name, content)
         subprocess.run([sys.executable, 'tools/capture_previews.py', '--styles', key, '--force'],
                        cwd=stage, check=True)
         if unpublished and not register:

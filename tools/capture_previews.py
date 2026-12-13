@@ -33,6 +33,34 @@ ROOT = Path(__file__).resolve().parents[1]
 CATALOG = ROOT / 'content/catalog.json'
 OUT = ROOT / 'assets/previews'
 
+try:
+    import build_specimens
+except ImportError:
+    from tools import build_specimens
+
+
+def check_snapshots(root=ROOT, catalog_path=CATALOG):
+    """Fail clearly when committed specimen snapshots are stale or missing.
+
+    Direct invocation renders the checkout by file URL, so it must never read
+    a snapshot that no longer matches src/. Staged draft directories (not in
+    the catalogue) are assembled via extra_ids, same as tools/style.py.
+    """
+    order = json.loads(catalog_path.read_text())['order']
+    src = root / 'src/styles'
+    extra = {p.name for p in src.iterdir() if p.is_dir()} - set(order) if src.is_dir() else set()
+    expected = build_specimens.assemble(root, extra_ids=extra)
+    problems = []
+    for name, content in sorted(expected.items()):
+        path = root / name
+        if not path.is_file():
+            problems.append(f'missing {name}')
+        elif path.read_text() != content:
+            problems.append(f'stale {name}')
+    if problems:
+        sys.exit('Committed specimen snapshots are out of date; run `make generate` first:\n  '
+                 + '\n  '.join(problems))
+
 CHROME_CANDIDATES = [
     '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
     '/Applications/Chromium.app/Contents/MacOS/Chromium',
@@ -131,6 +159,7 @@ def main():
     ap.add_argument('--force', action='store_true', help='recapture even when the preview exists')
     args = ap.parse_args()
 
+    check_snapshots()
     chrome = find_chrome(args.chrome)
     OUT.mkdir(exist_ok=True)
     targets = load_targets(args.apps, args.styles)

@@ -1,3 +1,5 @@
+/* Private scope for the japanese-minimalism renderer: only the styles registry is exported. */
+(() => {
 let jpExpanded=true;
 const jpNumber=i=>`<span class="number">${String(i).padStart(2,'0')}</span>`;
 function jpSheet(kicker,title,place,context,content){
@@ -22,7 +24,7 @@ if(style==='japanese-minimalism'){
  },true);
 }
 function jpPulse(){
- const today=state.range==='today',celsius=state.units==='c',values=herEnergyValues();
+ const today=state.range==='today',celsius=state.units==='c',values=energyValues();
  const max=today ? .6 : 1.2, peak=Math.max(...values);
  const bars=values.map((n,i)=>{
   const label=today?String(i*2).padStart(2,'0')+':00':'Sample '+(i+1);
@@ -70,3 +72,6 @@ function jpSystem(){
 styles["japanese-minimalism"]={component:()=>{return jpSystem();},pulse:()=>{return jpPulse();},system:()=>{return jpSystem();}};
 
 styles["japanese-minimalism"].onAction=action=>{if(action==='reset')jpExpanded=true;};
+styles["japanese-minimalism"].archive=ctx=>jpLibrary(ctx.items,ctx.f,ctx.detail,ctx.rows);
+styles["japanese-minimalism"].daily=ctx=>jpLibrary(ctx.items,ctx.f,ctx.detail);
+})();

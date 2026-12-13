@@ -3,7 +3,6 @@ import argparse
 from datetime import date
 from html import escape, unescape
 import json
-import os
 from pathlib import Path
 import re
 import shutil
@@ -28,6 +27,8 @@ PUBLIC_DIRS = ('assets', 'docs', 'showroom')
 # repo root so a fresh checkout opens standalone specimens without a build.
 COMMITTED_OUTPUTS = ('assets/catalog.js',)
 PUBLIC_FILES = ('README.md', 'AGENTS.md', 'robots.txt', 'sitemap.xml')
+# Hand-maintained publication stylesheets (not specimen snapshots).
+PUBLICATION_CSS = frozenset({'site', 'navigation', 'home', 'journal-index', 'search'})
 DIMENSIONS = {
     'structure': 'Structural rigidity', 'ornament': 'Ornamentation',
     'density': 'Information density', 'material': 'Physical materiality',
@@ -235,11 +236,46 @@ def generate(root=ROOT):
     require(len({row['url'] for row in data['search']}) == len(data['search']),
             'duplicate search URL')
     outputs['assets/catalog.js'] = 'window.InterfacesCatalog = ' + json.dumps(data, ensure_ascii=False) + ';\n'
-    # A staged draft under src/styles/ is assembled via an explicit allowlist
-    # (set by tools/style.py during preview/registration), never silently.
-    extra = {x for x in os.environ.get('INTERFACES_SPECIMEN_EXTRA_IDS', '').split(',') if x}
-    outputs.update(build_specimens.assemble(root, extra_ids=extra))
+    outputs.update(build_specimens.assemble(root))
     return outputs
+
+
+def verify_dedicated_css(root, outputs, files):
+    """Dedicated stylesheets are owned by src/styles/<id>/.
+
+    A linked assets/<id>.css without its source, a committed snapshot left
+    behind after the source was removed, or an unowned assets/*.css leftover
+    are hard errors — a stale snapshot must never reach dist as a public file.
+    """
+    ids = set(build_specimens.catalogue_ids(root))
+    bundles = set(build_specimens.CSS_BUNDLES)
+    extra_sources = {Path(v).stem: k for k, v in build_specimens.EXTRA_COPIES.items()}
+    linked = set()
+    bodies = [body for name, body in outputs.items() if name.endswith('.html')]
+    bodies += [path.read_text() for name, path in files.items() if name.endswith('.html')]
+    for body in bodies:
+        linked.update(re.findall(r'(?:href|src)="(?:\.\./)*assets/([a-z0-9-]+)\.css"', body))
+    for stem in sorted(linked):
+        if stem in ids:
+            require(f'assets/{stem}.css' in outputs and (root / 'src/styles' / stem / 'style.css').is_file(),
+                    f'missing source src/styles/{stem}/style.css for linked assets/{stem}.css')
+        elif stem in extra_sources:
+            require((root / 'src/styles' / extra_sources[stem]).is_file(),
+                    f'missing source src/styles/{extra_sources[stem]} for linked assets/{stem}.css')
+        else:
+            require(stem in bundles or stem in PUBLICATION_CSS,
+                    f'unowned linked stylesheet assets/{stem}.css')
+    assets = root / 'assets'
+    if assets.is_dir():
+        for path in sorted(assets.glob('*.css')):
+            name = path.relative_to(root).as_posix()
+            if build_specimens.is_snapshot(root, name):
+                require(name in outputs,
+                        f'{name} is a committed snapshot but has no source in src/ '
+                        f'(run make generate, or remove the file)')
+            elif path.stem not in PUBLICATION_CSS:
+                require(False, f'unowned stylesheet {name}: dedicated sheets are assembled '
+                               f'from src/styles/<id>/style.css')
 
 
 def public_files(root, exclude=frozenset()):
@@ -264,6 +300,7 @@ def build(root=ROOT, *, check=False, update=False):
     committed = COMMITTED_OUTPUTS + tuple(sorted(
         name for name in outputs if build_specimens.is_snapshot(root, name)))
     files = public_files(root, exclude=set(outputs))
+    verify_dedicated_css(root, outputs, files)
     for name in PUBLIC_FILES:
         require(files[name].is_file(), f'missing public file {name}')
     for name, body in outputs.items():

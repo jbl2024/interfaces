@@ -89,7 +89,10 @@ class PublicationTests(unittest.TestCase):
             self.assertTrue((dist / 'assets/catalog.js').exists())
             # Specimen snapshots are assembled from src/ into dist only here.
             self.assertEqual((dist / 'assets/apps.js').read_text(),
-                             build_specimens.JS_OPEN + '/* head */\n/* tail */\n' + build_specimens.JS_CLOSE)
+                             build_specimens.JS_OPEN
+                             + '\n;/* src/shared/js/0010-head.js */\n/* head */\n'
+                             + '\n;/* src/shared/js/9990-tail.js */\n/* tail */\n'
+                             + '\n;/* end of specimen slices */\n' + build_specimens.JS_CLOSE)
             self.assertEqual((dist / 'assets/specimen.css').read_text(), '/* specimen */\n')
             self.assertEqual((dist / 'assets/swiss.css').read_text(), '/* swiss */\n')
             self.assertFalse((root / 'assets/apps.js').exists())

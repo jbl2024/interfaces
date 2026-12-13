@@ -1,3 +1,5 @@
+/* Private scope for the macintosh renderer: only the styles registry is exported. */
+(() => {
 let macZoom=false;
 function macDesktop(label,windows){
  const name=appNames[app]||'Component';
@@ -60,7 +62,7 @@ if(style==='macintosh'){
  });
 }
 function macPulse(){
- const today=state.range==='today',values=herEnergyValues(),max=today ? .8 : 1;
+ const today=state.range==='today',values=energyValues(),max=today ? .8 : 1;
  const peak=values.indexOf(Math.max(...values));
  const sample=i=>today?String(i*2).padStart(2,'0')+':00':String(i+1);
  const bars=values.map((n,i)=>`<span class="mac-bar ${i===peak?'peak':''}" style="--h:${100*n/max}" title="${sample(i)} · ${+n.toFixed(3)} kWh"></span>`).join('');
@@ -94,3 +96,11 @@ function macSystem(){
 styles.macintosh={component:()=>{return macSystem();},pulse:()=>{return macPulse();},system:()=>{return macSystem();}};
 
 styles.macintosh.onAction=action=>{if(action==='reset'||action==='select'||action==='field')macZoom=false;};
+styles.macintosh.archive=ctx=>macDesktop('Archive · Document collection',[
+ ['collection','Documents',ctx.rows,ctx.count],['find','Find documents',ctx.f],['record','Get Info',ctx.detail]
+ ]);
+styles.macintosh.daily=ctx=>macDesktop('Northbank · The Daily',[
+ ['edition',ctx.detail?'Reader':'The Daily',ctx.detail||ctx.list,'<span>Edition 01</span><span>08 Dec 2026</span>'],
+ ['find','Find stories',ctx.f,'',`<span role="status">${ctx.items.length} stories · ${state.saved.length} saved</span>`]
+ ]);
+})();

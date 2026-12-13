@@ -1,3 +1,5 @@
+/* Private scope for the borland renderer: only the styles registry is exported. */
+(() => {
 function turboDesktop(windows, info, help){
  const name=appNames[app]||'Component';
  const links=windows.map(([id,label],i)=>`<a href="#${id}"><span class="hot">${i+1}</span> ${label}</a>`).join('');
@@ -30,7 +32,7 @@ if(style==='borland'){
  });
 }
 function turboPulse(){
- const values=herEnergyValues(),peak=Math.max(...values),today=state.range==='today';
+ const values=energyValues(),peak=Math.max(...values),today=state.range==='today';
  const choices=(action,options)=>options.map(([value,label])=>`<button aria-label="${label}" data-action="${action}" data-value="${value}" aria-pressed="${state[action]===value}">${label}</button>`).join('');
  const weather=`<div class="line"><span class="accent">Current conditions</span><span class="muted">Simulation</span></div>
  <div class="weather-now"><span class="metric temp">${state.units==='c'?'12°C':'54°F'}</span><div>Light rain<br>Humidity <span class="accent">82%</span></div></div>
@@ -51,7 +53,7 @@ function turboSystem(){
 }
 // Classic Macintosh desktop, adapted from the supplied Pulse document.
 
-styles.borland={component:()=>{return turboSystem();},pulse:()=>{return turboPulse();},system:()=>{return turboSystem();}};
+styles.borland={state:()=>({events:['Readings loaded']}),component:()=>{return turboSystem();},pulse:()=>{return turboPulse();},system:()=>{return turboSystem();}};
 
 styles.borland.onAction=action=>{
  if(app==='pulse'){
@@ -59,3 +61,6 @@ styles.borland.onAction=action=>{
   if(typeof entry==='string')state.events=[entry,...state.events.slice(0,3)];
  }
 };
+styles.borland.archive=ctx=>turboDesktop([['query','Query',ctx.f+ctx.count,'wide'],['collection','Results',ctx.rows,'active'],['record','Inspect',ctx.detail]],'/ CATALOGUE','Search or sort the collection. Open a title to inspect its record, or save it for later.');
+styles.borland.daily=ctx=>turboDesktop([['edition',ctx.detail?'Reader':'Bulletin',ctx.detail||ctx.list,'active'],['query','Reading list',ctx.f+`<p role="status">${ctx.items.length} stories / ${state.saved.length} saved</p>`]],'/ NORTHBANK · EDITION 01','Open a headline to read the story. Search, filter or show saved stories in Reading list.');
+})();

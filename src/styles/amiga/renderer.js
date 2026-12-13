@@ -1,3 +1,5 @@
+/* Private scope for the amiga renderer: only the styles registry is exported. */
+(() => {
 const amigaIconPulse=`<svg viewBox="0 0 60 46" aria-hidden="true"><path d="M5 5h47v31H5z" fill="black"/><path d="M7 7h43v27H7z" fill="white"/><path d="M10 10h37v19H10z" fill="#0055aa"/><path d="M12 21h7v-7h6v11h7v-9h12" fill="none" stroke="#ff8800" stroke-width="2"/><path d="M22 36h13v4h8v3H14v-3h8z" fill="black"/><path d="M18 40h21v1H18z" fill="white"/></svg>`;
 const amigaIconWeather=`<svg viewBox="0 0 60 46" aria-hidden="true"><path d="M5 10h12V6h34v5h5v24l-5 5H5z" fill="black"/><path d="M7 12h42v25H7z" fill="white"/><path d="M49 13l5-3v24l-5 4z" fill="white"/><path d="M11 16h34v17H11z" fill="black"/><path d="M13 18h30v13H13z" fill="white"/><path d="M23 23h10v3H23z" fill="black"/></svg>`;
 const amigaIconEnergy=`<svg viewBox="0 0 60 46" aria-hidden="true"><path d="M5 10h12V6h34v5h5v24l-5 5H5z" fill="black"/><path d="M7 12h42v25H7z" fill="white"/><path d="M49 13l5-3v24l-5 4z" fill="white"/><path d="M11 16h34v17H11z" fill="black"/><path d="M13 18h30v13H13z" fill="white"/><path d="M28 17l-8 9h7l-3 9 12-13h-8l4-5z" fill="#ff8800" stroke="black"/></svg>`;
@@ -53,3 +55,6 @@ function amigaSystem(only=null){
 }
 
 styles.amiga={component:()=>{{const i=Math.max(0,componentOrder.findIndex(([c])=>c===category));return amigaSystem(i);}},pulse:()=>{return amigaPulse();},system:()=>{return amigaSystem();}};
+styles.amiga.daily=ctx=>amigaDaily(ctx.items,ctx.detail,ctx.f);
+styles.amiga.archive=ctx=>{const index=section('collection','Collection / 06 fictional fixtures',ctx.count+ctx.rows,'collection-section');let inspected=ctx.detail;const record=section('record','Record inspector',inspected,'record-section');const controls=section('query','Search and selection',ctx.f,'query-section');const nav=contents([['query','Query'],['collection','Collection'],['record','Record']]);let body='';return bar('Archive','COLLECTION / 06 RECORDS')+amigaArchive(ctx.rows,ctx.detail,ctx.f,ctx.count,ctx.items)+footer();};
+})();
