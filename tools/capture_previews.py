@@ -30,7 +30,7 @@ import sys
 import tempfile
 
 ROOT = Path(__file__).resolve().parents[1]
-CATALOG = ROOT / 'assets/catalog.js'
+CATALOG = ROOT / 'content/catalog.json'
 OUT = ROOT / 'assets/previews'
 
 CHROME_CANDIDATES = [
@@ -52,8 +52,8 @@ def find_chrome(arg):
 
 
 def load_targets(apps, styles):
-    data = json.loads(CATALOG.read_text().split(' = ', 1)[1].rstrip(';\n'))
-    style_ids = [s['id'] for s in data['styles']]
+    data = json.loads(CATALOG.read_text())
+    style_ids = data['order']
     if styles:
         wanted = set(styles.split(','))
         style_ids = [s for s in style_ids if s in wanted]

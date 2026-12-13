@@ -1,0 +1,40 @@
+An original Interfaces study. Software as a precision instrument. A machined dark enclosure separates labelled key banks from cream measurement wells.
+
+## Origins & context {#origins-context-1}
+
+Mechanical Digitalism makes the interface a precision control surface. Measurement wells and key banks occupy different material regions. The apparatus is legible through grouping, not through an accumulation of decorative screws and knobs.
+
+## Philosophy {#philosophy-2}
+
+Software as a precision instrument. Never draw a knob that suggests dragging when no such action exists.
+
+## Visual grammar {#visual-grammar-3}
+
+A machined dark enclosure separates labelled key banks from cream measurement wells.
+
+## Interaction grammar {#interaction-grammar-4}
+
+Never draw a knob that suggests dragging when no such action exists. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+
+## Digital translation {#digital-translation-5}
+
+Pulse separates an instrument readout from a measurement and status bank. Archive places query keys beside a recessed results well. The Daily separates selection controls from its reading display.
+
+## Strengths & limitations {#strengths-limitations-6}
+
+A precision-machine appearance must not imply capabilities beyond the shared fixtures.
+
+## Do & do not {#practice-guidance}
+
+## Visual DNA {#visual-dna-8}
+
+## Related languages {#related-languages-9}
+
+- [Institutional Modernism](institutional-modernism.html) — editorial comparison.
+- [Scientific Rationalism](scientific-rationalism.html) — editorial comparison.
+
+## References & further reading {#references-amp-further-reading-10}
+
+- [Wikipedia — Control panel (engineering) (reference context)](https://en.wikipedia.org/wiki/Control_panel_(engineering))
+
+<p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>

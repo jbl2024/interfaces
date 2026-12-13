@@ -1,0 +1,85 @@
+{
+  "id": "japanese-minimalism",
+  "cardDescription": "Numbered sections, fine rules and compact controls.",
+  "name": "Japanese Functional Minimalism",
+  "family": "Physical & industrial",
+  "kind": "Design tradition",
+  "era": "Late twentieth-century to contemporary Japanese industrial and graphic design",
+  "date": 0,
+  "tag": "Quiet typography, purposeful space and the understated precision of everyday Japanese objects.",
+  "colors": [
+    "#f8f7f3",
+    "#252722",
+    "#d0d1c9",
+    "#596d5c",
+    "#a2372a"
+  ],
+  "density": "Low",
+  "dna": {
+    "structure": 85,
+    "ornament": 5,
+    "density": 45,
+    "material": 20,
+    "expression": 30,
+    "geometry": 65,
+    "colour": 20
+  },
+  "composition": "quiet",
+  "collections": [
+    "Systems of Order"
+  ],
+  "fonts": {
+    "body": "M PLUS 1p",
+    "display": "M PLUS 1p",
+    "mono": null
+  },
+  "guidance": [
+    [
+      "Use space to establish meaningful relationships.",
+      "Introduce empty space purely to suggest luxury."
+    ],
+    [
+      "Establish identity through Japanese typography.",
+      "Add decorative kanji to manufacture cultural authenticity."
+    ],
+    [
+      "Use a measured, consistent underlying grid.",
+      "Confuse asymmetry with arbitrary positioning."
+    ],
+    [
+      "Keep functional labels visible and precise.",
+      "Hide essential controls in pursuit of visual purity."
+    ],
+    [
+      "Use fine rules, alignment and proximity.",
+      "Enclose every piece of information in a card."
+    ],
+    [
+      "Reserve colour for meaningful emphasis.",
+      "Apply beige indiscriminately to every surface."
+    ],
+    [
+      "Preserve sufficient contrast and visible focus.",
+      "Sacrifice accessibility for delicacy."
+    ],
+    [
+      "Draw inspiration from ordinary functional objects.",
+      "Reduce Japanese design to bamboo, cherry blossoms or Zen stereotypes."
+    ],
+    [
+      "Adapt information density to the task.",
+      "Force every application into a narrow reading column."
+    ],
+    [
+      "Preserve the character of Japanese Latin typography.",
+      "Replace it with a generic Western minimalist typeface."
+    ]
+  ],
+  "revision": "2026-12-13",
+  "aliases": "Japan MUJI wabi-sabi zen quiet",
+  "searchDescriptions": {
+    "pulse": "Pulse leads with weather and groups energy and service readings in a disclosure. Archive pairs results with record details. The Daily aligns bylines beside headlines. Design System pairs numbered labels with working controls.",
+    "daily": "Pulse leads with weather and groups energy and service readings in a disclosure. Archive pairs results with record details. The Daily aligns bylines beside headlines. Design System pairs numbered labels with working controls.",
+    "archive": "Pulse leads with weather and groups energy and service readings in a disclosure. Archive pairs results with record details. The Daily aligns bylines beside headlines. Design System pairs numbered labels with working controls."
+  }
+}

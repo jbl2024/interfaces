@@ -1,0 +1,51 @@
+{
+  "id": "radical-minimalism",
+  "cardDescription": "Essential text and controls with minimal decoration.",
+  "name": "Radical Minimalism",
+  "family": "Digital-native",
+  "kind": "Contemporary aesthetic",
+  "era": "Reference tradition / contemporary interpretation",
+  "date": 0,
+  "tag": "Essential information and controls with minimal decoration or interface chrome",
+  "colors": [
+    "#ffffff",
+    "#242721",
+    "#404638",
+    "#ffffff"
+  ],
+  "density": "Low",
+  "dna": {
+    "structure": 80,
+    "ornament": 0,
+    "density": 20,
+    "material": 5,
+    "expression": 25,
+    "geometry": 40,
+    "colour": 0
+  },
+  "composition": "quiet",
+  "collections": [
+    "Contemporary Digital"
+  ],
+  "fonts": {
+    "body": "Inter",
+    "display": "Geist",
+    "mono": null
+  },
+  "guidance": [
+    [
+      "Remove competing signals while retaining the complete task contract.",
+      "Hide essential actions merely to achieve a sparse screenshot."
+    ],
+    [
+      "Keep search, status and reset visible; reduction cannot remove capabilities.",
+      "Override native reading or focus behaviour for a decorative effect."
+    ],
+    [
+      "Distinguish documented history from this site’s contemporary interpretation.",
+      "Present this software translation as a historical reconstruction or an emulation."
+    ]
+  ],
+  "revision": "2026-12-08",
+  "aliases": "minimalism reduction essential only"
+}

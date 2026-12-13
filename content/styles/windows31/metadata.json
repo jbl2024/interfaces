@@ -1,0 +1,51 @@
+{
+  "id": "windows31",
+  "cardDescription": "Program groups, menu bars and framed desktop windows.",
+  "name": "Windows 3.1",
+  "family": "Digital archaeology",
+  "kind": "Interface paradigm",
+  "era": "1992 Windows 3.1 reference",
+  "date": 0,
+  "tag": "Program groups, framed windows, menu bars and early graphical desktop controls",
+  "colors": [
+    "#828282",
+    "#111111",
+    "#000080",
+    "#ffffff"
+  ],
+  "density": "High",
+  "collections": [
+    "Forgotten Computers"
+  ],
+  "dna": {
+    "structure": 90,
+    "ornament": 30,
+    "density": 85,
+    "material": 40,
+    "expression": 45,
+    "geometry": 85,
+    "colour": 15
+  },
+  "composition": "program-manager",
+  "fonts": {
+    "body": "Arimo",
+    "display": null,
+    "mono": "IBM Plex Mono"
+  },
+  "guidance": [
+    [
+      "Use nested groups to distinguish collections from individual work areas.",
+      "Add a Windows 95 Start bar to the earlier interface reference."
+    ],
+    [
+      "Keep document objects labelled with their full titles.",
+      "Draw inactive system-menu, minimise or maximise controls."
+    ],
+    [
+      "Retain white reading areas within grey outer framing.",
+      "Hide titles beneath tiny icons or demand double-click navigation."
+    ]
+  ],
+  "revision": "2026-12-08",
+  "aliases": "Win 3.1 Program Manager groups Microsoft"
+}

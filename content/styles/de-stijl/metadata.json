@@ -1,0 +1,51 @@
+{
+  "id": "de-stijl",
+  "cardDescription": "Rectangular planes divided by strong orthogonal lines.",
+  "name": "De Stijl",
+  "family": "Modernism",
+  "kind": "Historical reference",
+  "era": "Early twentieth-century graphic reference",
+  "date": 0,
+  "tag": "Orthogonal divisions, rectangular planes and primary-colour accents",
+  "colors": [
+    "#f3eedc",
+    "#141414",
+    "#b82021",
+    "#fffaf0"
+  ],
+  "density": "Medium",
+  "dna": {
+    "structure": 90,
+    "ornament": 20,
+    "density": 55,
+    "material": 5,
+    "expression": 80,
+    "geometry": 100,
+    "colour": 65
+  },
+  "composition": "planes",
+  "collections": [
+    "Systems of Order"
+  ],
+  "fonts": {
+    "body": "Work Sans",
+    "display": "Archivo",
+    "mono": null
+  },
+  "guidance": [
+    [
+      "Let shared edges explain which information belongs together.",
+      "Put an arbitrary coloured rectangle around every control."
+    ],
+    [
+      "Preserve a logical reading order when planes stack on mobile.",
+      "Override native reading or focus behaviour for a decorative effect."
+    ],
+    [
+      "Distinguish documented history from this site’s contemporary interpretation.",
+      "Present this software translation as a historical reconstruction or an emulation."
+    ]
+  ],
+  "revision": "2026-12-08",
+  "aliases": "Mondrian van Doesburg neo-plasticism orthogonal planes"
+}

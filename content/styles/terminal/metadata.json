@@ -1,0 +1,56 @@
+{
+  "id": "terminal",
+  "cardDescription": "Monospaced commands and compact status readouts.",
+  "name": "Terminal UI",
+  "family": "Digital archaeology",
+  "kind": "Interface paradigm",
+  "era": "1960s–present",
+  "date": 1964,
+  "tag": "Monospaced text, command-oriented interaction and compact status readouts",
+  "colors": [
+    "#101c16",
+    "#bce9c7",
+    "#e8c477",
+    "#365445"
+  ],
+  "density": "High",
+  "dna": {
+    "structure": 90,
+    "ornament": 5,
+    "density": 95,
+    "material": 0,
+    "expression": 30,
+    "geometry": 75,
+    "colour": 10
+  },
+  "collections": [
+    "Forgotten Computers",
+    "Foundations"
+  ],
+  "fonts": {
+    "body": "IBM Plex Mono",
+    "display": "Share Tech Mono",
+    "mono": "IBM Plex Mono"
+  },
+  "guidance": [
+    [
+      "Align comparable values in columns.",
+      "Imitate a hacker movie rather than a usable terminal."
+    ],
+    [
+      "Offer visible command hints and labelled controls.",
+      "Use green text as the only signal."
+    ],
+    [
+      "Keep status messages meaningful and concise.",
+      "Require memorising commands for basic tasks."
+    ]
+  ],
+  "revision": "2026-12-08",
+  "aliases": "CLI command line shell console monospace green screen",
+  "searchDescriptions": {
+    "pulse": "A personal information dashboard. Information without a simulated object.",
+    "daily": "An independent fictional newspaper. Information without a simulated object.",
+    "archive": "A searchable digital library. Information without a simulated object."
+  }
+}

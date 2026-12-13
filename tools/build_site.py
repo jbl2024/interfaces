@@ -1,0 +1,256 @@
+"""Publish the static site. Only the Markdown sources require a build dependency."""
+import argparse
+from datetime import date
+from html import escape, unescape
+import json
+from pathlib import Path
+import re
+import shutil
+import struct
+from string import Template
+from urllib.parse import quote_plus, unquote, urlsplit
+
+import markdown
+
+ROOT = Path(__file__).resolve().parents[1]
+PUBLIC_DIRS = ('assets', 'docs', 'journal', 'showroom')
+PUBLIC_FILES = ('README.md', 'AGENTS.md', 'robots.txt', 'sitemap.xml')
+DIMENSIONS = {
+    'structure': 'Structural rigidity', 'ornament': 'Ornamentation',
+    'density': 'Information density', 'material': 'Physical materiality',
+    'expression': 'Visual expressiveness', 'geometry': 'Geometric abstraction',
+    'colour': 'Chromatic richness',
+}
+SECTIONS = {
+    'Origins & context': 'origin', 'Philosophy': 'philosophy',
+    'Visual grammar': 'grammar', 'Interaction grammar': 'interaction',
+    'Digital translation': 'translation', 'Strengths & limitations': 'strength',
+    'Do & do not': None, 'Visual DNA': None, 'Related languages': None,
+    'References & further reading': None,
+}
+
+
+def require(condition, message):
+    if not condition:
+        raise ValueError(message)
+
+
+def plain(fragment):
+    return ' '.join(unescape(re.sub('<[^>]+>', '', fragment)).split())
+
+
+def validate(meta, key):
+    require(meta['id'] == key, 'metadata id differs from directory')
+    for field in ('name', 'tag', 'kind', 'family', 'era', 'cardDescription', 'density',
+                  'collections', 'fonts', 'guidance', 'colors'):
+        require(meta.get(field), f'missing {field}')
+    require(isinstance(meta['collections'], list) and all(isinstance(c, str) and c.strip()
+            for c in meta['collections']), 'invalid collections')
+    require(isinstance(meta['aliases'], (str, list)), 'missing search aliases')
+    require(type(meta['date']) is int, 'expected a numeric sort date')
+    require(set(meta['dna']) == set(DIMENSIONS) and
+            all(type(n) is int and 0 <= n <= 100 for n in meta['dna'].values()),
+            'expected seven integer DNA scores in 0–100')
+    require(all(re.fullmatch('#[a-fA-F0-9]{6}', c) for c in meta['colors']), 'invalid palette')
+    require(all(isinstance(row, list) and len(row) == 2 and
+                all(isinstance(cell, str) and cell.strip() for cell in row)
+                for row in meta['guidance']), 'invalid guidance pair')
+    date.fromisoformat(meta['revision'])
+
+
+def tables(meta):
+    rows = ''.join(f'<tr><td>{escape(a)}</td><td>{escape(b)}</td></tr>'
+                   for a, b in meta['guidance'])
+    guidance = ('<table class="matrix guidance-table" aria-labelledby="practice-guidance">'
+                '<thead><tr><th scope="col">Do</th><th scope="col">Do not</th></tr></thead>'
+                f'<tbody>{rows}</tbody></table>')
+    meters = []
+    for key, label in DIMENSIONS.items():
+        score = meta['dna'][key]
+        meters.append(f'<tr><th scope="row">{label}</th><td><meter min="0" max="100" '
+                      f'value="{score}" aria-label="{label}: {score} out of 100">'
+                      f'{score}</meter> {score}</td></tr>')
+    dna = ('<p class="compact status">Editorial assessment of these specimens on a scale of '
+           '0–100. Scores describe this interpretation. See the '
+           '<a href="../docs/classification.md">assessment rubric</a> for review status and limits.</p>'
+           '<table class="matrix dna-table"><tbody>' + ''.join(meters) + '</tbody></table>')
+    return {'Do & do not': guidance, 'Visual DNA': dna}
+
+
+def article(source, meta):
+    """Use explicit Markdown anchors so old deep links survive title edits."""
+    body = markdown.markdown(source, extensions=['attr_list'], output_format='html')
+    headings = list(re.finditer(r'<h2 id="([a-z0-9-]+)">(.*?)</h2>', body))
+    titles = [plain(h[2]) for h in headings]
+    require([t for t in titles if t in SECTIONS] == list(SECTIONS)
+            and body.count('<h2') == len(headings), 'missing, repeated or out-of-order sections')
+    require(headings[titles.index('Do & do not')][1] == 'practice-guidance',
+            'keep the practice-guidance anchor for the guidance table')
+    intro = body[:headings[0].start()]
+    require(plain(intro), 'missing introduction')
+    meta['intro'] = plain(intro)
+    fragments = [intro]
+    generated = tables(meta)
+    for i, heading in enumerate(headings):
+        title = titles[i]
+        end = headings[i + 1].start() if i + 1 < len(headings) else len(body)
+        section = body[heading.end():end]
+        if SECTIONS.get(title):
+            paragraph = re.search('<p>(.*?)</p>', section, re.S)
+            require(paragraph and plain(paragraph[1]), f'missing prose in {title}')
+            meta[SECTIONS[title]] = plain(paragraph[1])
+        if title == 'Related languages':
+            meta['related'] = re.findall(r'href="([a-z0-9-]+)\.html"', section)
+            require(meta['related'], 'missing related styles')
+        if title == 'References & further reading':
+            meta['sources'] = [[plain(label), unescape(url)] for url, label in
+                               re.findall(r'<a href="(https?://[^"]+)">(.*?)</a>', section)]
+            require(meta['sources'], 'missing references')
+        fragments.extend([heading[0], generated.get(title, ''), section])
+    # Existing anchored subheadings such as the cinema references belong in the rail.
+    contents = '\n'.join(f'<li><a href="#{anchor}">{escape(plain(title))}</a></li>'
+                         for anchor, title in re.findall(r'<h[23] id="([a-z0-9-]+)">(.*?)</h[23]>', body))
+    return ''.join(fragments), contents
+
+
+def render(root, templates, meta, source, apps, number, count):
+    key = meta['id']
+    body, contents = article(source, meta)
+    plates = []
+    for app, (label, _) in apps.items():
+        path = root / f'assets/previews/{app}-{key}.png'
+        with path.open('rb') as image:
+            header = image.read(24)
+            require(len(header) == 24 and header.startswith(b'\x89PNG\r\n\x1a\n'),
+                    f'invalid preview {path.name}')
+            width, height = struct.unpack('>II', header[16:])
+        plates.append(templates['plate'].substitute(
+            app=app, id=key, name=escape(meta['name']), label=escape(label),
+            width=width, height=height, action='Open reference' if app == 'system' else 'Open specimen'))
+    palette = ''.join(f'<span class="swatch"><i style="background:{c}"></i>{c}</span>'
+                      for c in meta['colors'])
+    fields = {k: escape(meta[k]) for k in ('id', 'name', 'kind', 'era', 'family', 'tag', 'intro')}
+    day = date.fromisoformat(meta['revision'])
+    return templates['monograph'].substitute(
+        fields, number=f'{number:02}', count=count, applications=count * (len(apps)-1),
+        family_query=quote_plus(meta['family']), collections=escape(', '.join(meta['collections'])),
+        revision=f'{day.day} {day:%B %Y}', plates=''.join(plates),
+        contents=contents, article=body, palette=palette)
+
+
+def search_entries(meta, apps):
+    key, name = meta['id'], meta['name']
+    yield dict(title=name, kind='Style', description=meta.get('searchDescriptions', {}).get('style', meta['tag']),
+               url=f'styles/{key}.html', aliases=meta['aliases'])
+    for app, (label, _) in apps.items():
+        default = (f'{name} renders all twelve component categories together on a single page.'
+                   if app == 'system' else meta['translation'])
+        entry = dict(title=f'{label} / {name}', kind='Application',
+                     description=meta.get('searchDescriptions', {}).get(app, default),
+                     url=f'showroom/{app}-{key}.html')
+        if 'applicationAliases' in meta:
+            entry['aliases'] = meta['applicationAliases']
+        yield entry
+
+
+def generate(root=ROOT):
+    templates = {p.name.split('.')[0]: Template(p.read_text())
+                 for p in (root / 'templates').glob('*.html.tmpl')}
+    data = json.loads((root / 'content/catalog.json').read_text())
+    order = data.pop('order')
+    folders = root / 'content/styles'
+    require(len(order) == len(set(order)) and set(order) == {p.name for p in folders.iterdir() if p.is_dir()},
+            'catalogue order must contain each style directory exactly once')
+    require(list(data['apps']) == ['pulse', 'daily', 'archive', 'system'], 'unexpected app order')
+    outputs = {}
+    data['styles'] = []
+    search = []
+    for number, key in enumerate(order, 1):
+        try:
+            require(re.fullmatch('[a-z0-9-]+', key), 'invalid style id')
+            folder = folders / key
+            meta = json.loads((folder / 'metadata.json').read_text())
+            validate(meta, key)
+            page = render(root, templates, meta, (folder / 'article.md').read_text(),
+                          data['apps'], number, len(order))
+            require(set(meta['related']) <= set(order), 'unknown related style')
+            ids = re.findall(r' id="([^"]+)"', page)
+            require(len(ids) == len(set(ids)), 'duplicate HTML id')
+            require(set(re.findall('href="#([^"]+)"', page)) <= set(ids), 'broken fragment')
+            outputs[f'styles/{key}.html'] = page
+            search.extend(search_entries(meta, data['apps']))
+            if isinstance(meta['aliases'], str):
+                meta.pop('aliases')
+            meta['collection'] = meta['collections'][0]
+            meta['dos'], meta['donts'] = zip(*meta.pop('guidance'))
+            for field in ('applicationAliases', 'searchDescriptions'):
+                meta.pop(field, None)
+            data['styles'].append(meta)
+        except (ValueError, KeyError, TypeError, OSError) as exc:
+            raise ValueError(f'{key}: {exc}') from exc
+    data['search'] = search + data['search']
+    require(len({row['url'] for row in data['search']}) == len(data['search']),
+            'duplicate search URL')
+    outputs['assets/catalog.js'] = 'window.InterfacesCatalog = ' + json.dumps(data, ensure_ascii=False) + ';\n'
+    return outputs
+
+
+def public_files(root):
+    paths = list(root.glob('*.html')) + [root / name for name in PUBLIC_FILES]
+    for folder in PUBLIC_DIRS:
+        paths.extend(p for p in (root / folder).rglob('*') if p.is_file())
+    return {p.relative_to(root).as_posix(): p for p in paths
+            if p != root / 'assets/catalog.js' and not any(part.startswith('.') for part in p.relative_to(root).parts)}
+
+
+def write(path, content):
+    if not path.exists() or path.read_text() != content:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(content)
+
+
+def build(root=ROOT, *, check=False, update=False):
+    root = root.resolve()
+    outputs = generate(root)
+    files = public_files(root)
+    for name in PUBLIC_FILES:
+        require(files[name].is_file(), f'missing public file {name}')
+    for name, body in outputs.items():
+        if name.endswith('.html'):
+            for url in re.findall('(?:href|src)="([^"]+)"', body):
+                dest = urlsplit(unescape(url))
+                if not dest.scheme and dest.path:
+                    target = (root / name).parent / unquote(dest.path)
+                    rel = target.resolve().relative_to(root).as_posix()
+                    require(rel in outputs or rel in files, f'{name}: broken link {url}')
+    if check:
+        stale = [name for name, text in outputs.items()
+                 if not (root / name).exists() or (root / name).read_text() != text]
+        stale += [str(p) for p in (root / 'styles').glob('*.html') if f'styles/{p.name}' not in outputs]
+        require(not stale, f'Run make generate. Stale outputs: {", ".join(stale)}')
+        return
+    dist = root / 'dist'
+    for name, content in outputs.items():
+        write(dist / name, content)
+        if update:
+            write(root / name, content)
+    for name, src in files.items():
+        dest = dist / name
+        info = src.stat()
+        if (not dest.exists() or dest.stat().st_mtime_ns != info.st_mtime_ns
+                or dest.stat().st_size != info.st_size):
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(src, dest)
+    published = files.keys() | outputs.keys()
+    for path in dist.rglob('*'):
+        if path.is_file() and path.relative_to(dist).as_posix() not in published:
+            path.unlink()
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--check', action='store_true', help='fail on outdated committed HTML or catalogue')
+    parser.add_argument('--update', action='store_true', help='also refresh checked-in static outputs')
+    args = parser.parse_args()
+    build(check=args.check, update=args.update)
+    print('Publication checked.' if args.check else 'Published dist/.')

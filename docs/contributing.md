@@ -1,12 +1,24 @@
 # Contributing
 
+## Edit a monograph
+
+Use `make serve` for a live preview. The Swiss layout in `templates/monograph.html.tmpl` applies to every style. The four plates use the canonical images and their actual dimensions. The embedded Pulse frame precedes the article. Its full-screen link retains the standalone navigation.
+
+- Edit prose in `content/styles/<id>/article.md`. Start with an introduction. Keep the ten core level-two headings in Swiss order and preserve their explicit `{#anchor}` suffixes for existing links. Extra sections may have their own anchors. Anchored level-three headings appear in Contents. The Markdown renderer permits trusted inline HTML.
+- Use relative links such as `[Swiss Style](swiss.html)` under Related languages. Under References & further reading, use descriptive external Markdown links. The generator extracts these relationships and sources for the catalogue.
+- Put the title, classification, period, revision date, palette, scores, typography, aliases and paired guidance in `metadata.json`. Leave the Do & do not and Visual DNA headings in Markdown. Their tables come from metadata. Optional `searchDescriptions` override the generated search summaries.
+- Edit `content/catalog.json` for style order, shared app names, DNA review history and non-style search entries. The browser continues to use the generated `assets/catalog.js`.
+- Run `make generate` and `make test` before committing both sources and snapshots. The local preview and production Docker build always read the sources. The generated HTML and catalogue in the checkout allow offline browsing without a build.
+
 ## Add a style
 
-1. Research and classify the visual language. Write `docs/styles/<id>.md` with sources, principles, interaction grammar and anti-patterns.
-2. Add a static monograph in `styles/` using the existing editorial shell (the sidebar shows only the live Pulse preview, no SVG plate); add an original SVG plate in `assets/` for the homepage collection entry.
-3. Add structured metadata and local search entries (including `aliases`) to `assets/catalog.js`; update `styles.html`, `timeline.html`, the showroom contact sheet cards and matrix, selector options, the component list and lab selectors. Update `apps.js` style name registry, or add an expanded study profile in `assets/study-profiles.js` with individual rules in `assets/studies.css`. Then regenerate the static preview and the sitemap: `python3 tools/capture_previews.py --styles <id>` and `python3 tools/make_sitemap.py`. Refresh the `<noscript>` fallback of the new `showroom/*.html` pages (app description, preview image, links).
-4. Add style CSS tokens and style-specific composition branches for the three reference apps. Add standalone app and component entry pages using relative paths.
-5. Test all core tasks, keyboard operation and narrow/desktop layouts. Add evidence and describe differences from other interpretations. Do not publish incomplete specimens as complete.
+Run `make list-styles` to see the registered IDs and unpublished drafts. Use the same ID throughout the following example.
+
+1. `make new-style STYLE=paper-clock NAME="Paper Clock"` creates the source files in `drafts/paper-clock/`. Drafts are excluded from the generated site and production image.
+2. Complete the Markdown article, implementation guide, metadata and CSS. Supply an original `plate.svg`. Choose an existing family and collection. Pick a working composition from `assets/study-profiles.js` or implement a dedicated renderer in `assets/apps.js`. Include the nearest contrast, comparison scenario and any font licences.
+3. `make style-previews STYLE=paper-clock` renders all four app previews in the draft. Inspect the screenshots under `previews/`. On an existing style this command updates the canonical captures instead. Preview capture uses Chrome or Chromium, Playwright through uv, and macOS `sips` for final sizing.
+4. `make add-style STYLE=paper-clock` checks the draft, creates its five specimen pages, updates profiles, discovery pages, selectors, counts and fallback navigation, captures previews, regenerates the monographs and sitemap, and runs tests in a temporary checkout. It applies the changes locally only after the checks pass. Use the registered sources for future edits. The draft stays outside the publication.
+5. Review the diff, run `make test` and inspect the result with `make serve`. Check shared tasks, reference links, comparison synchronisation, keyboard access and both narrow and desktop screens. Record the results. Registration never commits or deploys.
 
 ## Add an application
 
@@ -14,13 +26,13 @@ Define fictional fixtures, supported tasks, state transitions and reset. Add ren
 
 ## Style implementation guides
 
-`docs/styles/<id>.md` is the complete implementation guide for one style (tokens, typography, layout, components, states, colour variants, motion, accessibility, plus the editorial chapters). All 83 guides follow the same 18-chapter pattern; regenerate them with `python3 tools/build_style_docs.py` after changing catalog metadata, per-style CSS tokens or study profiles. Prose chapters are preserved from the existing guide; the test suite asserts the chapter pattern.
+`docs/styles/<id>.md` is the complete implementation guide for one style (tokens, typography, layout, components, states, colour variants, motion, accessibility, plus the editorial chapters). All 85 guides follow the same 18-chapter pattern; regenerate them with `python3 tools/build_style_docs.py` after changing catalog metadata, per-style CSS tokens or study profiles. Prose chapters are preserved from the existing guide; the test suite asserts the chapter pattern.
 
 ## Add an article
 
 Create a static article at `journal/YYYY-MM-DD-slug.html` and put its own images in `assets/journal/YYYY-MM-DD-slug/`. The date is its publication date, fixed when published; editing an article does not change its date or URL. Use a short lowercase hyphenated slug.
 
-Add a `kind: "Journal"` search entry in `assets/catalog.js` with `published` (ISO date), `slug`, `url`, title and description. Add its static card in `journal.html`. Run `python3 tools/build_journal.py` to synchronize visible dates, publication metadata and the newest-first index, then `python3 tools/make_sitemap.py`. No runtime JSON fetch or build is needed to read the site.
+Add a `kind: "Journal"` search entry in `content/catalog.json` with `published` (ISO date), `slug`, `url`, title and description. Add its static card in `journal.html`. Run `python3 tools/build_journal.py` to synchronize visible dates, publication metadata and the newest-first index, then `python3 tools/make_sitemap.py` and `make generate`. No runtime JSON fetch or build is needed to read the site.
 
 For a migrated article, `legacyUrl` creates a refresh alias with a complete static article fallback, `noindex,follow` and a relative canonical link. Edit the dated canonical file; regenerate its alias with the tool. Aliases are excluded from the sitemap and catalogue. Keep old route files so bookmarks continue to open the article on static/file hosting. Keep image provenance beside the article assets, and record licences. Update the homepage only if selected for editorial promotion. Keep the editorial shell unchanged.
 
@@ -36,7 +48,7 @@ For a migrated article, `legacyUrl` creates a refresh alias with a complete stat
 
 ## Collection and assessment consistency
 
-When adding a study, update `collections.html`, its collection and DNA metadata, the static DNA table in the monograph and its Markdown guide, every selector, the component index and the showroom availability matrix. Every style must expose four real applications (including the all-components Design System page) and all twelve component categories. Keep reference context distinct from original interpretation; related Wikipedia pages must not be presented as dedicated histories of new descriptive names. See `classification.md`.
+When adding a study, update `collections.html`, its collection and DNA metadata, the technical Markdown guide, every selector, the component index and the showroom availability matrix. Every style must expose four real applications (including the all-components Design System page) and all twelve component categories. Keep reference context distinct from original interpretation; related Wikipedia pages must not be presented as dedicated histories of new descriptive names. See `classification.md`.
 
 
 Pulse preview sizing: canonical captures now use a 1280×800 base viewport and full document height, scaled to 800px wide. Homepage frames follow the image’s intrinsic ratio rather than imposing 16:25. Complete specimen content stays visible without a long unused background. Other application previews retain their 1280×2000 viewport sample. Pulse capture uses the optional development Playwright installation already used for browser checks.

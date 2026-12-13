@@ -1,0 +1,56 @@
+{
+  "id": "flat",
+  "cardDescription": "Solid colours and simplified graphic shapes.",
+  "name": "Flat Design",
+  "family": "Digital-native",
+  "kind": "Contemporary aesthetic",
+  "era": "Reference tradition / contemporary interpretation",
+  "date": 0,
+  "tag": "Solid colours, simplified shapes and minimal representation of physical depth",
+  "colors": [
+    "#ecf1ed",
+    "#203d46",
+    "#006573",
+    "#ffffff"
+  ],
+  "density": "Medium",
+  "dna": {
+    "structure": 90,
+    "ornament": 10,
+    "density": 65,
+    "material": 5,
+    "expression": 50,
+    "geometry": 90,
+    "colour": 40
+  },
+  "composition": "modules",
+  "collections": [
+    "Contemporary Digital"
+  ],
+  "fonts": {
+    "body": "Lato",
+    "display": null,
+    "mono": null
+  },
+  "guidance": [
+    [
+      "Use shape and contrast to distinguish controls from readings.",
+      "Remove every boundary and expect users to infer interactivity."
+    ],
+    [
+      "Visible borders and text must still distinguish controls from labels.",
+      "Override native reading or focus behaviour for a decorative effect."
+    ],
+    [
+      "Distinguish documented history from this site’s contemporary interpretation.",
+      "Present this software translation as a historical reconstruction or an emulation."
+    ]
+  ],
+  "revision": "2026-12-08",
+  "aliases": "flat design silhouette solid fills no depth",
+  "searchDescriptions": {
+    "pulse": "Pulse pairs a circular weather reading with a dark energy panel and a geometric service register. Archive separates query controls and blue inspection from a dark record register. The Daily pairs an edition disc with a lead reading panel and ruled digest. Design System uses a numbered index and working control studies.",
+    "daily": "Pulse pairs a circular weather reading with a dark energy panel and a geometric service register. Archive separates query controls and blue inspection from a dark record register. The Daily pairs an edition disc with a lead reading panel and ruled digest. Design System uses a numbered index and working control studies.",
+    "archive": "Pulse pairs a circular weather reading with a dark energy panel and a geometric service register. Archive separates query controls and blue inspection from a dark record register. The Daily pairs an edition disc with a lead reading panel and ruled digest. Design System uses a numbered index and working control studies."
+  }
+}

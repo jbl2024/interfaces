@@ -1,0 +1,56 @@
+{
+  "id": "luxury-editorial",
+  "cardDescription": "High-contrast serif type and generous editorial spacing.",
+  "name": "Luxury Editorial",
+  "family": "Publishing",
+  "kind": "Design tradition",
+  "era": "Reference tradition / contemporary interpretation",
+  "date": 0,
+  "tag": "High-contrast serif type, restrained palettes and generous editorial spacing",
+  "colors": [
+    "#f4eee0",
+    "#292523",
+    "#79624a",
+    "#f4eee0"
+  ],
+  "density": "Low",
+  "dna": {
+    "structure": 85,
+    "ornament": 65,
+    "density": 35,
+    "material": 45,
+    "expression": 65,
+    "geometry": 90,
+    "colour": 25
+  },
+  "composition": "ceremony",
+  "collections": [
+    "The Printed Interface"
+  ],
+  "fonts": {
+    "body": "DM Sans",
+    "display": "Bodoni Moda",
+    "mono": null
+  },
+  "guidance": [
+    [
+      "Let whitespace establish pacing between substantial elements.",
+      "Shrink utility text to preserve a luxurious-looking page."
+    ],
+    [
+      "Keep utility controls legible instead of reducing them to hairline text.",
+      "Override native reading or focus behaviour for a decorative effect."
+    ],
+    [
+      "Distinguish documented history from this site’s contemporary interpretation.",
+      "Present this software translation as a historical reconstruction or an emulation."
+    ]
+  ],
+  "revision": "2026-12-08",
+  "aliases": "fashion magazine glossy pacing generous margins",
+  "searchDescriptions": {
+    "pulse": "Pulse balances weather, electricity and services in three ruled bays. Archive pairs a record register with an inspection slip. The Daily places a centred lead above a three-column digest. Design System presents twelve numbered studies with a working section index.",
+    "daily": "Pulse balances weather, electricity and services in three ruled bays. Archive pairs a record register with an inspection slip. The Daily places a centred lead above a three-column digest. Design System presents twelve numbered studies with a working section index.",
+    "archive": "Pulse balances weather, electricity and services in three ruled bays. Archive pairs a record register with an inspection slip. The Daily places a centred lead above a three-column digest. Design System presents twelve numbered studies with a working section index."
+  }
+}

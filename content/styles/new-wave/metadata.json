@@ -1,0 +1,56 @@
+{
+  "id": "new-wave",
+  "cardDescription": "Layered type and deliberately disrupted grids.",
+  "name": "New Wave Typography",
+  "family": "Modernism",
+  "kind": "Historical reference",
+  "era": "Late twentieth-century typography reference",
+  "date": 0,
+  "tag": "Layered type, disrupted grids and unconventional spacing",
+  "colors": [
+    "#e8e4d7",
+    "#182326",
+    "#ac1f3a",
+    "#f6f1e5"
+  ],
+  "density": "High",
+  "dna": {
+    "structure": 30,
+    "ornament": 65,
+    "density": 80,
+    "material": 20,
+    "expression": 95,
+    "geometry": 65,
+    "colour": 55
+  },
+  "composition": "montage",
+  "collections": [
+    "Against the Grid"
+  ],
+  "fonts": {
+    "body": "IBM Plex Sans Condensed",
+    "display": "Space Grotesk",
+    "mono": null
+  },
+  "guidance": [
+    [
+      "Disrupt one level of hierarchy while stabilising the others.",
+      "Layer text over controls or confuse visual order with tab order."
+    ],
+    [
+      "Keep experimental display type away from long reading passages.",
+      "Override native reading or focus behaviour for a decorative effect."
+    ],
+    [
+      "Distinguish documented history from this site’s contemporary interpretation.",
+      "Present this software translation as a historical reconstruction or an emulation."
+    ]
+  ],
+  "revision": "2026-12-08",
+  "aliases": "David Carson Ray Gun experimental typography 1990s",
+  "searchDescriptions": {
+    "pulse": "Pulse leads with a halftone rail collage and a red delay annotation above weather, service and meter scraps. Archive stacks alternating record clippings beside a copied inspection panel. The Daily pastes a lead headline over an illustrated fragment and reading scrap. Design System uses a cuttings index and twelve working scraps.",
+    "daily": "Pulse leads with a halftone rail collage and a red delay annotation above weather, service and meter scraps. Archive stacks alternating record clippings beside a copied inspection panel. The Daily pastes a lead headline over an illustrated fragment and reading scrap. Design System uses a cuttings index and twelve working scraps.",
+    "archive": "Pulse leads with a halftone rail collage and a red delay annotation above weather, service and meter scraps. Archive stacks alternating record clippings beside a copied inspection panel. The Daily pastes a lead headline over an illustrated fragment and reading scrap. Design System uses a cuttings index and twelve working scraps."
+  }
+}

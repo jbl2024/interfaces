@@ -260,9 +260,18 @@ if ($('show-frame')) {
 
 /* ---------- Preview frames resize to specimen height ---------- */
 document.querySelectorAll('.preview iframe').forEach(fr => {
+  let lastWidth = fr.clientWidth;
   window.addEventListener('message', e => {
     if (e.source !== fr.contentWindow || !e.data || typeof e.data !== 'object') return;
     if (e.data.type === 'interfaces:height' && Number.isFinite(e.data.value)) {
+      // The child reports at least its viewport height. On a wider layout,
+      // shrink first and let its resize event report the new content height.
+      const wider = fr.clientWidth > lastWidth;
+      lastWidth = fr.clientWidth;
+      if (wider && fr.offsetHeight > 320 && document.body.classList.contains('page-monograph')) {
+        fr.style.height = '320px';
+        return;
+      }
       const h = Math.max(320, Math.ceil(e.data.value) + 2);
       if (Math.abs(h - fr.offsetHeight) > 2) fr.style.height = h + 'px';
     }

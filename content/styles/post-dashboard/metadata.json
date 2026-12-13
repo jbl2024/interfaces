@@ -1,0 +1,51 @@
+{
+  "id": "post-dashboard",
+  "cardDescription": "Active notices take priority over routine readings.",
+  "name": "Post-Dashboard",
+  "family": "Original Studies",
+  "kind": "Original study",
+  "era": "Original Interfaces study",
+  "date": 2026,
+  "tag": "Original study that promotes active notices ahead of routine dashboard readings",
+  "colors": [
+    "#f3f1e4",
+    "#253a3a",
+    "#a24327",
+    "#fffef2"
+  ],
+  "density": "Medium",
+  "dna": {
+    "structure": 70,
+    "ornament": 10,
+    "density": 70,
+    "material": 5,
+    "expression": 60,
+    "geometry": 45,
+    "colour": 25
+  },
+  "composition": "priority",
+  "collections": [
+    "Original Studies"
+  ],
+  "fonts": {
+    "body": "Source Sans 3",
+    "display": "Newsreader",
+    "mono": null
+  },
+  "guidance": [
+    [
+      "Explain the state that changes the document order.",
+      "Reorder content unpredictably without an observable cause."
+    ],
+    [
+      "Reordering follows explicit user state and keeps all tasks available.",
+      "Override native reading or focus behaviour for a decorative effect."
+    ],
+    [
+      "Distinguish documented history from this site’s contemporary interpretation.",
+      "Present this software translation as a historical reconstruction or an emulation."
+    ]
+  ],
+  "revision": "2026-12-08",
+  "aliases": "priority alert reorder hierarchy state-driven"
+}

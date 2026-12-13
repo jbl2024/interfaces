@@ -1,0 +1,76 @@
+{
+  "id": "her",
+  "cardDescription": "Vermilion panels, cream paper and tactile controls.",
+  "name": "Her-inspired Warm Computing",
+  "family": "Speculative futurism",
+  "kind": "Fiction-inspired interpretation",
+  "era": "2013 screen-fiction reference",
+  "date": 2013,
+  "tag": "Vermilion presence, cream paper and a tactile domestic screen",
+  "colors": [
+    "#c2b19b",
+    "#e6d9c6",
+    "#f6eee0",
+    "#46382f",
+    "#bd4639",
+    "#f6e8d4",
+    "#60715a"
+  ],
+  "density": "Low",
+  "collections": [
+    "Futures That Never Happened"
+  ],
+  "composition": "her",
+  "dna": {
+    "structure": 60,
+    "ornament": 35,
+    "density": 35,
+    "material": 65,
+    "expression": 65,
+    "geometry": 40,
+    "colour": 60
+  },
+  "fonts": {
+    "body": "Lato",
+    "display": "Lato",
+    "mono": "system"
+  },
+  "aliases": [
+    "Her",
+    "Spike Jonze",
+    "Geoff McFetridge",
+    "warm computing",
+    "vermilion",
+    "2013"
+  ],
+  "guidance": [
+    [
+      "Preserve the supplied frame, vermilion field, cream panels and waveform.",
+      "Invent voice input, a listening state, accounts or live readings."
+    ],
+    [
+      "Keep shared fixture values and native controls.",
+      "Replace the composition with a rounded dashboard grid."
+    ],
+    [
+      "Use physical shading only where it describes the frame or screen.",
+      "Claim film-asset or typeface fidelity."
+    ]
+  ],
+  "revision": "2026-12-08",
+  "applicationAliases": [
+    "Her",
+    "Spike Jonze",
+    "Geoff McFetridge",
+    "warm computing",
+    "vermilion",
+    "2013"
+  ],
+  "searchDescriptions": {
+    "pulse": "Pulse follows the supplied split-screen composition. The Daily places a vermilion lead beside a cream reading column. Archive separates a warm query rail, ruled collection and inspection sheet. The Design System uses a paper reference with twelve working sections.",
+    "daily": "Pulse follows the supplied split-screen composition. The Daily places a vermilion lead beside a cream reading column. Archive separates a warm query rail, ruled collection and inspection sheet. The Design System uses a paper reference with twelve working sections.",
+    "archive": "Pulse follows the supplied split-screen composition. The Daily places a vermilion lead beside a cream reading column. Archive separates a warm query rail, ruled collection and inspection sheet. The Design System uses a paper reference with twelve working sections.",
+    "system": "Pulse follows the supplied split-screen composition. The Daily places a vermilion lead beside a cream reading column. Archive separates a warm query rail, ruled collection and inspection sheet. The Design System uses a paper reference with twelve working sections.",
+    "style": "Vermilion presence, cream paper and a tactile domestic screen A browser adaptation of a Her screen study: warm framing, a vermilion weather field, cream information panels and a quiet waveform motif."
+  }
+}

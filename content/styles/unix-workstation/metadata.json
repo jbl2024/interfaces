@@ -1,0 +1,51 @@
+{
+  "id": "unix-workstation",
+  "cardDescription": "Compact technical panels and dense workstation layouts.",
+  "name": "Unix Workstation Aesthetic",
+  "family": "Digital archaeology",
+  "kind": "Interface paradigm",
+  "era": "Reference tradition / contemporary interpretation",
+  "date": 0,
+  "tag": "Dense technical workspaces inspired by historical Unix graphical environments",
+  "colors": [
+    "#496a73",
+    "#141b25",
+    "#74581d",
+    "#b8b4ae"
+  ],
+  "density": "High",
+  "dna": {
+    "structure": 90,
+    "ornament": 30,
+    "density": 95,
+    "material": 45,
+    "expression": 40,
+    "geometry": 75,
+    "colour": 40
+  },
+  "composition": "workstation",
+  "collections": [
+    "Forgotten Computers"
+  ],
+  "fonts": {
+    "body": "Arimo",
+    "display": null,
+    "mono": "IBM Plex Mono"
+  },
+  "guidance": [
+    [
+      "Name panes by the information or operation they contain.",
+      "Blend several workstation references into unexplained decorative chrome."
+    ],
+    [
+      "Name every pane and keep dense controls keyboard accessible.",
+      "Override native reading or focus behaviour for a decorative effect."
+    ],
+    [
+      "Distinguish documented history from this site’s contemporary interpretation.",
+      "Present this software translation as a historical reconstruction or an emulation."
+    ]
+  ],
+  "revision": "2026-12-08",
+  "aliases": "Motif CDE IRIX X11 workstation panes"
+}

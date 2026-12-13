@@ -1,0 +1,51 @@
+{
+  "id": "digital-maximalism",
+  "cardDescription": "Dense graphics and dramatic contrasts of scale.",
+  "name": "Digital Maximalism",
+  "family": "Digital-native",
+  "kind": "Contemporary aesthetic",
+  "era": "Reference tradition / contemporary interpretation",
+  "date": 0,
+  "tag": "Dense compositions, layered graphics and strong contrasts of scale and colour",
+  "colors": [
+    "#1c2741",
+    "#fff1ce",
+    "#f3b84e",
+    "#293650"
+  ],
+  "density": "High",
+  "dna": {
+    "structure": 50,
+    "ornament": 55,
+    "density": 95,
+    "material": 5,
+    "expression": 95,
+    "geometry": 65,
+    "colour": 35
+  },
+  "composition": "typewall",
+  "collections": [
+    "Contemporary Digital"
+  ],
+  "fonts": {
+    "body": "Space Grotesk",
+    "display": "Unbounded",
+    "mono": "IBM Plex Mono"
+  },
+  "guidance": [
+    [
+      "Choose one dominant hierarchy within the layered field.",
+      "Turn every item into an equally loud visual event."
+    ],
+    [
+      "Keep every real control unobscured and avoid animated visual noise.",
+      "Override native reading or focus behaviour for a decorative effect."
+    ],
+    [
+      "Distinguish documented history from this site’s contemporary interpretation.",
+      "Present this software translation as a historical reconstruction or an emulation."
+    ]
+  ],
+  "revision": "2026-12-08",
+  "aliases": "maximalism dense layered high intensity"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "atompunk",
+  "cardDescription": "Enamel panels, analogue dials and mechanical readouts.",
+  "name": "Atompunk",
+  "family": "Speculative futurism",
+  "kind": "Speculative interpretation",
+  "era": "Fictional and speculative reference",
+  "date": 0,
+  "tag": "Atomic-age industrial forms, analogue instrumentation and mid-century futurism",
+  "colors": [
+    "#153a38",
+    "#f1e5c7",
+    "#397f7d",
+    "#b84631",
+    "#f3be65",
+    "#233d3a"
+  ],
+  "density": "Medium",
+  "dna": {
+    "structure": 80,
+    "ornament": 55,
+    "density": 45,
+    "material": 95,
+    "expression": 75,
+    "geometry": 85,
+    "colour": 50
+  },
+  "composition": "orbital",
+  "collections": [
+    "Futures That Never Happened"
+  ],
+  "fonts": {
+    "body": null,
+    "display": null,
+    "mono": null
+  },
+  "guidance": [
+    [
+      "Use retro-scientific geometry around reliable labelled readings.",
+      "Invent radiation, reactor or scientific measurements for atmosphere."
+    ],
+    [
+      "Use atomic motifs as framing, never fabricated scientific data.",
+      "Override native reading or focus behaviour for a decorative effect."
+    ],
+    [
+      "Distinguish documented history from this site’s contemporary interpretation.",
+      "Present this software translation as a historical reconstruction or an emulation."
+    ]
+  ],
+  "revision": "2026-12-08",
+  "aliases": "atomic 1950s enamel diner Fallout-inspired"
+}

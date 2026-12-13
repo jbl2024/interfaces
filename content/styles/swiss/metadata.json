@@ -1,0 +1,55 @@
+{
+  "id": "swiss",
+  "cardDescription": "Modular grids, bold type and precise alignment.",
+  "name": "Swiss Style",
+  "family": "Modernism",
+  "kind": "Historical movement",
+  "era": "1950s–1960s",
+  "date": 1950,
+  "tag": "Modular grids, asymmetric composition, sans-serif typography and strong alignment",
+  "colors": [
+    "#f3f1e8",
+    "#171717",
+    "#b62920",
+    "#d6d3c8"
+  ],
+  "density": "High",
+  "dna": {
+    "structure": 95,
+    "ornament": 10,
+    "density": 80,
+    "material": 10,
+    "expression": 40,
+    "geometry": 90,
+    "colour": 30
+  },
+  "collections": [
+    "Foundations"
+  ],
+  "fonts": {
+    "body": "Inter",
+    "display": "Archivo",
+    "mono": null
+  },
+  "guidance": [
+    [
+      "Establish a repeatable grid and align edges.",
+      "Make every view a symmetric card grid."
+    ],
+    [
+      "Use type scale and spacing before adding surfaces.",
+      "Treat red and Helvetica as sufficient evidence of Swiss design."
+    ],
+    [
+      "Let an accent communicate a specific hierarchy.",
+      "Suppress focus or error states in the name of neutrality."
+    ]
+  ],
+  "revision": "2026-12-08",
+  "aliases": "International Typographic Style Helvetica Akzidenz grid Müller-Brockmann Ruder Hofmann",
+  "searchDescriptions": {
+    "pulse": "A personal information dashboard. Order is a form of expression.",
+    "daily": "An independent fictional newspaper. Order is a form of expression.",
+    "archive": "A searchable digital library. Order is a form of expression."
+  }
+}

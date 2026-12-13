@@ -7,8 +7,6 @@
 !robots.txt
 !assets/
 !assets/**
-!styles/
-!styles/**
 !journal/
 !journal/**
 !showroom/
@@ -17,3 +15,14 @@
 !docs/**
 !nginx/
 !nginx/**
+!pyproject.toml
+!uv.lock
+!tools/
+!tools/build_site.py
+!tools/dev_server.py
+!content/
+!content/**
+!templates/
+!templates/**
+assets/catalog.js
+**/.DS_Store

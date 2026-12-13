@@ -1,0 +1,56 @@
+{
+  "id": "constructivism",
+  "cardDescription": "Diagonal red framing, halftone montage and heavy type.",
+  "name": "Constructivism",
+  "family": "Modernism",
+  "kind": "Historical reference",
+  "era": "Early twentieth-century art reference",
+  "date": 0,
+  "tag": "Diagonal composition, bold geometric shapes and directional typography",
+  "colors": [
+    "#e9dfc7",
+    "#201e1a",
+    "#b72b23",
+    "#f8efd9"
+  ],
+  "density": "High",
+  "dna": {
+    "structure": 60,
+    "ornament": 30,
+    "density": 85,
+    "material": 10,
+    "expression": 85,
+    "geometry": 75,
+    "colour": 40
+  },
+  "composition": "dispatch",
+  "collections": [
+    "Against the Grid"
+  ],
+  "fonts": {
+    "body": "system",
+    "display": "system",
+    "mono": null
+  },
+  "guidance": [
+    [
+      "Make the reading direction and lead item unmistakable.",
+      "Rotate body text or force readers to decode diagonals."
+    ],
+    [
+      "Angle the framing, never paragraphs or form fields.",
+      "Override native reading or focus behaviour for a decorative effect."
+    ],
+    [
+      "Distinguish documented history from this site’s contemporary interpretation.",
+      "Present this software translation as a historical reconstruction or an emulation."
+    ]
+  ],
+  "revision": "2026-12-08",
+  "aliases": "Rodchenko avant-garde poster diagonals",
+  "searchDescriptions": {
+    "pulse": "Pulse leads with system conditions rather than the largest number. Archive places the inspection brief beside the query and list. The Daily favours a lead story with secondary dispatches.",
+    "daily": "Pulse leads with system conditions rather than the largest number. Archive places the inspection brief beside the query and list. The Daily favours a lead story with secondary dispatches.",
+    "archive": "Pulse leads with system conditions rather than the largest number. Archive places the inspection brief beside the query and list. The Daily favours a lead story with secondary dispatches."
+  }
+}

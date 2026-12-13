@@ -1,0 +1,55 @@
+{
+  "id": "skeuo",
+  "cardDescription": "Physical dials, tactile controls and material surfaces.",
+  "name": "Skeuomorphism",
+  "family": "Physical & industrial",
+  "kind": "Interface paradigm",
+  "era": "Graphical interfaces · 2000s–2010s revival",
+  "date": 2000,
+  "tag": "Digital controls modelled on familiar physical objects and materials",
+  "colors": [
+    "#754a30",
+    "#302a22",
+    "#75412d",
+    "#f7efdc"
+  ],
+  "density": "Medium",
+  "dna": {
+    "structure": 75,
+    "ornament": 70,
+    "density": 60,
+    "material": 95,
+    "expression": 60,
+    "geometry": 65,
+    "colour": 30
+  },
+  "collections": [
+    "Foundations"
+  ],
+  "fonts": {
+    "body": "IBM Plex Sans",
+    "display": "Lora",
+    "mono": null
+  },
+  "guidance": [
+    [
+      "Make depth correspond to affordance.",
+      "Imitate leather stitching without a conceptual purpose."
+    ],
+    [
+      "Provide real text labels and native controls.",
+      "Require dragging as the only way to operate a dial."
+    ],
+    [
+      "Keep materials and lighting coherent.",
+      "Make digital reading obey arbitrary physical constraints."
+    ]
+  ],
+  "revision": "2026-12-08",
+  "aliases": "skeuomorphic physical objects leather wood gauges tactile",
+  "searchDescriptions": {
+    "pulse": "A personal information dashboard. Digital objects with physical memory.",
+    "daily": "An independent fictional newspaper. Digital objects with physical memory.",
+    "archive": "A searchable digital library. Digital objects with physical memory."
+  }
+}

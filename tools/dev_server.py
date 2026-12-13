@@ -1,4 +1,4 @@
-"""Optional development server with browser reload; Python standard library only."""
+"""Build and serve dist/ with automatic browser reload."""
 
 import argparse
 import hashlib
@@ -8,21 +8,23 @@ from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 import re
+from threading import Event, Thread
 from urllib.parse import urlsplit
 
 REVISION_PATH = "/__interfaces_dev_revision"
-WATCH_DIRS = ("assets", "styles", "journal", "showroom", "docs")
+WATCH_DIRS = ("assets", "content", "templates", "journal", "showroom", "docs")
 
 
 def revision(root):
     """Detect edits, additions and deletions without watching editor/Git files."""
     root = Path(root)
-    paths = list(root.glob("*.html")) + [root / "README.md"]
+    paths = list(root.glob("*.html")) + [root / name for name in
+                                        ("README.md", "AGENTS.md", "robots.txt", "sitemap.xml")]
     for directory in WATCH_DIRS:
         paths.extend(path for path in (root / directory).rglob("*") if path.is_file())
     digest = hashlib.sha256()
     for path in sorted(paths):
-        if any(part.startswith(".") for part in path.relative_to(root).parts):
+        if path == root / "assets/catalog.js" or any(part.startswith(".") for part in path.relative_to(root).parts):
             continue
         try:
             stat = path.stat()
@@ -52,6 +54,11 @@ def reload_script(current):
 
 
 class Handler(SimpleHTTPRequestHandler):
+    def current_revision(self):
+        if hasattr(self.server, "published"):
+            return self.server.published
+        return revision(self.directory)
+
     def end_headers(self):
         self.send_header("Cache-Control", "no-store")
         super().end_headers()
@@ -65,7 +72,7 @@ class Handler(SimpleHTTPRequestHandler):
 
     def send_head(self):
         if urlsplit(self.path).path == REVISION_PATH:
-            content = json.dumps({"revision": revision(self.directory)}).encode()
+            content = json.dumps({"revision": self.current_revision()}).encode()
             return self.send_bytes(content, "application/json")
         path = Path(self.translate_path(self.path))
         if path.is_dir():
@@ -74,7 +81,7 @@ class Handler(SimpleHTTPRequestHandler):
                 return super().send_head()
             path = path / "index.html"
         if path.suffix == ".html" and path.is_file():
-            current = revision(self.directory)
+            current = self.current_revision()
             html = path.read_text(encoding="utf-8")
             script = reload_script(current)
             if re.search(r"</body\s*>", html, re.I):
@@ -85,19 +92,43 @@ class Handler(SimpleHTTPRequestHandler):
         return super().send_head()
 
 
+def watch(root, server, stop, build):
+    # Publish a new revision only after the complete site builds successfully.
+    last = server.published
+    while not stop.wait(0.7):
+        try:
+            current = revision(root)
+            if current == last:
+                continue
+            last = current
+            build(root)
+            server.published = current
+            print("Rebuilt dist/.", flush=True)
+        except (OSError, ValueError, TypeError, KeyError) as error:
+            print(f"Build failed: {error}. Watching for fixes.", flush=True)
+
+
 def main():
+    from build_site import build
+
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--host", default="127.0.0.1")
     parser.add_argument("--port", type=int, default=8000)
     args = parser.parse_args()
     root = Path(__file__).resolve().parents[1]
-    server = ThreadingHTTPServer((args.host, args.port), partial(Handler, directory=str(root)))
+    current = revision(root)
+    build(root)
+    server = ThreadingHTTPServer((args.host, args.port), partial(Handler, directory=str(root / 'dist')))
+    server.published = current
+    stop = Event()
+    Thread(target=watch, args=(root, server, stop, build), daemon=True).start()
     print(f"Serving Interfaces with browser reload on port {args.port}. Stop with Ctrl+C.", flush=True)
     try:
         server.serve_forever()
     except KeyboardInterrupt:
         pass
     finally:
+        stop.set()
         server.server_close()
 
 

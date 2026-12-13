@@ -1,0 +1,51 @@
+{
+  "id": "atari-st",
+  "cardDescription": "Outlined desktop windows and directory navigation.",
+  "name": "Atari ST / GEM",
+  "family": "Digital archaeology",
+  "kind": "Interface paradigm",
+  "era": "1980s Atari TOS and GEM reference",
+  "date": 0,
+  "tag": "Monochrome desktop conventions, outlined windows and directory-oriented navigation",
+  "colors": [
+    "#21845d",
+    "#111111",
+    "#111111",
+    "#ffffff"
+  ],
+  "density": "High",
+  "collections": [
+    "Forgotten Computers"
+  ],
+  "dna": {
+    "structure": 90,
+    "ornament": 15,
+    "density": 80,
+    "material": 15,
+    "expression": 40,
+    "geometry": 90,
+    "colour": 20
+  },
+  "composition": "gem",
+  "fonts": {
+    "body": "IBM Plex Sans",
+    "display": "Pixelify Sans",
+    "mono": null
+  },
+  "guidance": [
+    [
+      "Separate the directory from the information window.",
+      "Use generic metallic bevels in place of GEM’s outlined structure."
+    ],
+    [
+      "Use strong outlines and a clean white reading surface.",
+      "Imply a working disk, trash can or desktop window manager."
+    ],
+    [
+      "Give every command a real destination.",
+      "Require a mouse double-click or preserve a fixed screen resolution."
+    ]
+  ],
+  "revision": "2026-12-08",
+  "aliases": "GEM TOS Atari ST monochrome desktop"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "letterpress",
+  "cardDescription": "Ink-like surfaces and tightly set printed type.",
+  "name": "Letterpress",
+  "family": "Publishing",
+  "kind": "Design tradition",
+  "era": "Reference tradition / contemporary interpretation",
+  "date": 0,
+  "tag": "Ink-like surfaces, restricted colour, letterforms and print-based spacing",
+  "colors": [
+    "#e9dfc6",
+    "#39382d",
+    "#7f3425",
+    "#eee7d6"
+  ],
+  "density": "Medium",
+  "dna": {
+    "structure": 70,
+    "ornament": 60,
+    "density": 55,
+    "material": 80,
+    "expression": 55,
+    "geometry": 50,
+    "colour": 25
+  },
+  "composition": "book",
+  "collections": [
+    "The Printed Interface"
+  ],
+  "fonts": {
+    "body": "Libre Caslon Text",
+    "display": "Alegreya",
+    "mono": null
+  },
+  "guidance": [
+    [
+      "Use spacing and ink contrast before impression effects.",
+      "Blur or erode text to imitate distressed printing."
+    ],
+    [
+      "Do not erode letterforms or claim a digital surface has physical texture.",
+      "Override native reading or focus behaviour for a decorative effect."
+    ],
+    [
+      "Distinguish documented history from this site’s contemporary interpretation.",
+      "Present this software translation as a historical reconstruction or an emulation."
+    ]
+  ],
+  "revision": "2026-12-08",
+  "aliases": "printing ink movable type impression debossed"
+}

@@ -10,6 +10,24 @@
 - `docs/testing.md`: acceptance and regression checks.
 - `docs/styles/<id>.md`: the design language relevant to your task.
 
+## Adding a design
+
+Use the repository Makefile. Run `make help` for the command list. A design uses one stable lowercase, hyphenated `STYLE` ID across all applications. The examples below use an illustrative ID. Substitute the actual ID and name.
+
+1. Run `make list-styles` to check existing IDs and drafts. Read the closest contrasting style guide and inspect its four specimens.
+2. Run `make new-style STYLE=paper-clock NAME="Paper Clock"`. It creates an unpublished directory under `drafts/paper-clock/`. Existing IDs and files are protected. Keep incomplete work there.
+3. Complete `metadata.json`, `article.md`, `guide.md` and `style.css` in the draft. Supply original artwork in `plate.svg`. Replace every TODO, including the CSS comment. Use an existing catalogue family and collection, a supported composition, verified references, a nearest contrast and a shared comparison task. Leave unknown scores unset while drafting. Never enter zero to bypass validation.
+4. Implement distinctive layouts and interactions for Pulse, The Daily, Archive, Design System and standalone components. The starter profile is only a working baseline. Update `assets/apps.js` when the design requires a dedicated renderer. Scope CSS to the new style and preserve the neutral shell and shared action contract.
+5. Run `make style-previews STYLE=paper-clock` to inspect the four real captures in `drafts/paper-clock/previews/`. This uses uv, Playwright, Chrome or Chromium and the canonical preview tool. Set `CHROME` if needed. The canonical resize step uses macOS `sips`.
+6. Run `make check` and resolve any stale generated files. When the draft is complete, run `make add-style STYLE=paper-clock`. This stages registration, regenerates previews, the catalogue, monographs and sitemap and runs the tests in a temporary checkout. It writes the resulting changes locally on success. It does not commit, push or deploy. The original draft remains outside the published site.
+7. Review the diff, run `make test` and use `make serve` to check the published routes, return links, narrow and wide layouts, keyboard operation, resets, component states and comparison synchronisation. Record checks and limitations in `docs/testing.md`. A successful registration alone does not establish visual quality.
+
+## Editing registered designs
+
+- Edit `content/styles/<id>/article.md` and `metadata.json`, the technical guide in `docs/styles/` and the implementation in `assets/` and `showroom/`. After registration, the draft is no longer an input. Use `make style-previews STYLE=<id>` to refresh canonical previews for a registered design.
+- Keep shared metadata in `content/catalog.json` and the Swiss layout in `templates/monograph.html.tmpl`. Preserve existing section anchors. Run `make generate` and `make test` before committing source changes together with the generated `styles/*.html` and `assets/catalog.js`. Do not hand-edit these snapshots or commit `dist/`.
+- `make serve` generates and watches `dist/`. `make build` and `make run` use the production Dockerfile. The approved Python and uv tools run at build time only.
+
 ## Non-negotiable constraints
 
 1. Static HTML, native CSS and ordinary JavaScript. No build step, framework, backend, package manager or external runtime dependency without an explicit decision from the project owner.

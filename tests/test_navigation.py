@@ -93,7 +93,7 @@ class NavigationContractTests(unittest.TestCase):
     def test_showroom_cards_have_open_and_compare(self):
         sheet = (ROOT / 'showroom.html').read_text()
         cards = re.findall(r'<article class="sheet-card" data-style="([^"]+)".*?</article>', sheet, re.S)
-        self.assertEqual(len(cards), 340)
+        self.assertEqual(len(cards), len(STYLE_IDS) * len(APPS))
         for m in re.finditer(r'<article class="sheet-card" data-style="([^"]+)"[^>]*data-search="[^"]*"[^>]*>(.*?)</article>', sheet, re.S):
             style, body = m.group(1), m.group(2)
             # find the app of the enclosing section
@@ -192,7 +192,7 @@ class PreviewInventoryTests(unittest.TestCase):
                     self.assertEqual((w, h), (800, 1250), str(f))
                 self.assertGreater(len(data), 10000, f'{f} looks blank/empty')
         manifest = __import__('json').loads((prev / 'manifest.json').read_text())
-        self.assertEqual(manifest['captured'], 340)
+        self.assertEqual(manifest['captured'], len(STYLE_IDS) * len(APPS))
         self.assertEqual(manifest['viewport'], [1280, 2000])
 
 

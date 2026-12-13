@@ -28,3 +28,9 @@ __pycache__/
 
 # Local logs
 *.log
+
+# Generated static publication
+/dist/
+
+# Local captures of unpublished designs
+/drafts/*/previews/

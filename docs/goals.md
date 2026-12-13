@@ -16,7 +16,7 @@ Designers and developers should be able to discover a language, understand its c
 - Comparative understanding: inspect two versions side by side, use synchronized or independent interactions and examine limited visual variables.
 - Continuous two-axis exploration: the same application can be experienced across styles and the same style across applications, without losing the browsing context. Application specimens (Pulse, The Daily, Archive — 255) are distinct from design systems (the per-style component reference — 85); the showroom keeps the Design System beside the three applications.
 - Reusability: source code, structured catalogue metadata, Markdown style guides and component specimens.
-- Independence: zero mandatory runtime dependencies, no backend, no account, no tracking, no build.
+- Independence: zero mandatory runtime dependencies, no backend, no account, no tracking, no build required to read the published files.
 - Quality over quantity: prefer a small coherent collection over hundreds of superficial variants.
 
 ## Release inventory

@@ -1,0 +1,51 @@
+{
+  "id": "ulm",
+  "cardDescription": "Pictograms, modular layouts and functional colour coding.",
+  "name": "Ulm School / Systematic Design",
+  "family": "Modernism",
+  "kind": "Historical reference",
+  "era": "1953–1968 school reference",
+  "date": 0,
+  "tag": "Modular systems, pictograms, functional colour coding and rational layouts",
+  "colors": [
+    "#f5f5ef",
+    "#20282b",
+    "#146a91",
+    "#d66a28"
+  ],
+  "density": "High",
+  "dna": {
+    "structure": 95,
+    "ornament": 25,
+    "density": 75,
+    "material": 15,
+    "expression": 55,
+    "geometry": 85,
+    "colour": 50
+  },
+  "composition": "wayfinding",
+  "collections": [
+    "Systems of Order"
+  ],
+  "fonts": {
+    "body": "IBM Plex Sans",
+    "display": "Barlow",
+    "mono": null
+  },
+  "guidance": [
+    [
+      "Keep route numbers, headings and destinations consistent.",
+      "Ask colour alone to distinguish a route or operational state."
+    ],
+    [
+      "Use numbers and words alongside semantic colour coding.",
+      "Override native reading or focus behaviour for a decorative effect."
+    ],
+    [
+      "Distinguish documented history from this site’s contemporary interpretation.",
+      "Present this software translation as a historical reconstruction or an emulation."
+    ]
+  ],
+  "revision": "2026-12-08",
+  "aliases": "Otl Aicher HfG Hochschule für Gestaltung Ulm 1972 Olympics pictograms signage"
+}

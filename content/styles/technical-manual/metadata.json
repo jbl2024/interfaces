@@ -1,0 +1,52 @@
+{
+  "id": "technical-manual",
+  "cardDescription": "Numbered procedures, functional diagrams and clear labels.",
+  "name": "Technical Manual",
+  "family": "Publishing",
+  "kind": "Design tradition",
+  "era": "Technical publishing tradition",
+  "date": 0,
+  "tag": "Numbered procedures, functional diagrams, labels and structured reference information",
+  "colors": [
+    "#f8f7ed",
+    "#26343c",
+    "#1e4b69",
+    "#ffffff"
+  ],
+  "density": "High",
+  "dna": {
+    "structure": 95,
+    "ornament": 10,
+    "density": 85,
+    "material": 20,
+    "expression": 25,
+    "geometry": 55,
+    "colour": 10
+  },
+  "composition": "manual",
+  "collections": [
+    "The Printed Interface",
+    "Systems of Order"
+  ],
+  "fonts": {
+    "body": "IBM Plex Sans",
+    "display": null,
+    "mono": "IBM Plex Mono"
+  },
+  "guidance": [
+    [
+      "Number sections and link the contents to actual destinations.",
+      "Add procedural steps that perform no useful action."
+    ],
+    [
+      "Instructions describe real controls; no procedural theatre or fabricated specifications.",
+      "Override native reading or focus behaviour for a decorative effect."
+    ],
+    [
+      "Distinguish documented history from this site’s contemporary interpretation.",
+      "Present this software translation as a historical reconstruction or an emulation."
+    ]
+  ],
+  "revision": "2026-12-08",
+  "aliases": "manual procedure schematic warning caution numbered"
+}

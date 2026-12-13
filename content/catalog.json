@@ -1,0 +1,509 @@
+{
+  "dnaMeta": {
+    "review": {
+      "atompunk": {
+        "version": 4,
+        "status": "rescored",
+        "assessed": "2026-12-08",
+        "note": "Reference implementation: 1957 appliance console (chrome bezel, enamel shell, analogue gauge, bakelite keys)"
+      },
+      "frutiger-aero": {
+        "version": 2,
+        "status": "rescored",
+        "assessed": "2026-12-08",
+        "note": "P2 rework: sky/grass scene, Aero glass, gel controls, droplets, leaf sprig, Selawik"
+      },
+      "braun": {
+        "version": 2,
+        "status": "rescored",
+        "assessed": "2026-12-08",
+        "note": "P2 rework: ivory appliance panel, LCD readout, vent slots, mechanical keys, single orange switch"
+      },
+      "xerox-star": {
+        "version": 2,
+        "status": "rescored",
+        "assessed": "2026-12-08",
+        "note": "P2 rework: document sheets with title strips and folded corners, boxed commands, doc glyphs"
+      },
+      "hypercard": {
+        "version": 2,
+        "status": "rescored",
+        "assessed": "2026-12-08",
+        "note": "P2 rework: explicit stack model — card count, index, wrapping prev/next, one card visible"
+      },
+      "ulm": {
+        "version": 2,
+        "status": "rescored",
+        "assessed": "2026-12-08",
+        "note": "P2 rework: pictogram sign tiles and sign-bar section titles on the route line"
+      },
+      "isotype": {
+        "version": 2,
+        "status": "rescored",
+        "assessed": "2026-12-08",
+        "note": "P2 rework: modules grid, framed chart with legend, unit-square record markers; de-duplicated from Ulm"
+      },
+      "material": {
+        "version": 2,
+        "status": "rescored",
+        "assessed": "2026-12-08",
+        "note": "P2 rework: Material 3 semantics — app bar, tonal nav rail, elevated cards, tonal/filled pills"
+      },
+      "post-dashboard": {
+        "version": 2,
+        "status": "rescored",
+        "assessed": "2026-12-08",
+        "note": "P2 rework: incident strip, highlighted lead section, document cards"
+      },
+      "cartographic": {
+        "version": 2,
+        "status": "rescored",
+        "assessed": "2026-12-08",
+        "note": "P2 rework: graticule field, layer tints, map labels, real legend, scale bar"
+      },
+      "swiss": {
+        "version": 2,
+        "status": "rescored",
+        "assessed": "2026-12-08",
+        "note": "P2 refine: 12-column 5/4/3 spans, aligned archive columns, red selection markers"
+      },
+      "editorial": {
+        "version": 2,
+        "status": "rescored",
+        "assessed": "2026-12-08",
+        "note": "P2 refine: broadsheet column rules, lead headline scale, typographic alert strip"
+      },
+      "neumorphism": {
+        "version": 3,
+        "status": "rescored",
+        "assessed": "2026-12-08",
+        "note": "Cluster differentiation v3: composition changed to capsule"
+      },
+      "mechanical-digitalism": {
+        "version": 3,
+        "status": "rescored",
+        "assessed": "2026-12-08",
+        "note": "Cluster differentiation v3: composition changed to workstation"
+      },
+      "domestic-futurism": {
+        "version": 3,
+        "status": "rescored",
+        "assessed": "2026-12-08",
+        "note": "Cluster differentiation v3: composition changed to handheld"
+      },
+      "windows95": {
+        "version": 3,
+        "status": "rescored",
+        "assessed": "2026-12-08",
+        "note": "Cluster differentiation v3: composition changed to program-manager"
+      },
+      "aqua": {
+        "version": 3,
+        "status": "rescored",
+        "assessed": "2026-12-08",
+        "note": "Cluster differentiation v3: composition changed to inspector"
+      },
+      "cassette": {
+        "version": 3,
+        "status": "rescored",
+        "assessed": "2026-12-08",
+        "note": "Cluster differentiation v3: composition changed to workbench"
+      },
+      "civic-futurism": {
+        "version": 3,
+        "status": "rescored",
+        "assessed": "2026-12-08",
+        "note": "Cluster differentiation v3: composition changed to services"
+      },
+      "radical-minimalism": {
+        "version": 3,
+        "status": "rescored",
+        "assessed": "2026-12-08",
+        "note": "Cluster differentiation v3: composition changed to mass"
+      },
+      "soft-ui": {
+        "version": 3,
+        "status": "rescored",
+        "assessed": "2026-12-08",
+        "note": "Cluster differentiation v3: composition changed to capsule"
+      },
+      "arts-crafts": {
+        "version": 3,
+        "status": "rescored",
+        "assessed": "2026-12-08",
+        "note": "Cluster differentiation v3: composition changed to writing"
+      },
+      "letterpress": {
+        "version": 3,
+        "status": "rescored",
+        "assessed": "2026-12-08",
+        "note": "Cluster differentiation v3: composition changed to manual"
+      },
+      "clay": {
+        "version": 3,
+        "status": "rescored",
+        "assessed": "2026-12-08",
+        "note": "Cluster differentiation v3: composition changed to ceremony"
+      },
+      "corporate-memphis": {
+        "version": 3,
+        "status": "rescored",
+        "assessed": "2026-12-08",
+        "note": "Cluster differentiation v3: composition changed to planes"
+      },
+      "glass": {
+        "version": 3,
+        "status": "rescored",
+        "assessed": "2026-12-08",
+        "note": "Cluster differentiation v3: composition changed to orbital"
+      },
+      "punk-zine": {
+        "version": 3,
+        "status": "rescored",
+        "assessed": "2026-12-08",
+        "note": "Cluster differentiation v3: composition changed to typewall"
+      },
+      "anti-design": {
+        "version": 3,
+        "status": "rescored",
+        "assessed": "2026-12-08",
+        "note": "Cluster differentiation v3: composition changed to dispatch"
+      },
+      "deconstructivism": {
+        "version": 3,
+        "status": "rescored",
+        "assessed": "2026-12-08",
+        "note": "Cluster differentiation v3: composition changed to register"
+      },
+      "nosedive": {
+        "version": 1,
+        "status": "provisional",
+        "note": "Initial single-assessor reading of this original software interpretation; no historical precision or independent review is implied."
+      },
+      "japanese-minimalism": {
+        "version": 2,
+        "status": "rescored",
+        "assessed": "2026-12-13",
+        "note": "Editorial scores supplied with the revised Japanese Functional Minimalism monograph."
+      }
+    },
+    "version": 1,
+    "status": "provisional",
+    "assessed": "2026-12-08",
+    "anchors": [
+      0,
+      25,
+      50,
+      75,
+      100
+    ],
+    "bands": {
+      "low": [
+        0,
+        33
+      ],
+      "medium": [
+        34,
+        66
+      ],
+      "high": [
+        67,
+        100
+      ]
+    },
+    "note": "Subjective editorial assessments of the current application interpretations on a 0-100 scale. All v1 values are provisional pending independent re-scoring; several styles share identical vectors (see docs/classification.md). Unknown is never mapped to low. There is no overall score; do not sum DNA into a ranking."
+  },
+  "apps": {
+    "pulse": [
+      "Pulse",
+      "A personal information dashboard."
+    ],
+    "daily": [
+      "The Daily",
+      "An independent fictional newspaper."
+    ],
+    "archive": [
+      "Archive",
+      "A searchable digital library."
+    ],
+    "system": [
+      "Design System",
+      "All twelve component categories on one page."
+    ]
+  },
+  "search": [
+    {
+      "title": "Yes, this website was built with AI",
+      "kind": "Journal",
+      "description": "On AI slop, the democratisation of creation, and the strange experience of having spent decades learning a craft just as machines become capable of practising it.",
+      "url": "journal/2026-12-12-built-with-ai.html",
+      "published": "2026-12-12",
+      "slug": "built-with-ai",
+      "aliases": "AI artificial intelligence AI slop coding agents software creation programming Thomson TO8 Amiga Motorola 68000 product management innovation aluminium photography"
+    },
+    {
+      "title": "Grids and visual hierarchy",
+      "kind": "Journal",
+      "description": "Why a modular grid can support unequal emphasis without losing alignment.",
+      "url": "journal/2026-12-08-grids-and-visual-hierarchy.html",
+      "published": "2026-12-08",
+      "slug": "grids-and-visual-hierarchy",
+      "legacyUrl": "journal/grid.html"
+    },
+    {
+      "title": "When an interface needs a card",
+      "kind": "Journal",
+      "description": "Containers clarify independent objects; alignment may work better for related data.",
+      "url": "journal/2026-12-08-when-an-interface-needs-a-card.html",
+      "published": "2026-12-08",
+      "slug": "when-an-interface-needs-a-card",
+      "legacyUrl": "journal/cards.html"
+    },
+    {
+      "title": "Physical metaphors in software",
+      "kind": "Journal",
+      "description": "How switches, knobs and recessed displays communicate what users can do.",
+      "url": "journal/2026-12-08-physical-metaphors.html",
+      "published": "2026-12-08",
+      "slug": "physical-metaphors",
+      "legacyUrl": "journal/objects.html"
+    },
+    {
+      "title": "Designing speculative retro interfaces",
+      "kind": "Journal",
+      "description": "Using historical industrial design to shape modern software without reproducing obsolete hardware.",
+      "url": "journal/2026-12-08-speculative-retro-interfaces.html",
+      "published": "2026-12-08",
+      "slug": "speculative-retro-interfaces",
+      "legacyUrl": "journal/future.html"
+    },
+    {
+      "title": "Same function, different forms: the families of interface design",
+      "kind": "Journal",
+      "description": "Eighty-five visual languages on one shared set of tasks: a map of the design currents behind the collection.",
+      "url": "journal/2026-12-08-interface-design-families.html",
+      "published": "2026-12-08",
+      "slug": "interface-design-families",
+      "legacyUrl": "journal/families.html"
+    },
+    {
+      "title": "Giscardpunk, or the future we were supposed to have",
+      "kind": "Journal",
+      "description": "The French 1970s imagined the future in orange, beige and concrete — and built it. What the Minitel and its dedicated keys still teach us about interfaces that know what they are for.",
+      "url": "journal/2026-12-09-giscardpunk.html",
+      "aliases": "Giscardpunk Florent Deloison Minitel TELETEL videotex uchronia 1981 TGV Thomson HBN cassette futurism retrofuturism France Giscard d'Estaing télématique SOMMAIRE GUIDE RETOUR CONNEXION FIN Kiosque 3615 ULLA messageries roses Mailland Driscoll keys off switch",
+      "published": "2026-12-09",
+      "slug": "giscardpunk",
+      "legacyUrl": "journal/giscardpunk.html"
+    },
+    {
+      "title": "Do sci-fi movies and TV series help us build great interfaces?",
+      "kind": "Journal",
+      "description": "Science fiction can reinvent computing from scratch — no legacy systems, no audits, no angry users — yet many of its screens are ergonomic nightmares. What to borrow from them, and what Black Mirror warns against.",
+      "url": "journal/2026-12-09-science-fiction-interfaces.html",
+      "aliases": "science fiction sci-fi film TV television series screens HAL 9000 2001 A Space Odyssey Minority Report Children of Men Star Trek LCARS Black Mirror Nosedive Arkangel Hang the DJ Common People The Entire History of You Dead Space Her Iron Man g-speak Underkoffler TED gesture holographic transparent display chatbot agent subscription dark patterns SaaS speculative futurism JARVIS Iron Man The Avengers Jayse Hansen expert interfaces cockpit AI assistant",
+      "published": "2026-12-09",
+      "slug": "science-fiction-interfaces",
+      "legacyUrl": "journal/scifi.html"
+    },
+    {
+      "title": "Dark mode, or how we turned off the colours",
+      "kind": "Journal",
+      "description": "Darkness is neither new nor automatically modern — a personal history of light and dark interfaces, and why most of this collection stays light.",
+      "url": "journal/2026-12-12-dark-mode.html",
+      "aliases": "dark mode light mode dark theme OLED LCD display polarity positive negative contrast battery Purdue BBC Ergonomics Atom One Dark Amiga DOS Windows 95 OS/2 CDE colour palette terminal",
+      "published": "2026-12-12",
+      "slug": "dark-mode",
+      "legacyUrl": "journal/darkmode.html"
+    },
+    {
+      "title": "Actions",
+      "kind": "Component",
+      "description": "Interactive Actions across design languages",
+      "url": "specimens.html?component=button"
+    },
+    {
+      "title": "Form validation",
+      "kind": "Component",
+      "description": "Interactive Form validation across design languages",
+      "url": "specimens.html?component=input"
+    },
+    {
+      "title": "Selection",
+      "kind": "Component",
+      "description": "Interactive Selection across design languages",
+      "url": "specimens.html?component=select"
+    },
+    {
+      "title": "Binary state",
+      "kind": "Component",
+      "description": "Interactive Binary state across design languages",
+      "url": "specimens.html?component=toggle"
+    },
+    {
+      "title": "Navigation",
+      "kind": "Component",
+      "description": "Interactive Navigation across design languages",
+      "url": "specimens.html?component=navigation"
+    },
+    {
+      "title": "Data table",
+      "kind": "Component",
+      "description": "Interactive Data table across design languages",
+      "url": "specimens.html?component=table"
+    },
+    {
+      "title": "Notification",
+      "kind": "Component",
+      "description": "Interactive Notification across design languages",
+      "url": "specimens.html?component=alert"
+    },
+    {
+      "title": "Modal dialog",
+      "kind": "Component",
+      "description": "Interactive Modal dialog across design languages",
+      "url": "specimens.html?component=dialog"
+    },
+    {
+      "title": "Progress",
+      "kind": "Component",
+      "description": "Interactive Progress across design languages",
+      "url": "specimens.html?component=progress"
+    },
+    {
+      "title": "Status indicators",
+      "kind": "Component",
+      "description": "Interactive Status indicators across design languages",
+      "url": "specimens.html?component=badge"
+    },
+    {
+      "title": "Disclosure",
+      "kind": "Component",
+      "description": "Interactive Disclosure across design languages",
+      "url": "specimens.html?component=accordion"
+    },
+    {
+      "title": "Search",
+      "kind": "Component",
+      "description": "Interactive Search across design languages",
+      "url": "specimens.html?component=search"
+    },
+    {
+      "title": "Thematic collections and Visual DNA",
+      "kind": "Reference",
+      "description": "Explore Systems of Order, Futures That Never Happened, Forgotten Computers, Against the Grid, The Printed Interface, Contemporary Digital and Original Studies. Visual DNA is a subjective editorial discovery tool.",
+      "url": "collections.html"
+    },
+    {
+      "title": "Components / Nosedive-inspired Pastel",
+      "kind": "Component",
+      "description": "Twelve native component categories on a continuous peach-to-lilac screen.",
+      "url": "specimens.html?style=nosedive",
+      "aliases": [
+        "Black Mirror",
+        "Nosedive"
+      ]
+    },
+    {
+      "title": "Components / Her-inspired Warm Computing",
+      "kind": "Component",
+      "description": "Pulse follows the supplied split-screen composition. The Daily places a vermilion lead beside a cream reading column. Archive separates a warm query rail, ruled collection and inspection sheet. The Design System uses a paper reference with twelve working sections.",
+      "url": "specimens.html?style=her",
+      "aliases": [
+        "Her",
+        "Spike Jonze",
+        "Geoff McFetridge",
+        "warm computing",
+        "vermilion",
+        "2013"
+      ]
+    }
+  ],
+  "order": [
+    "swiss",
+    "editorial",
+    "brutal",
+    "skeuo",
+    "retro",
+    "terminal",
+    "bauhaus",
+    "constructivism",
+    "de-stijl",
+    "art-deco",
+    "new-wave",
+    "memphis",
+    "ulm",
+    "braun",
+    "olivetti",
+    "high-tech",
+    "architectural-brutalism",
+    "instrumentation",
+    "japanese-minimalism",
+    "xerox-star",
+    "macintosh",
+    "nextstep",
+    "unix-workstation",
+    "early-web",
+    "frutiger-aero",
+    "y2k",
+    "windows95",
+    "amiga",
+    "os2",
+    "aqua",
+    "msdos",
+    "palm",
+    "hypercard",
+    "cassette",
+    "space-age",
+    "corporate-dystopian",
+    "cyberpunk",
+    "solarpunk",
+    "lcars",
+    "atompunk",
+    "clinical-futurism",
+    "academic",
+    "luxury-editorial",
+    "modernist-book",
+    "punk-zine",
+    "technical-manual",
+    "archival-design",
+    "isotype",
+    "typographic-maximalism",
+    "arts-crafts",
+    "letterpress",
+    "scientific-publishing",
+    "cartographic",
+    "web-brutalism",
+    "flat",
+    "material",
+    "glass",
+    "neumorphism",
+    "clay",
+    "anti-design",
+    "radical-minimalism",
+    "monochrome",
+    "bento",
+    "corporate-memphis",
+    "digital-maximalism",
+    "soft-ui",
+    "dark-industrial",
+    "institutional-modernism",
+    "scientific-rationalism",
+    "paper-computing",
+    "quiet-computing",
+    "mechanical-digitalism",
+    "archival-computing",
+    "domestic-futurism",
+    "typographic-computing",
+    "civic-futurism",
+    "post-dashboard",
+    "technical-romanticism",
+    "spatial-computing",
+    "deconstructivism",
+    "borland",
+    "atari-st",
+    "windows31",
+    "nosedive",
+    "her"
+  ]
+}

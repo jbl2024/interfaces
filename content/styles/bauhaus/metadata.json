@@ -1,0 +1,51 @@
+{
+  "id": "bauhaus",
+  "cardDescription": "Primary colours, elementary shapes and functional type.",
+  "name": "Bauhaus",
+  "family": "Modernism",
+  "kind": "Historical reference",
+  "era": "1919–1933 school reference",
+  "date": 0,
+  "tag": "Elementary geometry, functional typography and a limited primary-colour palette",
+  "colors": [
+    "#f0e9d8",
+    "#1c2023",
+    "#b32c20",
+    "#f8f2e4"
+  ],
+  "density": "Medium",
+  "dna": {
+    "structure": 90,
+    "ornament": 10,
+    "density": 65,
+    "material": 5,
+    "expression": 50,
+    "geometry": 90,
+    "colour": 40
+  },
+  "composition": "modules",
+  "collections": [
+    "Systems of Order"
+  ],
+  "fonts": {
+    "body": "Barlow",
+    "display": "Jost",
+    "mono": null
+  },
+  "guidance": [
+    [
+      "Assign a distinct geometric role to each task.",
+      "Turn every element into a decorative primary-colour shape."
+    ],
+    [
+      "Geometry separates tasks; it must not replace labels.",
+      "Override native reading or focus behaviour for a decorative effect."
+    ],
+    [
+      "Distinguish documented history from this site’s contemporary interpretation.",
+      "Present this software translation as a historical reconstruction or an emulation."
+    ]
+  ],
+  "revision": "2026-12-08",
+  "aliases": "Dessau Weimar Kandinsky Klee elementary forms"
+}

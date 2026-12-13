@@ -1,0 +1,55 @@
+{
+  "id": "editorial",
+  "cardDescription": "Serif headlines, narrow columns and fine rules.",
+  "name": "Newspaper Editorial",
+  "family": "Publishing",
+  "kind": "Design tradition",
+  "era": "Print tradition · digital adaptation",
+  "date": 1800,
+  "tag": "Columns, serif headlines, fine rules and a clear hierarchy of stories",
+  "colors": [
+    "#faf7ee",
+    "#23201c",
+    "#75503a",
+    "#c8c0b4"
+  ],
+  "density": "High",
+  "dna": {
+    "structure": 90,
+    "ornament": 20,
+    "density": 90,
+    "material": 30,
+    "expression": 60,
+    "geometry": 60,
+    "colour": 10
+  },
+  "collections": [
+    "Foundations"
+  ],
+  "fonts": {
+    "body": "Source Sans 3",
+    "display": "Newsreader",
+    "mono": null
+  },
+  "guidance": [
+    [
+      "Edit the hierarchy before designing the grid.",
+      "Use tiny text to mimic a physical newspaper."
+    ],
+    [
+      "Use rules to separate groups instead of boxing every item.",
+      "Make every headline the same size."
+    ],
+    [
+      "Allow mobile reading to flow in one clear column.",
+      "Confuse a serif font with editorial composition."
+    ]
+  ],
+  "revision": "2026-12-08",
+  "aliases": "newspaper broadsheet masthead headline serif columns",
+  "searchDescriptions": {
+    "pulse": "A personal information dashboard. Hierarchy before decoration.",
+    "daily": "An independent fictional newspaper. Hierarchy before decoration.",
+    "archive": "A searchable digital library. Hierarchy before decoration."
+  }
+}

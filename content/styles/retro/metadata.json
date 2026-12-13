@@ -1,0 +1,60 @@
+{
+  "id": "retro",
+  "cardDescription": "Numbered services on a domestic telematics screen.",
+  "name": "Giscardpunk",
+  "family": "Speculative futurism",
+  "kind": "Speculative interpretation",
+  "era": "1970s optimism / 1980s telematics reference",
+  "date": 1975,
+  "tag": "French domestic telematics: numbered services, character displays and function keys",
+  "colors": [
+    "#d4c6a9",
+    "#303229",
+    "#f4c078",
+    "#1b251e"
+  ],
+  "density": "High",
+  "dna": {
+    "structure": 85,
+    "ornament": 40,
+    "density": 75,
+    "material": 90,
+    "expression": 65,
+    "geometry": 85,
+    "colour": 25
+  },
+  "collections": [
+    "Futures That Never Happened",
+    "Foundations"
+  ],
+  "keywords": [
+    "télématique",
+    "telematique",
+    "telematics",
+    "Minitel",
+    "videotex",
+    "Télétel",
+    "VT323"
+  ],
+  "fonts": {
+    "body": "Barlow Condensed",
+    "display": "VT323",
+    "mono": null
+  },
+  "guidance": [
+    [
+      "Build hierarchy from service codes, numbered contents and character-led type.",
+      "Present Giscardpunk as a historically certified movement or this font as a Minitel ROM face."
+    ],
+    [
+      "Keep display fields distinct from the physical-feeling function keys.",
+      "Draw fake connection progress, telephone charges or inactive function keys."
+    ],
+    [
+      "Use a locally bundled, licensed typeface and preserve readable fallbacks.",
+      "Force a historical screen resolution, scanlines or tiny fixed-width text."
+    ]
+  ],
+  "revision": "2026-12-08",
+  "aliases": "Minitel télématique videotex VT323 France service screen"
+}

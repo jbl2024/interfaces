@@ -5,12 +5,16 @@
 ```text
 index.html, styles.html, showroom.html, laboratory.html, specimens.html
 journal.html, timeline.html, search.html, collections.html, about.html, 404.html
-styles/                 # 85 static monographs
-journal/                # four static essays
+content/catalog.json    # catalogue order, apps, DNA context and other search entries
+content/styles/<id>/    # metadata.json and article.md per style
+templates/              # shared Swiss monograph and specimen plate templates
+styles/                 # 85 generated HTML snapshots for direct file opening
+dist/                   # untracked publication, built by tools/build_site.py
+journal/                # dated essays and compatibility aliases
 showroom/               # standalone application and component HTML entry points
 assets/site.css         # editorial design system
 assets/specimen.css     # isolated style rules and tokens
-assets/catalog.js       # structured catalogue, dnaMeta and local search index
+assets/catalog.js       # generated catalogue, dnaMeta and local search index
 assets/routes.js        # shared route builders and validated return-context helpers (window.InterfacesRoutes)
 assets/site.js          # discovery, showroom, laboratory and search orchestration
 assets/apps.js          # deterministic fixtures, domain actions, visual renderers
@@ -21,7 +25,7 @@ docs/                   # product, design, editorial and implementation guidance
 robots.txt, sitemap.xml # host-level metadata generated from the route inventory
 ```
 
-No framework, bundler, dependency manager, runtime fetch or application server. Static HTML is authoritative for editorial pages. `catalog.js` is a plain script rather than JSON fetched at runtime so local file URLs work. Keep index metadata aligned with the HTML content. All links use relative paths. Standalone apps declare `data-app` and `data-style` on body.
+The publishing tool uses Python and Python-Markdown with a uv lockfile. The static output has no runtime package, application server or JSON fetch dependency. `catalog.js` is a plain script rather than JSON fetched at runtime so local file URLs work. Keep index metadata aligned with the HTML content. All links use relative paths. Standalone apps declare `data-app` and `data-style` on body.
 
 ## Navigation model
 
@@ -81,9 +85,11 @@ Canonical tokens live in CSS style classes (`--bg`, `--fg`, `--surface`, `--edge
 
 ## Deployment
 
-`make serve` uses `compose.dev.yaml` to mount the source read-only and run the optional Python standard-library server in `tools/dev_server.py`. Development HTML responses include a script that polls a local revision endpoint once per second and reloads after file changes. Source HTML and production responses contain no reload script. `make run` uses the Nginx production image through `compose.yaml`; both services run in the foreground with restart disabled. The production image enables gzip for HTML, CSS, JS, JSON, XML and SVG responses via `nginx/gzip.conf`, serves `sitemap.xml` and `robots.txt` from the site root, and sends hardening headers via `nginx/headers.conf`: a CSP (`default-src 'self'`, script hashes for the inline blocks in `showroom/pulse-atompunk.html`, `frame-ancestors 'self'` for the laboratory's same-origin iframes), `X-Frame-Options: SAMEORIGIN`, `X-Content-Type-Options: nosniff` and HSTS. The development server serves files uncompressed and without these headers.
+Both Compose configurations use the Dockerfile’s uv builder. `make serve` mounts the source read-only and writes the local `dist/` directory. The development server watches content, templates and public assets, rebuilds on edits and publishes a reload token after a successful build. HTML responses receive a development-only polling script. Restart after changing Python tooling or the lockfile.
 
-Copy the entire folder as-is to a static host. Preserve paths. HTTP hosting makes clipboard and history behaviour more predictable; direct file mode is supported with graceful fallbacks. No server-side configuration beyond serving static files is needed. Deployment-dependent absolute canonical URLs, RSS and sitemap can be added when a public domain is selected.
+The production build generates a fresh `dist/` without reading checked-in monographs or the generated catalogue. The Nginx stage copies its document root from this directory. `make run` starts this image locally. The production image enables gzip for HTML, CSS, JS, JSON, XML and SVG responses via `nginx/gzip.conf`, serves `sitemap.xml` and `robots.txt` from the site root, and sends hardening headers via `nginx/headers.conf`: a CSP (`default-src 'self'`, script hashes for the inline blocks in `showroom/pulse-atompunk.html`, `frame-ancestors 'self'` for the laboratory's same-origin iframes), `X-Frame-Options: SAMEORIGIN`, `X-Content-Type-Options: nosniff` and HSTS. The development server serves files uncompressed and without these headers.
+
+For other static hosting, copy the contents of `dist/` after `make dist`. Preserve paths. HTTP hosting makes clipboard and history behaviour more predictable; direct file mode is supported with graceful fallbacks. No server-side configuration beyond serving static files is needed. Deployment-dependent absolute canonical URLs, RSS and sitemap can be added when a public domain is selected.
 
 ## Giscardpunk service screen
 
@@ -190,4 +196,4 @@ All five entries load `assets/clinical-futurism.css` last. Dedicated renderers p
 
 ## Journal publication dates and stable routes (12 December 2026)
 
-Journal search entries in `assets/catalog.js` own `published`, `slug`, canonical `url` and optional `legacyUrl`. Canonical pages and asset directories share `YYYY-MM-DD-slug`. `tools/build_journal.py` writes semantic dates beside the article category, publication meta, relative canonical links, the newest-first static index and complete legacy refresh fallbacks. It also dates existing promoted homepage links. Legacy aliases retain content/navigation when refresh is disabled and are marked noindex; `tools/make_sitemap.py` excludes them. Dates come from first committed dates for the original essays (8/9 December); the newly added Dark Mode essay is dated 12 December. Editing an essay does not automatically change its publication date or URL.
+Journal search entries in `content/catalog.json` own `published`, `slug`, canonical `url` and optional `legacyUrl`. Canonical pages and asset directories share `YYYY-MM-DD-slug`. `tools/build_journal.py` writes semantic dates beside the article category, publication meta, relative canonical links, the newest-first static index and complete legacy refresh fallbacks. It also dates existing promoted homepage links. Legacy aliases retain content/navigation when refresh is disabled and are marked noindex; `tools/make_sitemap.py` excludes them. Dates come from first committed dates for the original essays (8/9 December); the newly added Dark Mode essay is dated 12 December. Editing an essay does not automatically change its publication date or URL.

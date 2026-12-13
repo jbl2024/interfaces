@@ -2,19 +2,28 @@
 
 PORT ?= 8000
 IMAGE ?= interfaces:local
-export PORT IMAGE
+PYTHON := uv run --locked python
+export PORT IMAGE STYLE NAME
 
-.PHONY: help serve build run down
+.PHONY: help serve build run down dist generate check test new-style add-style style-previews list-styles
 
 help:
-	@echo "make run    Build and run Compose in the foreground at http://localhost:$(PORT)"
-	@echo "make serve  Serve local edits with automatic browser refresh (Compose, foreground)"
-	@echo "make build  Build the Compose image ($(IMAGE))"
-	@echo "make down   Remove the Compose containers and network"
+	@echo "make serve     Build and watch dist/ at http://localhost:$(PORT) (Compose, foreground)"
+	@echo "make run       Build and run the production image (Compose, foreground)"
+	@echo "make build     Build the production image ($(IMAGE)) from source"
+	@echo "make down      Remove the Compose containers and network"
+	@echo "make dist      Generate the static publication in dist/ using uv"
+	@echo "make generate  Refresh dist/ and the committed HTML and catalogue using uv"
+	@echo "make check     Validate sources and check for stale generated files"
+	@echo "make test      Run checks and the regression suite"
+	@echo 'make new-style STYLE=my-style NAME="My Style"  Create an unpublished design draft'
+	@echo 'make style-previews STYLE=my-style             Capture the four app previews'
+	@echo 'make add-style STYLE=my-style                  Register a completed draft and rebuild'
+	@echo 'make list-styles                               List registered IDs and draft names'
 	@echo "Override defaults with PORT=8080 or IMAGE=interfaces:dev. Stop with Ctrl+C."
 
 serve:
-	docker compose -f compose.dev.yaml up
+	docker compose -f compose.dev.yaml up --build
 
 build:
 	docker compose build
@@ -24,3 +33,21 @@ run:
 
 down:
 	docker compose down
+
+dist:
+	$(PYTHON) tools/build_site.py
+
+generate:
+	$(PYTHON) tools/build_site.py --update
+
+check:
+	$(PYTHON) tools/build_site.py --check
+
+test: check
+	$(PYTHON) -m unittest discover -s tests
+
+new-style list-styles:
+	$(PYTHON) -m tools.style $@
+
+style-previews add-style:
+	uv run --locked --with playwright python -m tools.style $@

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>$name — Interfaces</title>
+<meta name="description" content="$intro">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/site.css">
+<script defer src="../assets/routes.js"></script><script defer src="../assets/site.js"></script>
+</head>
+<body data-prefix="../" class="page-monograph reading">
+<!-- Generated from content/styles/$id by tools/build_site.py. -->
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+<header>
+<div class="mast-top"><span>Independent design publication</span><span>Volumes 01–08 / The collection</span></div>
+<div class="masthead"><a class="wordmark" href="../index.html">Interfaces</a><p class="mast-stats">$count design languages · $applications application specimens · $count design systems</p></div>
+<nav class="nav" aria-label="Primary navigation"><a href="../index.html">Home</a><a href="../styles.html" aria-current="page">Collection</a><a href="../showroom.html">Showroom</a><a href="../laboratory.html">Compare</a><a href="../journal.html">Journal</a><a href="../search.html">Search</a></nav>
+</header>
+<main id="main" class="page">
+<header class="intro">
+<p class="eyebrow"><a href="../styles.html">Collection</a> / $number / <a href="../styles.html?family=$family_query">$family</a></p>
+<h1>$name</h1><p class="lede">$tag</p>
+</header>
+<div class="mono-meta"><dl>
+<div><dt>Classification</dt><dd>$kind</dd></div>
+<div><dt>Period / inspiration</dt><dd>$era</dd></div>
+<div><dt>Family</dt><dd>$family</dd></div>
+<div><dt>Collections</dt><dd>$collections</dd></div>
+<div><dt>Revision</dt><dd>$revision</dd></div>
+</dl></div>
+<section class="specimen-plates" aria-labelledby="plates-h">
+<h2 id="plates-h" class="sheet-title">Working specimens</h2>
+<div class="plates-grid">
+$plates
+</div>
+<p class="plate-actions"><a href="../laboratory.html?app=pulse&amp;left=$id">Compare this style ↗</a><a href="../specimens.html?style=$id">Components ↗</a><a href="../docs/styles/$id.md">Implementation guide (Markdown) ↗</a></p>
+</section>
+<div class="section-label"><span>Live specimen / Pulse</span></div>
+<div class="preview"><iframe title="Pulse in $name" src="../showroom/pulse-$id.html?embed=1" loading="lazy" scrolling="no"></iframe></div>
+<p class="compact"><a href="../showroom/pulse-$id.html">Open full-screen ↗</a></p>
+<div class="article-layout">
+<nav class="contents-rail" aria-label="Contents">
+<p class="meta">Contents</p><ul>
+$contents
+</ul>
+<h2>Palette specimen</h2><div class="swatches">$palette</div>
+</nav>
+<article class="article-copy">
+$article
+</article>
+</div>
+</main>
+<footer><span>Interfaces — Independent design publication</span><span><a href="../about.html">About &amp; methodology</a> · <a href="../collections.html">Collections</a> · <a href="../timeline.html">Timeline</a> · <a href="../specimens.html">Components</a> · <a href="../README.md">Project files</a></span></footer>
+</div></body></html>

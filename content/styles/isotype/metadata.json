@@ -1,0 +1,57 @@
+{
+  "id": "isotype",
+  "cardDescription": "Repeated pictograms show quantities through visual units.",
+  "name": "Infographic Modernism / ISOTYPE",
+  "family": "Publishing",
+  "kind": "Design tradition",
+  "era": "Reference tradition / contemporary interpretation",
+  "date": 0,
+  "tag": "Pictograms, repeated visual units and systematic presentation of quantities",
+  "colors": [
+    "#f3ecd9",
+    "#282b26",
+    "#31695b",
+    "#a63828",
+    "#365b77",
+    "#b4883f"
+  ],
+  "density": "High",
+  "dna": {
+    "structure": 90,
+    "ornament": 15,
+    "density": 80,
+    "material": 10,
+    "expression": 50,
+    "geometry": 75,
+    "colour": 45
+  },
+  "composition": "wayfinding",
+  "collections": [
+    "The Printed Interface",
+    "Systems of Order"
+  ],
+  "fonts": {
+    "body": "system",
+    "display": "system",
+    "mono": null
+  },
+  "guidance": [
+    [
+      "Use equal visual units for equal quantities.",
+      "Change symbol size or meaning between comparable readings."
+    ],
+    [
+      "Equal shapes represent equal values; never substitute pictograms for exact readings.",
+      "Override native reading or focus behaviour for a decorative effect."
+    ],
+    [
+      "Distinguish documented history from this site’s contemporary interpretation.",
+      "Present this software translation as a historical reconstruction or an emulation."
+    ]
+  ],
+  "revision": "2026-12-08",
+  "aliases": "Otto Neurath ISOTYPE Vienna Method pictograms statistics",
+  "searchDescriptions": {
+    "system": "Pulse is a pictorial statistics plate: equal-sized plugs encode grouped canonical energy readings, drops show humidity and clocks show the travel delay. Archive and The Daily pair filtered records and stories with exact category tallies. The Design System uses a numbered control register and a pictorial completion scale with an explicit unit."
+  }
+}

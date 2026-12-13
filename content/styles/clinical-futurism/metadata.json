@@ -1,0 +1,56 @@
+{
+  "id": "clinical-futurism",
+  "cardDescription": "Cyan instruments inside a pale light-table desk.",
+  "name": "Clinical Futurism",
+  "family": "Speculative futurism",
+  "kind": "Speculative interpretation",
+  "era": "Fictional and speculative reference",
+  "date": 0,
+  "tag": "Sparse scientific displays, precise alignment and restrained status indicators",
+  "colors": [
+    "#e8eeed",
+    "#071419",
+    "#83d6ea",
+    "#ff917d"
+  ],
+  "density": "High",
+  "dna": {
+    "structure": 95,
+    "ornament": 5,
+    "density": 85,
+    "material": 5,
+    "expression": 25,
+    "geometry": 65,
+    "colour": 10
+  },
+  "composition": "laboratory",
+  "collections": [
+    "Futures That Never Happened"
+  ],
+  "fonts": {
+    "body": "system",
+    "display": "system",
+    "mono": "system"
+  },
+  "guidance": [
+    [
+      "Show units and fixture limits beside each reading.",
+      "Imply that the display provides medical or diagnostic information."
+    ],
+    [
+      "State the sample's units and avoid invented diagnostic conclusions.",
+      "Override native reading or focus behaviour for a decorative effect."
+    ],
+    [
+      "Distinguish documented history from this site’s contemporary interpretation.",
+      "Present this software translation as a historical reconstruction or an emulation."
+    ]
+  ],
+  "revision": "2026-12-08",
+  "aliases": "medical lab sterile precise HUD",
+  "searchDescriptions": {
+    "pulse": "Pulse treats energy as a labelled figure with observations beside it. Archive uses a collection register and inspection column. The Daily separates edition context from the reading column.",
+    "daily": "Pulse treats energy as a labelled figure with observations beside it. Archive uses a collection register and inspection column. The Daily separates edition context from the reading column.",
+    "archive": "Pulse treats energy as a labelled figure with observations beside it. Archive uses a collection register and inspection column. The Daily separates edition context from the reading column."
+  }
+}

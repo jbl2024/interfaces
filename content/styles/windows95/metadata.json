@@ -1,0 +1,56 @@
+{
+  "id": "windows95",
+  "cardDescription": "Bevelled controls, framed windows and classic desktop chrome.",
+  "name": "Windows 95",
+  "family": "Digital archaeology",
+  "kind": "Interface paradigm",
+  "era": "Reference tradition / contemporary interpretation",
+  "date": 0,
+  "tag": "Grey bevelled controls, framed windows and classic desktop conventions",
+  "colors": [
+    "#008080",
+    "#111111",
+    "#000080",
+    "#c0c0c0"
+  ],
+  "density": "High",
+  "dna": {
+    "structure": 90,
+    "ornament": 35,
+    "density": 75,
+    "material": 55,
+    "expression": 50,
+    "geometry": 75,
+    "colour": 15
+  },
+  "composition": "desktop",
+  "collections": [
+    "Forgotten Computers"
+  ],
+  "fonts": {
+    "body": "Arimo",
+    "display": null,
+    "mono": "IBM Plex Mono"
+  },
+  "guidance": [
+    [
+      "Use title bars to name real work areas.",
+      "Create a pretend Start menu or inactive window decorations."
+    ],
+    [
+      "Window titles are headings; do not draw nonfunctional close buttons.",
+      "Override native reading or focus behaviour for a decorative effect."
+    ],
+    [
+      "Distinguish documented history from this site’s contemporary interpretation.",
+      "Present this software translation as a historical reconstruction or an emulation."
+    ]
+  ],
+  "revision": "2026-12-08",
+  "aliases": "Win95 Start menu taskbar teal system tray",
+  "searchDescriptions": {
+    "pulse": "Pulse uses a pinstriped household window with a weather group, tabbed energy pane and service register on a blue desktop. Archive separates document objects from inspection. The Daily places selection in a command area beside a reading window.",
+    "daily": "Pulse uses a pinstriped household window with a weather group, tabbed energy pane and service register on a blue desktop. Archive separates document objects from inspection. The Daily places selection in a command area beside a reading window.",
+    "archive": "Pulse uses a pinstriped household window with a weather group, tabbed energy pane and service register on a blue desktop. Archive separates document objects from inspection. The Daily places selection in a command area beside a reading window."
+  }
+}

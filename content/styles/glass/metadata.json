@@ -1,0 +1,51 @@
+{
+  "id": "glass",
+  "cardDescription": "Translucent panels separate overlapping information layers.",
+  "name": "Glassmorphism",
+  "family": "Digital-native",
+  "kind": "Contemporary aesthetic",
+  "era": "Reference tradition / contemporary interpretation",
+  "date": 0,
+  "tag": "Translucent panels, blurred backgrounds and visually separated layers",
+  "colors": [
+    "#809aa6",
+    "#17343d",
+    "#176074",
+    "#f2fbff"
+  ],
+  "density": "Medium",
+  "dna": {
+    "structure": 60,
+    "ornament": 45,
+    "density": 55,
+    "material": 45,
+    "expression": 60,
+    "geometry": 60,
+    "colour": 60
+  },
+  "composition": "sheets",
+  "collections": [
+    "Contemporary Digital"
+  ],
+  "fonts": {
+    "body": "Manrope",
+    "display": "Inter",
+    "mono": null
+  },
+  "guidance": [
+    [
+      "Keep essential reading areas opaque and well bounded.",
+      "Depend on blur or transparency for text contrast."
+    ],
+    [
+      "Always provide an opaque fallback and preserve contrast without blur support.",
+      "Override native reading or focus behaviour for a decorative effect."
+    ],
+    [
+      "Distinguish documented history from this site’s contemporary interpretation.",
+      "Present this software translation as a historical reconstruction or an emulation."
+    ]
+  ],
+  "revision": "2026-12-08",
+  "aliases": "glassmorphism blur translucent frosted panel"
+}

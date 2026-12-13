@@ -1,0 +1,57 @@
+{
+  "id": "frutiger-aero",
+  "cardDescription": "Glossy controls over a bright sky-and-grass landscape.",
+  "name": "Frutiger Aero",
+  "family": "Digital archaeology",
+  "kind": "Interface paradigm",
+  "era": "Reference tradition / contemporary interpretation",
+  "date": 0,
+  "tag": "Glossy surfaces, translucency, nature imagery and optimistic technology motifs",
+  "colors": [
+    "#67c7ec",
+    "#163e55",
+    "#147db6",
+    "#417a16",
+    "#f9ffff"
+  ],
+  "density": "Medium",
+  "dna": {
+    "structure": 50,
+    "ornament": 80,
+    "density": 50,
+    "material": 65,
+    "expression": 85,
+    "geometry": 45,
+    "colour": 80
+  },
+  "composition": "environment",
+  "collections": [
+    "Forgotten Computers"
+  ],
+  "fonts": {
+    "body": "system",
+    "display": "system",
+    "mono": null
+  },
+  "guidance": [
+    [
+      "Keep readable surfaces opaque inside the glossy frame.",
+      "Use transparency over essential text without a contrast fallback."
+    ],
+    [
+      "Opaque reading surfaces preserve text clarity beneath translucent framing.",
+      "Override native reading or focus behaviour for a decorative effect."
+    ],
+    [
+      "Distinguish documented history from this site’s contemporary interpretation.",
+      "Present this software translation as a historical reconstruction or an emulation."
+    ]
+  ],
+  "revision": "2026-12-08",
+  "aliases": "Aero glossy nature wallpaper translucent bubbles",
+  "searchDescriptions": {
+    "pulse": "Pulse gives weather the largest environmental field and groups secondary observations beside it. Archive exposes records and inspection together. The Daily retains a clear reading field within the environmental frame.",
+    "daily": "Pulse gives weather the largest environmental field and groups secondary observations beside it. Archive exposes records and inspection together. The Daily retains a clear reading field within the environmental frame.",
+    "archive": "Pulse gives weather the largest environmental field and groups secondary observations beside it. Archive exposes records and inspection together. The Daily retains a clear reading field within the environmental frame."
+  }
+}

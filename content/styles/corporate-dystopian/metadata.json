@@ -1,0 +1,57 @@
+{
+  "id": "corporate-dystopian",
+  "cardDescription": "Rigid signage, sparse controls and institutional restraint.",
+  "name": "Corporate Dystopian",
+  "family": "Speculative futurism",
+  "kind": "Speculative interpretation",
+  "era": "Contemporary fictional office reference",
+  "date": 0,
+  "tag": "Institutional signage, rigid layouts, sparse controls and restrained colour",
+  "colors": [
+    "#e5e8e0",
+    "#193f46",
+    "#092638",
+    "#b2e8e9",
+    "#e5e5ad",
+    "#215b64"
+  ],
+  "density": "Medium",
+  "dna": {
+    "structure": 98,
+    "ornament": 5,
+    "density": 45,
+    "material": 20,
+    "expression": 20,
+    "geometry": 65,
+    "colour": 10
+  },
+  "composition": "bureau",
+  "collections": [
+    "Futures That Never Happened"
+  ],
+  "fonts": {
+    "body": "system",
+    "display": "system",
+    "mono": "system"
+  },
+  "guidance": [
+    [
+      "Use blank space and order to establish atmosphere.",
+      "Create fake approvals, surveillance or deliberately blocked tasks."
+    ],
+    [
+      "Preserve user agency; no fake approvals, surveillance or deliberately blocked actions.",
+      "Override native reading or focus behaviour for a decorative effect."
+    ],
+    [
+      "Distinguish documented history from this site’s contemporary interpretation.",
+      "Present this software translation as a historical reconstruction or an emulation."
+    ]
+  ],
+  "revision": "2026-12-08",
+  "aliases": "fictional office surveillance institutional",
+  "searchDescriptions": {
+    "system": "Pulse displays environmental and electrical records with an exact interval matrix. Archive separates record query, index and inspection. The Daily uses an internal bulletin reader. The Design System is a numbered operator manual inside the same workstation.",
+    "style": "Institutional signage, rigid layouts, sparse controls and restrained colour A contemporary fictional workstation interpretation. An ivory institutional housing encloses a recessed navy display with cyan records and a separate operator deck."
+  }
+}

@@ -1,5 +1,9 @@
 # Testing and acceptance
 
+## Static publishing checks
+
+Run `make check` for a read-only comparison of sources and committed outputs. Run `make test` for validation plus the unit and navigation suites. These commands use uv and the committed lockfile. The publication tests check the Swiss section order, embedded frame, palette, meter values, source-only generation and invalid inputs. Use `make generate` to refresh stale snapshots. `make dist` builds a separate static copy without changing tracked files.
+
 ## Automated smoke test
 
 For the optional development reload server, run `python3 -m unittest discover -s tests -p test_dev_server.py`. These standard-library tests check HTML-only script injection, unchanged source files, revision changes after edits/additions/deletions, uncached responses, static assets, HEAD and missing paths without opening a network port. Browser refresh itself still requires a browser check: start `make serve`, open the site, edit a CSS or HTML file and confirm the page reloads. `make run` should serve the production image without the development script.
@@ -8,7 +12,7 @@ For the optional development reload server, run `python3 -m unittest discover -s
 
 ## Manual acceptance
 
-Open `index.html` directly from the extracted archive and with a static HTTP server. Check all navigation, all 83 monographs and all 249 application links. Confirm that the editorial content remains available with JS disabled.
+Open `index.html` directly from the extracted archive and with a static HTTP server. Check all navigation, all 85 monographs and all 255 application links. Confirm that the editorial content remains available with JS disabled.
 
 For each application and style, complete core tasks documented in `architecture.md`. Use keyboard tab order, Enter/Space and Escape for dialogs. Inspect at roughly 390px, 768px and 1440px. Ensure no horizontal page overflow or clipped essential controls. Check the visible state, reset, empty search and selection behaviour.
 
@@ -455,3 +459,15 @@ Focused Chromium checks passed over HTTP and file URLs. Captured the four apps a
 Focused Chromium checks passed over loopback HTTP and file URLs. Screenshots of the four applications and standalone Actions at 320, 390, 768 and 1440 pixels showed no document overflow. Verified local M PLUS 1p loading, skip links, keyboard disclosure, collapsed state across unit changes, reset, Pulse period, notice and synchronised units with Swiss. Exercised Archive search, sort and inspection, Daily reading and return, saved lists in both apps, and Design System action feedback and dialog opening. Checked all twelve component routes, local links and the four regenerated previews. The four collection tests passed. Other browser engines and every component state were outside this pass.
 
 The revised Japanese Functional Minimalism monograph passed local link and fragment checks in Chromium with JavaScript enabled and disabled at 320, 390, 768 and 1440 pixels. All three tables fit the page. Keyboard navigation reached Visual DNA. Reviewed typography and guidance screenshots. Eleven external references returned HTTP 200. The Hara Design Institute English profile appeared in search but returned HTTP 403 to the automated check.
+
+## Swiss monograph migration (13 December 2026)
+
+Compared the 85 generated articles with their previous HTML after normalising whitespace and excluding the generated DNA block. The prose and guidance matched. Search retained 449 entries with the same fields by URL. All 85 pages put the plates and embedded preview before the article. The palette and meter values come from style metadata.
+
+Chromium checked the production pages at 390px and 1440px with JavaScript disabled. Offline checks exercised all 85 embedded previews at both widths with temporary screenshots, using the standalone console selector for Atompunk. Verified the return link, keyboard contents navigation and embedded controls on representative pages in Docker and file mode. Checked the narrow-to-wide height change in Swiss, Japanese Functional Minimalism, Classic Macintosh, Borland, Braun and Her. The Chrome A–E journeys passed, including synchronisation and storage-blocked navigation.
+
+Isolated Compose projects exercised the Docker build, development service and Nginx workflow. A temporary Markdown edit triggered browser reload. Invalid section structure retained the last successful output and restoring the source rebuilt it. Production returned 404 for content sources, templates and build tooling. These checks cover local images and Chromium, without a remote deployment or cross-browser audit.
+
+## New design commands (13 December 2026)
+
+Used an isolated copy with a temporary 86th style fixture. Verified draft creation and listing, draft preview capture, incomplete metadata rejection, registration, a second capture after registration, stale-output checks and the regression suite. Chrome followed the new catalogue card, tested the five specimen routes at 390px and 1440px with keyboard and screenshot checks, switched temperature units and synchronised them with Swiss. The test fixture stayed outside the real collection. These checks cover the registration workflow. Each submitted design still needs its own visual and interaction review.

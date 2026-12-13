@@ -1,0 +1,51 @@
+{
+  "id": "soft-ui",
+  "cardDescription": "Gentle surface contrasts and rounded controls.",
+  "name": "Soft UI",
+  "family": "Digital-native",
+  "kind": "Contemporary aesthetic",
+  "era": "Reference tradition / contemporary interpretation",
+  "date": 0,
+  "tag": "Gentle surface contrasts, rounded forms and understated visual transitions",
+  "colors": [
+    "#eeece3",
+    "#3b453c",
+    "#526c54",
+    "#f8f6ed"
+  ],
+  "density": "Low",
+  "dna": {
+    "structure": 65,
+    "ornament": 30,
+    "density": 45,
+    "material": 35,
+    "expression": 45,
+    "geometry": 60,
+    "colour": 35
+  },
+  "composition": "quiet",
+  "collections": [
+    "Contemporary Digital"
+  ],
+  "fonts": {
+    "body": "Nunito Sans",
+    "display": "DM Sans",
+    "mono": null
+  },
+  "guidance": [
+    [
+      "Keep boundaries and focus visible within the gentle treatment.",
+      "Assume a low-contrast surface is inherently approachable."
+    ],
+    [
+      "The term overlaps neumorphism; this interpretation emphasises calm spacing over embossed keys.",
+      "Override native reading or focus behaviour for a decorative effect."
+    ],
+    [
+      "Distinguish documented history from this site’s contemporary interpretation.",
+      "Present this software translation as a historical reconstruction or an emulation."
+    ]
+  ],
+  "revision": "2026-12-08",
+  "aliases": "soft rounded gentle calm surfaces"
+}

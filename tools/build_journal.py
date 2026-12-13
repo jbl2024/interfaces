@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Sync journal publication metadata, static index and legacy aliases.
 
-Edit canonical dated articles and their Journal entries in assets/catalog.js.
+Edit canonical dated articles and their Journal entries in content/catalog.json.
 Then run this tool and tools/make_sitemap.py. No runtime dependency or fetch.
 """
 import datetime
@@ -21,7 +21,7 @@ def time_tag(value):
 
 
 def main():
-    data = json.loads((ROOT / 'assets/catalog.js').read_text().split(' = ', 1)[1].rstrip(';\n'))
+    data = json.loads((ROOT / 'content/catalog.json').read_text())
     entries = [e for e in data['search'] if e['kind'] == 'Journal']
     by_url = {e['url']: e for e in entries}
     for entry in entries:

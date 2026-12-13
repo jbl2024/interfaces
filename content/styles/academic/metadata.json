@@ -1,0 +1,51 @@
+{
+  "id": "academic",
+  "cardDescription": "Citations, numbered sections and structured reference text.",
+  "name": "Academic Publishing",
+  "family": "Publishing",
+  "kind": "Design tradition",
+  "era": "Reference tradition / contemporary interpretation",
+  "date": 0,
+  "tag": "Structured text, citations, numbered sections and reference apparatus",
+  "colors": [
+    "#f8f6ec",
+    "#282824",
+    "#4b4d40",
+    "#f8f6ec"
+  ],
+  "density": "High",
+  "dna": {
+    "structure": 90,
+    "ornament": 10,
+    "density": 90,
+    "material": 15,
+    "expression": 30,
+    "geometry": 40,
+    "colour": 0
+  },
+  "composition": "marginalia",
+  "collections": [
+    "The Printed Interface"
+  ],
+  "fonts": {
+    "body": "Source Sans 3",
+    "display": "Source Serif 4",
+    "mono": null
+  },
+  "guidance": [
+    [
+      "Separate the reading text from its supporting apparatus.",
+      "Fabricate footnotes or citations to make fixtures look scholarly."
+    ],
+    [
+      "Do not invent citations, peer review or scholarly authority for fictional records.",
+      "Override native reading or focus behaviour for a decorative effect."
+    ],
+    [
+      "Distinguish documented history from this site’s contemporary interpretation.",
+      "Present this software translation as a historical reconstruction or an emulation."
+    ]
+  ],
+  "revision": "2026-12-08",
+  "aliases": "journal citation footnotes serif scholarly apparatus"
+}

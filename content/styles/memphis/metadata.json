@@ -1,0 +1,59 @@
+{
+  "id": "memphis",
+  "cardDescription": "Clashing patterns, bright colours and asymmetric geometry.",
+  "name": "Memphis Design",
+  "family": "Modernism",
+  "kind": "Historical movement",
+  "era": "1981 · postmodern design (Milan)",
+  "date": 0,
+  "tag": "Asymmetric geometry, saturated colours and contrasting patterns",
+  "colors": [
+    "#f0e9dc",
+    "#222526",
+    "#e6a3b6",
+    "#284c9c",
+    "#f3c64f",
+    "#367d6b",
+    "#c84239"
+  ],
+  "density": "Medium",
+  "dna": {
+    "structure": 40,
+    "ornament": 80,
+    "density": 55,
+    "material": 45,
+    "expression": 90,
+    "geometry": 90,
+    "colour": 75
+  },
+  "composition": "objects",
+  "collections": [
+    "Against the Grid"
+  ],
+  "fonts": {
+    "body": "system",
+    "display": "system",
+    "mono": null
+  },
+  "guidance": [
+    [
+      "Give different task objects deliberately different geometry.",
+      "Place a busy pattern beneath a field label or paragraph."
+    ],
+    [
+      "Put pattern around controls rather than behind their labels.",
+      "Override native reading or focus behaviour for a decorative effect."
+    ],
+    [
+      "Distinguish documented history from this site’s contemporary interpretation.",
+      "Present this software translation as a historical reconstruction or an emulation."
+    ]
+  ],
+  "revision": "2026-12-08",
+  "aliases": "Memphis Milano Ettore Sottsass Memphis Group 1980s",
+  "searchDescriptions": {
+    "pulse": "Pulse treats its three functional groups as distinct objects. Archive keeps document objects beside an inspection area. The Daily presents stories as individually selectable reading objects.",
+    "daily": "Pulse treats its three functional groups as distinct objects. Archive keeps document objects beside an inspection area. The Daily presents stories as individually selectable reading objects.",
+    "archive": "Pulse treats its three functional groups as distinct objects. Archive keeps document objects beside an inspection area. The Daily presents stories as individually selectable reading objects."
+  }
+}

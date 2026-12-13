@@ -1,0 +1,51 @@
+{
+  "id": "punk-zine",
+  "cardDescription": "Photocopied textures, torn paper and cutout headlines.",
+  "name": "Punk Zine",
+  "family": "Publishing",
+  "kind": "Design tradition",
+  "era": "Reference tradition / contemporary interpretation",
+  "date": 0,
+  "tag": "Photocopy-inspired textures, collage and deliberately irregular typography",
+  "colors": [
+    "#e7e5d7",
+    "#161716",
+    "#a11b31",
+    "#f8f6eb"
+  ],
+  "density": "High",
+  "dna": {
+    "structure": 35,
+    "ornament": 70,
+    "density": 75,
+    "material": 35,
+    "expression": 90,
+    "geometry": 70,
+    "colour": 60
+  },
+  "composition": "montage",
+  "collections": [
+    "Against the Grid"
+  ],
+  "fonts": {
+    "body": "Special Elite",
+    "display": "Archivo Black",
+    "mono": null
+  },
+  "guidance": [
+    [
+      "Use contrasting headline materials to distinguish voices.",
+      "Distress letterforms until the text becomes difficult to read."
+    ],
+    [
+      "Keep the reading surface clean and the tab order predictable.",
+      "Override native reading or focus behaviour for a decorative effect."
+    ],
+    [
+      "Distinguish documented history from this site’s contemporary interpretation.",
+      "Present this software translation as a historical reconstruction or an emulation."
+    ]
+  ],
+  "revision": "2026-12-08",
+  "aliases": "DIY photocopier cut paste xerox collage"
+}

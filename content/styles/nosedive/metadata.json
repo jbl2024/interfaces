@@ -1,0 +1,69 @@
+{
+  "id": "nosedive",
+  "cardDescription": "Peach and lilac surfaces with fine typography.",
+  "name": "Nosedive-inspired Pastel",
+  "family": "Speculative futurism",
+  "kind": "Fiction-inspired interpretation",
+  "era": "2016 screen-fiction reference",
+  "date": 2016,
+  "tag": "A peach-to-lilac screen, fine typography and clear personal-information layouts",
+  "colors": [
+    "#f6e5e8",
+    "#51484d",
+    "#935767",
+    "#fffaf7",
+    "#dcebf0",
+    "#e1ece4",
+    "#f3d9d0"
+  ],
+  "density": "Low",
+  "collections": [
+    "Futures That Never Happened"
+  ],
+  "composition": "nosedive",
+  "dna": {
+    "structure": 65,
+    "ornament": 35,
+    "density": 25,
+    "material": 15,
+    "expression": 55,
+    "geometry": 70,
+    "colour": 55
+  },
+  "fonts": {
+    "body": "system",
+    "display": "system",
+    "mono": "system"
+  },
+  "aliases": [
+    "Black Mirror",
+    "Nosedive",
+    "pastel",
+    "soft matte",
+    "Joe Wright",
+    "Painting Practice"
+  ],
+  "guidance": [
+    [
+      "Keep pastel colour in surfaces and dark ink in reading text.",
+      "Invent people ratings, popularity scores or live social data."
+    ],
+    [
+      "Use circular framing to organise a real reading or identify an existing author.",
+      "Use glossy gel, neon light or glass blur for this matte interpretation."
+    ],
+    [
+      "Preserve all shared fixtures, explicit labels and reset actions.",
+      "Copy programme graphics or present this as an official interface."
+    ]
+  ],
+  "revision": "2026-12-08",
+  "applicationAliases": [
+    "Black Mirror",
+    "Nosedive"
+  ],
+  "searchDescriptions": {
+    "system": "Pulse places weather and services in a left column beside energy, below a fictional household profile and section links. The Daily is a clear personal edition with author initials and a prominent lead. Archive puts search beside a ruled reading list and a persistent inspection sheet. The Design System uses a two-column control reference with a real section index.",
+    "style": "A peach-to-lilac screen, fine typography and clear personal-information layouts An original interpretation of the soft, pristine pastel world of Black Mirror’s “Nosedive”: a continuous peach-to-lilac field, fine rose rules and clear plum text."
+  }
+}

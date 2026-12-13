@@ -1,0 +1,51 @@
+{
+  "id": "quiet-computing",
+  "cardDescription": "Restrained emphasis and low-distraction information layouts.",
+  "name": "Quiet Computing",
+  "family": "Original Studies",
+  "kind": "Original study",
+  "era": "Original Interfaces study",
+  "date": 2026,
+  "tag": "Original study using restrained visual emphasis and low-distraction information display",
+  "colors": [
+    "#f4f3e9",
+    "#394139",
+    "#51614c",
+    "#f4f3e9"
+  ],
+  "density": "Low",
+  "dna": {
+    "structure": 70,
+    "ornament": 5,
+    "density": 25,
+    "material": 10,
+    "expression": 15,
+    "geometry": 35,
+    "colour": 5
+  },
+  "composition": "quiet",
+  "collections": [
+    "Original Studies"
+  ],
+  "fonts": {
+    "body": "Atkinson Hyperlegible",
+    "display": "Manrope",
+    "mono": null
+  },
+  "guidance": [
+    [
+      "Reduce competition around the current task.",
+      "Suppress an important status merely to preserve a quiet surface."
+    ],
+    [
+      "Keep warnings visible; calm presentation cannot silently suppress relevant state.",
+      "Override native reading or focus behaviour for a decorative effect."
+    ],
+    [
+      "Distinguish documented history from this site’s contemporary interpretation.",
+      "Present this software translation as a historical reconstruction or an emulation."
+    ]
+  ],
+  "revision": "2026-12-08",
+  "aliases": "calm technology attention minimal notifications"
+}

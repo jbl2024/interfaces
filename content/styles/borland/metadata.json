@@ -1,0 +1,51 @@
+{
+  "id": "borland",
+  "cardDescription": "Character-based windows, command strips and framed dialogs.",
+  "name": "Borland / Turbo Vision",
+  "family": "Digital archaeology",
+  "kind": "Interface paradigm",
+  "era": "1990s character-interface reference",
+  "date": 0,
+  "tag": "Character-based windows, command strips, framed dialogs and keyboard guidance",
+  "colors": [
+    "#0000aa",
+    "#ffffff",
+    "#ffff55",
+    "#aaaaaa"
+  ],
+  "density": "High",
+  "collections": [
+    "Forgotten Computers"
+  ],
+  "dna": {
+    "structure": 95,
+    "ornament": 20,
+    "density": 95,
+    "material": 15,
+    "expression": 55,
+    "geometry": 80,
+    "colour": 40
+  },
+  "composition": "borland",
+  "fonts": {
+    "body": "IBM Plex Mono",
+    "display": "IBM Plex Mono",
+    "mono": "IBM Plex Mono"
+  },
+  "guidance": [
+    [
+      "Separate command strips, reading panes and dialogs.",
+      "Reduce Borland to a blue background behind ordinary cards."
+    ],
+    [
+      "Show only keyboard hints that actually work.",
+      "Draw File/Edit menus, editor cursors or function-key hints that do nothing."
+    ],
+    [
+      "Keep the entire shared dataset and its reset actions.",
+      "Force an 80-column screen that clips text on mobile."
+    ]
+  ],
+  "revision": "2026-12-08",
+  "aliases": "Turbo Vision Turbo Pascal IDE double-line frames"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "brutal",
+  "cardDescription": "Heavy outlines, hard shadows and high contrast.",
+  "name": "Neo-Brutalism",
+  "family": "Digital-native",
+  "kind": "Contemporary aesthetic",
+  "era": "2020s · contemporary web",
+  "date": 2020,
+  "tag": "Heavy outlines, high-contrast colour, bold typography and hard-edged shadows",
+  "colors": [
+    "#f5de78",
+    "#151515",
+    "#c7b5ee",
+    "#fffdf4"
+  ],
+  "density": "Medium",
+  "dna": {
+    "structure": 60,
+    "ornament": 25,
+    "density": 65,
+    "material": 10,
+    "expression": 90,
+    "geometry": 80,
+    "colour": 65
+  },
+  "collections": [
+    "Foundations"
+  ],
+  "fonts": {
+    "body": "Space Grotesk",
+    "display": "Archivo Black",
+    "mono": null
+  },
+  "guidance": [
+    [
+      "Give the primary action unmistakable weight.",
+      "Equate brutalism with broken usability."
+    ],
+    [
+      "Reserve the loudest colour for a clear purpose.",
+      "Apply a heavy shadow to every line of text."
+    ],
+    [
+      "Keep borders, shadows and pressed states consistent.",
+      "Use low contrast pastel combinations without checking readability."
+    ]
+  ],
+  "revision": "2026-12-08",
+  "aliases": "neobrutalism borders offset shadows loud",
+  "searchDescriptions": {
+    "pulse": "A personal information dashboard. Make the interface unmistakable.",
+    "daily": "An independent fictional newspaper. Make the interface unmistakable.",
+    "archive": "A searchable digital library. Make the interface unmistakable."
+  }
+}

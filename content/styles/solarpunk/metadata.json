@@ -1,0 +1,56 @@
+{
+  "id": "solarpunk",
+  "cardDescription": "Cream paper, green headings and an illustrated neighbourhood.",
+  "name": "Solarpunk",
+  "family": "Speculative futurism",
+  "kind": "Speculative interpretation",
+  "era": "Fictional and speculative reference",
+  "date": 0,
+  "tag": "Organic forms, ecological themes, natural colours and environmental information",
+  "colors": [
+    "#f5efd9",
+    "#214d3d",
+    "#44796c",
+    "#a64e32"
+  ],
+  "density": "Medium",
+  "dna": {
+    "structure": 45,
+    "ornament": 65,
+    "density": 45,
+    "material": 50,
+    "expression": 70,
+    "geometry": 40,
+    "colour": 65
+  },
+  "composition": "environment",
+  "collections": [
+    "Futures That Never Happened"
+  ],
+  "fonts": {
+    "body": "system",
+    "display": "system",
+    "mono": null
+  },
+  "guidance": [
+    [
+      "Make relationships visible without hiding exact units.",
+      "Present the energy fixture as evidence of environmental impact."
+    ],
+    [
+      "Do not present the fictional energy sample as measured environmental impact.",
+      "Override native reading or focus behaviour for a decorative effect."
+    ],
+    [
+      "Distinguish documented history from this site’s contemporary interpretation.",
+      "Present this software translation as a historical reconstruction or an emulation."
+    ]
+  ],
+  "revision": "2026-12-08",
+  "aliases": "ecology green future community climate",
+  "searchDescriptions": {
+    "pulse": "Pulse gives weather the largest environmental field and groups secondary observations beside it. Archive exposes records and inspection together. The Daily retains a clear reading field within the environmental frame.",
+    "daily": "Pulse gives weather the largest environmental field and groups secondary observations beside it. Archive exposes records and inspection together. The Daily retains a clear reading field within the environmental frame.",
+    "archive": "Pulse gives weather the largest environmental field and groups secondary observations beside it. Archive exposes records and inspection together. The Daily retains a clear reading field within the environmental frame."
+  }
+}

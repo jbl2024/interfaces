@@ -14,9 +14,26 @@ make serve
 
 Open `http://localhost:8000/`. This is optional; the server does not run application logic.
 
-`make serve` runs the development Compose service in the foreground with automatic restart disabled. Local files are mounted read-only: edits appear immediately, and open browser pages refresh within about a second of changes to HTML, assets, specimens or documentation. Refreshing resets specimen state. Stop with Ctrl+C; use `make serve PORT=8080` to choose another port. Run `make down` to remove the stopped container and network.
+`make serve` builds the static site into `dist/`, serves that directory in the foreground and reloads the browser after successful edits. Source files are mounted read-only. Only `dist/` is writable. Docker Compose provides Python and uv. Stop with Ctrl+C. Use `make serve PORT=8080` to change the port.
 
-The optional development server uses Python's standard library inside the container; Python is not required on your host. It injects a local change-checking script into served HTML only, without modifying source files or the production image. You can also run `python3 tools/dev_server.py` directly with Python 3 installed.
+## Publishing commands
+
+| Command | Result |
+| --- | --- |
+| `make serve` | Generate, serve and watch the local site with Compose. |
+| `make run` | Build and serve the production Nginx image locally. |
+| `make build` | Build the production image without starting it. |
+| `make down` | Remove the Compose service and network. |
+| `make list-styles` | List registered designs and unpublished drafts. |
+| `make new-style STYLE=paper-clock NAME="Paper Clock"` | Start an isolated design under `drafts/`. |
+| `make style-previews STYLE=paper-clock` | Capture the four applications for a draft or registered design. |
+| `make add-style STYLE=paper-clock` | Register a finished draft locally after staging and testing it. |
+| `make dist` | Generate the standalone site in `dist/` using local uv. |
+| `make generate` | Also update the committed monographs and catalogue for direct file opening. |
+| `make check` | Validate publication sources and detect stale committed outputs. |
+| `make test` | Run the publication check and regression suite. |
+
+Design commands and the last four commands require local uv. Preview capture and registration also require Chrome or Chromium and macOS `sips` for canonical sizing. The generated `dist/` tree is disposable and excluded from Git. Keep original files outside it.
 
 ## Docker and Dokploy
 
@@ -24,24 +41,24 @@ With Docker running and Compose installed, use `make run` to build the Nginx ima
 
 In Dokploy, create an application connected to this repository, select **Dockerfile** as the build type, use the repository root as the build context and `Dockerfile` as the Dockerfile path, then deploy. Add your domain with path `/` and container port **80**. Dokploy handles HTTPS through its proxy; no host port mapping or environment variables are required. See the [Dokploy build settings](https://docs.dokploy.com/docs/core/applications/build-type) and [domain settings](https://docs.dokploy.com/docs/core/domains).
 
-The image serves the HTML, assets, specimens and linked style documentation directly. It has no application build step or backend.
+The Dockerfile builds the publication from source with the locked Python dependencies. The final image copies only the contents of `dist/` into the Nginx document root. There is no host build or committed `dist/` prerequisite.
 
 ## What is included
 
-- Eighty-three style monographs, original SVG composition studies and eighty-five Markdown implementation guides.
+- Eighty-five style monographs, original SVG composition studies and eighty-five Markdown implementation guides.
 - Four fictional applications (Pulse, The Daily, Archive, Design System), composed across eighty-five visual languages: 340 standalone application pages. Design System renders all twelve component categories on one page per style.
 - Twelve functional component categories across eighty-five styles (1,020 combinations).
 - Thematic collections and seven-dimensional Visual DNA filters, explicitly labelled as subjective editorial assessments. See [the classification rubric](docs/classification.md).
 - Self-hosted latin-subset fonts per style (SIL OFL/Apache licensed, provenance in `assets/fonts/README.md`, mapping in [docs/fonts.md](docs/fonts.md)); specimen pages preload only their own faces; journal essays set article text in the self-hosted Source Serif 4 (SIL OFL 1.1, `assets/fonts/sourceserif4/`); all other publication pages keep system fonts.
 - A contact-sheet showroom: static captured previews of all 340 application specimens with Open and Compare links, a live stage, and a dense matrix view. Every specimen page has a static no-JavaScript fallback with a preview image and description.
 - Side-by-side comparison with named scenario presets, subsequent action synchronisation, swap, reset, viewport controls; grid overlay and left accent experiment in an Inspect panel; CSS token export.
-- Seven original editorial essays, grouped local search with aliases, catalogue filtering, curated collection rooms, timeline and related-style links.
-- Static `sitemap.xml`, `robots.txt` and a useful `404.html`. Regenerate the sitemap with `python3 tools/make_sitemap.py` and the previews with `python3 tools/capture_previews.py` (development tools; the site itself has no build step).
+- Nine original editorial essays, grouped local search with aliases, catalogue filtering, curated collection rooms, timeline and related-style links.
+- Static `sitemap.xml`, `robots.txt` and a useful `404.html`. Regenerate the sitemap with `python3 tools/make_sitemap.py` and the previews with `python3 tools/capture_previews.py` (development tools).
 - Documentation for design, goals, architecture, editorial standards, contribution and testing.
 
 ## Start here for development
 
-Read `AGENTS.md`, `docs/goals.md`, `docs/design.md`, `docs/architecture.md` and `docs/editorial.md`. The static HTML files are the editable source of truth; there is no generated build output to regenerate. The catalogue metadata in `assets/catalog.js` must be updated when adding or changing pages.
+Read `AGENTS.md`, `docs/goals.md`, `docs/design.md`, `docs/architecture.md` and `docs/editorial.md`. Edit `content/styles/<id>/article.md` and `metadata.json` for monographs. Edit `content/catalog.json` for catalogue order, application labels, assessment context and other search entries. Run `make generate` and `make test` before committing source changes together with `styles/*.html` and `assets/catalog.js`. See [the publishing workflow](docs/contributing.md). Other pages and specimens remain ordinary static files.
 
 ## Boundaries
 
