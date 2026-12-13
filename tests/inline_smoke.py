@@ -1,5 +1,9 @@
 """Optional browser smoke tests. Run with Python + Playwright + Chromium.
 
+Environment note: this suite serves the CHECKOUT ROOT over HTTP, so it also
+validates standalone specimen operation from a checkout (file://-equivalent);
+the dist/ production output is covered by tests/journeys.py (make test-browser).
+
 The specimens share an action contract, not a presentation: controls carry
 data-action/data-value/data-field attributes (apps.js), fixtures are fixed, and
 comparison panes sync through interfaces:action messages. These checks therefore
@@ -220,10 +224,13 @@ with sync_playwright() as p:
             sc.wait_for()
             component_check(c, sc, page)
         page.set_viewport_size({'width': 390, 'height': 844})
-        for a in ['pulse', 'archive', 'daily']:
+        for a in ['pulse', 'archive', 'daily', 'system']:
             page.goto(f'{base}/showroom/{a}-{s}.html')
             w = page.evaluate('document.documentElement.scrollWidth')
             assert w <= 391, (s, a, w)
+        page.goto(f'{base}/showroom/component-{s}.html?component=button')
+        w = page.evaluate('document.documentElement.scrollWidth')
+        assert w <= 391, (s, 'component', w)
         page.set_viewport_size({'width': 1440, 'height': 1000})
         print('PASS application, component and responsive checks:', s, flush=True)
 

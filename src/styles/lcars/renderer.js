@@ -25,7 +25,8 @@ registerStyle("lcars",{component:()=>{return lcarsSystem(Math.max(0,componentOrd
 
 styles.lcars.onReset=()=>{lcarsActive='#main';};
 styles.lcars.afterRender=()=>{lcarsSelectRail();};
-styles.lcars.onRailClick=link=>{lcarsActive=link.hash;lcarsSelectRail();};
+function onRailClick(link){lcarsActive=link.hash;lcarsSelectRail();}
+styles.lcars.setup=()=>{root.addEventListener('click',e=>{const link=e.target.closest('.rail a');if(link)onRailClick(link);});};
 styles.lcars.onHash=()=>{lcarsActive=location.hash||'#main';lcarsSelectRail();};
 styles.lcars.archive=ctx=>lcarsArchive(ctx.rows,ctx.detail,ctx.f,ctx.count);
 styles.lcars.daily=ctx=>lcarsDaily(ctx.items,ctx.detail,ctx.f);
