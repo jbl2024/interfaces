@@ -55,44 +55,16 @@
   .compare.show-left>div:last-child,.compare.show-right>div:first-child{display:none}
   .sidebar{position:static}
 }
-/* Homepage (home class) — compact publication layout per interfaces-homepage-spec.md. Scoped to .home.
-   Vertical rhythm: 32px nav to content, 40px between sections, 20px heading to content,
-   10px preview to caption, 24px column gap / 28px row gap in grids. */
-.home .page{padding:32px 0 40px}
-.home .page h1{font-size:clamp(1.75rem,3vw,2rem);line-height:1.1}
-.home .lede{font:1rem/1.5 var(--sans);color:var(--muted);max-width:60ch;margin:.4rem 0 20px}
-.home .section-label{margin-top:40px;margin-bottom:20px}
-.home .section-label h2{font:.72rem/1.5 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--ink);margin:0}
-.section-link{font:.72rem/1.5 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--ink);text-decoration:none;white-space:nowrap}
-.section-link:hover{text-decoration:underline;text-underline-offset:.2em}
 .home-comparison{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 24px;align-items:start}
-.home-pane{min-width:0}
-.pane-picker{display:flex;flex-direction:column;gap:.3rem;font-size:.78rem;font-weight:bold;margin:0 0 10px}
 .home-comparison figure{margin:0;min-width:0}
 .home-comparison figcaption{margin-top:10px;font-size:.9rem}
-.hero-compare{margin:20px 0 0}
 .preview-stage{display:block;background:#e9e7df;border:1px solid var(--rule);min-width:0}
 .preview-stage img{width:100%;height:auto;object-fit:contain;object-position:center;display:block}
-.home-apps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 24px;margin-top:20px}
-.home-apps>div{border-top:1px solid var(--rule);padding-top:.6rem;min-width:0}
-.home-apps h3{margin:.2rem 0;font-size:1.4rem}
-.home-apps p{margin:0;font-size:.9rem;color:var(--muted)}
-.home-collection{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 24px;margin-top:20px}
-.home-collection .entry{border-bottom:0}
-.home-collection .entry img{aspect-ratio:auto;object-fit:contain;object-position:center;width:100%;height:auto;background:#e9e7df;border:1px solid var(--rule);margin-bottom:10px}
-.home-collection .entry h3{margin:.2rem 0;font-size:1.35rem}
-.home-collection .entry h3 a,.home-collection .entry>a:first-child{text-decoration:none}
-.home-journal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 24px;margin-top:20px}
-.home-journal article{border-top:1px solid var(--rule);padding-top:.6rem;min-width:0}
-.home-journal h3{margin:.3rem 0;font-size:1.5rem}
-.home-journal p:last-child{font-size:.92rem;color:var(--muted)}
 @media(max-width:899px){
-  .home-apps,.home-collection{grid-template-columns:repeat(2,minmax(0,1fr))}
   .home-comparison{gap:24px 16px}
 }
 @media(max-width:639px){
-  .home-comparison,.home-journal,.home-collection,.home-apps{grid-template-columns:minmax(0,1fr);gap:24px}
-  .home .section-label{margin-top:24px}
+  .home-comparison{grid-template-columns:minmax(0,1fr);gap:24px}
   .mast-stats{flex-basis:100%}
 }
 
@@ -162,13 +134,6 @@ body.workspace .intro .action{margin-left:auto}
 /* Thematic collections: curated selection first, full index behind a disclosure. */
 .collection-full-index{margin:1rem 0}
 .collection-full-index summary{cursor:pointer;font-size:.85rem;font-weight:bold}
-/* Shared tracks align each collection row without stretching its screenshots. */
-@media(min-width:640px){
-  .home-collection .entry{display:grid;grid-template-rows:subgrid;grid-row:span 4;row-gap:0}
-  .home-collection .entry>a:first-child{display:flex;align-items:flex-end;min-width:0}
-  .home-collection .entry img{display:block;flex:none}
-  .home-collection .entry>.meta{display:block}
-}
 /* Collection index: chapter headings and stronger names within uniform preview cards. */
 #style-grid .collection-group-heading{grid-column:1/-1;border-top:2px solid var(--ink);padding-top:14px;margin:32px 0 0;font:500 clamp(1.6rem,2.4vw,2rem)/1.15 var(--serif);letter-spacing:-.025em}
 #style-grid .collection-group-heading:first-child{margin-top:8px}

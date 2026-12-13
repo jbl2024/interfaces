@@ -1,4 +1,4 @@
-/* Publication orchestration: collection, showroom, laboratory, search, hero.
+/* Publication orchestration: collection, showroom, laboratory, search.
    Navigation state lives in the URL: pushState for discrete changes (app, style,
    filters, view, sort, pane), replaceState for search text and normalisation.
    popstate re-applies state without writing new history entries. */
@@ -425,45 +425,12 @@ if ($('component-grid')) {
   update(); specBooted = true;
 }
 
-/* ---------- Homepage comparison hero: two independent style selectors ---------- */
-if ($('hero-left') && $('hero-right')) {
-  const cmp = $('hero-compare');
-  const panes = ['left', 'right'].map(side => ({
-    sel: $('hero-' + side),
-    img: $('hero-' + side + '-img'),
-    cap: $('hero-' + side + '-cap'),
-    live: $('hero-' + side + '-live'),
-    link: $('hero-' + side + '-link')
-  }));
-  const upd = () => {
-    const sides = panes.map(p => p.sel.value);
-    panes.forEach(p => {
-      const s = p.sel.value, n = name(s);
-      p.img.src = 'assets/previews/pulse-' + s + '.png';
-      p.img.alt = 'Pulse rendered in ' + n + ' — static preview';
-      p.cap.textContent = n;
-      p.live.href = 'showroom/pulse-' + s + '.html';
-      p.live.setAttribute('aria-label', 'Open Pulse in ' + n);
-      p.link.href = 'showroom/pulse-' + s + '.html';
-      p.link.setAttribute('aria-label', 'Open Pulse in ' + n);
-    });
-    cmp.href = 'laboratory.html?' + q({ app: 'pulse', left: sides[0], right: sides[1] });
-  };
-  panes.forEach(p => {
-    p.img.addEventListener('load', () => {
-      p.img.width = p.img.naturalWidth;
-      p.img.height = p.img.naturalHeight;
-    });
-    p.sel.addEventListener('change', upd);
-  });
-  upd();
-}
-
 /* ---------- Masthead counts from the catalogue ---------- */
 {
   const st = document.querySelector('.mast-stats');
   if (st && C.styles && C.styles.length) {
     const langs = C.styles.length;
+    document.querySelectorAll("[data-style-count]").forEach(el => { el.textContent = langs; });
     st.textContent = `${langs} design languages · ${langs * 3} application specimens · ${langs} design systems`;
   }
 }

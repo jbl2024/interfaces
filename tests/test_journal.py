@@ -3,8 +3,10 @@ import json
 from pathlib import Path
 import re
 import unittest
+from string import Template
+from tempfile import TemporaryDirectory
 
-from tools import build_site
+from tools import build_journal, build_site
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = json.loads((ROOT / 'assets/catalog.js').read_text().split(' = ', 1)[1].rstrip(';\n'))
@@ -36,6 +38,26 @@ class JournalPublicationTests(unittest.TestCase):
         self.assertEqual(dates, sorted((e['published'] for e in ENTRIES), reverse=True))
         for entry in ENTRIES:
             self.assertEqual(src.count(f'href="{entry["url"]}"'), 1)
+
+    def test_homepage_promotes_new_essay_without_illustration(self):
+        template = Template((ROOT / 'templates/journal.html.tmpl').read_text())
+        with TemporaryDirectory() as folder:
+            root = Path(folder)
+            for name in ('index.html', 'journal.html'):
+                (root / name).write_text((ROOT / name).read_text())
+            for day in (1, 2, 3):
+                article = root / 'content/journal' / f'essay-{day}' / 'article.md'
+                article.parent.mkdir(parents=True)
+                article.write_text(
+                    f'---\ntitle: Essay {day}\ndescription: Summary\ncategory: Review\n'
+                    f'published: 2026-01-0{day}\n---\nBody.\n')
+                outputs, _ = build_journal.generate(root, template)
+                home = outputs['index.html']
+                self.assertEqual(re.findall(r'<time datetime="([^"]+)">', home),
+                                 [f'2026-01-0{i}' for i in (day, day - 1) if i])
+                self.assertIn(f'href="journal/2026-01-0{day}-essay-{day}.html"', home)
+                self.assertNotIn('class="hero-image"', home)
+                (root / 'index.html').write_text(home)
 
     def test_article_assets_share_dated_slug(self):
         for entry in ENTRIES:

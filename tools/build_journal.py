@@ -124,6 +124,19 @@ def render_page(root, template, slug, props, body):
     return url, page
 
 
+def home_card(item):
+    props, entry, url = item['props'], item['entry'], item['url']
+    image = ''
+    if props.get('hero'):
+        src = f'assets/journal/{entry["published"]}-{entry["slug"]}/{props["hero"]}'
+        image = (f'<a class="hero-image" href="{url}"><img src="{src}" '
+                 f'alt="{escape(props["heroAlt"], quote=True)}"></a>')
+    return (f'<article class="journal-card">{image}'
+            f'<p class="eyebrow">{escape(props["category"])} · {time_tag(entry["published"])}</p>'
+            f'<h3><a href="{url}">{escape(entry["title"])}</a></h3>'
+            f'<p class="dek">{escape(entry["description"])}</p></article>')
+
+
 def generate(root, template):
     """Return (outputs, search entries) for every essay in content/journal/."""
     folders = root / 'content/journal'
@@ -192,9 +205,6 @@ def generate(root, template):
     require('<div class="home-journal">' in src, 'index.html is missing the <div class="home-journal"> promotion region')
     start = src.index('<div class="home-journal">') + len('<div class="home-journal">')
     end = src.index('</div>', start)
-    promoted = '\n'.join(
-        f'<article><p class="meta">{escape(item["props"]["category"])} · {time_tag(item["entry"]["published"])}</p>'
-        f'<h3><a href="{item["url"]}">{escape(item["entry"]["title"])}</a></h3><p>{escape(item["entry"]["description"])}</p></article>'
-        for item in pages[:2])
+    promoted = '\n'.join(home_card(item) for item in pages[:2])
     outputs['index.html'] = src[:start] + '\n' + promoted + '\n' + src[end:]
     return outputs, entries

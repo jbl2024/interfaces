@@ -5,7 +5,7 @@ IMAGE ?= interfaces:local
 PYTHON := uv run --locked python
 export PORT IMAGE STYLE NAME
 
-.PHONY: help serve build run down dist generate check test new-style add-style style-previews list-styles substack
+.PHONY: help serve build run down dist generate homepage check test new-style add-style style-previews list-styles substack
 
 help:
 	@echo "make serve     Build and watch dist/ at http://localhost:$(PORT) (Compose, foreground)"
@@ -13,6 +13,7 @@ help:
 	@echo "make build     Build the production image ($(IMAGE)) from source"
 	@echo "make down      Remove the Compose containers and network"
 	@echo "make dist      Generate the static publication in dist/ using uv"
+	@echo "make homepage  Rebuild dist/ with the two newest Journal essays and refresh the catalogue"
 	@echo "make generate  Refresh dist/ and the committed catalogue (assets/catalog.js) using uv"
 	@echo "make check     Validate sources and the committed catalogue snapshot"
 	@echo "make test      Run checks and the regression suite"
@@ -37,6 +38,8 @@ down:
 
 dist:
 	$(PYTHON) tools/build_site.py
+
+homepage: generate
 
 generate:
 	$(PYTHON) tools/build_site.py --update

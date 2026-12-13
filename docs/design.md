@@ -20,7 +20,7 @@ System fonts are an intentional offline choice for the publication, with two exc
 
 ## 2. Layout and navigation
 
-- Three scoped layout modes on `<body>`: `browse` (max width 1600px; home, catalogue, showroom, collections, timeline, search, specimens, journal index), `reading` (monographs, journal articles, About; prose measure 70ch), `workspace` (the Compare laboratory with a compact masthead and two-row toolbar). All three use the homepage’s 1600px maximum shell width and shared horizontal padding, masthead, fonts and colours.
+- Three scoped layout modes on `<body>`: `browse` (max width 1600px; home, catalogue, showroom, collections, timeline, search, specimens, journal index), `reading` (monographs, journal articles, About; prose measure 70ch), `workspace` (the Compare laboratory with a compact masthead and two-row toolbar). The homepage uses a 1440px shell and its own stylesheet, assets/home.css.
 - Journal essays (`body.page-article`) refine the reading mode without touching the shared shell or masthead: the article's own `<main>` is capped at 1440px with `clamp(22px,5vw,76px)` gutters; the article head is centred (max 920px, centred lede max 720px, section label below the lede), the prose column is 680px centred, and plates (hero, specimen grids, comparisons) break out to max 1080px. Journal essays also use the larger essay type scale (H1 `clamp(38px,5.1vw,76px)`, lede `clamp(19px,2vw,24px)`, body `clamp(18px,1.7vw,20px)`/1.7, H2 `clamp(28px,3vw,36px)`) with article titles and headings in the publication serif at weight 500, body text in the self-hosted Source Serif 4 at a light 350 reading weight (strong at 600), and the lede in Source Sans 3. Monographs and About keep the shared 1600px reading shell and 70ch measure.
 - Responsive shell with fluid horizontal margins. Collapse columns progressively; at 320px there is no publication-level horizontal overflow.
 - Standalone specimens carry a neutral `spec-nav` shell in fixed paper/ink colours (never a style's tokens, fonts or textures); `?embed=1` removes it inside comparison panes and preview captures.
@@ -31,7 +31,7 @@ System fonts are an intentional offline choice for the publication, with two exc
 
 ## 3. Homepage
 
-A front page, not a marketing hero. Featured monograph (Swiss), collection, three applications, comparative study and journal. Original graphic plates represent the languages rather than stock illustrations. Images are accompanied by descriptive alternative text. No external image or font requests.
+The introduction leads to the two newest Journal essays, six featured styles, a Pulse comparison and four application links. Journal illustrations come from essay metadata when available. The homepage pairs Her and ISOTYPE. Compare live opens both in the Laboratory, where readers can change either style. Canonical Pulse screenshots fit inside 4:3 collection frames and 5:4 comparison frames without cropping.
 
 ## 4. Catalogue and monographs
 
@@ -103,7 +103,7 @@ Giscardpunk now interprets domestic télématique rather than a generic instrume
 VT323 is embedded locally, with original TTF bytes, SIL OFL 1.1, source metadata and a recorded hash. Keep the font isolated from the publication and the other styles. Its provenance must not be described as a Minitel character ROM.
 
 
-Pulse preview sizing: canonical captures now use a 1280×800 base viewport and full document height, scaled to 800px wide. Homepage frames follow the image’s intrinsic ratio rather than imposing 16:25. Complete specimen content stays visible without a long unused background. Other application previews retain their 1280×2000 viewport sample. Pulse capture uses the optional development Playwright installation already used for browser checks.
+Pulse preview sizing: canonical captures now use a 1280×800 base viewport and full document height, scaled to 800px wide. Homepage images retain their intrinsic proportions within each frame. Complete specimen content stays visible without a long unused background. Other application previews retain their 1280×2000 viewport sample. Pulse capture uses the optional development Playwright installation already used for browser checks.
 
 
 Collection hierarchy: the unfiltered curated view groups all styles under the eight existing collection headings in the order used by `collections.html`. Member order follows the curated catalogue order. Search, filters and alternative sorts show a flat result grid. Uniform cropped preview areas remain intentional. Style names use a stronger serif hierarchy; concise card descriptions live in `cardDescription` in `assets/catalog.js` and are also rendered in the static HTML.

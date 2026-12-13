@@ -188,7 +188,7 @@ All five entries load `assets/frutiger-aero.css` last. Dedicated renderers prese
 All five entries load `assets/constructivism.css` last. Dedicated renderers preserve the supplied masthead, angled red framing, paper grain, rail montage and dark energy register. The extracted SVG has recorded source and hash. Pulse redraws after layout and on resize, keeping canonical twelve-reading data and exact values. Week mode stays explicitly illustrative. Unit/period controls preserve focus through shared state renders. Archive, Daily and component actions and comparison messages remain shared. System typography needs no font downloads. The neutral navigation remains outside the textured sheet.
 
 
-Pulse preview sizing: canonical captures now use a 1280×800 base viewport and full document height, scaled to 800px wide. Homepage frames follow the image’s intrinsic ratio rather than imposing 16:25. Complete specimen content stays visible without a long unused background. Other application previews retain their 1280×2000 viewport sample. Pulse capture uses the optional development Playwright installation already used for browser checks.
+Pulse preview sizing: canonical captures now use a 1280×800 base viewport and full document height, scaled to 800px wide. Homepage images retain their intrinsic proportions within each frame. Complete specimen content stays visible without a long unused background. Other application previews retain their 1280×2000 viewport sample. Pulse capture uses the optional development Playwright installation already used for browser checks.
 
 ## Clinical Futurism supplied light table (9 December 2026)
 
