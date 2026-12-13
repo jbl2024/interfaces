@@ -17,3 +17,6 @@ function solarComponent(c,label,i){return `<section class="component-demo solar-
 function solarSystem(only=null){const entries=only===null?componentOrder:[componentOrder[only]];return solarFrame(only===null?'Design system':entries[0][1],'A field guide to working controls',`${only===null?`<nav class="solar-index" aria-label="Component index">${componentOrder.map(([c,label],i)=>`<a href="#component-${c}"><span>${String(i+1).padStart(2,'0')}</span>${label}</a>`).join('')}</nav>`:''}<div class="solar-modules">${entries.map(([c,label],i)=>solarComponent(c,label,only===null?i:only)).join('')}</div>`,true);}
 
 styles.solarpunk={component:()=>{return solarSystem(Math.max(0,componentOrder.findIndex(([c])=>c===category)));},pulse:()=>{return solarPulse();},system:()=>{return solarSystem();}};
+
+styles.solarpunk.draw=focus=>{if(app==='pulse'){solarDrawChart();if(focus?.id){const next=document.getElementById(focus.id);if(next&&root.contains(next))next.focus();}}};
+styles.solarpunk.onResize=()=>{if(app==='pulse')solarDrawChart();};

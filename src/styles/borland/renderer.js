@@ -52,3 +52,10 @@ function turboSystem(){
 // Classic Macintosh desktop, adapted from the supplied Pulse document.
 
 styles.borland={component:()=>{return turboSystem();},pulse:()=>{return turboPulse();},system:()=>{return turboSystem();}};
+
+styles.borland.onAction=action=>{
+ if(app==='pulse'){
+  const entry={units:'Unit: °'+state.units.toUpperCase(),range:'Period: '+state.range,alerts:state.alerts?'Notice shown':'Notice hidden'}[action];
+  if(typeof entry==='string')state.events=[entry,...state.events.slice(0,3)];
+ }
+};

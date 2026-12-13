@@ -20,3 +20,8 @@ function lcarsComponent(c,label,i){return `<section class="component-demo lc-mod
 function lcarsSystem(only=null){const entries=only===null?componentOrder:[componentOrder[only]];return lcarsFrame(only===null?'Design system':entries[0][1],'Working control register',entries.map(([c,label])=>['component-'+c,label]),`<div class="lc-modules">${entries.map(([c,label],i)=>lcarsComponent(c,label,only===null?i:only)).join('')}</div>`,true);}
 
 styles.lcars={component:()=>{return lcarsSystem(Math.max(0,componentOrder.findIndex(([c])=>c===category)));},pulse:()=>{return lcarsPulse();},system:()=>{return lcarsSystem();}};
+
+styles.lcars.onReset=()=>{lcarsActive='#main';};
+styles.lcars.afterRender=()=>{lcarsSelectRail();};
+styles.lcars.onRailClick=link=>{lcarsActive=link.hash;lcarsSelectRail();};
+styles.lcars.onHash=()=>{lcarsActive=location.hash||'#main';lcarsSelectRail();};

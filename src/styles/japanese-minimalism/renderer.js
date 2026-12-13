@@ -68,3 +68,5 @@ function jpSystem(){
    Same fixtures and data-action contract as every other interpretation. */
 
 styles["japanese-minimalism"]={component:()=>{return jpSystem();},pulse:()=>{return jpPulse();},system:()=>{return jpSystem();}};
+
+styles["japanese-minimalism"].onAction=action=>{if(action==='reset')jpExpanded=true;};

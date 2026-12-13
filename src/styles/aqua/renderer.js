@@ -19,3 +19,7 @@ function aquaPulse(){return `<div class="desktop">
 </div>`;}
 
 styles.aqua={pulse:()=>{return aquaPulse();}};
+
+styles.aqua.onReset=()=>{aquaWindow={hidden:'',zoom:false};};
+styles.aqua.onWindowControl=action=>{if(action==='zoom')aquaWindow.zoom=!aquaWindow.zoom;else aquaWindow.hidden=action==='restore'?'':action;render();root.querySelector(aquaWindow.hidden?'#restore':'#zoom')?.focus();};
+styles.aqua.onAquaChange=el=>{if(el.dataset.aquaUnit){const id=el.id;run('units',el.dataset.aquaUnit);root.querySelector('#'+id)?.focus();}else if(el.hasAttribute('data-aqua-notice')){run('alerts');root.querySelector('#notice-toggle')?.focus();}};

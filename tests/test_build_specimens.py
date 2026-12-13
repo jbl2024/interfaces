@@ -203,6 +203,15 @@ class DispatchTests(unittest.TestCase):
         setup = (ROOT / 'src/shared/js/0010-setup.js').read_text()
         self.assertEqual(setup.count('const styles=Object.create(null);'), 1)
 
+    def test_hook_assignments_have_a_registry_entry(self):
+        # styles.x.hook=... without styles.x={...} in the same file throws at load.
+        for path in sorted((ROOT / 'src/styles').glob('*/renderer.js')):
+            text = path.read_text()
+            sid = path.parent.name
+            key = f'styles["{sid}"]' if '-' in sid else f'styles.{sid}'
+            if re.search(re.escape(key) + r'\.[A-Za-z]+=', text):
+                self.assertIn(key + '={', text, f'{path}: hook without registry entry')
+
     def test_assembled_apps_js_dispatches_through_registry(self):
         apps = build_specimens.assemble(ROOT)['assets/apps.js']
         self.assertIn('const styles=Object.create(null);', apps)

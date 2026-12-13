@@ -17,3 +17,6 @@ function punkComponent(c,label,i){return `<section class="component-demo pz-modu
 function punkSystem(only=null){const entries=only===null?componentOrder:[componentOrder[only]];return punkFrame(only===null?'Design system':entries[0][1],only===null?'SYSTEM':'TYPE','Control<br>cuttings',`${only===null?`<nav class="pz-index" aria-label="Component index">${componentOrder.map(([c,label],i)=>`<a href="#component-${c}"><b>${String(i+1).padStart(2,'0')}</b>${label}</a>`).join('')}</nav>`:''}<div class="pz-modules">${entries.map(([c,label],i)=>punkComponent(c,label,only===null?i:only)).join('')}</div>`,true);}
 
 styles["punk-zine"]={component:()=>{return punkSystem(Math.max(0,componentOrder.findIndex(([c])=>c===category)));},pulse:()=>{return punkPulse();},system:()=>{return punkSystem();}};
+
+styles["punk-zine"].draw=focus=>{if(app==='pulse'){punkDrawChart();if(focus?.id){const next=document.getElementById(focus.id);if(next&&root.contains(next))next.focus();}}};
+styles["punk-zine"].onResize=()=>{if(app==='pulse')punkDrawChart();};

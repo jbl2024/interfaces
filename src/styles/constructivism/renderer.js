@@ -12,3 +12,6 @@ function constructComponent(c,label,i){return `<section class="component-demo co
 function constructSystem(only=null){const entries=only===null?componentOrder:[componentOrder[only]];return constructFrame(only===null?'Design system':entries[0][1],'Working component studies',`${only===null?`<nav class="construct-index" aria-label="Component index">${componentOrder.map(([c,label],i)=>`<a href="#component-${c}"><span>${String(i+1).padStart(2,'0')}</span>${label}</a>`).join('')}</nav>`:''}<div class="construct-modules">${entries.map(([c,label],i)=>constructComponent(c,label,only===null?i:only)).join('')}</div>`,true);}
 
 styles.constructivism={component:()=>{return constructSystem(Math.max(0,componentOrder.findIndex(([c])=>c===category)));},pulse:()=>{return constructPulse();},system:()=>{return constructSystem();}};
+
+styles.constructivism.draw=focus=>{if(app==='pulse'){constructDrawChart();if(focus?.id){const next=document.getElementById(focus.id);if(next&&root.contains(next))next.focus();}}};
+styles.constructivism.onResize=()=>{if(app==='pulse')constructDrawChart();};

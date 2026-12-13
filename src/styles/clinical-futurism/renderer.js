@@ -39,3 +39,6 @@ function clinicalComponent(c,label,i){return `<section class="component-demo cli
 function clinicalSystem(only=null){const entries=only===null?componentOrder:[componentOrder[only]];return clinicalFrame(only===null?'Design system':entries[0][1],'Controls / reference',`<div class="clinical-reference-layout">${only===null?`<nav class="clinical-index" aria-label="Component index">${componentOrder.map(([c,label],i)=>`<a href="#component-${c}"><span>${String(i+1).padStart(2,'0')}</span>${label}</a>`).join('')}</nav>`:''}<div class="clinical-modules">${entries.map(([c,label],i)=>clinicalComponent(c,label,only===null?i:only)).join('')}</div></div>`,true);}
 
 styles["clinical-futurism"]={component:()=>{return clinicalSystem(Math.max(0,componentOrder.findIndex(([c])=>c===category)));},pulse:()=>{return clinicalPulse();},system:()=>{return clinicalSystem();}};
+
+styles["clinical-futurism"].draw=focus=>{if(app==='pulse'){clinicalDrawChart();if(focus?.id){const next=document.getElementById(focus.id);if(next&&root.contains(next))next.focus();}}};
+styles["clinical-futurism"].onResize=()=>{if(app==='pulse')clinicalDrawChart();};
