@@ -22,7 +22,7 @@ written into dist/ only; the repo root keeps just the sources and shells. No run
 dependency or fetch.
 """
 import datetime
-from html import escape
+from html import escape, unescape
 import json
 from pathlib import Path
 import re
@@ -121,7 +121,11 @@ def render_page(root, template, slug, props, body):
         date_label=f'{date.day} {MONTHS[date.month-1]} {date.year}',
         slug=slug, filename=Path(url).name,
         hero=hero, body=body_html)
-    return url, page
+    # Only the rendered essay body, without template navigation or link targets.
+    # Keep punctuation adjacent to linked and emphasised words in excerpts.
+    text = re.sub(r'</?(?:a|em|strong|code|span|i|b)\b[^>]*>', '', body_html)
+    text = unescape(re.sub(r'<[^>]+>', ' ', text))
+    return url, page, ' '.join(text.split())
 
 
 def home_card(item):
@@ -154,12 +158,15 @@ def generate(root, template):
         source = folder / 'article.md'
         require(source.is_file(), f'{slug}: missing article.md')
         props, body = parse_frontmatter(source.read_text())
-        url, page = render_page(root, template, slug, props, body)
+        url, page, text = render_page(root, template, slug, props, body)
         require(url not in used_urls, f'{slug}: duplicate page URL {url}')
         used_urls.add(url)
-        entry = dict(title=props['title'], kind='Journal',
+        entry = dict(title=props['title'], kind='Journal', type='article',
+                     category=props['category'], text=text,
                      description=props['description'], url=url,
                      published=props['published'], slug=slug)
+        if props.get('hero'):
+            entry['thumbnail'] = f'assets/journal/{props["published"]}-{slug}/{props["hero"]}'
         alias_url = alias = None
         if props.get('legacy'):
             require(re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*\.html', props['legacy']),

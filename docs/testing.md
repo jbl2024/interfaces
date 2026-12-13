@@ -515,3 +515,11 @@ Chrome also compared the complete header, wordmark, statistics, navigation and s
 The homepage introduction uses the catalogue count at build time. Chrome verified the headline, removal of the eyebrow, keyboard skip link, local destinations and no horizontal overflow at 320, 390, 768 and 1440px, with JavaScript disabled at 320px. Reviewed the introduction at 390 and 1440px.
 
 After tightening the homepage introduction, Chrome at 1440px placed the Journal illustrations at 626px from the top, previously 655px. Rechecked 320, 390, 768 and 1440px for overflow and keyboard navigation.
+
+## Catalogue search — 13 December 2026
+
+Chrome checked the built site under a subdirectory at 320, 390, 768, 1024, 1440 and 1920px. Verified wrapping, filter labels, no horizontal overflow, all six examples, Cyberpunk's five direct links in one group, all five filters, mixed Amiga results, broad queries, accents, HTML-like text, a 3000-character query, clear and no matches. Reviewed screenshots of the initial state, Cyberpunk and mixed results. Keyboard, Enter, sorting, page focus, reload, Back, Forward, invalid URL parameters and fallback to All passed. Blocked previews fell back to text and blocking the catalogue produced a working retry. All 444 indexed destinations and supplied thumbnails resolved locally. A local Node run averaged under 1ms for matching, grouping, sorting and paginating the query “a” over 500 iterations, excluding rendering. Other browser engines and assistive technologies were not tested.
+
+Search refinements passed at the same six widths in Chrome. Amiga returned seven matches, one design language and two essays with highlighted body excerpts. Checked 220×110 Journal artwork, the 720px row limit, weight 500, accented matching and retention of the Dark mode description for a title match. Reviewed desktop and phone screenshots. After an initial reload timeout, the isolated history check and the full run both passed with a larger local test server connection queue.
+
+At 390 and 1440px in Chrome, clicked an Amiga thumbnail in each of the five filters and verified the destination matched its title. Tab from Sort reached the first title directly. A blocked image removed its thumbnail link and retained the title link.

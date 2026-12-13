@@ -1,2 +1,60 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Search — Interfaces</title><meta name="description" content="An independent exploration of visual languages and digital culture."><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/site.css"><script defer src="assets/catalog.js"></script><script defer src="assets/routes.js"></script><script defer src="assets/site.js"></script></head><body data-prefix="" class="page-utility browse"><a class="skip" href="#main">Skip to content</a><!-- publication-header -->
-<div class="shell"><main id="main" class="page"><header class="intro"><h1>Search</h1></header><div class="toolbar"><label>Search the collection<input id="global-search" type="search" placeholder="Style, application, component or essay" autofocus></label></div><p id="search-count" role="status" class="status"></p><div id="search-results"></div><noscript>Browse the <a href="styles.html">collection</a> or <a href="journal.html">journal</a> without JavaScript.</noscript></main><footer><span>Interfaces — Independent design publication</span><span><a href="about.html">About &amp; methodology</a> · <a href="collections.html">Collections</a> · <a href="timeline.html">Timeline</a> · <a href="specimens.html">Components</a> · <a href="README.md">Project files</a></span></footer></div></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Search — Interfaces</title>
+<meta name="description" content="Search the Interfaces catalogue, working specimens, design systems and Journal.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/search.css">
+<script defer src="assets/catalog.js"></script>
+<script defer src="assets/routes.js"></script>
+<script defer src="assets/search-index.js"></script>
+<script defer src="assets/search.js"></script>
+</head>
+<body data-prefix="" class="page-utility browse">
+<a class="skip" href="#main">Skip to content</a>
+<!-- publication-header -->
+<div class="shell">
+<main id="main" class="page search-page">
+  <h1>Search</h1>
+  <form role="search" hidden>
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+         stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+      <circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/>
+    </svg>
+    <input id="global-search" name="q" type="search" aria-label="Search the collection"
+           placeholder="Search styles, applications, articles…" autocomplete="off">
+    <button id="clear-search" type="button" aria-label="Clear search" hidden>
+      <svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+        <path d="M2 2l12 12M14 2L2 14"/>
+      </svg>
+    </button>
+  </form>
+  <div id="search-start" hidden>
+    <p>Search across design languages, application specimens, design systems and Journal articles.</p>
+    <h2 class="search-label">Example searches</h2>
+    <div id="search-examples">
+      <a href="?q=Modernism">Modernism</a>
+      <a href="?q=Amiga">Amiga</a>
+      <a href="?q=Science+fiction">Science fiction</a>
+      <a href="?q=Typography">Typography</a>
+      <a href="?q=Olivetti">Olivetti</a>
+      <a href="?q=Minimalism">Minimalism</a>
+    </div>
+  </div>
+  <div id="search-region" hidden>
+    <div id="search-filters" role="group" aria-label="Filter search results"></div>
+    <div class="search-tools">
+      <p id="search-count" role="status" tabindex="-1"></p>
+      <select id="search-sort" aria-label="Sort results"></select>
+    </div>
+    <div id="search-results"></div>
+    <nav id="search-pages" aria-label="Search result pages" hidden></nav>
+    <aside id="search-related" hidden></aside>
+  </div>
+  <p id="search-error" role="alert" hidden>The search index could not be loaded. <a href="search.html">Try again</a></p>
+  <noscript>Browse the <a href="styles.html">collection</a> or <a href="journal.html">journal</a> without JavaScript.</noscript>
+</main>
+<footer><span>Interfaces — Independent design publication</span><span><a href="about.html">About &amp; methodology</a> · <a href="collections.html">Collections</a> · <a href="timeline.html">Timeline</a> · <a href="specimens.html">Components</a> · <a href="README.md">Project files</a></span></footer></div></body></html>

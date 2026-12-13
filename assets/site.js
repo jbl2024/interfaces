@@ -1,4 +1,4 @@
-/* Publication orchestration: collection, showroom, laboratory, search.
+/* Publication orchestration: collection, showroom and laboratory.
    Navigation state lives in the URL: pushState for discrete changes (app, style,
    filters, view, sort, pane), replaceState for search text and normalisation.
    popstate re-applies state without writing new history entries. */
@@ -423,40 +423,6 @@ if ($('component-grid')) {
   ['component-select', 'component-style'].forEach(id => $(id).onchange = update);
   window.addEventListener('popstate', update);
   update(); specBooted = true;
-}
-
-/* ---------- Search (search.html) ---------- */
-if ($('global-search')) {
-  const field = $('global-search'), results = $('search-results');
-  const order = ['Style', 'Application', 'Component', 'Journal', 'Reference'];
-  function search() {
-    const term = field.value.trim().toLowerCase(), words = term.split(/\s+/).filter(Boolean);
-    const hits = C.search.filter(x => words.every(w => (x.title + ' ' + x.kind + ' ' + x.description + ' ' + (x.aliases || '')).toLowerCase().includes(w)));
-    results.replaceChildren();
-    $('search-count').textContent = hits.length + ' results';
-    const groups = new Map();
-    hits.forEach(h => { if (!groups.has(h.kind)) groups.set(h.kind, []); groups.get(h.kind).push(h); });
-    order.forEach(kind => {
-      const list = groups.get(kind); if (!list) return;
-      const sec = document.createElement('section'); sec.className = 'search-group';
-      const h = document.createElement('h2'); h.textContent = kind + 's'; sec.append(h);
-      list.slice(0, 50).forEach(hit => {
-        const a = document.createElement('article'); a.className = 'search-result';
-        const k = document.createElement('p'); k.className = 'meta'; k.textContent = hit.kind;
-        const h2 = document.createElement('h3'), link = document.createElement('a');
-        link.href = hit.url; link.textContent = hit.title; h2.append(link);
-        const p = document.createElement('p'); p.textContent = hit.description.slice(0, 240) + (hit.description.length > 240 ? '…' : '');
-        a.append(k, h2, p); sec.append(a);
-      });
-      results.append(sec);
-    });
-    if (!hits.length) { const p = document.createElement('p'); p.textContent = 'No matches. Try a broader term, e.g. “Minitel”, “Rams” or “3.1”.'; results.append(p); }
-    setURL({ q: field.value }, true);
-  }
-  field.value = P().get('q') || '';
-  field.addEventListener('input', search);
-  window.addEventListener('popstate', () => { field.value = P().get('q') || ''; search(); });
-  search();
 }
 
 /* ---------- Monograph back link from a validated return context ---------- */

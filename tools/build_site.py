@@ -149,14 +149,20 @@ def render(root, templates, meta, source, apps, number):
 
 def search_entries(meta, apps):
     key, name = meta['id'], meta['name']
-    yield dict(title=name, kind='Style', description=meta.get('searchDescriptions', {}).get('style', meta['tag']),
+    descriptions = meta.get('searchDescriptions', {})
+    yield dict(title=name, kind='Style', type='style', styleId=key,
+               description=descriptions.get('style', meta['tag']),
                url=f'styles/{key}.html', aliases=meta['aliases'])
     for app, (label, _) in apps.items():
-        default = (f'{name} renders all twelve component categories together on a single page.'
-                   if app == 'system' else meta['translation'])
-        entry = dict(title=f'{label} / {name}', kind='Application',
-                     description=meta.get('searchDescriptions', {}).get(app, default),
+        system = app == 'system'
+        entry = dict(title=f'{label} / {name}', kind='Design System' if system else 'Application',
+                     type='design-system' if system else 'application', styleId=key, applicationId=app,
                      url=f'showroom/{app}-{key}.html')
+        # Shared translations describe the whole suite, not a match for each specimen.
+        text = descriptions.get(app)
+        if text and all(text != descriptions.get(other) and apps[other][0] not in text
+                        for other in apps if other != app):
+            entry['description'] = text
         if 'applicationAliases' in meta:
             entry['aliases'] = meta['applicationAliases']
         yield entry

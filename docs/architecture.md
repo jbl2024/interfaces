@@ -16,7 +16,9 @@ assets/site.css         # editorial design system
 assets/specimen.css     # isolated style rules and tokens
 assets/catalog.js       # generated catalogue, dnaMeta and local search index
 assets/routes.js        # shared route builders and validated return-context helpers (window.InterfacesRoutes)
-assets/site.js          # discovery, showroom, laboratory and search orchestration
+assets/site.js          # discovery, showroom and laboratory orchestration
+assets/search-index.js  # catalogue matching, ranking, grouping and pagination
+assets/search.js        # search page rendering and URL state
 assets/apps.js          # deterministic fixtures, domain actions, visual renderers
 assets/*.svg            # original graphic plates
 assets/previews/        # static captured application previews (see tools/)
@@ -199,3 +201,11 @@ All five entries load `assets/clinical-futurism.css` last. Dedicated renderers p
 ## Journal sources, publication dates and stable routes (12 December 2026)
 
 Each essay is a Markdown source at `content/journal/<slug>/article.md` with Obsidian-style properties in a leading `---` block: `title`, `description`, optional `lede` (defaults to `description`), `category`, `published` (bare ISO date), optional `legacy` alias file name, optional `aliases` search keywords, and optional `hero`/`heroAlt`/`heroCaption` for a hero image stored in `assets/journal/<published>-<slug>/`. The body is Markdown prose; figures, comparison/collection blocks and the editorial note remain raw HTML blocks. `tools/build_journal.py`, called by `tools/build_site.py` during `make generate`/`make check`, renders `templates/journal.html.tmpl` into `dist/journal/<published>-<slug>.html`, optional legacy refresh aliases, the newest-first cards in `journal.html`, the two newest promoted cards in `index.html`, and the Journal entries of `assets/catalog.js`. Canonical pages and asset directories share `YYYY-MM-DD-slug`. Legacy aliases retain content/navigation when refresh is disabled and are marked noindex; `tools/make_sitemap.py` excludes them. Dates come from first committed dates for the original essays (8/9 December); the Dark Mode essay is dated 12 December. Editing an essay does not automatically change its publication date or URL.
+
+## Catalogue search
+
+The build adds `type`, `styleId` and, for specimens, `applicationId` to search records. The public application ID `system` maps to the `design-system` filter. Journal entries include category, publication date, optional illustration and searchable essay text extracted before inserting the page shell. Canonical URLs identify documents. Previews and contextual monograph links use InterfacesRoutes.
+
+Search requires every query token and scores each token once, giving titles priority over aliases, metadata, descriptions and essay text. Counts precede filtering. All ranks each style by its strongest match, keeps Journal articles in a separate section and paginates the combined list in batches of 20. The other filters paginate individual records. Legacy component and reference links appear separately under Related references.
+
+Search URLs use `q`, `type` (style, application, design-system, article), `sort` (az, za or newest, oldest for articles) and `page`. Default values are omitted. Typing replaces the URL, explicit actions push a new entry, and history traversal restores controls without writing to history.
