@@ -8,7 +8,7 @@ Use `make serve` for a live preview. The Swiss layout in `templates/monograph.ht
 - Use relative links such as `[Swiss Style](swiss.html)` under Related languages. Under References & further reading, use descriptive external Markdown links. The generator extracts these relationships and sources for the catalogue.
 - Put the title, classification, period, revision date, palette, scores, typography, aliases and paired guidance in `metadata.json`. Leave the Do & do not and Visual DNA headings in Markdown. Their tables come from metadata. Optional `searchDescriptions` override the generated search summaries.
 - Edit `content/catalog.json` for style order, shared app names, DNA review history and non-style search entries. The browser continues to use the generated `assets/catalog.js`.
-- Run `make generate` and `make test` before committing sources together with the regenerated `assets/catalog.js`. The local preview and production Docker build always read the sources and write `dist/`; generated `styles/` and `journal/` pages are not committed, so serve `dist/` rather than the checkout.
+- Run `make generate` and `make test` before committing sources together with the regenerated `assets/catalog.js` and the specimen snapshots assembled from `src/` (`assets/apps.js`, the three shared stylesheets, `assets/<id>.css`). The local preview and production Docker build always read the sources and write `dist/`; generated `styles/` and `journal/` pages are not committed, so serve `dist/` rather than the checkout.
 
 ## Add a style
 
