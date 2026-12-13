@@ -1,63 +1,247 @@
+"""Optional browser smoke tests. Run with Python + Playwright + Chromium.
+
+The specimens share an action contract, not a presentation: controls carry
+data-action/data-value/data-field attributes (apps.js), fixtures are fixed, and
+comparison panes sync through interfaces:action messages. These checks therefore
+drive that contract over real HTTP pages (so self-hosted fonts load) and assert
+outcomes — pressed state, visible close buttons, row counts, readout text — never
+style-specific classes or button labels. Dedicated renderers may look entirely
+different and still pass.
+
+Run from the project root:  python tests/inline_smoke.py
+"""
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 from bs4 import BeautifulSoup
-from urllib.parse import urlsplit,unquote
-R=Path(__file__).resolve().parents[1]; failures=[]; count=0
-import json
-STYLES=[s['id'] for s in json.loads((R/'assets/catalog.js').read_text().split(' = ',1)[1].rstrip(';\n'))['styles']]
-for f in R.rglob('*.html'):
- soup=BeautifulSoup(f.read_text(),'html.parser')
- for el in soup.find_all(['a','link','script','img','iframe']):
-  u=el.get('href') or el.get('src');
-  if not u:continue
-  q=urlsplit(u)
-  if q.scheme or not q.path:continue
-  if not (f.parent/unquote(q.path)).exists():failures.append((str(f.relative_to(R)),u))
-  count+=1
-assert not failures,failures
-print(f'PASS: {count} local asset and navigation references across {len(list(R.rglob("*.html")))} HTML files')
+from urllib.parse import urlsplit, unquote
+from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
+from threading import Thread
+from functools import partial
+import json, re, shutil, sys
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+from tools import build_site
+
+STYLES = [s['id'] for s in json.loads((ROOT/'assets/catalog.js').read_text().split(' = ', 1)[1].rstrip(';\n'))['styles']]
+GENERATED = set(build_site.generate())  # published under dist/ only; not in a fresh checkout
+
+# Phase 1: every local reference in a source HTML file resolves (generated pages are
+# built into dist/ at publish time, so references to them are skipped here).
+failures = []; count = 0
+for f in ROOT.rglob('*.html'):
+    if 'dist' in f.relative_to(ROOT).parts[:1]:
+        continue
+    soup = BeautifulSoup(f.read_text(), 'html.parser')
+    for el in soup.find_all(['a', 'link', 'script', 'img', 'iframe']):
+        u = el.get('href') or el.get('src')
+        if not u:
+            continue
+        q = urlsplit(u)
+        if q.scheme or not q.path:
+            continue
+        rel = (f.parent / unquote(q.path)).resolve().relative_to(ROOT).as_posix()
+        if rel in GENERATED:
+            continue
+        count += 1
+        if not (f.parent / unquote(q.path)).exists():
+            failures.append((str(f.relative_to(ROOT)), u))
+assert not failures, failures
+print(f'PASS: {count} local asset and navigation references across source HTML files')
+
+
+class Quiet(SimpleHTTPRequestHandler):
+    def log_message(self, *a): pass
+
+
+server = ThreadingHTTPServer(('127.0.0.1', 0), partial(Quiet, directory=str(ROOT)))
+Thread(target=server.serve_forever, daemon=True).start()
+base = f'http://127.0.0.1:{server.server_port}'
+
+
+def first(page, sel):
+    loc = page.locator(sel)
+    assert loc.count() >= 1, f'missing {sel}'
+    return loc.first
+
+
+def act(page, action, value=''):
+    """Drive one shared action: click the visible control when the style renders
+    one, otherwise use the interfaces:action sync protocol (same handler as the
+    laboratory uses) so every dedicated renderer is covered uniformly."""
+    sel = f'[data-action={action}]' + (f'[data-value={value}]' if value else '')
+    loc = page.locator(sel)
+    if loc.count() and loc.first.is_visible():
+        loc.first.click()
+    elif action == 'units' and page.locator('[data-aqua-unit=f]').count():
+        page.locator('[data-aqua-unit=f]').check()
+    elif action == 'alerts' and page.locator('[data-aqua-notice]').count():
+        cb = page.locator('[data-aqua-notice]')
+        (cb.uncheck() if cb.is_checked() else cb.check())
+    else:
+        page.evaluate(
+            "window.dispatchEvent(new MessageEvent('message',{data:{type:'interfaces:action',"
+            "action:'%s',value:'%s'},origin:location.origin,source:window}))" % (action, value))
+    page.wait_for_timeout(150)
+
+
+def pulse_journey(page, s):
+    page.goto(base + f'/showroom/pulse-{s}.html')
+    page.locator('#app, main').first.wait_for()
+    page.wait_for_timeout(150)
+    # apps.js specimens render into #app; a self-contained supplied page (e.g.
+    # atompunk) has no #app and speaks the same protocol from <body>.
+    scope = page.locator('#app') if page.locator('#app > *').count() else page.locator('body')
+    initial = scope.inner_text()
+    before_html = scope.inner_html()
+    act(page, 'units', 'f')
+    if page.locator('[data-action=units][data-value=f]').count():
+        assert first(page, '[data-action=units][data-value=f]').get_attribute('aria-pressed') == 'true'
+    assert scope.inner_html() != before_html, 'units action changed nothing observable'
+    act(page, 'range', 'week')
+    if page.locator('[data-action=range][data-value=week]').count():
+        assert first(page, '[data-action=range][data-value=week]').get_attribute('aria-pressed') == 'true'
+    before_html = scope.inner_html()
+    act(page, 'alerts')
+    assert scope.inner_html() != before_html, 'alerts toggle changed nothing observable'
+    act(page, 'reset')
+    if page.locator('[data-action=units][data-value=c]').count():
+        assert first(page, '[data-action=units][data-value=c]').get_attribute('aria-pressed') == 'true'
+    assert scope.inner_text() == initial, 'reset did not restore the initial render'
+
+
+def record_count(page):
+    """Records are list rows with select buttons, or — in the card-stack
+    composition — card-index buttons. Both are the shared contract."""
+    return page.locator('[data-action=select]').count() + page.locator('.card-index-btn').count()
+
+
+def archive_journey(page, s):
+    page.goto(base + f'/showroom/archive-{s}.html')
+    first(page, '[data-field=query]').fill('domestic')
+    page.wait_for_timeout(150)
+    assert record_count(page) == 1, 'query did not narrow to one record'
+    sel = page.locator('[data-action=select]')
+    if sel.count():
+        sel.first.click()
+        assert first(page, '[data-action=close]').is_visible(), 'select did not open a record'
+        first(page, '[data-action=close]').click()
+    first(page, '[data-action=save]').click()
+    assert first(page, '[data-action=save]').get_attribute('aria-pressed') == 'true'
+    first(page, '[data-action=savedOnly]').click()
+    assert record_count(page) == 1, 'saved filter lost the record'
+
+
+def daily_journey(page, s):
+    page.goto(base + f'/showroom/daily-{s}.html')
+    assert record_count(page) == 4, 'edition does not list four stories'
+    sel = page.locator('[data-action=select]')
+    if sel.count():
+        sel.first.click()
+        assert first(page, '[data-action=close]').is_visible(), 'select did not open a story'
+        first(page, '[data-action=close]').click()
+        assert record_count(page) == 4, 'close did not return to the edition'
+    else:
+        page.locator('.card-index-btn[data-value="1"]').click()
+        page.wait_for_timeout(150)
+        assert 'card 2 of 4' in page.locator('.card-count').inner_text().lower(), 'card navigation did not change the current card'
+    first(page, '[data-action=save]').click()
+    assert first(page, '[data-action=save]').get_attribute('aria-pressed') == 'true'
+
+
+def component_check(c, sc, page):
+    st = sc.locator('.demo-status')
+    def status():
+        return st.inner_text().lower()  # some styles render status text in CSS uppercase
+    if c == 'button':
+        first(page, '.component-demo [data-demo=action]').click()
+        assert 'completed' in status()
+    elif c == 'input':
+        sc.locator('input').fill('Ada')
+        first(page, '.component-demo .demo-form button').click()
+        assert 'valid' in status()
+    elif c == 'select':
+        sc.locator('select').select_option('Culture')
+        assert 'culture' in status()
+    elif c == 'toggle':
+        sc.locator('input[type=checkbox]').check()
+        assert 'on.' in status()
+    elif c == 'navigation':
+        sc.get_by_role('button', name='Settings').click()
+        assert 'settings' in status()
+    elif c == 'table':
+        sc.locator('.demo-sort').click()
+        assert 'descending' in status()
+    elif c == 'alert':
+        first(page, '.component-demo [data-demo=dismiss]').click()
+        assert not sc.locator('.demo-alert').is_visible()
+        first(page, '.component-demo [data-demo=restore]').click()
+        assert sc.locator('.demo-alert').is_visible()
+    elif c == 'dialog':
+        first(page, '.component-demo [data-demo=open]').click()
+        assert sc.locator('dialog').is_visible()
+        sc.locator('dialog button').click()
+        assert not sc.locator('dialog').is_visible()
+    elif c == 'progress':
+        sc.locator('input[type=range]').fill('70')
+        assert '70%' in status()
+    elif c == 'badge':
+        assert sc.get_by_text(re.compile('published', re.I)).first.is_visible()
+    elif c == 'accordion':
+        sc.locator('summary').first.click()
+        assert sc.locator('details').first.get_attribute('open') is not None
+    elif c == 'search':
+        sc.locator('input[type=search]').fill('atlas')
+        assert status() == '1 results'
+
+
 with sync_playwright() as p:
- b=p.chromium.launch(executable_path=__import__('shutil').which('chromium') or __import__('shutil').which('google-chrome'),args=['--no-sandbox']);page=b.new_page(viewport={'width':1440,'height':1000});page.set_default_timeout(2500);errors=[];page.on('pageerror',lambda e: errors.append(str(e)))
- css=(R/'assets/specimen.css').read_text()+(R/'assets/studies.css').read_text()+(R/'assets/retro.css').read_text();profiles=(R/'assets/study-profiles.js').read_text();js=(R/'assets/apps.js').read_text();sitecss=(R/'assets/site.css').read_text();catalog=(R/'assets/catalog.js').read_text();sitejs=(R/'assets/site.js').read_text();
- def setup(style,app,component='button'):
-  # Replace location query access only in test harness; normal entry points use URLSearchParams.
-  profile=json.loads(profiles.split(' = ',1)[1].rstrip(';\n')).get(style)
-  classes=style+(' study composition-'+profile['layout'] if profile else '')
-  script=js.replace("new URLSearchParams(location.search).get('component')||'button'",repr(component))
-  page.set_content(f'<html lang="en"><head><style>{css}</style></head><body data-style="{style}" class="{classes}" data-app="{app}"><main id="app" class="wrap"></main><script>{profiles}</script><script>{script}</script></body></html>')
- def press(label):page.get_by_role('button',name=label,exact=True).click()
- for s in STYLES:
-  setup(s,'pulse');press('°F');assert '54°F' in page.locator('.metric').inner_text();press('Week');assert 'Week sample' in page.locator('.energy').inner_text();press('Hide travel notice');assert not page.get_by_text('Rail service: 15-minute delay (simulation).').count();press('Reset');assert '12°C' in page.locator('.metric').inner_text()
-  setup(s,'archive');page.locator('[data-field=query]').fill('domestic');assert page.locator('.data-row').count()==1;press('The domestic machine');assert page.locator('.detail').is_visible();press('Save');assert page.get_by_role('button',name='Saved ✓',exact=True).is_visible();press('Show saved');assert page.locator('.data-row').count()==1
-  setup(s,'daily');press('A new life for the public library');assert page.locator('.article-body').is_visible();press('Back to edition');assert page.locator('.article-list article').count()==4;press('Reset')
-  for c in ['button','input','select','toggle','navigation','table','alert','dialog','progress','badge','accordion','search']:
-   setup(s,'component',c)
-   if c=='button':press('Continue');assert 'completed' in page.locator('#demo-status').inner_text()
-   if c=='input':page.locator('input').fill('Ada');press('Submit');assert 'Valid' in page.locator('#demo-status').inner_text()
-   if c=='select':page.locator('select').select_option('Culture');assert 'Culture' in page.locator('#demo-status').inner_text()
-   if c=='toggle':page.locator('input').check();assert 'on.' in page.locator('#demo-status').inner_text()
-   if c=='navigation':press('Settings');assert 'Settings' in page.locator('#demo-status').inner_text()
-   if c=='table':press('Sort by year ↕');assert 'Index' in page.locator('tbody tr').first.inner_text()
-   if c=='alert':press('Dismiss');assert not page.locator('#demo-alert').is_visible();press('Restore notice');assert page.locator('#demo-alert').is_visible()
-   if c=='dialog':press('Open dialog');assert page.locator('dialog').is_visible();press('Close');assert not page.locator('dialog').is_visible()
-   if c=='progress':page.locator('#demo-range').fill('70');assert '70%' in page.locator('#demo-status').inner_text()
-   if c=='badge':assert page.get_by_text('Published',exact=True).is_visible()
-   if c=='accordion':page.locator('summary').first.click();assert page.locator('details').first.get_attribute('open') is not None
-   if c=='search':page.locator('#demo-search').fill('atlas');assert page.locator('#demo-status').inner_text()=='1 results'
-  print('PASS application and component interactions:',s)
- def load_site(file):
-  soup=BeautifulSoup((R/file).read_text(),'html.parser');
-  for el in soup.find_all(['script','link']):el.decompose()
-  for im in soup.find_all('img'):
-   import base64
-   src=im.get('src','');f=R/src
-   if f.exists():im['src']='data:image/svg+xml;base64,'+base64.b64encode(f.read_bytes()).decode()
-  page.set_content(str(soup)+f'<style>{sitecss}</style><script>{catalog}</script><script>{sitejs}</script>')
- load_site('styles.html');page.locator('#style-search').fill('Swiss');assert page.locator('#style-count').inner_text()=='1 style';load_site('search.html');page.locator('#global-search').fill('Giscardpunk');assert page.locator('#search-results article').count()>0
- load_site('index.html');page.set_viewport_size({'width':390,'height':844});load_site('index.html');assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+1');
- for s in STYLES:
-  for a in ['pulse','archive','daily']:
-   setup(s,a);assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+1'),(s,a,page.evaluate('document.documentElement.scrollWidth'))
- assert not errors,errors
- print('PASS catalogue, search, responsive mobile overflow, JS errors check')
- b.close()
+    browser = p.chromium.launch(executable_path=shutil.which('chromium') or shutil.which('google-chrome'), args=['--no-sandbox'])
+    page = browser.new_page(viewport={'width': 1440, 'height': 1000})
+    page.set_default_timeout(4000)
+    errors = []
+    page.on('pageerror', lambda e: errors.append(str(e)))
+
+    for s in STYLES:
+        pulse_journey(page, s)
+        archive_journey(page, s)
+        daily_journey(page, s)
+        for c in ['button', 'input', 'select', 'toggle', 'navigation', 'table', 'alert', 'dialog', 'progress', 'badge', 'accordion', 'search']:
+            page.goto(base + f'/showroom/component-{s}.html?component={c}')
+            sc = page.locator('.component-demo')
+            sc.wait_for()
+            component_check(c, sc, page)
+        page.set_viewport_size({'width': 390, 'height': 844})
+        for a in ['pulse', 'archive', 'daily']:
+            page.goto(f'{base}/showroom/{a}-{s}.html')
+            w = page.evaluate('document.documentElement.scrollWidth')
+            assert w <= 391, (s, a, w)
+        page.set_viewport_size({'width': 1440, 'height': 1000})
+        print('PASS application, component and responsive checks:', s, flush=True)
+
+    # Comparison panes stay in sync through the action contract.
+    page.goto(base + '/laboratory.html?app=pulse&left=swiss&right=skeuo')
+    left = page.frame_locator('#left-frame'); right = page.frame_locator('#right-frame')
+    left.locator('[data-action=units][data-value=f]').first.click()
+    right.get_by_text('54°F', exact=False).first.wait_for()
+    print('PASS laboratory synchronisation')
+
+    page.goto(base + '/specimens.html?component=dialog&style=swiss')
+    frame = page.frame_locator('.spec-card[data-style=swiss] iframe')
+    frame.get_by_role('button', name='Open dialog').click()
+    assert frame.locator('dialog').is_visible()
+    frame.get_by_role('button', name='Close').click()
+    assert not frame.locator('dialog').is_visible()
+    print('PASS embedded component specimen')
+
+    # Publication pages over the same HTTP server.
+    page.goto(base + '/styles.html'); page.locator('#style-search').fill('Swiss'); assert page.locator('#style-count').inner_text() == '1 style'
+    page.goto(base + '/search.html?q=Giscardpunk'); assert page.locator('#search-results article').count() > 0
+    page.set_viewport_size({'width': 390, 'height': 844})
+    page.goto(base + '/index.html'); assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+1')
+    page.set_viewport_size({'width': 1440, 'height': 1000})
+    assert not errors, errors
+    print('PASS catalogue, search, responsive mobile overflow, JS errors check')
+    browser.close()
+server.shutdown()
+print('ALL PASS')
