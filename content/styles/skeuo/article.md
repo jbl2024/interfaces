@@ -18,7 +18,7 @@ Raised keys depress when pressed; selected keys stay recessed. A native checkbox
 
 ## Digital translation {#digital-translation-5}
 
-Pulse pairs a glazed Celsius meter with a recessed energy display in a wooden case. Archive places searchable index cards in a metal drawer beside a ruled record slip. The Daily uses a bound paper folio and bookmark-like save buttons, without page-turn effects.
+Pulse is a wooden domestic console: a screwed brushed-metal faceplate carries a glazed brass-rimmed Celsius dial, a recessed segmented LCD with a seven-segment counter and a bank of annunciator lamps. Archive is a card-catalogue cabinet: a query tray above an index drawer of cream cards, with the selected record read on an inspection slip. The Daily is a gazette folio: a control tray above a ruled reading sheet of line-illustrated stories with bookmark keys. The Design System is an instrument panel of twelve screwed-in component modules. Every specimen keeps the same tasks and fictional data; only the physical composition differs.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
