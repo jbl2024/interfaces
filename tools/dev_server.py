@@ -12,7 +12,7 @@ from threading import Event, Thread
 from urllib.parse import urlsplit
 
 REVISION_PATH = "/__interfaces_dev_revision"
-WATCH_DIRS = ("assets", "content", "templates", "journal", "showroom", "docs")
+WATCH_DIRS = ("assets", "content", "templates", "showroom", "docs")
 
 
 def revision(root):

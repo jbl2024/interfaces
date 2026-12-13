@@ -4,7 +4,7 @@ An independent digital publication and functional design laboratory. Same functi
 
 ## Open the website
 
-Extract the entire archive and open `index.html` in a modern browser. No installation, build, database, network API or backend is required. JavaScript is needed for interactive specimens and discovery tools; editorial content is ordinary HTML. Keep the directory structure intact.
+Build the site once with `make dist` (or `make generate`), then serve `dist/` — for example with `make serve` (Docker Compose) or any static file server pointed at `dist/`. No database, network API or backend is required. The checkout itself is a source tree: generated `styles/` and `journal/` pages exist only in `dist/`, so open the built site, not the repo root. JavaScript is needed for interactive specimens and discovery tools; editorial content is ordinary HTML. Keep the directory structure intact.
 
 Alternatively run the site locally with Docker Compose and Make:
 
@@ -29,8 +29,8 @@ Open `http://localhost:8000/`. This is optional; the server does not run applica
 | `make style-previews STYLE=paper-clock` | Capture the four applications for a draft or registered design. |
 | `make add-style STYLE=paper-clock` | Register a finished draft locally after staging and testing it. |
 | `make dist` | Generate the standalone site in `dist/` using local uv. |
-| `make generate` | Also update the committed monographs and catalogue for direct file opening. |
-| `make check` | Validate publication sources and detect stale committed outputs. |
+| `make generate` | Rebuild `dist/` and refresh the committed catalogue (`assets/catalog.js`). |
+| `make check` | Validate publication sources and the committed catalogue snapshot. |
 | `make test` | Run the publication check and regression suite. |
 
 Design commands and the last four commands require local uv. Preview capture and registration also require Chrome or Chromium and macOS `sips` for canonical sizing. The generated `dist/` tree is disposable and excluded from Git. Keep original files outside it.
@@ -53,12 +53,12 @@ The Dockerfile builds the publication from source with the locked Python depende
 - A contact-sheet showroom: static captured previews of all 340 application specimens with Open and Compare links, a live stage, and a dense matrix view. Every specimen page has a static no-JavaScript fallback with a preview image and description.
 - Side-by-side comparison with named scenario presets, subsequent action synchronisation, swap, reset, viewport controls; grid overlay and left accent experiment in an Inspect panel; CSS token export.
 - Four original editorial essays, grouped local search with aliases, catalogue filtering, curated collection rooms, timeline and related-style links.
-- Static `sitemap.xml`, `robots.txt` and a useful `404.html`. Regenerate the sitemap with `python3 tools/make_sitemap.py` and the previews with `python3 tools/capture_previews.py` (development tools).
+- Static `sitemap.xml`, `robots.txt` and a useful `404.html`. Regenerate the sitemap with `uv run --locked python tools/make_sitemap.py` (after a dist build) and the previews with `python3 tools/capture_previews.py` (development tools).
 - Documentation for design, goals, architecture, editorial standards, contribution and testing.
 
 ## Start here for development
 
-Read `AGENTS.md`, `docs/goals.md`, `docs/design.md`, `docs/architecture.md` and `docs/editorial.md`. Edit `content/styles/<id>/article.md` and `metadata.json` for monographs. Edit `content/catalog.json` for catalogue order, application labels, assessment context and other search entries. Run `make generate` and `make test` before committing source changes together with `styles/*.html` and `assets/catalog.js`. See [the publishing workflow](docs/contributing.md). Other pages and specimens remain ordinary static files.
+Read `AGENTS.md`, `docs/goals.md`, `docs/design.md`, `docs/architecture.md` and `docs/editorial.md`. Edit `content/styles/<id>/article.md` and `metadata.json` for monographs. Edit `content/catalog.json` for catalogue order, application labels, assessment context and other search entries. Run `make generate` and `make test` before committing source changes together with `assets/catalog.js`; generated `styles/` and `journal/` pages are built into `dist/` only and served from there. See [the publishing workflow](docs/contributing.md). Other pages and specimens remain ordinary static files.
 
 ## Boundaries
 

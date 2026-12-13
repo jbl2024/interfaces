@@ -8,7 +8,7 @@ Use `make serve` for a live preview. The Swiss layout in `templates/monograph.ht
 - Use relative links such as `[Swiss Style](swiss.html)` under Related languages. Under References & further reading, use descriptive external Markdown links. The generator extracts these relationships and sources for the catalogue.
 - Put the title, classification, period, revision date, palette, scores, typography, aliases and paired guidance in `metadata.json`. Leave the Do & do not and Visual DNA headings in Markdown. Their tables come from metadata. Optional `searchDescriptions` override the generated search summaries.
 - Edit `content/catalog.json` for style order, shared app names, DNA review history and non-style search entries. The browser continues to use the generated `assets/catalog.js`.
-- Run `make generate` and `make test` before committing both sources and snapshots. The local preview and production Docker build always read the sources. The generated HTML and catalogue in the checkout allow offline browsing without a build.
+- Run `make generate` and `make test` before committing sources together with the regenerated `assets/catalog.js`. The local preview and production Docker build always read the sources and write `dist/`; generated `styles/` and `journal/` pages are not committed, so serve `dist/` rather than the checkout.
 
 ## Add a style
 
@@ -50,9 +50,9 @@ Only `key: value` lines are accepted (no inline comments); `legacy`, `aliases`, 
 
 The body is Markdown prose (headings, paragraphs, lists, links); figures, comparison/collection blocks and the editorial note stay as raw HTML blocks. Reference article images as `../assets/journal/YYYY-MM-DD-slug/...`. The publication date is fixed when published and fixes the URL `journal/YYYY-MM-DD-slug.html`; editing an article does not change its date or URL.
 
-Run `make generate` — it renders the essay page, its alias, the `journal.html` index cards, the two newest homepage cards and the catalogue search entries — then `python3 tools/make_sitemap.py`, and commit the generated `journal/*.html` with the source. No runtime JSON fetch or build is needed to read the site.
+Run `make generate` — it builds `dist/` (essay page, alias, `journal.html` index cards, the two newest homepage cards and the catalogue search entries) and refreshes `assets/catalog.js` — then `uv run --locked python tools/make_sitemap.py` (after the dist build, so lastmod dates come from `dist/`). Commit the source and `assets/catalog.js`; generated `journal/` pages stay in `dist/`. The served site needs no runtime JSON fetch or build.
 
-`legacy` creates a refresh alias with a complete static article fallback, `noindex,follow` and a relative canonical link. Aliases are excluded from the sitemap and catalogue. Keep old route files so bookmarks continue to open the article on static/file hosting. Keep image provenance beside the article assets, and record licences. The two newest essays are promoted on the homepage automatically. Keep the editorial shell unchanged.
+`legacy` creates a refresh alias with a complete static article fallback, `noindex,follow` and a relative canonical link. Aliases are excluded from the sitemap and catalogue. Keep old route files so bookmarks continue to open the article on the hosted site. Keep image provenance beside the article assets, and record licences. The two newest essays are promoted on the homepage automatically. Keep the editorial shell unchanged.
 
 ## Review checklist
 

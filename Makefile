@@ -13,8 +13,8 @@ help:
 	@echo "make build     Build the production image ($(IMAGE)) from source"
 	@echo "make down      Remove the Compose containers and network"
 	@echo "make dist      Generate the static publication in dist/ using uv"
-	@echo "make generate  Refresh dist/ and the committed HTML and catalogue using uv"
-	@echo "make check     Validate sources and check for stale generated files"
+	@echo "make generate  Refresh dist/ and the committed catalogue (assets/catalog.js) using uv"
+	@echo "make check     Validate sources and the committed catalogue snapshot"
 	@echo "make test      Run checks and the regression suite"
 	@echo 'make new-style STYLE=my-style NAME="My Style"  Create an unpublished design draft'
 	@echo 'make style-previews STYLE=my-style             Capture the four app previews'

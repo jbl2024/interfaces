@@ -15,9 +15,10 @@ images live in assets/journal/<published>-<slug>/ and are referenced with
 ../assets/journal/<published>-<slug>/ paths.
 
 tools/build_site.py calls generate() during make generate / make check:
-it writes journal/<published>-<slug>.html, optional legacy refresh aliases,
-the newest-first cards in journal.html, the two newest promoted cards in
-index.html and the Journal entries of the search catalogue. No runtime
+the outputs (journal/<published>-<slug>.html pages, optional legacy refresh
+aliases, the newest-first cards in journal.html, the two newest promoted
+cards in index.html and the Journal entries of the search catalogue) are
+written into dist/ only; the repo root keeps just the sources and shells. No runtime
 dependency or fetch.
 """
 import datetime
@@ -128,8 +129,8 @@ def generate(root, template):
     folders = root / 'content/journal'
     if not folders.is_dir():
         # Miniature checkouts (tests) without journal sources get no journal
-        # outputs; in the full tree a missing directory leaves journal/*.html
-        # stale and make check fails.
+        # outputs. Nothing journal-related is committed at the root anymore, so a
+        # missing directory is only visible as absent dist/journal pages.
         return {}, []
     pages = []
     used_urls = set()

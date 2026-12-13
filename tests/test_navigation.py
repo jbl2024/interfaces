@@ -15,10 +15,22 @@ import tempfile
 import unittest
 from urllib.parse import unquote, urlsplit
 
+from tools import build_site
+
 ROOT = Path(__file__).resolve().parents[1]
 CATALOG = json.loads((ROOT / 'assets/catalog.js').read_text().split(' = ', 1)[1].rstrip(';\n'))
 STYLE_IDS = [s['id'] for s in CATALOG['styles']]
 APPS = ['pulse', 'daily', 'archive', 'system']
+# Generated pages (styles/, journal/) are built into dist/ only; tests read
+# them from the generator. Root holds sources and hand-maintained shells.
+OUTPUTS = build_site.generate(ROOT)
+
+
+def all_pages():
+    pages = {p.relative_to(ROOT).as_posix(): p.read_text()
+             for p in ROOT.rglob('*.html') if 'dist' not in p.parts}
+    pages.update({k: v for k, v in OUTPUTS.items() if k.endswith('.html')})
+    return pages
 
 
 class Elements(HTMLParser):
@@ -31,9 +43,9 @@ class Elements(HTMLParser):
         self.elements.append((tag, dict(attrs)))
 
 
-def links_and_refs(page):
+def links_and_refs(text):
     out = []
-    for tag, attrs in Elements(page.read_text()).elements:
+    for tag, attrs in Elements(text).elements:
         for key in ['href', 'src']:
             if attrs.get(key):
                 out.append((tag, attrs[key]))
@@ -85,10 +97,9 @@ console.log('OK');
 
 class NavigationContractTests(unittest.TestCase):
     def test_no_stale_counts(self):
-        for page in ROOT.rglob('*.html'):
-            text = page.read_text()
+        for rel, text in all_pages().items():
             for stale in ['83 styles', '84 styles', '83 design', '84 design', '332 ', '336 ']:
-                self.assertNotIn(stale, text, f'{stale!r} in {page.relative_to(ROOT)}')
+                self.assertNotIn(stale, text, f'{stale!r} in {rel}')
 
     def test_showroom_cards_have_open_and_compare(self):
         sheet = (ROOT / 'showroom.html').read_text()
@@ -116,17 +127,17 @@ class NavigationContractTests(unittest.TestCase):
                 self.assertIn('rel="next"', src)
 
     def test_no_unsafe_return_in_static_links(self):
-        for page in ROOT.rglob('*.html'):
-            for _, url in links_and_refs(page):
+        for rel, text in all_pages().items():
+            for _, url in links_and_refs(text):
                 if 'return=' in url:
                     parsed = urlsplit(url)
-                    self.assertFalse(parsed.scheme or parsed.netloc, (page, url))
+                    self.assertFalse(parsed.scheme or parsed.netloc, (rel, url))
                     self.assertNotIn('javascript', url.lower())
 
     def test_monographs_visual_first(self):
         # Stage 06: specimen plates must precede the article in document order.
         for sid in STYLE_IDS:
-            src = (ROOT / f'styles/{sid}.html').read_text()
+            src = OUTPUTS[f'styles/{sid}.html']
             plates = src.find('specimen-plates')
             article = src.find('article-copy')
             self.assertGreater(plates, -1, sid)
@@ -145,9 +156,10 @@ class NavigationContractTests(unittest.TestCase):
             self.assertIn('browse', body, name)
         lab = (ROOT / 'laboratory.html').read_text()
         self.assertIn('workspace', re.search(r'<body[^>]*class="([^"]*)"', lab).group(1))
-        for page in list((ROOT / 'styles').glob('*.html')) + list((ROOT / 'journal').glob('*.html')) + [ROOT / 'about.html']:
-            body = re.search(r'<body[^>]*class="([^"]*)"', page.read_text()).group(1)
-            self.assertIn('reading', body, str(page))
+        reading = [rel for rel in OUTPUTS if rel.startswith(('styles/', 'journal/'))]
+        for rel in reading + ['about.html']:
+            body = re.search(r'<body[^>]*class="([^"]*)"', OUTPUTS.get(rel) or (ROOT / rel).read_text()).group(1)
+            self.assertIn('reading', body, rel)
 
     def test_lab_toolbar_contract(self):
         lab = (ROOT / 'laboratory.html').read_text()
@@ -163,12 +175,15 @@ class NavigationContractTests(unittest.TestCase):
             self.assertIn(f'id="{id_}"', primary, id_)
 
     def test_home_link_first_in_primary_nav(self):
-        for page in list(ROOT.glob('*.html')) + list((ROOT / 'styles').glob('*.html')) + list((ROOT / 'journal').glob('*.html')):
-            src = page.read_text()
+        # Editorial pages (root shells plus generated styles/ and journal/);
+        # standalone showroom specimens use the spec-nav instead.
+        pages = {p.relative_to(ROOT).as_posix(): p.read_text() for p in ROOT.glob('*.html')}
+        pages.update({k: v for k, v in OUTPUTS.items() if k.endswith('.html')})
+        for rel, src in pages.items():
             m = re.search(r'<nav class="nav" aria-label="Primary navigation">(<a [^>]*>[^<]*</a>)', src)
-            self.assertIsNotNone(m, str(page))
-            self.assertIn('>Home</a>', m.group(1), str(page))
-            if page.name == 'index.html':
+            self.assertIsNotNone(m, rel)
+            self.assertIn('>Home</a>', m.group(1), rel)
+            if rel == 'index.html':
                 self.assertIn('aria-current="page"', m.group(1))
 
 

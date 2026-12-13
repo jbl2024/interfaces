@@ -25,13 +25,13 @@ Use the repository Makefile. Run `make help` for the command list. A design uses
 ## Editing registered designs
 
 - Edit `content/styles/<id>/article.md` and `metadata.json`, the technical guide in `docs/styles/` and the implementation in `assets/` and `showroom/`. After registration, the draft is no longer an input. Use `make style-previews STYLE=<id>` to refresh canonical previews for a registered design.
-- Keep shared metadata in `content/catalog.json` and the Swiss layout in `templates/monograph.html.tmpl`; journal essays are Markdown sources in `content/journal/<slug>/article.md` rendered by `tools/build_journal.py` through `make generate`. Preserve existing section anchors. Run `make generate` and `make test` before committing source changes together with the generated `styles/*.html`, `journal/*.html` and `assets/catalog.js`. Do not hand-edit these snapshots or commit `dist/`.
+- Keep shared metadata in `content/catalog.json` and the Swiss layout in `templates/monograph.html.tmpl`; journal essays are Markdown sources in `content/journal/<slug>/article.md` rendered by `tools/build_journal.py` through `make generate`. Preserve existing section anchors. Run `make generate` and `make test` before committing source changes together with the regenerated `assets/catalog.js`. Generated `styles/` and `journal/` pages are built into `dist/` only — never commit them or `dist/`; the repo root is a source tree, not the served site.
 - `make serve` generates and watches `dist/`. `make build` and `make run` use the production Dockerfile. The approved Python and uv tools run at build time only.
 
 ## Non-negotiable constraints
 
 1. Static HTML, native CSS and ordinary JavaScript. No build step, framework, backend, package manager or external runtime dependency without an explicit decision from the project owner.
-2. All editorial pages must remain readable without JS. Interactive application specimens may require JS. All paths must work relative to the project root and from a subdirectory on static hosting. Do not fetch local JSON at runtime; support direct file opening.
+2. All editorial pages must remain readable without JS. Interactive application specimens may require JS. All published paths must work relative to the publication root (`dist/`, served by Docker/nginx) and from a subdirectory on static hosting. Do not fetch local JSON at runtime. Generated `styles/` and `journal/` pages exist only in `dist/`; standalone `showroom/` specimens also open directly from a checkout.
 3. English throughout. Use specific, economical editorial language. Do not invent historical facts, designers, references, statistics or claims of authenticity. Distinguish documented history from our interpretation.
 4. The editorial publication is monochrome, paper-like and typographically driven. Exhibits are allowed to be radically different; their styles must not leak into the publication.
 5. Share domain fixtures and action contracts, not a mandatory presentation structure. A style is more than colours, fonts and border radius. Preserve equivalent tasks and data across all interpretations.

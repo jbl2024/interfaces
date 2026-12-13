@@ -8,8 +8,27 @@ import unittest
 from urllib.parse import unquote, urlsplit
 import xml.etree.ElementTree as ET
 
+from tools import build_site, make_sitemap
+
 ROOT = Path(__file__).resolve().parents[1]
 CATALOG = json.loads((ROOT / 'assets/catalog.js').read_text().split(' = ', 1)[1].rstrip(';\n'))
+# Generated pages (styles/, journal/) are built into dist/ only; tests read
+# them from the generator. Root holds sources and hand-maintained shells.
+OUTPUTS = build_site.generate(ROOT)
+
+
+def all_pages():
+    pages = {p.relative_to(ROOT).as_posix(): p.read_text()
+             for p in ROOT.rglob('*.html') if 'dist' not in p.parts}
+    pages.update({k: v for k, v in OUTPUTS.items() if k.endswith('.html')})
+    return pages
+
+
+def editorial_pages():
+    """Root shells plus generated styles/ and journal/ pages (no showroom)."""
+    pages = {p.relative_to(ROOT).as_posix(): p.read_text() for p in ROOT.glob('*.html')}
+    pages.update({k: v for k, v in OUTPUTS.items() if k.endswith('.html')})
+    return pages
 
 
 class Elements(HTMLParser):
@@ -46,7 +65,7 @@ class CollectionTests(unittest.TestCase):
                     'Application translations', 'Limitations', 'Implementation acceptance',
                     'Visual DNA', 'Sources'], ident)
                 ET.parse(ROOT / f'assets/{ident}.svg')
-                source = (ROOT / f'styles/{ident}.html').read_text()
+                source = OUTPUTS[f'styles/{ident}.html']
                 for _, url in style['sources']:
                     self.assertIn(url.replace('&', '&amp;'), source)
                 elements = Elements(source).elements
@@ -54,9 +73,12 @@ class CollectionTests(unittest.TestCase):
                 self.assertEqual(sum(tag == 'th' and attrs.get('scope') == 'col' for tag, attrs in elements), 2)
 
     def test_local_references(self):
+        # Every local link must resolve either to a generated page (dist-only
+        # outputs) or to a real file in the source tree.
         failures = []
-        for page in ROOT.rglob('*.html'):
-            for tag, attrs in Elements(page.read_text()).elements:
+        for rel, text in all_pages().items():
+            base = ROOT / Path(rel).parent
+            for tag, attrs in Elements(text).elements:
                 for key in ['href', 'src']:
                     url = attrs.get(key)
                     if not url:
@@ -64,17 +86,16 @@ class CollectionTests(unittest.TestCase):
                     parsed = urlsplit(url)
                     if parsed.scheme or parsed.netloc or not parsed.path:
                         continue
-                    target = page.parent / unquote(parsed.path)
-                    if not target.exists():
-                        failures.append((str(page.relative_to(ROOT)), url))
+                    target = (base / unquote(parsed.path)).resolve().relative_to(ROOT).as_posix()
+                    if target not in OUTPUTS and not (ROOT / target).is_file():
+                        failures.append((rel, url))
         self.assertEqual(failures, [])
 
     def test_review_revision_assets(self):
         # Four-door navigation model on every editorial page.
-        for page in list(ROOT.glob('*.html')) + list((ROOT / 'styles').glob('*.html')) + list((ROOT / 'journal').glob('*.html')):
-            src = page.read_text()
+        for rel, src in editorial_pages().items():
             for label in ['Home', 'Collection', 'Showroom', 'Compare', 'Journal', 'Search']:
-                self.assertIn(f'>{label}</a>', src, msg=str(page))
+                self.assertIn(f'>{label}</a>', src, msg=rel)
         # DNA governance metadata.
         self.assertEqual(CATALOG['dnaMeta']['status'], 'provisional')
         self.assertEqual(CATALOG['dnaMeta']['version'], 1)
@@ -107,7 +128,7 @@ class CollectionTests(unittest.TestCase):
             self.assertIn('../assets/fonts/fonts.css', page_src)
         # Monograph live-specimen frames are scroll-free.
         for style in CATALOG['styles']:
-            mono = (ROOT / f'styles/{style["id"]}.html').read_text()
+            mono = OUTPUTS[f'styles/{style["id"]}.html']
             self.assertIn('scrolling="no"', mono)
             self.assertIn('../assets/site.js', mono)
             # clickable breadcrumb: Collection -> catalogue, label -> filtered catalogue
@@ -128,7 +149,7 @@ class CollectionTests(unittest.TestCase):
         lab = (ROOT / 'laboratory.html').read_text()
         self.assertIn('id="view-left"', lab)
         for style in CATALOG['styles'][:5] + CATALOG['styles'][-5:]:
-            mono = (ROOT / f'styles/{style["id"]}.html').read_text()
+            mono = OUTPUTS[f'styles/{style["id"]}.html']
             self.assertIn(f'previews/pulse-{style["id"]}.png', mono)
             self.assertIn('Revision', mono)
         # Specimen frames lazy-mount via data-src.
@@ -138,9 +159,8 @@ class CollectionTests(unittest.TestCase):
         self.assertTrue((ROOT / '404.html').is_file())
         self.assertIn('sitemap.xml', (ROOT / 'robots.txt').read_text())
         sitemap = (ROOT / 'sitemap.xml').read_text()
-        public_pages = list(ROOT.glob('*.html')) + list((ROOT / 'styles').glob('*.html')) + list((ROOT / 'journal').glob('*.html')) + list((ROOT / 'showroom').glob('*.html'))
-        html_count = len([p for p in public_pages if p.name != '404.html' and '<meta name="journal-alias"' not in p.read_text()])
-        self.assertEqual(sitemap.count('<url>'), html_count)
+        locs = [urlsplit(loc).path.lstrip('/') for loc in re.findall(r'<loc>([^<]+)</loc>', sitemap)]
+        self.assertEqual(sorted(locs), sorted(make_sitemap.routes(ROOT)))
 
     def test_every_style_is_discoverable(self):
         expected = {s['id'] for s in CATALOG['styles']}

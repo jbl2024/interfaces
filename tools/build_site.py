@@ -19,6 +19,10 @@ except ImportError:
 
 ROOT = Path(__file__).resolve().parents[1]
 PUBLIC_DIRS = ('assets', 'docs', 'showroom')
+# Generated pages (styles/, journal/) are built into dist/ only; the deployed
+# site is served from dist/ by Docker/nginx. Only the catalogue snapshot is
+# committed at the repo root (tests and search read it there).
+COMMITTED_OUTPUTS = ('assets/catalog.js',)
 PUBLIC_FILES = ('README.md', 'AGENTS.md', 'robots.txt', 'sitemap.xml')
 DIMENSIONS = {
     'structure': 'Structural rigidity', 'ornament': 'Ornamentation',
@@ -233,16 +237,14 @@ def build(root=ROOT, *, check=False, update=False):
                     rel = target.resolve().relative_to(root).as_posix()
                     require(rel in outputs or rel in files, f'{name}: broken link {url}')
     if check:
-        stale = [name for name, text in outputs.items()
-                 if not (root / name).exists() or (root / name).read_text() != text]
-        stale += [str(p) for p in (root / 'styles').glob('*.html') if f'styles/{p.name}' not in outputs]
-        stale += [str(p) for p in (root / 'journal').glob('*.html') if f'journal/{p.name}' not in outputs]
+        stale = [name for name in COMMITTED_OUTPUTS
+                 if not (root / name).exists() or (root / name).read_text() != outputs[name]]
         require(not stale, f'Run make generate. Stale outputs: {", ".join(stale)}')
         return
     dist = root / 'dist'
     for name, content in outputs.items():
         write(dist / name, content)
-        if update:
+        if update and name in COMMITTED_OUTPUTS:
             write(root / name, content)
     for name, src in files.items():
         dest = dist / name

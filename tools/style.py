@@ -32,8 +32,10 @@ def check_key(key):
 
 
 def targets(key, apps):
+    # styles/{key}.html is generated into dist/ by tools/build_site.py and is
+    # not a committed source, so it is not a protected target here.
     return [f'content/styles/{key}', f'docs/styles/{key}.md', f'assets/{key}.css',
-            f'assets/{key}.svg', f'styles/{key}.html',
+            f'assets/{key}.svg',
             *(f'showroom/{app}-{key}.html' for app in [*apps, 'component']),
             *(f'assets/previews/{app}-{key}.png' for app in apps)]
 
@@ -133,7 +135,9 @@ def indexes(stage, meta, catalog):
                              aliases if isinstance(aliases, str) else ' '.join(aliases)]).lower())
     selects = {'index': ['hero-left', 'hero-right'], 'showroom': ['style-select'],
                'laboratory': ['left-style', 'right-style'], 'specimens': ['component-style']}
-    for path in [*stage.glob('*.html'), *stage.glob('journal/*.html')]:
+    # Journal pages are generated from content/journal/; only root pages carry
+    # hand-maintained selects and indexes.
+    for path in stage.glob('*.html'):
         text = path.read_text()
         if path.parent == stage:
             for select in selects.get(path.stem, []):
@@ -203,7 +207,9 @@ def indexes(stage, meta, catalog):
 
 
 def checkout_files(stage):
-    for folder in ('assets', 'content', 'styles', 'showroom', 'docs', 'journal'):
+    # Generated styles/ and journal/ pages live only in stage/dist and are
+    # never written back to the repo root.
+    for folder in ('assets', 'content', 'showroom', 'docs'):
         yield from (path for path in (stage / folder).rglob('*') if path.is_file())
     yield from stage.glob('*.html')
     yield stage / 'sitemap.xml'
@@ -229,7 +235,7 @@ def apply_changes(root, stage, original):
 
 
 def stage_checkout(root, stage):
-    for folder in ('assets', 'content', 'templates', 'styles', 'showroom', 'docs', 'journal', 'tools', 'tests'):
+    for folder in ('assets', 'content', 'templates', 'showroom', 'docs', 'tools', 'tests'):
         shutil.copytree(root / folder, stage / folder, ignore=shutil.ignore_patterns('__pycache__', '.DS_Store'))
     for path in [*root.glob('*.html'), *(root / f for f in build_site.PUBLIC_FILES)]:
         shutil.copy2(path, stage / path.name)

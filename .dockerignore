@@ -7,8 +7,6 @@
 !robots.txt
 !assets/
 !assets/**
-!journal/
-!journal/**
 !showroom/
 !showroom/**
 !docs/
@@ -17,6 +15,9 @@
 !nginx/**
 !pyproject.toml
 !uv.lock
+# !tools/ re-includes the whole directory; the two file lines below document
+# the entry points, they do not restrict the set (build_journal.py and the
+# other tools ship too, and build_site.py imports build_journal in the image).
 !tools/
 !tools/build_site.py
 !tools/dev_server.py

@@ -82,7 +82,20 @@ class PublicationTests(unittest.TestCase):
             self.assertIn('Revised introduction.', (dist / 'styles/swiss.html').read_text())
             build_site.build(root, update=True)
             build_site.build(root, check=True)
-            (root / 'styles/swiss.html').write_text('outdated')
+            # Generated pages are never written to the repo root; only the
+            # committed catalogue snapshot is refreshed and checked.
+            self.assertFalse((root / 'styles').exists())
+            self.assertFalse((root / 'journal').exists())
+            (root / 'assets/catalog.js').write_text('outdated')
             with self.assertRaisesRegex(ValueError, 'Stale outputs'):
                 build_site.build(root, check=True)
-            self.assertEqual((root / 'styles/swiss.html').read_text(), 'outdated')
+            self.assertEqual((root / 'assets/catalog.js').read_text(), 'outdated')
+
+    def test_generated_pages_live_only_in_dist(self):
+        self.assertFalse((ROOT / 'styles').exists())
+        self.assertFalse((ROOT / 'journal').exists())
+        outputs = build_site.generate()
+        self.assertIn('styles/swiss.html', outputs)
+        self.assertIn('assets/catalog.js', outputs)
+        journals = [k for k in outputs if k.startswith('journal/')]
+        self.assertTrue(any(k.endswith('.html') for k in journals))

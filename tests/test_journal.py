@@ -4,9 +4,13 @@ from pathlib import Path
 import re
 import unittest
 
+from tools import build_site
+
 ROOT = Path(__file__).resolve().parents[1]
 DATA = json.loads((ROOT / 'assets/catalog.js').read_text().split(' = ', 1)[1].rstrip(';\n'))
 ENTRIES = [e for e in DATA['search'] if e['kind'] == 'Journal']
+# Generated journal pages live only in dist/; tests read them from the generator.
+OUTPUTS = build_site.generate(ROOT)
 
 
 class JournalPublicationTests(unittest.TestCase):
@@ -15,13 +19,13 @@ class JournalPublicationTests(unittest.TestCase):
         for entry in ENTRIES:
             datetime.date.fromisoformat(entry['published'])
             self.assertEqual(entry['url'], f"journal/{entry['published']}-{entry['slug']}.html")
-            src = (ROOT / entry['url']).read_text()
+            src = OUTPUTS[entry['url']]
             self.assertIn(f'<time datetime="{entry["published"]}">', src)
             self.assertIn(f'property="article:published_time" content="{entry["published"]}"', src)
             self.assertNotIn('journal-alias', src)
             self.assertIn(entry['url'], sitemap)
             if entry.get('legacyUrl'):
-                alias = (ROOT / entry['legacyUrl']).read_text()
+                alias = OUTPUTS[entry['legacyUrl']]
                 self.assertIn(f'content="0;url={Path(entry["url"]).name}"', alias)
                 self.assertIn('name="journal-alias"', alias)
                 self.assertNotIn('/'+entry['legacyUrl']+'<', sitemap)
@@ -35,7 +39,7 @@ class JournalPublicationTests(unittest.TestCase):
 
     def test_article_assets_share_dated_slug(self):
         for entry in ENTRIES:
-            src = (ROOT / entry['url']).read_text()
+            src = OUTPUTS[entry['url']]
             assets = re.findall(r'(?:src|href)="\.\./assets/journal/([^"?#]+)"', src)
             for asset in assets:
                 self.assertTrue(asset.startswith(f"{entry['published']}-{entry['slug']}/"), asset)
@@ -51,6 +55,15 @@ class JournalPublicationTests(unittest.TestCase):
                 self.assertRegex(text, rf'(?m)^{prop}: ', entry['slug'])
             if entry.get('legacyUrl'):
                 self.assertIn(f'legacy: "{Path(entry["legacyUrl"]).name}"', text, entry['slug'])
+
+    def test_generated_pages_are_not_committed_at_root(self):
+        # Docker/nginx serve dist/; the repo root keeps only sources and shells.
+        self.assertFalse((ROOT / 'styles').exists())
+        self.assertFalse((ROOT / 'journal').exists())
+        for entry in ENTRIES:
+            self.assertIn(entry['url'], OUTPUTS)
+            if entry.get('legacyUrl'):
+                self.assertIn(entry['legacyUrl'], OUTPUTS)
 
 
 if __name__ == '__main__':
