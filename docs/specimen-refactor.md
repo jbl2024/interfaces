@@ -220,3 +220,12 @@ Compare hashes across the two generate runs. Run the browser matrix, `make serve
 Before handoff, show the final source tree for one profile-driven design, one partial renderer and one fully dedicated design. List any remaining exceptions to style ownership and the results of the extension test. Mechanical splitting alone does not satisfy this brief.
 
 Record in docs/testing.md the actual environment, commands, route/category counts, viewport coverage, visual comparison results, observed baseline issues and anything skipped. Report source locations, remaining exceptions, changes to contributor workflow, tests run and limitations to the user. Do not claim full verification for skipped cases. If blocked, leave a working intermediate state, explain which acceptance criteria remain open and preserve all user work.
+
+## Status — 13 December 2026 (implemented)
+
+Both milestones are implemented and pushed (base `bb5c47d` → `63aa3db`):
+
+- Milestone 1: `tools/build_specimens.py` assembles the committed snapshots from `src/` (byte-parity gate via `make check`); dev server, Docker context and Makefile wired; 11 assembler tests.
+- Milestone 2: 94 style-owned CSS fragments live in `src/styles/<id>/` with original cascade numbers (CSS snapshots byte-identical throughout); 179 JS blocks across 21 `renderer.js` files; dispatch heads and all runtime style-branches replaced by the private `styles` registry and optional hooks (`wrap/afterRender/draw/onReset/onAction/onWindowControl/onAquaChange/onRailClick/onHash/onResize/onDemoRange`), so shared slices contain no `style===` branches in applications/runtime. Drafts stage into `src/styles/<id>/` via `INTERFACES_SPECIMEN_EXTRA_IDS`.
+- Verification: CSS byte-identical to baseline at every step; assembled JS has identical top-level blocks (order-only changes, `node --check` clean per file and assembled); 60 unit tests OK; `make check` clean; `make generate` idempotent; `tests/inline_smoke.py` ALL PASS 85/85 on the final snapshot; dist diff vs baseline touches only `assets/apps.js` (intentional) and docs.
+- Known exceptions: `swissChart`/`swissInterval` stay shared (cross-style helpers); legacy mid-body branches in the `study*` composition fallbacks (layouts maps, borland windows, atompunk system header, folio list) stay shared by design; the standalone `showroom/pulse-atompunk.html` is untouched (CSP-hashed). Not verified in this environment: real Docker build, `make serve` Compose reload, Chrome capture of a staged draft.
