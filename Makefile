@@ -5,7 +5,7 @@ IMAGE ?= interfaces:local
 PYTHON := uv run --locked python
 export PORT IMAGE STYLE NAME
 
-.PHONY: help serve build run down dist generate homepage check test new-style add-style style-previews list-styles substack
+.PHONY: help serve build run down dist generate homepage check test test-browser new-style add-style style-previews list-styles substack
 
 help:
 	@echo "make serve     Build and watch dist/ at http://localhost:$(PORT) (Compose, foreground)"
@@ -22,6 +22,7 @@ help:
 	@echo 'make style-previews STYLE=my-style             Capture the four app previews'
 	@echo 'make add-style STYLE=my-style                  Register a completed draft and rebuild'
 	@echo 'make list-styles                               List registered IDs and draft names'
+	@echo 'make test-browser                              Run browser journeys + specimen smoke against dist/ (set CHROME if no chromium/google-chrome on PATH)'
 	@echo "Override defaults with PORT=8080 or IMAGE=interfaces:dev. Stop with Ctrl+C."
 
 serve:
@@ -49,6 +50,11 @@ check:
 
 test: check
 	$(PYTHON) -m unittest discover -s tests
+
+# Optional: needs development Playwright and a Chrome/Chromium binary (CHROME).
+test-browser: dist check
+	uv run --locked --with playwright python tests/journeys.py
+	uv run --locked --with playwright --with beautifulsoup4 python tests/inline_smoke.py
 
 new-style list-styles:
 	$(PYTHON) -m tools.style $@

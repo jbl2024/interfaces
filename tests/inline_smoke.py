@@ -195,8 +195,16 @@ def component_check(c, sc, page):
         assert status() == '1 results'
 
 
+def find_chrome():
+    import os
+    for candidate in [os.environ.get('CHROME'), shutil.which('chromium'), shutil.which('google-chrome')]:
+        if candidate:
+            return candidate
+    raise SystemExit('no chromium/google-chrome binary found; set CHROME')
+
+
 with sync_playwright() as p:
-    browser = p.chromium.launch(executable_path=shutil.which('chromium') or shutil.which('google-chrome'), args=['--no-sandbox'])
+    browser = p.chromium.launch(executable_path=find_chrome(), args=['--no-sandbox'])
     page = browser.new_page(viewport={'width': 1440, 'height': 1000})
     page.set_default_timeout(4000)
     errors = []

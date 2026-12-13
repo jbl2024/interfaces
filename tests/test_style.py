@@ -21,7 +21,7 @@ class DesignCommandTests(unittest.TestCase):
         self.catalog = style.read(self.root / 'content/catalog.json')
 
     def test_isolated_draft(self):
-        key = 'sample-design'
+        key = 'zz-test-draft'
         style.new_style(self.root, key, 'Example & Co', self.catalog)
         draft = self.root / 'drafts' / key
         meta = json.loads((draft / 'metadata.json').read_text())
@@ -29,7 +29,7 @@ class DesignCommandTests(unittest.TestCase):
         self.assertTrue(all(n is None for n in meta['dna'].values()))
         self.assertIn('## Digital translation', (draft / 'article.md').read_text())
         self.assertIn('## Components', (draft / 'guide.md').read_text())
-        self.assertIn('body.sample-design', (draft / 'style.css').read_text())
+        self.assertIn('body.zz-test-draft', (draft / 'style.css').read_text())
         self.assertFalse((self.root / 'content/styles' / key).exists())
         self.assertEqual(style.read(self.root / 'content/catalog.json'), self.catalog)
         with self.assertRaises(ValueError):
@@ -47,7 +47,7 @@ class DesignCommandTests(unittest.TestCase):
         # prepare() stages the draft's style.css (and optional renderer.js) under
         # src/styles/<id>/; the public assets/<id>.css snapshot is assembled by the
         # build, not copied directly.
-        key = 'sample-design'
+        key = 'zz-test-draft'
         style.new_style(self.root, key, 'Example', self.catalog)
         draft = self.root / 'drafts' / key
         (draft / 'renderer.js').write_text('/* renderer */\n')
@@ -208,21 +208,21 @@ class WorkflowTests(unittest.TestCase):
 
     def test_preview_draft_captures_assembled_sources_without_full_build(self):
         from unittest import mock
-        key = 'sample-design'
+        key = 'zz-test-draft'
         style.new_style(self.root, key, 'Sample Design', self.catalog)
-        (self.root / 'drafts/sample-design/renderer.js').write_text(
-            '/* draft renderer */\nstyles["sample-design"]={};\n')
+        (self.root / 'drafts/zz-test-draft/renderer.js').write_text(
+            '/* draft renderer */\nstyles["zz-test-draft"]={};\n')
         fake = FakeCapture(self.root)
         with mock.patch.object(style.subprocess, 'run', fake):
             style.run(self.root, 'style-previews', key)
         cap = fake.at_capture
         self.assertIsNotNone(cap['apps.js'], 'capture must see assembled apps.js')
         self.assertIn('/* draft renderer */', cap['apps.js'])
-        self.assertIn('styles["sample-design"]={};', cap['apps.js'])
-        self.assertEqual(cap['style.css'], (self.root / 'drafts/sample-design/style.css').read_text(),
+        self.assertIn('styles["zz-test-draft"]={};', cap['apps.js'])
+        self.assertEqual(cap['style.css'], (self.root / 'drafts/zz-test-draft/style.css').read_text(),
                          'capture must see the draft CSS assembled from src/, not a stale/missing snapshot')
         self.assertFalse(cap['dist_exists'], 'no full publication build before capture')
-        self.assertTrue(all((self.root / 'drafts/sample-design/previews' / f'{app}-{key}.png').is_file()
+        self.assertTrue(all((self.root / 'drafts/zz-test-draft/previews' / f'{app}-{key}.png').is_file()
                             for app in self.catalog['apps']))
         # nothing leaks outside the draft
         self.assertFalse((self.root / f'content/styles/{key}').exists())
@@ -232,7 +232,7 @@ class WorkflowTests(unittest.TestCase):
     def test_registration_stages_sources_and_captures_before_monograph_build(self):
         from unittest import mock
         from tools import build_specimens
-        key = 'sample-design'
+        key = 'zz-test-draft'
         style.new_style(self.root, key, 'Sample Design', self.catalog)
         complete_draft(self.root, key, 'Sample Design')
         fake = FakeCapture(self.root)
