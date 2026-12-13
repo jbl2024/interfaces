@@ -138,7 +138,8 @@ class CollectionTests(unittest.TestCase):
         self.assertTrue((ROOT / '404.html').is_file())
         self.assertIn('sitemap.xml', (ROOT / 'robots.txt').read_text())
         sitemap = (ROOT / 'sitemap.xml').read_text()
-        html_count = len([p for p in ROOT.rglob('*.html') if p.name != '404.html'])
+        public_pages = list(ROOT.glob('*.html')) + list((ROOT / 'styles').glob('*.html')) + list((ROOT / 'journal').glob('*.html')) + list((ROOT / 'showroom').glob('*.html'))
+        html_count = len([p for p in public_pages if p.name != '404.html' and '<meta name="journal-alias"' not in p.read_text()])
         self.assertEqual(sitemap.count('<url>'), html_count)
 
     def test_every_style_is_discoverable(self):

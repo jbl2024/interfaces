@@ -18,7 +18,11 @@ Define fictional fixtures, supported tasks, state transitions and reset. Add ren
 
 ## Add an article
 
-Create a static HTML article in `journal/`. Write a concrete argument linked to working examples. Add journal index and search entries. Update the homepage only if selected for editorial promotion. Keep the editorial shell unchanged.
+Create a static article at `journal/YYYY-MM-DD-slug.html` and put its own images in `assets/journal/YYYY-MM-DD-slug/`. The date is its publication date, fixed when published; editing an article does not change its date or URL. Use a short lowercase hyphenated slug.
+
+Add a `kind: "Journal"` search entry in `assets/catalog.js` with `published` (ISO date), `slug`, `url`, title and description. Add its static card in `journal.html`. Run `python3 tools/build_journal.py` to synchronize visible dates, publication metadata and the newest-first index, then `python3 tools/make_sitemap.py`. No runtime JSON fetch or build is needed to read the site.
+
+For a migrated article, `legacyUrl` creates a refresh alias with a complete static article fallback, `noindex,follow` and a relative canonical link. Edit the dated canonical file; regenerate its alias with the tool. Aliases are excluded from the sitemap and catalogue. Keep old route files so bookmarks continue to open the article on static/file hosting. Keep image provenance beside the article assets, and record licences. Update the homepage only if selected for editorial promotion. Keep the editorial shell unchanged.
 
 ## Review checklist
 

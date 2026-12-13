@@ -1,0 +1,105 @@
+{
+  "checks": [
+    {
+      "article": "grids-and-visual-hierarchy",
+      "width": 390,
+      "date": "2026-12-08",
+      "overflow": false
+    },
+    {
+      "article": "when-an-interface-needs-a-card",
+      "width": 390,
+      "date": "2026-12-08",
+      "overflow": false
+    },
+    {
+      "article": "physical-metaphors",
+      "width": 390,
+      "date": "2026-12-08",
+      "overflow": false
+    },
+    {
+      "article": "speculative-retro-interfaces",
+      "width": 390,
+      "date": "2026-12-08",
+      "overflow": false
+    },
+    {
+      "article": "interface-design-families",
+      "width": 390,
+      "date": "2026-12-08",
+      "overflow": false
+    },
+    {
+      "article": "giscardpunk",
+      "width": 390,
+      "date": "2026-12-09",
+      "overflow": false
+    },
+    {
+      "article": "science-fiction-interfaces",
+      "width": 390,
+      "date": "2026-12-09",
+      "overflow": false
+    },
+    {
+      "article": "dark-mode",
+      "width": 390,
+      "date": "2026-12-12",
+      "overflow": false
+    },
+    {
+      "article": "grids-and-visual-hierarchy",
+      "width": 1440,
+      "date": "2026-12-08",
+      "overflow": false
+    },
+    {
+      "article": "when-an-interface-needs-a-card",
+      "width": 1440,
+      "date": "2026-12-08",
+      "overflow": false
+    },
+    {
+      "article": "physical-metaphors",
+      "width": 1440,
+      "date": "2026-12-08",
+      "overflow": false
+    },
+    {
+      "article": "speculative-retro-interfaces",
+      "width": 1440,
+      "date": "2026-12-08",
+      "overflow": false
+    },
+    {
+      "article": "interface-design-families",
+      "width": 1440,
+      "date": "2026-12-08",
+      "overflow": false
+    },
+    {
+      "article": "giscardpunk",
+      "width": 1440,
+      "date": "2026-12-09",
+      "overflow": false
+    },
+    {
+      "article": "science-fiction-interfaces",
+      "width": 1440,
+      "date": "2026-12-09",
+      "overflow": false
+    },
+    {
+      "article": "dark-mode",
+      "width": 1440,
+      "date": "2026-12-12",
+      "overflow": false
+    }
+  ],
+  "nestedHTTPAliases": 8,
+  "fileAliases": 2,
+  "darkModeMovedImages": "pass",
+  "builderIdempotence": "pass",
+  "pageErrors": []
+}

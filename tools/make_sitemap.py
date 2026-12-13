@@ -27,7 +27,7 @@ def routes():
     )
     for page in pages:
         rel = page.relative_to(ROOT).as_posix()
-        if rel != '404.html':
+        if rel != '404.html' and '<meta name="journal-alias"' not in page.read_text():
             yield rel
 
 

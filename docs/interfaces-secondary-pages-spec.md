@@ -375,10 +375,10 @@ Unlike navigation headings, an essay title can express an argument. Keep a littl
 
 | Existing route | Proposed article title (H1 and index link) | Proposed deck (article and index) |
 |---|---|---|
-| [journal/grid.html](https://interfaces.apps.jbl2024.com/journal/grid.html) | Grids and visual hierarchy | Why a modular grid can support unequal emphasis without losing alignment. |
-| [journal/cards.html](https://interfaces.apps.jbl2024.com/journal/cards.html) | When an interface needs a card | Containers clarify independent objects; alignment may work better for related data. |
-| [journal/objects.html](https://interfaces.apps.jbl2024.com/journal/objects.html) | Physical metaphors in software | How switches, knobs and recessed displays communicate what users can do. |
-| [journal/future.html](https://interfaces.apps.jbl2024.com/journal/future.html) | Designing speculative retro interfaces | Using historical industrial design to shape modern software without reproducing obsolete hardware. |
+| [journal/2026-12-08-grids-and-visual-hierarchy.html](https://interfaces.apps.jbl2024.com/journal/2026-12-08-grids-and-visual-hierarchy.html) | Grids and visual hierarchy | Why a modular grid can support unequal emphasis without losing alignment. |
+| [journal/2026-12-08-when-an-interface-needs-a-card.html](https://interfaces.apps.jbl2024.com/journal/2026-12-08-when-an-interface-needs-a-card.html) | When an interface needs a card | Containers clarify independent objects; alignment may work better for related data. |
+| [journal/2026-12-08-physical-metaphors.html](https://interfaces.apps.jbl2024.com/journal/2026-12-08-physical-metaphors.html) | Physical metaphors in software | How switches, knobs and recessed displays communicate what users can do. |
+| [journal/2026-12-08-speculative-retro-interfaces.html](https://interfaces.apps.jbl2024.com/journal/2026-12-08-speculative-retro-interfaces.html) | Designing speculative retro interfaces | Using historical industrial design to shape modern software without reproducing obsolete hardware. |
 
 Article-specific layout:
 

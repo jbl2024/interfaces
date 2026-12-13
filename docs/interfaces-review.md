@@ -57,10 +57,10 @@ Observed main navigation: **Index / Styles / Showroom / Laboratory / Specimens /
 /laboratory.html          Two specimens, shared action forwarding, viewport, overlays and accent
 /specimens.html           Component/style selection, linked specimens, CSS links
 /journal.html             4 editorial pieces
-  /journal/grid.html
-  /journal/cards.html
-  /journal/objects.html
-  /journal/future.html
+  /journal/2026-12-08-grids-and-visual-hierarchy.html
+  /journal/2026-12-08-when-an-interface-needs-a-card.html
+  /journal/2026-12-08-physical-metaphors.html
+  /journal/2026-12-08-speculative-retro-interfaces.html
 /timeline.html            Reference periods and chronological context
 /search.html              Local collection search
 /about.html               Methodology, disclosure, project documentation links
@@ -225,10 +225,10 @@ Four accessible editorial routes were inspected. Their existing argument is conc
 
 | Article | Specific upgrade |
 |---|---|
-| [The grid is not a prison](https://interfaces.apps.jbl2024.com/journal/grid.html) | Annotated Swiss/Neo-Brutalism same-data grid overlay; show alignment axes and differing allocation, link preconfigured comparison |
-| [Before everything became a card](https://interfaces.apps.jbl2024.com/journal/cards.html) | A/B task: locate the urgent notice on editorial vs boxed dashboard, with boundaries labelled by ownership |
-| [When software looks like objects](https://interfaces.apps.jbl2024.com/journal/objects.html) | Compare working switch, read-only dial and plain control; explain which affordance is useful and provide a keyboard equivalent |
-| [A future that never happened](https://interfaces.apps.jbl2024.com/journal/future.html) | Update illustrations to current Minitel-oriented Giscardpunk; compare actual reference material and explicitly speculative translation |
+| [The grid is not a prison](https://interfaces.apps.jbl2024.com/journal/2026-12-08-grids-and-visual-hierarchy.html) | Annotated Swiss/Neo-Brutalism same-data grid overlay; show alignment axes and differing allocation, link preconfigured comparison |
+| [Before everything became a card](https://interfaces.apps.jbl2024.com/journal/2026-12-08-when-an-interface-needs-a-card.html) | A/B task: locate the urgent notice on editorial vs boxed dashboard, with boundaries labelled by ownership |
+| [When software looks like objects](https://interfaces.apps.jbl2024.com/journal/2026-12-08-physical-metaphors.html) | Compare working switch, read-only dial and plain control; explain which affordance is useful and provide a keyboard equivalent |
+| [A future that never happened](https://interfaces.apps.jbl2024.com/journal/2026-12-08-speculative-retro-interfaces.html) | Update illustrations to current Minitel-oriented Giscardpunk; compare actual reference material and explicitly speculative translation |
 
 Add author/date/revision, reading estimate, contextual links, figure captions and RSS. New essays should link back to exact style/app/scenario rather than the generic laboratory. Don't use AI-generated historical assertions or word count as editorial value.
 

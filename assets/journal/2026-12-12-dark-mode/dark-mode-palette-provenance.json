@@ -1,0 +1,24 @@
+[
+  {
+    "file": "atom-one-dark-palette.png",
+    "source": "Capture d’écran 2026-12-12 à 07.24.06.png",
+    "provided": "2026-12-12",
+    "dimensions": [
+      1612,
+      862
+    ],
+    "sha256": "8040812d4fbaa9a504a2a8761457e606556240229c36b65565895b4e0c95af01",
+    "rights": "User-supplied comparison image; no separate licence supplied."
+  },
+  {
+    "file": "saturated-black-palette.png",
+    "source": "Capture d’écran 2026-12-12 à 07.24.01.png",
+    "provided": "2026-12-12",
+    "dimensions": [
+      1574,
+      788
+    ],
+    "sha256": "7f45ab011f293a2871fca1a90b173fb78efcd2a1a874de4c8058b1adde19d878",
+    "rights": "User-supplied comparison image; no separate licence supplied."
+  }
+]
