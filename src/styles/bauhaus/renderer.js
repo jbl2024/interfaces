@@ -15,4 +15,4 @@ function bauhausDaily(items,detail,f){const story=(d,i)=>`<article class="bh-sto
 function bauhausComponent(c,label,i){return `<section class="component-demo bh-module" data-component="${c}" id="component-${c}">${bauhausSection(label,String(i+1).padStart(2,'0'))}<div class="component-body">${componentHTML[c]()}</div></section>`;}
 function bauhausSystem(only=null){const entries=only===null?componentOrder:[componentOrder[only]];return bauhausFrame(only===null?'design system':entries[0][1],'working<br>control studies',`<div class="bh-manual">${only===null?`<nav class="bh-index" aria-label="Component index">${componentOrder.map(([c,label],i)=>`<a href="#component-${c}"><span>${String(i+1).padStart(2,'0')}</span>${label}</a>`).join('')}</nav>`:''}<div class="bh-modules">${entries.map(([c,label],i)=>bauhausComponent(c,label,only===null?i:only)).join('')}</div></div>`,true);}
 
-
+styles.bauhaus={component:()=>{return bauhausSystem(Math.max(0,componentOrder.findIndex(([c])=>c===category)));},pulse:()=>{return bauhausPulse();},system:()=>{return bauhausSystem();}};

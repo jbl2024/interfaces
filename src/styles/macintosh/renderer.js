@@ -90,3 +90,5 @@ function macSystem(){
   ['component-'+id,label,`<div class="component-body">${componentHTML[id]()}</div>`,'','',id]));
 }
 // Japanese Functional Minimalism. Compact numbered sections from the supplied Pulse study.
+
+styles.macintosh={component:()=>{return macSystem();},pulse:()=>{return macPulse();},system:()=>{return macSystem();}};

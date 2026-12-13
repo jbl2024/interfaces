@@ -23,4 +23,4 @@ function olivettiDaily(items,detail,f){const stories=items.map((d,i)=>`<article 
 function olivettiComponent(c,label,i){return `<section class="component-demo olivetti-module" data-component="${c}" id="component-${c}"><header class="reporthead"><h2>${label}</h2><span class="serial">${String(i+1).padStart(2,'0')}</span></header><div class="component-body">${componentHTML[c]()}</div></section>`;}
 function olivettiSystem(only=null){const entries=only===null?componentOrder:[componentOrder[only]];return olivettiFrame(only===null?'design system':entries[0][1],'Control reference',`<nav class="olivetti-index" aria-label="Component index">${entries.map(([c,label],i)=>`<a href="#component-${c}"><span class="serial">${String((only===null?i:only)+1).padStart(2,'0')}</span>${label}</a>`).join('')}</nav>`,`<div class="olivetti-modules">${entries.map(([c,label],i)=>olivettiComponent(c,label,only===null?i:only)).join('')}</div>`,true);}
 
-
+styles.olivetti={component:()=>{return olivettiSystem(Math.max(0,componentOrder.findIndex(([c])=>c===category)));},pulse:()=>{return olivettiPulse();},system:()=>{return olivettiSystem();}};

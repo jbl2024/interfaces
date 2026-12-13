@@ -19,3 +19,4 @@ function lcarsDaily(items,detail,f){const story=(d,i)=>`<article class="lc-story
 function lcarsComponent(c,label,i){return `<section class="component-demo lc-module" data-component="${c}" id="component-${c}"><div class="module-head"><h2>${label}</h2><span class="code">${String(i+1).padStart(2,'0')} / CONTROL</span></div><div class="component-body">${componentHTML[c]()}</div></section>`;}
 function lcarsSystem(only=null){const entries=only===null?componentOrder:[componentOrder[only]];return lcarsFrame(only===null?'Design system':entries[0][1],'Working control register',entries.map(([c,label])=>['component-'+c,label]),`<div class="lc-modules">${entries.map(([c,label],i)=>lcarsComponent(c,label,only===null?i:only)).join('')}</div>`,true);}
 
+styles.lcars={component:()=>{return lcarsSystem(Math.max(0,componentOrder.findIndex(([c])=>c===category)));},pulse:()=>{return lcarsPulse();},system:()=>{return lcarsSystem();}};

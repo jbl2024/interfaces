@@ -66,3 +66,5 @@ function jpSystem(){
 /* Skeuomorphism — Northbank domestic instruments: a wooden cabinet with a screwed
    metal faceplate, glazed analogue dial, recessed LCD and annunciator lamps.
    Same fixtures and data-action contract as every other interpretation. */
+
+styles["japanese-minimalism"]={component:()=>{return jpSystem();},pulse:()=>{return jpPulse();},system:()=>{return jpSystem();}};

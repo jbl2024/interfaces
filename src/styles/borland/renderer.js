@@ -50,3 +50,5 @@ function turboSystem(){
  return turboDesktop(entries.map(([id,label],i)=>['component-'+id,label,`<div class="component-body">${componentHTML[id]()}</div>`,'component-demo'+(i?'':' active'),id]),'/ CONTROL REFERENCE','Try the controls in each window. Tab moves between controls. Escape closes a dialog.');
 }
 // Classic Macintosh desktop, adapted from the supplied Pulse document.
+
+styles.borland={component:()=>{return turboSystem();},pulse:()=>{return turboPulse();},system:()=>{return turboSystem();}};

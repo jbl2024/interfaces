@@ -6,3 +6,4 @@ function swissPulse(){return `<div class="sheet">
 <footer class="footer"><span>Pulse / Household information</span><span>Fictional data · Swiss Style</span></footer>
 </div>`;}
 
+styles.swiss={pulse:()=>{return swissPulse();}};

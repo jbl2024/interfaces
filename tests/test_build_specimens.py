@@ -6,6 +6,7 @@ cover ordering, validation and the staged-draft allowlist without touching the
 real assets.
 """
 import json
+import re
 import shutil
 import subprocess
 import sys
@@ -161,3 +162,39 @@ class AssemblyTests(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class DispatchTests(unittest.TestCase):
+    """The shared applications slice dispatches through the private styles
+    registry; dedicated branches live in src/styles/<id>/renderer.js footers."""
+
+    def test_applications_heads_use_lookup_not_style_chains(self):
+        app = (ROOT / 'src/shared/js/0040-applications.js').read_text()
+        for fn, key in [('pulse', 'pulse'), ('archive', 'archive'), ('daily', 'daily'),
+                        ('system', 'system'), ('specimen', 'component')]:
+            head = re.search(r'function ' + fn + r'\(\)\{(.{0,90})', app, re.S).group(1)
+            self.assertIn(f'const r=styles[style];if(r&&r.{key})return r.{key}();', head, fn)
+
+    def test_every_renderer_registers_into_styles_object(self):
+        import json as _json
+        ids = _json.loads((ROOT / 'content/catalog.json').read_text())['order']
+        # atompunk keeps its legacy inline path (atomicFrame via the shared
+        # study renderers), so it has a renderer.js but no registry footer.
+        legacy_inline = {'atompunk'}
+        for sid in ids:
+            p = ROOT / 'src/styles' / sid / 'renderer.js'
+            if not p.is_file() or sid in legacy_inline:
+                continue
+            footer = p.read_text()
+            key = f'styles["{sid}"]' if '-' in sid else f'styles.{sid}'
+            self.assertIn(key + '={', footer, sid)
+        # the registry exists exactly once, in shared setup
+        setup = (ROOT / 'src/shared/js/0010-setup.js').read_text()
+        self.assertEqual(setup.count('const styles=Object.create(null);'), 1)
+
+    def test_assembled_apps_js_dispatches_through_registry(self):
+        apps = build_specimens.assemble(ROOT)['assets/apps.js']
+        self.assertIn('const styles=Object.create(null);', apps)
+        self.assertIn('if(r&&r.pulse)return r.pulse();', apps)
+        self.assertIn('styles.braun={', apps)
+        self.assertIn('styles["art-deco"]={', apps)

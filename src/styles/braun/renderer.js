@@ -20,3 +20,5 @@ function braunPulse(){return `<div class="instrument">
 <footer class="foot"><span><strong>Pulse</strong> &nbsp;·&nbsp; Household readings</span><span>Fictional data · 08.12.2026</span></footer>
 </article>
 <div class="technical"><details id="exact-data"><summary>Exact consumption readings</summary><table><thead><tr><th scope="col" id="table-period">Interval</th><th scope="col">Energy (kWh)</th></tr></thead><tbody id="reading-table">${herEnergyValues().map((v,i)=>`<tr><th scope="row">Interval ${i+1}</th><td>${v.toFixed(3).replace(/0$/,'')}</td></tr>`).join('')}</tbody><tfoot><tr><th scope="row">Total</th><td id="table-total">${herEnergyTotal()}</td></tr></tfoot></table></details></div></div>`;}
+
+styles.braun={component:()=>{{const i=Math.max(0,componentOrder.findIndex(([c])=>c===category));return braunSystem(i);}},pulse:()=>{return braunPulse();},system:()=>{return braunSystem();}};

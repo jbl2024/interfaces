@@ -32,4 +32,4 @@ function decoDaily(items,detail,f){const story=(d,i)=>`<article class="deco-stor
 function decoComponent(c,label,i){return `<section class="component-demo deco-module" data-component="${c}" id="component-${c}"><p class="deco-byline">Study ${String(i+1).padStart(2,'0')}</p><h2 class="section-title">${label}</h2><div class="component-body">${componentHTML[c]()}</div></section>`;}
 function decoSystem(only=null){const entries=only===null?componentOrder:[componentOrder[only]];return decoFrame(only===null?'Design system':entries[0][1],'Working control studies',`${only===null?`<nav class="deco-index" aria-label="Component index">${componentOrder.map(([c,label],i)=>`<a href="#component-${c}"><span>${String(i+1).padStart(2,'0')}</span>${label}</a>`).join('')}</nav>`:''}<div class="deco-modules">${entries.map(([c,label],i)=>decoComponent(c,label,only===null?i:only)).join('')}</div>`,true);}
 
-
+styles["art-deco"]={component:()=>{return decoSystem(Math.max(0,componentOrder.findIndex(([c])=>c===category)));},pulse:()=>{return decoPulse();},system:()=>{return decoSystem();}};

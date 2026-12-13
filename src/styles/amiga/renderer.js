@@ -51,3 +51,5 @@ function amigaSystem(only=null){
  const win=amigaWin('system','Design System',body,true);
  return amigaShell('Workbench · Design System','System:Workbench','Twelve working component studies',[['system','Components',amigaIconStatus]],`<div class="left-stack">${win}</div>`);
 }
+
+styles.amiga={component:()=>{{const i=Math.max(0,componentOrder.findIndex(([c])=>c===category));return amigaSystem(i);}},pulse:()=>{return amigaPulse();},system:()=>{return amigaSystem();}};

@@ -18,4 +18,4 @@ function aquaPulse(){return `<div class="desktop">
 <div class="reopen" id="reopen" ${aquaWindow.hidden?'':'hidden'}><span id="reopen-label">${aquaWindow.hidden==='minimize'?'Pulse is minimized.':'Pulse is closed.'}</span><button class="button primary" id="restore" data-aqua-window="restore">Open Pulse</button></div>
 </div>`;}
 
-
+styles.aqua={pulse:()=>{return aquaPulse();}};
