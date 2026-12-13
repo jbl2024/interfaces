@@ -15,14 +15,14 @@ Use `make serve` for a live preview. The Swiss layout in `templates/monograph.ht
 Run `make list-styles` to see the registered IDs and unpublished drafts. Use the same ID throughout the following example.
 
 1. `make new-style STYLE=paper-clock NAME="Paper Clock"` creates the source files in `drafts/paper-clock/`. Drafts are excluded from the generated site and production image.
-2. Complete the Markdown article, implementation guide, metadata and CSS. Supply an original `plate.svg`. Choose an existing family and collection. Pick a working composition from `assets/study-profiles.js` or implement a dedicated renderer in `assets/apps.js`. Include the nearest contrast, comparison scenario and any font licences.
+2. Complete the Markdown article, implementation guide, metadata and CSS. Supply an original `plate.svg`. Choose an existing family and collection. Pick a working composition from `assets/study-profiles.js` or implement a dedicated renderer in `src/styles/<id>/renderer.js` (the assembled `assets/apps.js` is generated from `src/`). Include the nearest contrast, comparison scenario and any font licences.
 3. `make style-previews STYLE=paper-clock` renders all four app previews in the draft. Inspect the screenshots under `previews/`. On an existing style this command updates the canonical captures instead. Preview capture uses Chrome or Chromium, Playwright through uv, and macOS `sips` for final sizing.
 4. `make add-style STYLE=paper-clock` checks the draft, creates its five specimen pages, updates profiles, discovery pages, selectors, counts and fallback navigation, captures previews, regenerates the monographs and sitemap, and runs tests in a temporary checkout. It applies the changes locally only after the checks pass. Use the registered sources for future edits. The draft stays outside the publication.
 5. Review the diff, run `make test` and inspect the result with `make serve`. Check shared tasks, reference links, comparison synchronisation, keyboard access and both narrow and desktop screens. Record the results. Registration never commits or deploys.
 
 ## Add an application
 
-Define fictional fixtures, supported tasks, state transitions and reset. Add renderer branches for each supported style. The Design System app (`showroom/system-<style>.html`, `data-app="system"`) reuses the twelve `componentHTML` categories in `assets/apps.js` stacked on one page; keep component demos scoped per `.component-demo` block. Record unsupported combinations explicitly; do not add dead links. Expand the matrix, metadata, contact sheet and local search. Test parity across style implementations.
+Define fictional fixtures, supported tasks, state transitions and reset. Add renderer branches for each supported style. The Design System app (`showroom/system-<style>.html`, `data-app="system"`) reuses the twelve `componentHTML` categories from the shared `src/shared/js` slices (assembled into `assets/apps.js`) stacked on one page; keep component demos scoped per `.component-demo` block. Record unsupported combinations explicitly; do not add dead links. Expand the matrix, metadata, contact sheet and local search. Test parity across style implementations.
 
 ## Style implementation guides
 

@@ -1,5 +1,7 @@
 """Design scaffolding stays private until explicit registration."""
 import json
+import re
+import shutil
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
@@ -40,6 +42,31 @@ class DesignCommandTests(unittest.TestCase):
             with self.subTest(key=key), self.assertRaises(ValueError):
                 style.new_style(self.root, key, 'Example', self.catalog)
         self.assertFalse((self.root / 'drafts').exists())
+
+    def test_draft_sources_stage_into_src_tree(self):
+        # prepare() stages the draft's style.css (and optional renderer.js) under
+        # src/styles/<id>/; the public assets/<id>.css snapshot is assembled by the
+        # build, not copied directly.
+        key = 'sample-design'
+        style.new_style(self.root, key, 'Example', self.catalog)
+        draft = self.root / 'drafts' / key
+        (draft / 'renderer.js').write_text('/* renderer */\n')
+        stage = self.root / 'stage'
+        stage.mkdir()
+        (stage / 'src').mkdir()
+        for rel in ['assets/study-profiles.js', 'templates/specimen.html.tmpl',
+                    'content/catalog.json']:
+            dest = stage / rel
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            dest.write_bytes((style.ROOT / rel).read_bytes())
+        shutil.copytree(style.ROOT / 'showroom', stage / 'showroom')
+        style.prepare(stage, draft, key, self.catalog, register=False)
+        self.assertTrue((stage / f'src/styles/{key}/style.css').is_file())
+        self.assertTrue((stage / f'src/styles/{key}/renderer.js').is_file())
+        self.assertFalse((stage / f'assets/{key}.css').exists())
+        # src/ is part of the staged checkout and of the applied changes.
+        self.assertIn(f'src/styles/{key}/style.css',
+                      [p.relative_to(stage).as_posix() for p in style.checkout_files(stage)])
 
     def test_concurrent_edit_prevents_copy(self):
         stage = self.root / 'stage'

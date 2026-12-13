@@ -3,6 +3,7 @@ import argparse
 from datetime import date
 from html import escape, unescape
 import json
+import os
 from pathlib import Path
 import re
 import shutil
@@ -234,7 +235,10 @@ def generate(root=ROOT):
     require(len({row['url'] for row in data['search']}) == len(data['search']),
             'duplicate search URL')
     outputs['assets/catalog.js'] = 'window.InterfacesCatalog = ' + json.dumps(data, ensure_ascii=False) + ';\n'
-    outputs.update(build_specimens.assemble(root))
+    # A staged draft under src/styles/ is assembled via an explicit allowlist
+    # (set by tools/style.py during preview/registration), never silently.
+    extra = {x for x in os.environ.get('INTERFACES_SPECIMEN_EXTRA_IDS', '').split(',') if x}
+    outputs.update(build_specimens.assemble(root, extra_ids=extra))
     return outputs
 
 

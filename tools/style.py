@@ -35,7 +35,7 @@ def targets(key, apps):
     # styles/{key}.html is generated into dist/ by tools/build_site.py and is
     # not a committed source, so it is not a protected target here.
     return [f'content/styles/{key}', f'docs/styles/{key}.md', f'assets/{key}.css',
-            f'assets/{key}.svg',
+            f'src/styles/{key}', f'assets/{key}.svg',
             *(f'showroom/{app}-{key}.html' for app in [*apps, 'component']),
             *(f'assets/previews/{app}-{key}.png' for app in apps)]
 
@@ -209,7 +209,7 @@ def indexes(stage, meta, catalog):
 def checkout_files(stage):
     # Generated styles/ and journal/ pages live only in stage/dist and are
     # never written back to the repo root.
-    for folder in ('assets', 'content', 'showroom', 'docs'):
+    for folder in ('assets', 'content', 'showroom', 'docs', 'src'):
         yield from (path for path in (stage / folder).rglob('*') if path.is_file())
     yield from stage.glob('*.html')
     yield stage / 'sitemap.xml'
@@ -235,7 +235,7 @@ def apply_changes(root, stage, original):
 
 
 def stage_checkout(root, stage):
-    for folder in ('assets', 'content', 'templates', 'showroom', 'docs', 'tools', 'tests'):
+    for folder in ('assets', 'content', 'templates', 'showroom', 'docs', 'tools', 'tests', 'src'):
         shutil.copytree(root / folder, stage / folder, ignore=shutil.ignore_patterns('__pycache__', '.DS_Store'))
     for path in (p for p in root.iterdir() if p.is_file()):
         shutil.copy2(path, stage / path.name)
@@ -244,7 +244,13 @@ def stage_checkout(root, stage):
 def prepare(stage, draft, key, catalog, register):
     meta = read(draft / 'metadata.json')
     require(meta['id'] == key, 'Keep the draft ID identical to its directory name.')
-    shutil.copy2(draft / 'style.css', stage / f'assets/{key}.css')
+    # Specimen sources are staged under src/; the build assembles the public
+    # assets/<key>.css snapshot from src/styles/<key>/style.css.
+    src_dir = stage / 'src/styles' / key
+    src_dir.mkdir(parents=True)
+    shutil.copy2(draft / 'style.css', src_dir / 'style.css')
+    if (draft / 'renderer.js').is_file():
+        shutil.copy2(draft / 'renderer.js', src_dir / 'renderer.js')
     if register:
         build_site.validate(meta, key)
         for file in ('metadata.json', 'article.md', 'guide.md', 'style.css'):
@@ -290,6 +296,11 @@ def run(root, action, key):
         original = {p.relative_to(stage): p.stat().st_mtime_ns for p in checkout_files(stage)}
         if unpublished:
             prepare(stage, draft, key, catalog, register)
+            # Assemble the staged sources (draft ID allowlist) so the public
+            # snapshot exists before capture reads the checkout by file URL.
+            os.environ['INTERFACES_SPECIMEN_EXTRA_IDS'] = key
+            build_site.build(stage, update=True)
+            os.environ.pop('INTERFACES_SPECIMEN_EXTRA_IDS', None)
         subprocess.run([sys.executable, 'tools/capture_previews.py', '--styles', key, '--force'],
                        cwd=stage, check=True)
         if unpublished and not register:

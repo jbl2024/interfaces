@@ -163,15 +163,22 @@ class CollectionTests(unittest.TestCase):
         self.assertEqual(sorted(locs), sorted(make_sitemap.routes(ROOT)))
 
     def test_amiga_workbench_specimen_wiring(self):
-        # The Workbench 1.3 implementation: dedicated stylesheet linked by every
-        # amiga specimen shell, and dedicated renderers dispatched in apps.js.
+        # The Workbench 1.3 implementation: dedicated stylesheet assembled from
+        # src/styles/amiga/, linked by every amiga specimen shell, and dedicated
+        # renderers owned by src/styles/amiga/renderer.js and dispatched through
+        # the assembled apps.js snapshot.
+        renderer = (ROOT / 'src/styles/amiga/renderer.js').read_text()
+        for fn in ['amigaPulse', 'amigaArchive', 'amigaDaily', 'amigaSystem']:
+            self.assertIsNotNone(re.search(rf'^(?:function|const) {fn}\b', renderer, re.M), fn)
         self.assertTrue((ROOT / 'assets/amiga.css').is_file())
+        self.assertEqual((ROOT / 'assets/amiga.css').read_text(),
+                         (ROOT / 'src/styles/amiga/style.css').read_text())
         for page in ['pulse-amiga.html', 'daily-amiga.html', 'archive-amiga.html',
                      'system-amiga.html', 'component-amiga.html']:
             self.assertIn('../assets/amiga.css', (ROOT / 'showroom' / page).read_text(), page)
         apps = (ROOT / 'assets/apps.js').read_text()
         for fn in ['amigaPulse', 'amigaArchive', 'amigaDaily', 'amigaSystem']:
-            self.assertIn(f'return {fn}(', apps)
+            self.assertIn(fn, apps)
 
     def test_every_style_is_discoverable(self):
         expected = {s['id'] for s in CATALOG['styles']}
