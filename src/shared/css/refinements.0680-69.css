@@ -1,0 +1,14 @@
+/* 69 — Scientific Rationalism: white measurement fields with explicit units and notes. */
+.scientific-rationalism .wrap{max-width:1220px;padding:36px}
+.scientific-rationalism .study-heading{padding:24px 0;border-bottom:1px solid #9fb5bd;max-width:none}
+.scientific-rationalism .study-heading h1{font-size:clamp(2.8rem,5vw,4.5rem);font-weight:400;letter-spacing:-.045em;max-width:18ch}
+.scientific-rationalism .laboratory-layout{grid-template-columns:1.6fr 1fr;gap:32px}
+.scientific-rationalism .lab-figure{padding:28px;background:white;border:1px solid #9fb5bd;border-top:8px solid #1b6279}
+.scientific-rationalism .lab-observations{border-left:1px solid #9fb5bd;padding-left:28px}
+.scientific-rationalism .metric{font:400 clamp(4.5rem,8vw,7rem)/1.1 var(--font-mono,ui-monospace,Menlo,monospace);letter-spacing:-.07em}
+.scientific-rationalism .data-row{padding:24px 0;border-bottom:1px solid #9fb5bd}
+.scientific-rationalism .article-list article{padding:28px 0;border-top:1px solid #9fb5bd}
+.scientific-rationalism .system-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:25px}
+.scientific-rationalism .component-demo{background:#fff;border:1px solid #9fb5bd;border-top:4px solid #1b6279;padding:24px}
+.scientific-rationalism .component-demo>h2{font:400 .9rem var(--font-mono,ui-monospace,Menlo,monospace)}
+.scientific-rationalism .reference-index{border:1px solid #9fb5bd;background:white;padding:18px}

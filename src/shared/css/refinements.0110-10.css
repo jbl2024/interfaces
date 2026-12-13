@@ -1,0 +1,15 @@
+/* 10 — Art Deco: stepped geometry, tall lettering, calm central axis. */
+.art-deco .wrap{max-width:1200px;margin:20px auto;border:1px solid #a8915d;outline:1px solid #a8915d;outline-offset:-9px;padding:40px}
+.art-deco .study-heading{text-align:center;max-width:none;margin:30px 0 46px;border:0}
+.art-deco .study-heading h1{font-size:clamp(3rem,6vw,5rem);max-width:16ch;margin:12px auto;line-height:1.05;letter-spacing:.08em}
+.art-deco .study-heading::after,.art-deco .reference-mast::after{content:'';display:block;width:140px;height:20px;margin:28px auto 0;background:linear-gradient(90deg,transparent 0 10%,#a8915d 10% 12%,transparent 12% 25%,#a8915d 25% 27%,transparent 27% 48%,#dcc586 48% 52%,transparent 52% 73%,#a8915d 73% 75%,transparent 75% 88%,#a8915d 88% 90%,transparent 90%);border-top:1px solid #a8915d;border-bottom:1px solid #a8915d}
+.art-deco .metric{font-family:var(--font-display,var(--font));font-size:clamp(5rem,10vw,8rem);font-weight:400;letter-spacing:.03em}
+.art-deco .ceremony-layout{border-top:3px double #a8915d}
+.art-deco .data-row{border-bottom:1px solid #a8915d;padding:24px 0}
+.art-deco .data-row h2{font-family:var(--font-display,var(--font));font-size:1.8rem;letter-spacing:.04em}
+.art-deco .article-list article{border-top:3px double #a8915d;padding:32px 0}
+.art-deco .article-list h2{font:400 clamp(2rem,4vw,3.2rem)/1.15 var(--font-display,var(--font))}
+.art-deco .reference-mast{text-align:center;border-bottom:0}.art-deco .reference-mast p{margin-left:auto;margin-right:auto}
+.art-deco .system-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:30px}
+.art-deco .component-demo{border:1px solid #a8915d;border-top:5px double #dcc586;padding:24px;background:#1c3331}
+.art-deco .component-demo>h2{text-transform:uppercase;letter-spacing:.16em;font-size:.85rem}

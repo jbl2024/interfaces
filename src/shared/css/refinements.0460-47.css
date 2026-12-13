@@ -1,0 +1,14 @@
+/* 47 — Archival Design: accession marks and cream slips, separated from inspection. */
+.archival-design .wrap{max-width:1200px;padding:36px}
+.archival-design .study-heading{border-bottom:3px double #a29173;padding:24px 0 35px;max-width:none}
+.archival-design .study-heading h1{font:400 clamp(2.5rem,4.8vw,4rem)/1.15 var(--font-display,var(--font));letter-spacing:-.04em;max-width:18ch}
+.archival-design .register-layout>.systems-section{background:#fbf3dc;border:1px solid #a29173;padding:26px;margin-bottom:26px}
+.archival-design .register-columns{gap:35px}
+.archival-design .archive-register-layout{grid-template-columns:1.5fr 1fr;gap:35px}
+.archival-design .data-row{background:#fbf3dc;border:1px solid #a29173;padding:24px;margin:0 0 16px;box-shadow:2px 3px #c5b794}
+.archival-design .fixture-id{border:1px solid #a29173;padding:2px 8px;color:#744535;letter-spacing:.15em}
+.archival-design .record-section{background:#fbf3dc;padding:28px;border:1px solid #a29173}
+.archival-design .system-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.archival-design .component-demo{background:#fbf3dc;border:1px solid #a29173;padding:24px;box-shadow:2px 3px #c5b794}
+.archival-design .component-demo>h2{font:400 1.1rem var(--font-display,var(--font));border-bottom:1px solid #bbae90;padding-bottom:12px}
+.archival-design .reference-index{background:#fbf3dc;border:1px solid #a29173;padding:18px}

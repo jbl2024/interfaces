@@ -1,0 +1,21 @@
+/* 02 — Newspaper: a broadsheet with genuine lead, digest and reading columns. */
+.editorial .wrap{max-width:1280px;padding:28px clamp(20px,4vw,56px)}
+.editorial .bar{margin-top:24px;border-top:5px solid var(--fg);border-bottom:3px double var(--fg);padding:15px 0}
+.editorial .bar .brand{font-size:clamp(2.8rem,6vw,5rem);line-height:1;font-weight:700}
+.editorial #app>h1{font-size:clamp(3rem,6vw,5.5rem);line-height:1.05;font-weight:500;margin:32px 0}
+.editorial .pulse-layout{grid-template-columns:1.6fr 1fr;gap:40px}
+.editorial .metric{font-size:clamp(5rem,9vw,8rem);font-weight:400;line-height:1}
+.editorial .pulse-layout .lead{padding:25px 0;border-top:1px solid var(--fg);border-bottom:3px double var(--fg)}
+.editorial .article-list{grid-template-columns:1.5fr 1fr;gap:25px 35px}
+.editorial .article-list article:first-child{grid-row:span 2;border-right:1px solid var(--edge);padding-right:30px}
+.editorial .article-list article:first-child h2{font-size:clamp(2.5rem,4vw,4rem);line-height:1.04}
+.editorial .folio-illustration{background:#e8e1cf;border:1px solid #9a917c}
+.editorial .folio-illustration svg{stroke-width:1;color:#75503a}
+.editorial .archive-layout{grid-template-columns:minmax(220px,.8fr) minmax(0,1.6fr);gap:40px}
+.editorial .archive-layout>.detail{border-top:5px solid var(--fg);padding-top:20px}
+.editorial .system-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:0 32px;border-top:3px double var(--fg)}
+.editorial .component-demo{padding:26px 0;border:0;border-bottom:1px solid var(--edge)}
+.editorial .component-demo>h2{font:600 1.5rem var(--font-display,var(--font))}
+.editorial .reference-mast{text-align:center;border-top:5px solid var(--fg);border-bottom:3px double var(--fg);padding:32px 0}
+.editorial .reference-mast h1{font-size:clamp(3rem,7vw,6rem);letter-spacing:-.045em}
+.editorial .reference-mast p{margin-left:auto;margin-right:auto}

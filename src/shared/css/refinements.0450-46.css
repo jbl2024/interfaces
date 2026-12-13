@@ -1,0 +1,14 @@
+/* 46 — Technical Manual: numbered procedures and a persistent reference rail. */
+.technical-manual .wrap{max-width:1240px;padding:32px}
+.technical-manual .bar{border-top:6px solid #26343c;border-bottom:1px solid #9faab0;padding:16px 0}
+.technical-manual .study-heading{border-bottom:1px solid #9faab0;padding:24px 0 30px;max-width:none}
+.technical-manual .study-heading h1{font:500 clamp(2.8rem,5vw,4rem)/1.1 var(--font-display,var(--font));letter-spacing:-.04em}
+.technical-manual .manual-layout{grid-template-columns:180px minmax(0,1fr);gap:35px}
+.technical-manual .manual-sections>.study-section{padding:28px 0;border-top:3px solid #26343c}
+.technical-manual .study-contents{border:1px solid #9faab0;padding:20px;align-self:start}
+.technical-manual .data-row{border-top:1px solid #9faab0;padding:24px 0}
+.technical-manual .system-grid{display:block}
+.technical-manual .component-demo{display:grid;grid-template-columns:230px minmax(0,1fr);gap:35px;border:0;border-top:2px solid #26343c;padding:28px 0}
+.technical-manual .component-demo>h2{font:500 .95rem var(--font-mono,ui-monospace,Menlo,monospace);padding-top:16px}
+.technical-manual .component-number{font-size:1rem;color:#1e4b69;opacity:1}
+.technical-manual .reference-index{border:1px solid #9faab0;padding:20px}

@@ -12,7 +12,12 @@ from threading import Event, Thread
 from urllib.parse import urlsplit
 
 REVISION_PATH = "/__interfaces_dev_revision"
-WATCH_DIRS = ("assets", "content", "templates", "showroom", "docs")
+WATCH_DIRS = ("assets", "content", "templates", "showroom", "docs", "src")
+
+try:
+    import build_specimens
+except ImportError:
+    from tools import build_specimens
 
 
 def revision(root):
@@ -24,7 +29,11 @@ def revision(root):
         paths.extend(path for path in (root / directory).rglob("*") if path.is_file())
     digest = hashlib.sha256()
     for path in sorted(paths):
-        if path == root / "assets/catalog.js" or any(part.startswith(".") for part in path.relative_to(root).parts):
+        rel = path.relative_to(root).as_posix()
+        # Committed snapshots are generated from src/ + content/; never watch them.
+        if rel == "assets/catalog.js" or build_specimens.is_snapshot(root, rel):
+            continue
+        if any(part.startswith(".") for part in path.relative_to(root).parts):
             continue
         try:
             stat = path.stat()

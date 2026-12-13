@@ -1,0 +1,10 @@
+/* 29 — OS/2: object field, teal frames and a warm selection plane. */
+.os2 .document-sheets>.study-section,.os2 .record-browser,.os2 .record-inspector,.os2 .command-window,.os2 .desktop-window{background:#d3d9d4;color:#172a36;border:3px outset #edf2eb;padding:24px}
+.os2 .study-heading{color:#fff;max-width:none;border-bottom:1px solid #c5d5d4;padding-bottom:28px}
+.os2 .study-heading h1{font-size:clamp(2.5rem,5vw,4rem);font-weight:600;letter-spacing:-.04em}
+.os2 .document-sheets>.study-section .section-title{border-bottom:2px solid #174d69;padding-bottom:12px}
+.os2 .system-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.os2 .component-demo{background:#d3d9d4;color:#172a36;border:3px outset #edf2eb;padding:22px;box-shadow:3px 4px #344f58}
+.os2 .component-demo>h2{background:#174d69;color:white;padding:9px 12px;margin:-18px -18px 0}
+.os2 .reference-mast{color:white;border-color:#d3d9d4}
+.os2 .reference-index{background:#d3d9d4;color:#172a36;border:3px outset #edf2eb;padding:18px}

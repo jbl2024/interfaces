@@ -1,0 +1,15 @@
+/* 12 — Memphis: patterned perimeter and intentionally different object silhouettes. */
+.memphis .wrap{border:0;padding:40px;background-image:repeating-linear-gradient(45deg,transparent 0 7px,#232428 7px 9px,transparent 9px 16px);background-size:18px 100%;background-repeat:no-repeat}
+.memphis .study-heading{border-bottom:4px solid #232428;padding:20px 0 30px}
+.memphis .study-heading h1{font-size:clamp(3rem,6vw,5rem);line-height:1;max-width:12ch}
+.memphis .object-layout{gap:26px}
+.memphis .object-layout>.study-section{border:3px solid #232428;box-shadow:8px 8px #232428;padding:28px}
+.memphis .object-layout>.weather-section{border-radius:50% 50% 0 0;background:#f7f2e6}
+.memphis .object-layout>.energy-section{background:#86bfc1;border-radius:0 40px 0 0}
+.memphis .folio-illustration{background:#edc94c;border:3px solid #232428;box-shadow:6px 6px #ad2664}
+.memphis .article-list article:nth-child(even) .folio-illustration{background:#86bfc1;box-shadow:6px 6px #232428}
+.memphis .data-row{background:#f7f2e6;border:3px solid #232428;box-shadow:4px 4px #ad2664;padding:20px}
+.memphis .system-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.memphis .component-demo{border:3px solid #232428;padding:24px;background:#f7f2e6;box-shadow:6px 6px #232428}
+.memphis .component-demo:nth-child(3n+2){background:#86bfc1;border-radius:0 32px 0 0}
+.memphis .component-demo:nth-child(3n){background:#edc94c;border-radius:0 0 32px 0}

@@ -1,0 +1,14 @@
+/* 60 — Anti-Design: deliberate typographic interruptions with a stable action order. */
+.anti-design .wrap{max-width:1280px;padding:30px}
+.anti-design .study-heading{margin-left:12%;padding:20px 24px;border-left:20px solid #ab1043;max-width:80%}
+.anti-design .study-heading h1{font:900 clamp(3.2rem,7vw,6rem)/.92 var(--font-display,var(--font));letter-spacing:-.045em;text-transform:lowercase;max-width:14ch}
+.anti-design .dispatch-layout{grid-template-columns:.75fr 1.5fr;gap:30px}
+.anti-design .dispatch-lead{border:4px solid #151515;padding:22px;background:#fffcec}
+.anti-design .dispatch-reading{border-top:14px solid #ab1043;padding-top:25px}
+.anti-design .article-list article:nth-child(even){border-left:12px solid #ab1043;padding:25px}
+.anti-design .data-row:nth-child(even){border-left:12px solid #151515;padding-left:20px}
+.anti-design .system-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:30px}
+.anti-design .component-demo{border:3px solid #151515;padding:24px;background:#fffcec}
+.anti-design .component-demo:nth-child(3n+2){margin-top:30px;border-top:14px solid #ab1043}
+.anti-design .component-demo>h2{font:800 1.4rem var(--font-display,var(--font));text-transform:lowercase}
+.anti-design .reference-mast{border-left:20px solid #ab1043;padding-left:25px;margin-left:12%}

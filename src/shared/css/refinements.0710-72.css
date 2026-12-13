@@ -1,0 +1,17 @@
+/* 72 — Mechanical Digitalism: a machined enclosure and separate cream measurement wells. */
+.mechanical-digitalism .wrap{max-width:1250px;margin:20px auto;padding:30px;border:10px ridge #939f8d;background:#343e36}
+.mechanical-digitalism .study-heading{max-width:none;padding:26px 0;border-bottom:2px solid #939f8d}
+.mechanical-digitalism .study-heading h1{font:500 clamp(2.6rem,5vw,4.3rem)/1.05 var(--font-display,var(--font));letter-spacing:-.025em;max-width:16ch}
+.mechanical-digitalism .workstation-status{background:#1f2c24;border:4px inset #939f8d;padding:22px;margin-bottom:24px}
+.mechanical-digitalism .workstation-panes{gap:26px}
+.mechanical-digitalism .workstation-panes>.study-section{background:#efe4c5;color:#2d382e;border:7px inset #a6ad94;padding:28px}
+.mechanical-digitalism .metric{font:500 clamp(4.5rem,8vw,7.5rem)/1.1 var(--font-mono,ui-monospace,Menlo,monospace);letter-spacing:-.075em}
+.mechanical-digitalism .command-window{background:#4c5550;border:3px outset #939f8d;padding:24px}
+.mechanical-digitalism .desktop-window,.mechanical-digitalism .record-browser,.mechanical-digitalism .record-inspector{background:#efe4c5;color:#2d382e;border:6px inset #a6ad94;padding:26px}
+.mechanical-digitalism .system-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:25px}
+.mechanical-digitalism .component-demo{background:#4c5550;border:3px outset #939f8d;padding:24px}
+.mechanical-digitalism .component-demo>h2{font:500 .85rem var(--font-mono,ui-monospace,Menlo,monospace);text-transform:uppercase;letter-spacing:.1em}
+.mechanical-digitalism .component-body{background:#efe4c5;color:#2d382e;border:4px inset #a6ad94;padding:18px}
+.mechanical-digitalism .component-body :is(input,select){color:#2d382e;background:#f8efd5}
+.mechanical-digitalism .component-body [role=status]{border-top:1px solid #a6ad94;padding-top:12px}
+.mechanical-digitalism .reference-index{border:3px outset #939f8d;background:#4c5550;padding:18px}

@@ -1,0 +1,13 @@
+/* 13 — Ulm: visible information routes, no decorative controls. */
+.ulm .bar{border-top:10px solid #146a91;margin-top:24px;padding-top:18px}
+.ulm .study-heading h1{font-size:clamp(2.8rem,5vw,4.8rem);font-weight:400;letter-spacing:-.04em}
+.ulm .route-layout{grid-template-columns:190px minmax(0,1fr);gap:36px}
+.ulm .route-stops{border-left:8px solid #146a91;padding-left:26px}
+.ulm .metric{font-size:clamp(5rem,9vw,8rem);font-weight:400}
+.ulm .data-row{display:grid;grid-template-columns:minmax(0,1fr) auto;border-bottom:1px solid #929c98;padding:22px 0}
+.ulm .fixture-id{background:#146a91;color:#fff;padding:3px 9px}
+.ulm .system-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:0 28px;border-left:8px solid #146a91;padding-left:24px}
+.ulm .component-demo{border:0;border-top:5px solid #20282b;padding:24px 0}
+.ulm .component-demo>h2{font-size:1.05rem;font-weight:600}
+.ulm .component-number{color:#146a91;font-size:1.2rem;opacity:1}
+.ulm .reference-mast{border-top:10px solid #146a91;padding-top:24px}

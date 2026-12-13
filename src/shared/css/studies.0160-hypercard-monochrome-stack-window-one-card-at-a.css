@@ -1,0 +1,15 @@
+/* HyperCard: monochrome stack window, one card at a time with index, count and prev/next. */
+.hypercard .wrap{border:2px solid #181818;background:#fff;box-shadow:6px 6px #181818;margin:12px auto;max-width:calc(100% - 24px)}
+.hypercard .bar{background:#fff;border-bottom:2px solid #181818;padding:10px 16px;margin-bottom:0}
+.hypercard .brand{font:700 1.3rem var(--font-display,var(--font));letter-spacing:0}
+.hypercard button{background:#fff;border:2px solid #181818;border-radius:6px;box-shadow:2px 2px #181818}
+.hypercard button:active:not(:disabled){transform:translate(2px,2px);box-shadow:none}
+.hypercard .actions button[aria-pressed=true],.hypercard button[aria-pressed=true]{background:#181818;color:#fff;box-shadow:none}
+.hypercard .card-stack{border:2px solid #181818;box-shadow:4px 4px #181818;padding:18px 20px;margin-top:16px}
+.hypercard .card-count{font-family:var(--font-mono,monospace);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;border-bottom:2px solid #181818;padding-bottom:8px;margin-bottom:12px}
+.hypercard .card-index{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.hypercard .card-index-btn{font-family:var(--font-mono,monospace);font-size:.75rem}
+.hypercard .stack-card{border-top:2px dotted #777;padding-top:14px}
+.hypercard .stack-cards .study-section{border-bottom:0;padding:10px 0}
+.hypercard .card-nav{justify-content:space-between;border-top:2px solid #181818;padding-top:12px;margin-top:16px}
+.hypercard .filter input,.hypercard .filter select{border:2px solid #181818;border-radius:6px;background:#fff}

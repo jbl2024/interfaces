@@ -1,0 +1,15 @@
+/* 11 — New Wave: shifted rules, oblique annotations and a stable reading spine. */
+.new-wave .study-heading{margin-left:18%;max-width:75%;border:0;border-top:3px solid #ac1f3a;padding:20px 0}
+.new-wave .study-heading h1{font-size:clamp(3rem,6vw,5.5rem);letter-spacing:.065em;line-height:1.05}
+.new-wave .montage-layout{grid-template-columns:1.2fr 1fr;gap:48px}
+.new-wave .montage-side{padding-top:70px;border-top:3px solid #ac1f3a}
+.new-wave .montage-main{border-left:1px solid #182326;padding-left:28px}
+.new-wave .daily-montage-layout .article-list{gap:26px 40px}
+.new-wave .story-number{font-size:1.2rem;letter-spacing:.35em;color:#ac1f3a}
+.new-wave .article-list article:nth-child(2n){margin-top:50px;border-top:7px solid #ac1f3a}
+.new-wave .data-row:nth-child(even){margin-left:26px;border-left:3px solid #ac1f3a;padding-left:20px}
+.new-wave .system-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:36px}
+.new-wave .component-demo{border:0;border-top:2px solid #182326;padding:22px 0}
+.new-wave .component-demo:nth-child(3n+2){margin-top:36px;border-top:7px solid #ac1f3a}
+.new-wave .component-demo>h2{letter-spacing:.1em;font-weight:400}
+.new-wave .reference-mast{margin-left:14%;border-top:7px solid #ac1f3a;padding-top:18px}

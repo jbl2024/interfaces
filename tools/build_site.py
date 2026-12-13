@@ -14,14 +14,17 @@ import markdown
 
 try:
     import build_journal
+    import build_specimens
 except ImportError:
     from tools import build_journal
+    from tools import build_specimens
 
 ROOT = Path(__file__).resolve().parents[1]
 PUBLIC_DIRS = ('assets', 'docs', 'showroom')
 # Generated pages (styles/, journal/) are built into dist/ only; the deployed
-# site is served from dist/ by Docker/nginx. Only the catalogue snapshot is
-# committed at the repo root (tests and search read it there).
+# site is served from dist/ by Docker/nginx. The catalogue and the specimen
+# snapshots assembled from src/ (tools/build_specimens.py) are committed at the
+# repo root so a fresh checkout opens standalone specimens without a build.
 COMMITTED_OUTPUTS = ('assets/catalog.js',)
 PUBLIC_FILES = ('README.md', 'AGENTS.md', 'robots.txt', 'sitemap.xml')
 DIMENSIONS = {
@@ -231,6 +234,7 @@ def generate(root=ROOT):
     require(len({row['url'] for row in data['search']}) == len(data['search']),
             'duplicate search URL')
     outputs['assets/catalog.js'] = 'window.InterfacesCatalog = ' + json.dumps(data, ensure_ascii=False) + ';\n'
+    outputs.update(build_specimens.assemble(root))
     return outputs
 
 
@@ -253,6 +257,8 @@ def write(path, content):
 def build(root=ROOT, *, check=False, update=False):
     root = root.resolve()
     outputs = generate(root)
+    committed = COMMITTED_OUTPUTS + tuple(sorted(
+        name for name in outputs if build_specimens.is_snapshot(root, name)))
     files = public_files(root, exclude=set(outputs))
     for name in PUBLIC_FILES:
         require(files[name].is_file(), f'missing public file {name}')
@@ -265,14 +271,14 @@ def build(root=ROOT, *, check=False, update=False):
                     rel = target.resolve().relative_to(root).as_posix()
                     require(rel in outputs or rel in files, f'{name}: broken link {url}')
     if check:
-        stale = [name for name in COMMITTED_OUTPUTS
+        stale = [name for name in committed
                  if not (root / name).exists() or (root / name).read_text() != outputs[name]]
         require(not stale, f'Run make generate. Stale outputs: {", ".join(stale)}')
         return
     dist = root / 'dist'
     for name, content in outputs.items():
         write(dist / name, content)
-        if update and name in COMMITTED_OUTPUTS:
+        if update and name in committed:
             write(root / name, content)
     for name, src in files.items():
         dest = dist / name
@@ -289,7 +295,8 @@ def build(root=ROOT, *, check=False, update=False):
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--check', action='store_true', help='fail on outdated committed HTML or catalogue')
+    parser.add_argument('--check', action='store_true',
+                        help='fail on outdated committed catalogue or specimen snapshots (assets/ assembled from src/)')
     parser.add_argument('--update', action='store_true', help='also refresh checked-in static outputs')
     args = parser.parse_args()
     build(check=args.check, update=args.update)

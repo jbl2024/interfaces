@@ -1,0 +1,14 @@
+/* 27 — Windows 95: real grey window interiors, never text floating on a teal desktop. */
+.windows95 .study-heading{background:#c0c0c0;color:#111;border:3px outset #ddd;padding:24px;max-width:none}
+.windows95 .study-heading h1{font:700 clamp(2rem,4vw,3.3rem)/1.1 var(--font);letter-spacing:-.03em}
+.windows95 .program-manager{background:#c0c0c0;color:#111;border:3px outset #ddd;padding:6px 18px 20px;box-shadow:4px 4px #003d3d}
+.windows95 .manager-title{background:#000080;color:#fff;margin:0 -12px 18px;padding:7px 10px;font-weight:700}
+.windows95 .program-group-layout{display:grid;grid-template-columns:1fr 1.3fr;gap:20px}
+.windows95 .program-group{background:#fff;color:#111;border:3px inset #ddd;padding:22px}
+.windows95 .program-query{padding:12px 0}
+.windows95 .program-reading{background:#fff;border:3px inset #ddd;padding:24px}
+.windows95 .system-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.windows95 .component-demo{background:#c0c0c0;color:#111;border:3px outset #ddd;padding:22px;box-shadow:4px 4px #003d3d}
+.windows95 .component-demo>h2{background:#000080;color:#fff;margin:-18px -18px 0;padding:7px 10px;font-weight:700}
+.windows95 .reference-mast{color:white;border-color:#c0c0c0}
+.windows95 .reference-index{background:#c0c0c0;color:#111;border:3px outset #ddd;padding:18px}

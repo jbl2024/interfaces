@@ -1,0 +1,14 @@
+/* 32 — Palm: organiser sheet inside a narrow olive display. */
+.palm .wrap{max-width:860px;padding:30px;background:#cbd2af;border:12px solid #8e9979;border-radius:22px;margin:20px auto;box-shadow:inset 0 0 0 2px #4e6148}
+.palm .study-heading h1{font-size:clamp(2rem,4vw,3rem);margin-bottom:20px}
+.palm .handheld-layout{border:0;padding:0;max-width:100%;background:none}
+.palm .handheld-layout>.study-section{padding:24px 0}
+.palm .metric{font-size:clamp(4rem,7vw,6rem);font-family:var(--font-mono,ui-monospace,Menlo,monospace);letter-spacing:-.08em}
+.palm .data-row{padding:24px 0;border-bottom:1px solid #52634a}
+.palm .article-list article{padding:28px 0;border-bottom:1px solid #52634a}
+.palm .fixture-id{border:1px solid #52634a;padding:1px 5px}
+.palm .system-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.palm .component-demo{background:transparent;border:0;border-top:2px solid #52634a;padding:20px 0}
+.palm .component-demo>h2{font-size:1rem;font-weight:600;letter-spacing:0}
+.palm .reference-mast{border-bottom:2px solid #52634a}
+.palm .reference-index{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border:1px solid #52634a;padding:16px}

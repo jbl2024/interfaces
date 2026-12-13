@@ -1,0 +1,15 @@
+/* 68 — Institutional Modernism: numbered public routes and broad blue information bands. */
+.institutional-modernism .wrap{max-width:1240px;padding:34px}
+.institutional-modernism .study-heading{max-width:none;padding:24px 0}
+.institutional-modernism .study-heading h1{font:400 clamp(3rem,5.5vw,4.8rem)/1.06 var(--font-display,var(--font));letter-spacing:-.035em;max-width:16ch}
+.institutional-modernism .route-layout{grid-template-columns:190px minmax(0,1fr);gap:35px}
+.institutional-modernism .route-stops{border-left:12px solid #005d87;padding-left:28px}
+.institutional-modernism .section-title{font-size:1rem;background:#005d87;color:#fff;padding:10px 14px;letter-spacing:0;text-transform:none}
+.institutional-modernism .data-row{padding:24px 0;border-bottom:1px solid #a8b5b6}
+.institutional-modernism .fixture-id{background:#005d87;color:#fff;padding:3px 10px}
+.institutional-modernism .article-list article{padding:30px 0;border-top:5px solid #005d87}
+.institutional-modernism .system-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:30px;border-left:12px solid #005d87;padding-left:24px}
+.institutional-modernism .component-demo{border:0;border-top:6px solid #005d87;padding:24px 0}
+.institutional-modernism .component-demo>h2{font-size:1.1rem;font-weight:500}
+.institutional-modernism .component-number{background:#005d87;color:#fff;opacity:1;padding:3px 8px}
+.institutional-modernism .reference-mast{border-top:16px solid #005d87;padding-top:24px}

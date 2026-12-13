@@ -1,0 +1,84 @@
+/* Material 3 interpretation: top app bar, nav rail, tonal surfaces, filled/tonal buttons, defined elevation. */
+.material .bar{background:#fff;border-bottom:1px solid var(--edge);border-radius:0;padding:14px 20px;box-shadow:0 1px 2px rgba(28,27,34,.08)}
+.material .brand{font-size:1.35rem;font-weight:500;letter-spacing:0}
+.material .study-contents{padding:12px;border-radius:16px;background:#eceef9;border-bottom:0}
+.material .study-contents a{display:block;padding:10px 14px;border-radius:999px;background:transparent;text-decoration:none;color:var(--fg);font-weight:500}
+.material .study-contents a:hover{background:#dfe2f5}
+.material .study-contents a[aria-current]{background:var(--accent);color:#fff}
+.material .study-section,.material .sheet-main,.material .sheet-layout>aside,.material .record-browser,.material .record-inspector{background:#fff;border:0;border-radius:16px;box-shadow:0 1px 2px rgba(28,27,34,.10),0 2px 6px rgba(28,27,34,.08);padding:20px}
+.material .section-title{font-weight:500;letter-spacing:0;text-transform:none;font-size:1.05rem;border-bottom:1px solid var(--edge);padding-bottom:10px}
+.material button{border:0;border-radius:999px;padding:.62rem 1.3rem;background:var(--tonal);color:#1c1b22;font-weight:500;box-shadow:none}
+.material button:hover:not(:disabled){filter:none;background:#d6d9f3}
+.material button:active:not(:disabled){transform:none;background:#c9cdf0}
+.material .actions button[aria-pressed=true],.material button[aria-pressed=true]{background:var(--accent);color:#fff}
+.material .filter input,.material .filter select,.material input:not([type=checkbox]):not([type=radio]):not([type=range]),.material select{border:1px solid var(--edge);border-radius:12px;background:#f7f7fd;padding:.6rem .8rem}
+.material .metric{font-weight:400;letter-spacing:-.03em}
+.material .chart rect{fill:var(--accent);opacity:.85;rx:4}
+.material .chart rect.peak{fill:#2f3a7a;opacity:1}
+.material .chart text{fill:#1c1b22}
+.material .article-list article{border:0;border-bottom:1px solid var(--edge);padding:14px 4px}
+.material .data-row{border-bottom:1px solid var(--edge)}
+.material .notice{background:var(--tonal);border-radius:12px;padding:.6rem .9rem}
+.material .text-button,.material .article-list h2 button{border:0;border-radius:0;background:none;padding:0;color:var(--accent);font-weight:500;text-decoration:none}
+.material .text-button:hover:not(:disabled),.material .article-list h2 button:hover:not(:disabled){filter:none;background:none;text-decoration:underline}
+.glass{background:radial-gradient(ellipse at 10% 10%,#c2d5cf,transparent 60%),#809aa6}
+.glass .sheet-main,.glass .sheet-layout>aside,.glass .record-browser,.glass .record-inspector,.glass .command-window{background:#f2fbfff0;border:1px solid #d5f1f3;border-radius:16px;box-shadow:0 5px 15px #1c3e4d22}
+.glass .bar{padding:16px;background:#ffffffa8;border:1px solid #d4ebed;border-radius:16px}
+.glass .study-contents{padding:16px;background:#ffffffa8;border-radius:16px}
+.glass button{background:#f2fbff;border:1px solid #5c7f8e;border-radius:8px}
+@supports(backdrop-filter:blur(8px)){.glass .bar,.glass .study-contents{backdrop-filter:blur(8px)}}
+.neumorphism .instrument-deck{border:0;border-radius:24px;background:#d9dedb;box-shadow:8px 8px 15px #aab8af,-8px -8px 15px #fff}
+.neumorphism button{background:#d9dedb;border:1px solid #839b91;border-radius:10px;box-shadow:3px 3px 6px #a6b6ad,-3px -3px 6px #fff}
+.neumorphism button[aria-pressed=true]{box-shadow:inset 2px 2px 5px #8eaa9b;background:#c3d4ca;color:#263c37}
+.neumorphism .primary-instrument{box-shadow:inset 4px 4px 8px #b1bfb5,inset -4px -4px 8px #fff;border:1px solid #a4b7aa;border-radius:20px;padding:24px}
+.clay .object-layout>.study-section{border:1px solid #b59072;border-radius:35px;box-shadow:inset 4px 6px 6px #fff9,inset -4px -6px 6px #b5907277,0 6px 0 #b5907244;padding:32px}
+.clay button{border-radius:20px;background:#eac4a3;border:1px solid #9f7959;box-shadow:inset 0 3px 3px #fff9,0 3px 0 #aa7e5d}
+.clay .study-heading h1{font-weight:900;letter-spacing:-.06em}
+.clay .data-row{border-radius:20px}
+.anti-design .bar{border-bottom:12px solid #151515}
+.anti-design .brand{font-family:var(--font-display,var(--font));font-style:italic;font-size:3rem}
+.anti-design .study-heading{margin-left:15%;border-left:20px solid #ab1043;padding-left:16px}
+.anti-design .study-heading h1{letter-spacing:.03em;text-transform:lowercase}
+.anti-design .article-list article:nth-child(2n) h2{font-family:var(--font-display,var(--font));text-decoration:underline}
+.anti-design button{border:3px solid #151515;background:#fffcec}
+.radical-minimalism .wrap{max-width:950px;padding-top:50px}
+.radical-minimalism .bar{border:0;margin-bottom:50px}
+.radical-minimalism .brand{font-size:1rem;letter-spacing:.04em}
+.radical-minimalism .study-heading h1{font-weight:400;font-size:2.2rem}
+.radical-minimalism .section-title{font-weight:400;letter-spacing:0;text-transform:none}
+.radical-minimalism button{border:0;border-bottom:1px solid #404638;padding:.5rem 0;background:none}
+.monochrome .bar{border-top:8px solid #171717;border-bottom:2px solid #171717}
+.monochrome .register-layout>.systems-section{border:2px solid #171717;padding:20px}
+.monochrome .state::before{background:#171717;border-radius:0}
+.monochrome .state.warn::before{background:white;border:2px solid black;transform:rotate(45deg)}
+.monochrome .data-row{border-bottom:2px solid black}
+.monochrome button{border:2px solid black;background:white;font-weight:bold}
+.bento .module-layout{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.bento .module-layout>.study-section{border:0;border-radius:14px;padding:26px}
+.bento .module-layout>.weather-section{grid-column:span 2;grid-row:auto}
+.bento .module-layout>.systems-section{grid-column:3/5;grid-row:1/3}
+.bento .module-layout>.energy-section{grid-column:1/3;grid-row:2}
+.bento .article-list article{border-radius:14px;border:0;background:#f5f8ee;padding:24px}
+.bento button{border-radius:8px;background:#e2eee5}
+.corporate-memphis .study-heading{padding-right:70px;position:relative}
+.corporate-memphis .study-heading:after{content:'';position:absolute;right:5px;bottom:15px;width:50px;height:75px;border-radius:40% 40% 15% 15%;background:#c59b4f;transform:rotate(-12deg)}
+.corporate-memphis .object-layout>.study-section{border:0;border-radius:30px;padding:32px;background:#fff7e2}
+.corporate-memphis .object-layout>.energy-section{background:#d4decd}
+.corporate-memphis .object-layout>.systems-section{background:#e5c4ba}
+.corporate-memphis button{border-radius:30px;border:2px solid #6f3a73;background:#fff7e2}
+.digital-maximalism .brand{font-size:3rem;letter-spacing:-.08em}
+.digital-maximalism .study-heading h1{font-size:clamp(3rem,9vw,7rem);text-transform:uppercase;max-width:10ch}
+.digital-maximalism .typewall-data{border-top:16px solid #f3b84e}
+.digital-maximalism .story-number{font:900 4rem/1 var(--font);color:#f3b84e}
+.digital-maximalism .daily-montage-layout article:nth-child(2){border:4px solid #f3b84e;padding:22px}
+.soft-ui .bar{border-bottom:1px solid #c0c6b6}
+.soft-ui .brand{font-weight:400;letter-spacing:0}
+.soft-ui .study-heading h1{font-weight:400;font-size:2.8rem}
+.soft-ui .quiet-layout{padding:30px;border-radius:20px;background:#f8f6ed;box-shadow:0 6px 18px #3d4d3620}
+.soft-ui button{border:1px solid #a5af9c;border-radius:12px;background:#f8f6ed;box-shadow:0 2px 4px #4d594222}
+.soft-ui .data-row{border-bottom:1px solid #c6cdbd}
+.dark-industrial .bar{border-bottom:5px solid #697e7c}
+.dark-industrial .brand{font-size:1.3rem;letter-spacing:.13em;text-transform:uppercase}
+.dark-industrial .service-branches{border-top:8px solid #e9b45c}
+.dark-industrial .section-title{font-family:var(--font-mono,ui-monospace,monospace);border-bottom:1px solid #697e7c;padding-bottom:8px}
+.dark-industrial button{background:#354347;border:1px solid #819797;border-radius:2px}

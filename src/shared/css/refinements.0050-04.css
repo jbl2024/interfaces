@@ -1,0 +1,4 @@
+/* 04 — Skeuomorphism: the reference panel is a bank of screwed-in instrument modules. */
+.skeuo .system-grid{gap:20px}
+.skeuo .reference-index a{text-underline-offset:.25em}
+.skeuo .fixture-id{display:inline-block;margin-bottom:6px}

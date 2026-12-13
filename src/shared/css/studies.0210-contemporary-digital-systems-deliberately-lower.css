@@ -1,0 +1,13 @@
+/* Contemporary digital systems, deliberately lower in the catalogue. */
+.web-brutalism .wrap{max-width:none;padding:12px}
+.web-brutalism .bar{border:0;border-bottom:5px solid black}
+.web-brutalism h1{font:900 clamp(2.5rem,7vw,6rem) var(--font);letter-spacing:-.06em}
+.web-brutalism .study-contents{flex-direction:row;border-top:2px solid black;border-bottom:2px solid black}
+.web-brutalism .section-title{font-size:1.2rem;text-transform:none;letter-spacing:0}
+.web-brutalism .text-button,.web-brutalism a{color:#0000aa;text-decoration:underline}
+.web-brutalism button{border:2px solid black;border-radius:0;background:white;box-shadow:none}
+.flat .module-layout>.study-section{border:0}
+.flat .module-layout>.weather-section{background:#006573;color:#fff}
+.flat .module-layout>.energy-section{background:#b6d3d4}
+.flat button{border:2px solid #006573;background:#fff;border-radius:0;box-shadow:none}
+.flat .article-list article{border-top:6px solid #006573}

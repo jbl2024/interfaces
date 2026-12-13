@@ -1,0 +1,16 @@
+/* 71 — Quiet Computing: the current reading is primary, secondary detail stays available. */
+.quiet-computing .wrap{max-width:1060px;padding:38px 55px}
+.quiet-computing .bar{margin:30px 0 55px;padding:0;border:0}
+.quiet-computing .study-heading{max-width:65ch;margin-bottom:50px}
+.quiet-computing .study-heading h1{font:400 clamp(2.6rem,4.8vw,4rem)/1.15 var(--font-display,var(--font));letter-spacing:-.04em}
+.quiet-computing .quiet-layout{max-width:65ch}
+.quiet-computing .quiet-layout>.weather-section{padding:30px 0 55px}
+.quiet-computing .metric{font-family:var(--font);font-size:clamp(5rem,9vw,8rem);font-weight:300;letter-spacing:-.075em;line-height:1.15}
+.quiet-computing .article-list article{padding:35px 0;border-top:1px solid #bdc5b6}
+.quiet-computing .article-list h2{font-weight:400;line-height:1.25;font-size:clamp(1.9rem,3.8vw,2.7rem)}
+.quiet-computing .data-row{padding:28px 0;border-bottom:1px solid #bdc5b6}
+.quiet-computing .system-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:38px 45px}
+.quiet-computing .component-demo{border:0;border-top:1px solid #bdc5b6;padding:25px 0}
+.quiet-computing .component-demo>h2{font-weight:400;font-size:1.1rem}
+.quiet-computing .reference-mast{border:0;padding:24px 0 40px}
+.quiet-computing .reference-index{border:0;padding:0 0 20px;gap:12px 25px}

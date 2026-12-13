@@ -1,0 +1,77 @@
+/* Fields, planes, masses and displaced grids. */
+.study .module-layout{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.study .module-layout>.study-section{padding:24px;background:var(--surface);border:1px solid var(--edge)}
+.study .module-layout>.weather-section{grid-column:span 2;grid-row:span 2}
+.study .module-layout .metric{font-size:clamp(4rem,11vw,9rem)}
+.study .plane-layout{display:grid;grid-template-columns:1.5fr 1fr;gap:0;border:5px solid var(--edge)}
+.study .plane-layout>.study-section{padding:24px;border:5px solid var(--edge)}
+.study .plane-layout>.weather-section{grid-row:span 2}
+.study .mass-layout{display:grid;grid-template-columns:1fr 1.5fr 1fr;border:8px solid var(--edge)}
+.study .mass-layout>.study-section{padding:24px;border-right:8px solid var(--edge)}
+.study .mass-layout>.study-section:last-child{border-right:0}
+.study .mass-layout .metric{font-size:4rem}
+.study .dispatch-layout{display:grid;grid-template-columns:1fr 1.7fr;gap:32px}
+.study .dispatch-lead{border-right:5px solid var(--accent);padding-right:22px}
+.study .dispatch-reading .weather-section{border-top:8px solid var(--accent)}
+.study .montage-layout{display:grid;grid-template-columns:1fr 1.4fr;gap:40px}
+.study .montage-side{padding-top:90px;border-top:8px solid var(--accent)}
+.study .montage-main>.study-section{border-top:2px solid var(--fg)}
+.study .archive-dispatch-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:32px}
+.study .archive-dispatch-layout>.record-section{padding-top:55px;border-top:8px solid var(--accent)}
+.study .daily-montage-layout .article-list{display:grid;grid-template-columns:1.1fr 1fr;gap:32px}
+.study .daily-montage-layout .article-list article:nth-child(even){margin-top:50px}
+.study .daily-montage-layout .article-list article:first-child h2{font-size:clamp(2.5rem,5vw,4rem)}
+.study .object-layout{display:grid;grid-template-columns:1.3fr 1fr;gap:30px;align-items:start}
+.study .object-layout>.study-section{padding:28px;background:var(--surface);border:2px solid var(--edge)}
+.study .object-layout>.weather-section{grid-row:span 2;margin-top:35px}
+.study .service-branches{display:grid;grid-template-columns:1.5fr 1fr;gap:36px;border-top:8px solid var(--accent)}
+.study .service-branches>.study-section{border-left:4px solid var(--edge);padding-left:22px}
+.study .service-layout>.systems-section .list{display:flex;gap:22px;flex-wrap:wrap}
+.study .service-layout>.systems-section .list li{border:0}
+.study .writing-layout{display:grid;grid-template-columns:200px minmax(0,1fr);gap:32px}
+.study .writing-paper{padding:32px;background:var(--surface);border-top:8px solid var(--accent)}
+.study .quiet-layout{max-width:70ch;margin:0 auto}
+.study .quiet-layout>.weather-section{padding:36px 0}
+.study .quiet-details{border-top:1px solid var(--edge);padding:20px 0}
+.study .quiet-details summary{cursor:pointer;text-decoration:underline;text-underline-offset:.3em}
+.study .quiet-details .study-section{margin-top:20px}
+.study .ceremony-layout{max-width:900px;margin:auto;text-align:center;border-top:4px double var(--accent)}
+.study .ceremony-layout>.weather-section .actions{justify-content:center}
+.study .ceremony-pair{display:grid;grid-template-columns:1fr 1fr;gap:40px;text-align:left;border-top:4px double var(--accent)}
+.study .typewall-layout .metric{font-size:clamp(5rem,17vw,12rem)}
+.study .typewall-data{display:grid;grid-template-columns:1.5fr 1fr;gap:32px;border-top:5px solid var(--fg)}
+.study .spatial-layout{display:grid;grid-template-columns:160px minmax(0,1fr);gap:20px}
+.study .spatial-field{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;padding:24px;background-image:linear-gradient(var(--edge) 1px,transparent 1px),linear-gradient(90deg,var(--edge) 1px,transparent 1px);background-size:50px 50px}
+.study .spatial-field>.study-section{background:var(--surface);padding:20px;border:1px solid var(--edge)}
+.study .spatial-field>.systems-section{grid-column:1/-1}
+.study .archive-spatial-layout{display:grid;grid-template-columns:1.5fr 1fr;gap:30px}
+.study .archive-spatial-layout .collection-section{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.study .archive-spatial-layout .collection-section>h2,.study .archive-spatial-layout .collection-section>.kicker{grid-column:1/-1}
+.study .archive-spatial-layout .data-row{display:block;border:1px solid var(--edge);padding:16px;background:var(--surface)}
+.study .archive-spatial-layout .data-row>button{margin-top:12px}
+.study .sheet-layout{display:grid;grid-template-columns:130px minmax(0,1.5fr) minmax(0,1fr);gap:20px}
+.study .sheet-main,.study .sheet-layout>aside{padding:24px;background:var(--surface);border:1px solid var(--edge)}
+.study .archive-field-layout{display:grid;grid-template-columns:1.4fr 1fr;gap:28px}
+.study .daily-field-layout .article-list{display:grid;grid-template-columns:1.4fr 1fr;gap:28px}
+.study .daily-field-layout .article-list article:first-child{grid-row:span 2}
+.study .daily-field-layout .article-list article:first-child h2{font-size:clamp(2rem,4.5vw,3.4rem)}
+.study .archive-stack-layout{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.study .archive-stack-layout>.study-section,.study .stack-cards>.study-section{padding:24px;background:var(--surface);border:2px solid var(--edge);box-shadow:4px 4px 0 var(--bg),6px 6px 0 var(--edge)}
+.study .stack-layout{display:grid;grid-template-columns:150px minmax(0,1fr);gap:32px}
+.study .stack-cards{display:grid;gap:24px}
+.study .daily-document-layout .article-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.study .daily-document-layout article{padding:24px;background:var(--surface);border:1px solid var(--edge)}
+.study .handheld-layout{max-width:520px;margin:auto;border:3px solid var(--edge);padding:24px;background:var(--surface)}
+.study .handheld-layout>.study-section+.study-section{border-top:2px solid var(--edge)}
+.study .orbital-layout{display:grid;grid-template-columns:1fr 1.4fr;gap:35px}
+.study .orbital-layout>.weather-section{border:5px solid var(--edge);border-radius:48% 48% 20px 20px;padding:40px 24px;text-align:center;background:var(--surface);align-self:start}
+.study .orbital-layout>.weather-section .actions{justify-content:center}
+.study .orbital-satellites>.study-section{padding:20px;border-bottom:2px solid var(--edge)}
+.study .environment-layout{display:grid;grid-template-columns:1.3fr 1fr;gap:36px}
+.study .environment-layout>.weather-section{padding:40px;background:var(--surface);border-radius:0 70px 0 0}
+.study .environment-detail>.study-section{border-left:3px solid var(--accent);padding-left:24px}
+.study .capsule-layout{display:grid;grid-template-columns:1fr 1.4fr;gap:24px;padding:28px;border:5px solid var(--edge);border-radius:70px 20px 60px 20px;background:var(--surface)}
+.study .capsule-layout>.weather-section{border-right:2px solid var(--edge);padding-right:20px}
+.study .priority-layout>.study-section{padding:24px;border-top:2px solid var(--edge)}
+.study .priority-layout>.study-section:first-child{border-top:8px solid var(--accent);background:var(--surface)}
+.study .priority-layout.incident-visible>.systems-section .notice{font-size:1.6rem;font-weight:bold}

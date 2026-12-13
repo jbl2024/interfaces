@@ -1,0 +1,15 @@
+/* 44 — Modernist Book: running head, chapter rhythm, one text measure. */
+.modernist-book .wrap{max-width:1040px;padding:36px 55px}
+.modernist-book .bar{border-top:0;border-bottom:1px solid #a6a090;padding:18px 0;margin-bottom:45px}
+.modernist-book .study-heading{max-width:68ch;margin:0 auto 50px}
+.modernist-book .study-heading h1{font:400 clamp(2.8rem,5vw,4.4rem)/1.1 var(--font-display,var(--font));max-width:17ch;letter-spacing:-.035em}
+.modernist-book .book-layout,.modernist-book .daily-book-layout{max-width:68ch}
+.modernist-book .book-layout>.study-section{padding:36px 0}
+.modernist-book .metric{font-family:var(--font-display,var(--font));font-size:clamp(4.5rem,8vw,7rem);font-weight:400}
+.modernist-book .article-list article{padding:36px 0;border-top:1px solid #a6a090}
+.modernist-book .article-list h2{font:400 clamp(2rem,3.6vw,2.8rem)/1.18 var(--font-display,var(--font))}
+.modernist-book .system-grid{display:block;max-width:68ch;margin:auto}
+.modernist-book .component-demo{border:0;border-top:1px solid #a6a090;padding:32px 0}
+.modernist-book .component-demo>h2{font:400 1.65rem var(--font-display,var(--font))}
+.modernist-book .reference-mast{max-width:68ch;margin:0 auto 28px;border:0}
+.modernist-book .reference-index{max-width:68ch;margin:0 auto 35px}

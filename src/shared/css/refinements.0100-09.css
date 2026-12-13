@@ -1,0 +1,18 @@
+/* 09 — De Stijl: orthogonal, unequal fields; colour defines distinct task areas. */
+.de-stijl .wrap{max-width:1280px}
+.de-stijl .study-heading{border-left:16px solid #b82021;padding-left:22px;max-width:none}
+.de-stijl .plane-layout{border:7px solid #141414;gap:7px;background:#141414}
+.de-stijl .plane-layout>.study-section{border:0;padding:30px}
+.de-stijl .article-list{display:grid;grid-template-columns:1.5fr 1fr;gap:8px;background:#141414;border:8px solid #141414}
+.de-stijl .article-list article{background:#fffaf0;margin:0;border:0;padding:26px}
+.de-stijl .article-list article:nth-child(2){border-top:20px solid #edc831}
+.de-stijl .article-list article:nth-child(3){border-top:20px solid #224d80}
+.de-stijl .archive-field-layout{gap:8px;background:#141414;border:8px solid #141414}
+.de-stijl .collection-section{background:#fffaf0;padding:24px}
+.de-stijl .record-section{background:#edc831;padding:24px}
+.de-stijl .system-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;background:#141414;border:8px solid #141414}
+.de-stijl .component-demo{border:0;background:#fffaf0;padding:24px}
+.de-stijl .component-demo:nth-child(1){background:#b82021;color:#fff}
+.de-stijl .component-demo:nth-child(6){background:#edc831}
+.de-stijl .component-demo:nth-child(9){background:#224d80;color:#fff}
+.de-stijl .reference-mast{border-left:24px solid #224d80;padding-left:24px}

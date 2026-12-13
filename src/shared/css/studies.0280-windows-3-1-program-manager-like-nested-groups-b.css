@@ -1,0 +1,39 @@
+/* Windows 3.1: Program Manager-like nested groups, before the Start/taskbar model. */
+.windows31{--bg:#828282;--fg:#111;--surface:#fff;--edge:#444;--accent:#000080;--on-accent:#fff;--focus:#000080;--font:'Arimo', Arial, Helvetica, sans-serif;--font-mono:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace}
+.windows31 .bar{background:#c0c0c0;border:3px outset #eee;padding:8px 12px}
+.windows31 .brand{font-size:1.25rem;letter-spacing:0}
+.windows31 .study-heading{background:#c0c0c0;border:1px solid #333;max-width:none;padding:18px 22px}
+.windows31 .study-heading h1{font-size:clamp(1.8rem,4vw,2.8rem);font-weight:400}
+.windows31 .program-manager{background:#c0c0c0;border:3px outset #eee;padding:10px 14px 20px}
+.windows31 .manager-title{background:#000080;color:white;text-align:center;font-weight:bold;padding:7px 12px;margin:0 0 10px}
+.windows31 .retro-command-strip{padding:6px 12px;border-bottom:1px solid #444;font-size:.9rem}
+.windows31 .program-group-layout{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.5fr);gap:22px;align-items:start}
+.windows31 .program-group{background:#fff;border:3px ridge #ddd;padding:8px 18px 18px;min-width:0}
+.windows31 .section-title{background:#c0c0c0;color:#111;border:1px solid #777;padding:7px 12px;text-align:center;letter-spacing:0;text-transform:none;font-size:.85rem}
+.windows31 .program-group:first-child .section-title{background:#000080;color:white;border-color:#000080}
+.windows31 .record-group .collection-section{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.windows31 .record-group .section-title,.windows31 .record-group .collection-section>.kicker{grid-column:1/-1}
+.windows31 .record-group .data-row{display:block;border:0;text-align:center;padding:12px 5px}
+.windows31 .record-group .data-row>button{margin-top:12px}
+.windows31 .record-group .data-row h2:before{content:'';display:block;width:30px;height:37px;margin:0 auto 12px;border:2px solid #111;background:repeating-linear-gradient(#fff 0 6px,#777 6px 7px,#fff 7px 10px);box-shadow:3px 3px #c0c0c0}
+.windows31 .text-button,.windows31 .article-list h2 button{background:none;border:0;box-shadow:none;padding:0;min-height:0;font:inherit}
+.windows31 button,.windows31 select{background:#c0c0c0;border:2px outset #eee;color:#111;border-radius:0;box-shadow:1px 1px #333}
+.windows31 input{background:#fff;border:2px inset #bbb}
+.windows31 .program-reading .article-list{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.windows31 .program-reading .article-list article{border:1px solid #777;padding:22px}
+.windows31 .program-reading .article-list h2{font-size:1.7rem}
+.windows31 .footer{background:#c0c0c0;padding:12px;border:2px outset #eee}
+.windows31 .specimen{background:#c0c0c0;border:3px outset #eee}
+.windows31 .specimen dialog{background:#c0c0c0;border:4px ridge #eee;box-shadow:3px 3px #333}
+@media(max-width:650px){
+ .borland .borland-desktop,.atari-st .gem-desktop,.windows31 .program-group-layout,.windows31 .record-group .collection-section,.windows31 .program-reading .article-list{grid-template-columns:minmax(0,1fr)}
+ .windows31 .record-group .section-title,.windows31 .record-group .collection-section>.kicker{grid-column:auto}
+ .borland .borland-query{margin:0 0 24px}
+ .borland .borland-dialog,.borland .borland-editor{padding:8px 14px 18px;box-shadow:4px 4px 0 #0006}
+ .atari-st .gem-window{padding:18px}
+ .atari-st .gem-window .section-title,.atari-st .retro-window-title{margin:0 0 18px}
+ .windows31 .program-manager{padding:8px}
+ .windows31 .program-group{padding:8px 12px 18px}
+ .study .retro-key-guide{overflow-wrap:break-word}
+}
+.borland .borland-dialog .state.warn::before{background:#a23520}

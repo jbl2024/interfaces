@@ -1,0 +1,15 @@
+/* 41 — Clinical Futurism: isolated observations and fine cyan coordinate rules. */
+.clinical-futurism .wrap{max-width:1220px;padding:36px}
+.clinical-futurism .study-heading{border-left:2px solid #176b7e;padding-left:24px;max-width:none}
+.clinical-futurism .study-heading h1{font-size:clamp(2.7rem,5vw,4.4rem);font-weight:400;letter-spacing:-.045em}
+.clinical-futurism .laboratory-layout{grid-template-columns:1.6fr 1fr;gap:30px}
+.clinical-futurism .lab-figure{border:1px solid #aac5c8;border-top:4px solid #176b7e;background:#f9ffff;padding:28px}
+.clinical-futurism .lab-observations{border-left:1px solid #aac5c8;padding-left:28px}
+.clinical-futurism .metric{font:400 clamp(4.5rem,8vw,7rem)/1.1 var(--font-mono,ui-monospace,Menlo,monospace);letter-spacing:-.07em}
+.clinical-futurism .article-list article{padding:30px 0;border-top:1px solid #aac5c8}
+.clinical-futurism .data-row{border-bottom:1px solid #aac5c8;padding:22px 0}
+.clinical-futurism .system-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.clinical-futurism .component-demo{background:#f9ffff;border:1px solid #aac5c8;padding:24px;position:relative}
+.clinical-futurism .component-demo::before{content:'';position:absolute;top:-1px;left:-1px;width:18px;height:18px;border-top:3px solid #176b7e;border-left:3px solid #176b7e;pointer-events:none}
+.clinical-futurism .component-demo>h2{font-family:var(--font-mono,ui-monospace,Menlo,monospace);font-weight:400;font-size:.82rem}
+.clinical-futurism .reference-mast{border-left:2px solid #176b7e;padding:12px 24px;border-bottom:0}

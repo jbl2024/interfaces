@@ -1,0 +1,5 @@
+/* 28 — Amiga: orange selection belongs inside white drawers. */
+.amiga .system-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.amiga .component-demo{background:#fff;color:#111;border:2px solid #111;padding:22px;box-shadow:3px 3px #0e2b55}
+.amiga .component-demo>h2{font-family:var(--font-display,var(--font));font-size:1.2rem;border-bottom:2px solid #111;padding-bottom:12px}
+.amiga .reference-index{background:#fff;color:#111;border:2px solid #111;padding:18px}

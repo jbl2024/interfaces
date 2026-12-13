@@ -1,0 +1,13 @@
+/* 70 — Paper Computing: command rail and sheets with visible edges. */
+.paper-computing .wrap{max-width:1240px;padding:34px}
+.paper-computing .study-heading{max-width:none;border-bottom:1px solid #9d947d;padding:26px 0}
+.paper-computing .study-heading h1{font:400 clamp(2.8rem,5vw,4.5rem)/1.1 var(--font-display,var(--font));letter-spacing:-.04em;max-width:16ch}
+.paper-computing .document-layout{grid-template-columns:180px minmax(0,1fr);gap:30px}
+.paper-computing .document-sheets{gap:26px}
+.paper-computing .document-sheets>.study-section{background:#fff8e7;border:1px solid #9d947d;padding:26px;box-shadow:3px 4px #b8af97,4px 5px #fff8e7}
+.paper-computing .data-row{background:#fff8e7;border:1px solid #9d947d;border-top:6px solid #d1c6a9;padding:24px}
+.paper-computing .article-list article{background:#fff8e7;border:1px solid #9d947d;border-top:6px solid #d1c6a9;padding:26px;box-shadow:3px 4px #b8af97}
+.paper-computing .system-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.paper-computing .component-demo{background:#fff8e7;border:1px solid #9d947d;border-top:6px solid #d1c6a9;padding:26px;box-shadow:3px 4px #b8af97,4px 5px #fff8e7}
+.paper-computing .component-demo>h2{font:400 1.2rem var(--font-display,var(--font))}
+.paper-computing .reference-index{background:#fff8e7;border:1px solid #9d947d;padding:20px}

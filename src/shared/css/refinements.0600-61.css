@@ -1,0 +1,18 @@
+/* 61 — Radical Minimalism: one column and hierarchy earned through space. */
+.radical-minimalism .wrap{max-width:1050px;padding:38px 48px}
+.radical-minimalism .bar{margin:28px 0 60px;padding:0;border:0}
+.radical-minimalism .study-heading{max-width:65ch;margin-bottom:65px}
+.radical-minimalism .study-heading h1{font-size:clamp(2.4rem,4.5vw,3.7rem);font-weight:400;line-height:1.1;letter-spacing:-.04em}
+.radical-minimalism .mass-layout{display:block;border:0;max-width:70ch}
+.radical-minimalism .mass-layout>.study-section{border:0;border-top:1px solid #c6c9bf;background:none;padding:32px 0;box-shadow:none}
+.radical-minimalism .metric{font:400 clamp(4.5rem,8vw,7rem)/1.1 var(--font);letter-spacing:-.065em}
+.radical-minimalism .article-list{display:block;max-width:65ch}
+.radical-minimalism .article-list article{padding:35px 0;border-top:1px solid #c6c9bf}
+.radical-minimalism .article-list h2{font-weight:400;font-size:clamp(1.8rem,3vw,2.5rem);letter-spacing:-.04em}
+.radical-minimalism .data-row{padding:28px 0;border-bottom:1px solid #c6c9bf}
+.radical-minimalism .system-grid{display:block;max-width:70ch}
+.radical-minimalism .component-demo{border:0;border-top:1px solid #c6c9bf;padding:32px 0}
+.radical-minimalism .component-demo>h2{font-size:1.05rem;font-weight:400}
+.radical-minimalism .reference-mast{border:0;padding:30px 0 40px}
+.radical-minimalism .reference-mast h1{font-size:clamp(2.5rem,5vw,4rem);font-weight:400}
+.radical-minimalism .reference-index{max-width:70ch;gap:10px 24px;border:0;padding:0 0 20px}

@@ -1,0 +1,16 @@
+/* 64 — Corporate Memphis: original story figures and broad, uneven flat planes. */
+.corporate-memphis .wrap{max-width:1260px;padding:34px}
+.corporate-memphis .study-heading{padding:24px 85px 35px 0;max-width:none}
+.corporate-memphis .study-heading h1{font:500 clamp(3rem,6vw,5rem)/1.05 var(--font-display,var(--font));letter-spacing:-.05em;max-width:15ch}
+.corporate-memphis .plane-layout{grid-template-columns:1.3fr 1fr;gap:24px;border:0}
+.corporate-memphis .plane-layout>.study-section{background:#fff7e2;border:0;border-radius:35px 8px 35px 8px;padding:32px}
+.corporate-memphis .plane-layout>.systems-section{background:#d4decd}
+.corporate-memphis .plane-layout>.energy-section{background:#e5c4ba}
+.corporate-memphis .folio-illustration{background:#d4decd;color:#6f3a73;border-radius:45px 8px 45px 8px}
+.corporate-memphis .article-list article:nth-child(even) .folio-illustration{background:#e5c4ba}
+.corporate-memphis .data-row{border:0;border-bottom:2px solid #c4b38c;padding:25px 0}
+.corporate-memphis .system-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:25px}
+.corporate-memphis .component-demo{border:0;padding:26px;border-radius:30px 6px 30px 6px;background:#fff7e2}
+.corporate-memphis .component-demo:nth-child(3n+2){background:#d4decd}
+.corporate-memphis .component-demo:nth-child(3n){background:#e5c4ba}
+.corporate-memphis .component-demo>h2{font-size:1.1rem;font-weight:500}

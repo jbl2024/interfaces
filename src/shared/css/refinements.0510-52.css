@@ -1,0 +1,16 @@
+/* 52 — Scientific Publishing: annotated figures and text, not a medical control panel. */
+.scientific-publishing .wrap{max-width:1180px;padding:36px 44px}
+.scientific-publishing .study-heading{border-top:3px double #243542;padding:24px 0;max-width:none}
+.scientific-publishing .study-heading h1{font:400 clamp(2.6rem,5vw,4rem)/1.15 var(--font-display,var(--font));max-width:20ch}
+.scientific-publishing .laboratory-layout{grid-template-columns:1.6fr 1fr;gap:35px}
+.scientific-publishing .lab-figure{border:1px solid #a5b1b8;padding:26px;background:#fff}
+.scientific-publishing .lab-observations{border-left:1px solid #a5b1b8;padding-left:28px}
+.scientific-publishing .article-list article{padding:28px 0;border-top:1px solid #a5b1b8}
+.scientific-publishing .article-list h2{font:400 clamp(1.9rem,3.8vw,2.8rem)/1.2 var(--font-display,var(--font))}
+.scientific-publishing .data-row{padding:24px 0;border-bottom:1px solid #a5b1b8}
+.scientific-publishing .system-grid{display:block}
+.scientific-publishing .component-demo{display:grid;grid-template-columns:240px minmax(0,1fr);gap:35px;padding:28px 0;border:0;border-top:1px solid #a5b1b8}
+.scientific-publishing .component-demo>h2{font:400 1.2rem var(--font-display,var(--font));padding-top:16px}
+.scientific-publishing .component-number::before{content:'Fig. '}
+.scientific-publishing .reference-index{column-count:3;display:block;padding:18px;border:1px solid #a5b1b8}
+.scientific-publishing .reference-index a{display:block;padding:4px 0}

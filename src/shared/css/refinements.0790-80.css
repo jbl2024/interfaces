@@ -1,0 +1,14 @@
+/* 80 — Deconstructivism: split framing around an intact semantic reading order. */
+.deconstructivism .wrap{max-width:1280px;padding:34px}
+.deconstructivism .study-heading{max-width:none;border-top:12px solid #a82420;border-left:0;padding:24px 0 30px 12%;margin:24px 0 36px}
+.deconstructivism .study-heading h1{font:400 clamp(3.4rem,7vw,6rem)/.95 var(--font-display,var(--font));letter-spacing:-.065em;max-width:12ch}
+.deconstructivism .register-layout>.systems-section{border-left:14px solid #21292b;padding:24px 30px;margin-left:12%}
+.deconstructivism .register-columns{grid-template-columns:1.2fr 1fr;gap:36px;border-top:3px solid #a82420;padding-top:24px}
+.deconstructivism .article-list article:nth-child(2n){border-left:12px solid #a82420;padding-left:24px}
+.deconstructivism .data-row{border-top:2px solid #21292b;padding:25px 0}
+.deconstructivism .data-row:nth-child(even){margin-left:24px;border-left:7px solid #a82420;padding-left:20px}
+.deconstructivism .system-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.deconstructivism .component-demo{border:0;border-top:6px solid #21292b;padding:24px 0}
+.deconstructivism .component-demo:nth-child(3n+2){border-left:10px solid #a82420;padding-left:20px;margin-top:28px}
+.deconstructivism .component-demo>h2{font:400 1.5rem var(--font-display,var(--font));letter-spacing:-.04em}
+.deconstructivism .reference-mast{border-left:14px solid #a82420;padding-left:24px;margin-left:12%}

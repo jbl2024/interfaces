@@ -1,0 +1,15 @@
+/* 24 — Early Web: hypertext document, linked contents and honest browser forms. */
+.early-web .wrap{max-width:1040px;padding:24px 32px}
+.early-web .bar{border-top:3px double #111;border-bottom:3px double #111;padding:16px 0}
+.early-web .study-heading{border-bottom:1px solid #777;padding-bottom:24px}
+.early-web .study-heading h1{font:bold clamp(2.5rem,5vw,4rem)/1.1 Georgia,serif;letter-spacing:0}
+.early-web .study-contents{padding:20px;border:1px solid #777;background:#f3f3ec}
+.early-web .article-list article{padding:28px 0;border-top:1px solid #777}
+.early-web .data-row{padding:24px 0;border-bottom:1px solid #777}
+.early-web .fixture-id{font-family:monospace}
+.early-web .system-grid{display:block;max-width:76ch}
+.early-web .component-demo{border:0;border-top:1px solid #777;padding:26px 0}
+.early-web .component-demo>h2{font:700 1.6rem Georgia,serif}
+.early-web .reference-index{display:block;border:1px solid #777;background:#f3f3ec;padding:16px 24px;max-width:76ch}
+.early-web .reference-index a{display:block;padding:3px 0;color:#0000a0}
+.early-web .reference-mast h1{font-family:Georgia,serif;letter-spacing:0}

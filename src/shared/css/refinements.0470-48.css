@@ -1,0 +1,16 @@
+/* 48 — ISOTYPE: clearly labelled units and comparison, never ornamental data. */
+.isotype .wrap{max-width:1220px;padding:34px}
+.isotype .study-heading{border-top:10px solid #be4332;padding-top:24px;max-width:none}
+.isotype .study-heading h1{font-size:clamp(2.8rem,5vw,4.5rem);font-weight:600;letter-spacing:-.04em;line-height:1.05}
+.isotype .module-layout{grid-template-columns:1.3fr 1fr 1fr;gap:20px}
+.isotype .module-layout>.study-section{grid-row:auto;grid-column:auto;border:2px solid #252a27;padding:26px;background:#fffbed}
+.isotype .metric{font-size:clamp(4.5rem,8vw,7rem);font-weight:400;letter-spacing:-.055em}
+.isotype .story-number{font-size:1.5rem;color:#be4332;border-left:8px solid #be4332;padding-left:12px}
+.isotype .article-list article{border-top:3px solid #252a27;padding:28px 0}
+.isotype .fixture-id{background:#287a83;color:#fff;padding:3px 10px}
+.isotype .data-row{padding:22px 0;border-bottom:1px solid #8e9990}
+.isotype .system-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.isotype .component-demo{border:2px solid #252a27;background:#fffbed;padding:24px}
+.isotype .component-demo>h2{font-size:1.1rem}
+.isotype .component-number{background:#be4332;color:white;padding:2px 7px;opacity:1}
+.isotype .reference-mast{border-top:10px solid #be4332;padding-top:24px}

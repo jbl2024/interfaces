@@ -1,0 +1,13 @@
+/* 16 — High-Tech: exposed rails connect functional service bays. */
+.high-tech .wrap{max-width:1260px;border-left:9px solid #b7291f;border-right:9px solid #276886;margin:20px auto;padding:30px}
+.high-tech .study-heading{border-top:3px solid #c09a2c;padding-top:25px;max-width:none}
+.high-tech .study-heading h1{font-size:clamp(3rem,6vw,5rem);text-transform:uppercase;max-width:15ch;line-height:1}
+.high-tech .service-layout>.systems-section{border:2px solid #64808a;padding:20px;background:#f9f8ed}
+.high-tech .service-branches{border-top:12px solid #b7291f;gap:30px}
+.high-tech .service-branches>.study-section{border:1px solid #64808a;border-top:0;padding:26px;background:#f9f8ed}
+.high-tech .article-list article{border-top:8px solid #276886;padding-top:26px}
+.high-tech .data-row{border-left:6px solid #276886;padding:22px;border-bottom:1px solid #64808a}
+.high-tech .system-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;border-left:8px solid #b7291f;padding-left:22px}
+.high-tech .component-demo{border:1px solid #64808a;border-top:8px solid #276886;padding:24px;background:#f9f8ed}
+.high-tech .component-demo:nth-child(3n){border-top-color:#c09a2c}
+.high-tech .reference-mast{border-top:8px solid #b7291f;padding-top:24px}

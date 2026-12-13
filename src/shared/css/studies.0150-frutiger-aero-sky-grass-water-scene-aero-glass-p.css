@@ -1,0 +1,70 @@
+/* Frutiger Aero: sky/grass/water scene, Aero glass panels, glossy gel controls. Original CSS/SVG only. */
+.frutiger-aero{background-image:radial-gradient(circle at 84% 9%,rgba(255,255,235,.95) 0,rgba(255,246,190,.6) 3.5%,rgba(255,226,130,.22) 8%,transparent 15%),radial-gradient(circle at 12% 30%,rgba(255,255,255,.28) 0 14px,transparent 15px),radial-gradient(circle at 30% 17%,rgba(255,255,255,.22) 0 9px,transparent 10px),radial-gradient(circle at 62% 24%,rgba(255,255,255,.25) 0 18px,transparent 19px),radial-gradient(circle at 46% 38%,rgba(255,255,255,.18) 0 7px,transparent 8px),radial-gradient(ellipse 95% 42% at 12% 112%,#93d45e 0,#5aa93c 42%,rgba(63,143,47,0) 72%),radial-gradient(ellipse 85% 38% at 88% 116%,#7cc84e 0,#3f8f2f 55%,rgba(63,143,47,0) 78%),linear-gradient(180deg,#2f8fd0 0%,#63bdee 30%,#a5ddf5 58%,#e9f8ff 73%,#ffffff 75.5%,#b9e6f7 79%,#d8f3ff 100%);background-attachment:fixed}
+.frutiger-aero::after{content:'';position:fixed;left:-12px;bottom:-8px;width:230px;height:170px;pointer-events:none;opacity:.92;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 230 170'%3E%3Cpath d='M8 168 Q70 118 122 82 T224 16' fill='none' stroke='%232e7d32' stroke-width='5' stroke-linecap='round'/%3E%3Cg fill='%2357a83a'%3E%3Cellipse cx='52' cy='128' rx='34' ry='13' transform='rotate(-38 52 128)'/%3E%3Cellipse cx='96' cy='100' rx='36' ry='14' transform='rotate(24 96 100)'/%3E%3Cellipse cx='112' cy='72' rx='34' ry='13' transform='rotate(-42 112 72)'/%3E%3Cellipse cx='152' cy='56' rx='32' ry='12' transform='rotate(22 152 56)'/%3E%3Cellipse cx='176' cy='38' rx='28' ry='11' transform='rotate(-40 176 38)'/%3E%3Cellipse cx='210' cy='22' rx='24' ry='10' transform='rotate(20 210 22)'/%3E%3C/g%3E%3Cg fill='%23a5d6a7' opacity='.85'%3E%3Cellipse cx='48' cy='124' rx='26' ry='7' transform='rotate(-38 48 124)'/%3E%3Cellipse cx='92' cy='96' rx='28' ry='7' transform='rotate(24 92 96)'/%3E%3Cellipse cx='108' cy='68' rx='26' ry='7' transform='rotate(-42 108 68)'/%3E%3Cellipse cx='148' cy='52' rx='24' ry='6' transform='rotate(22 148 52)'/%3E%3Cellipse cx='172' cy='34' rx='21' ry='6' transform='rotate(-40 172 34)'/%3E%3Cellipse cx='206' cy='19' rx='18' ry='5' transform='rotate(20 206 19)'/%3E%3C/g%3E%3C/svg%3E" no-repeat left bottom/230px 170px)}
+.frutiger-aero .wrap{position:relative;z-index:1}
+.frutiger-aero .bar,.frutiger-aero .study-section,.frutiger-aero .panel,.frutiger-aero .environment-detail,.frutiger-aero .reading-surface,.frutiger-aero .article-list article,.frutiger-aero .detail,.frutiger-aero .filter{background:linear-gradient(180deg,rgba(255,255,255,.84),rgba(219,242,252,.68));border:1px solid rgba(255,255,255,.9);border-radius:14px;box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 -14px 26px rgba(90,160,200,.16),0 10px 28px rgba(8,60,100,.25);backdrop-filter:blur(8px) saturate(1.4);-webkit-backdrop-filter:blur(8px) saturate(1.4)}
+.frutiger-aero .study-section{padding:22px;border-bottom:0}
+.frutiger-aero .bar{padding:14px 20px}
+.frutiger-aero .environment-detail{padding:22px}
+.frutiger-aero .environment-detail>.study-section{border-left:0;padding-left:0;border-bottom:0;background:none;border:0;border-radius:0;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none}
+.frutiger-aero .environment-layout>.weather-section{position:relative;color:#fff;text-shadow:0 1px 2px rgba(0,40,70,.45);background:linear-gradient(180deg,rgba(140,214,248,.9) 0%,rgba(46,140,205,.92) 55%,rgba(11,93,156,.94) 100%);border:1px solid rgba(255,255,255,.85);border-radius:18px;box-shadow:inset 0 1px 0 rgba(255,255,255,.9),inset 0 -18px 30px rgba(0,40,80,.25),0 14px 34px rgba(8,60,100,.35)}
+.frutiger-aero .environment-layout>.weather-section .section-title{color:#fff;border-bottom-color:rgba(255,255,255,.35)}
+.frutiger-aero .environment-layout>.weather-section .metric{color:#fff;text-shadow:0 2px 12px rgba(0,50,90,.55),0 1px 0 rgba(255,255,255,.35)}
+.frutiger-aero .environment-layout>.weather-section a{color:#fff}
+.frutiger-aero button,.frutiger-aero select{border-radius:999px;border:1px solid rgba(255,255,255,.9);background:linear-gradient(180deg,#ffffff 0%,#d9f1fc 45%,#a8dcf2 50%,#cdeafa 100%);box-shadow:inset 0 1px 1px #fff,inset 0 -8px 12px rgba(20,110,170,.28),0 2px 5px rgba(6,50,85,.35);color:#0b3d5c;text-shadow:0 1px 0 rgba(255,255,255,.8);padding:.5rem 1.1rem;font-weight:600}
+.frutiger-aero button:hover:not(:disabled){filter:brightness(1.07);box-shadow:inset 0 1px 1px #fff,inset 0 -8px 12px rgba(20,110,170,.22),0 0 14px rgba(150,225,255,.95),0 2px 5px rgba(6,50,85,.35)}
+.frutiger-aero button:active:not(:disabled){transform:translateY(1px);box-shadow:inset 0 2px 8px rgba(10,80,130,.45)}
+.frutiger-aero .actions button[aria-pressed=true]{background:linear-gradient(180deg,#2f8ec9,#0b5d9c);color:#fff;text-shadow:0 -1px 1px rgba(0,30,60,.5);border-color:rgba(255,255,255,.7);box-shadow:inset 0 2px 8px rgba(0,25,50,.5),inset 0 1px 0 rgba(255,255,255,.35)}
+.frutiger-aero .text-button,.frutiger-aero .article-list h2 button{border:0;border-radius:0;background:none;box-shadow:none;padding:0;text-shadow:none;color:#0b5d9c;font-weight:600}
+.frutiger-aero .article-list h2 button{color:inherit;font:inherit;font-weight:700;text-align:left}
+.frutiger-aero .text-button:hover:not(:disabled),.frutiger-aero .article-list h2 button:hover:not(:disabled){filter:none;background:none;text-decoration:underline;text-underline-offset:.2em}
+.frutiger-aero .text-button:active:not(:disabled),.frutiger-aero .article-list h2 button:active:not(:disabled){transform:none}
+.frutiger-aero select,.frutiger-aero input:not([type=checkbox]):not([type=radio]):not([type=range]){border-radius:12px;background:rgba(255,255,255,.88);border:1px solid rgba(255,255,255,.95);box-shadow:inset 0 2px 6px rgba(20,90,140,.25);color:#0b3d5c;text-shadow:none}
+.frutiger-aero .study-heading h1,.frutiger-aero .brand{color:#fff;text-shadow:0 1px 0 rgba(255,255,255,.55),0 3px 10px rgba(0,60,110,.55)}
+.frutiger-aero .study-heading .kicker,.frutiger-aero .study-heading>p:last-child{color:#f0faff;text-shadow:0 1px 3px rgba(0,60,110,.6)}
+.frutiger-aero .section-title{font:600 .95rem var(--font-display,var(--font));text-transform:none;letter-spacing:.02em;color:#0b3d5c;border-bottom:1px solid rgba(11,61,92,.25);padding-bottom:8px}
+.frutiger-aero .kicker{color:#0b5d9c}
+.frutiger-aero a{color:#0b5d9c}
+.frutiger-aero .chart rect{rx:3;fill:#0b6fb8;opacity:.85}
+.frutiger-aero .chart rect.peak{fill:#f08c1e;opacity:1}
+.frutiger-aero .chart text{fill:#0b3d5c}
+.frutiger-aero .chart line{stroke:rgba(11,61,92,.4)}
+.frutiger-aero .article-list article{padding:24px}
+.frutiger-aero .art{background:linear-gradient(120deg,#7cc4ee,#c4efff 45%,#8ed05a 135%);box-shadow:inset 0 1px 0 rgba(255,255,255,.8)}
+.frutiger-aero .data-row{border-bottom:1px solid rgba(11,61,92,.14)}
+.frutiger-aero .notice{background:rgba(255,246,205,.92);border:1px solid rgba(255,255,255,.9);border-radius:10px;padding:.5rem .8rem;color:#5c4300;text-shadow:none}
+.frutiger-aero .footer{color:#eaf7ff;text-shadow:0 1px 3px rgba(0,60,110,.55);border-top:1px solid rgba(255,255,255,.45)}
+.frutiger-aero .study-contents a{padding:10px 14px;border-radius:999px;background:rgba(255,255,255,.6);border:1px solid rgba(255,255,255,.85);text-decoration:none}
+.y2k .bar{border:3px ridge #b9d1d1;padding:12px;border-radius:40px 4px 40px 4px;background:linear-gradient(#f5ffff,#98abad)}
+.y2k .brand{font-style:italic;letter-spacing:.12em}
+.y2k .capsule-layout{background:linear-gradient(125deg,#f3fbf9,#b0bfc0 48%,#e0e9e9);box-shadow:inset 0 2px white,0 6px 0 #596d70}
+.y2k .console-screen{background:#172d32;color:#d4ffff;border-radius:35px 5px 35px 5px}
+.y2k button{border-radius:20px 4px 20px 4px;border:2px outset #d5e6e5}
+.windows95 .bar{background:#000080;color:white;border:2px outset #ddd;padding:8px 12px}
+.windows95 .brand{font-size:1.3rem;letter-spacing:0}
+.windows95 .desktop-window,.windows95 .command-window{border:3px outset #ddd;box-shadow:3px 3px #003d3d}
+.windows95 .section-title{background:#000080;color:white;padding:6px}
+.windows95 button,.windows95 select{border:2px outset white;background:#c0c0c0;color:black}
+.windows95 .study-heading,.windows95 .footer{color:white}
+.amiga .footer{color:white}
+.os2 .bar{background:linear-gradient(90deg,#16465f,#507e91);color:white;border:3px outset #c4d2d3;padding:10px}
+.os2 .document-sheets>.study-section{border:3px outset #e8eee8}
+.os2 .object-field .data-row{border:2px outset #eff4ef;background:#d3d9d4}
+.os2 button{border:2px outset #eaf0ea;background:#d3d9d4}
+.os2 .study-heading,.os2 .footer{color:#fff}
+.aqua .bar{background:repeating-linear-gradient(0deg,#fafbfc 0 2px,#e6ebf0 2px 4px);border:1px solid #8d9bac;padding:14px;border-radius:8px 8px 0 0}
+.aqua button{border-radius:20px;background:linear-gradient(#f8ffff,#92bee7 48%,#5697d1 50%,#c2e6ff);border:1px solid #527da8;color:#122c46;box-shadow:inset 0 1px white}
+.aqua .desktop-window,.aqua .command-window{border:1px solid #7d8fa1;border-radius:7px;box-shadow:0 5px 10px #253c5333}
+.aqua .section-title{border-bottom:1px solid #b0bdcb}
+.msdos .bar{border:4px double #aaaadd;padding:10px}
+.msdos h1{font:700 2rem ui-monospace,monospace;letter-spacing:0;text-transform:uppercase}
+.msdos .console-screen{border:4px double #aaaadd}
+.msdos button,.msdos input,.msdos select{background:#000077;color:#ffff77;border:1px solid #aaaadd;box-shadow:3px 3px black}
+.msdos .section-title{font-family:var(--font-mono,ui-monospace,monospace);color:#ffff77}
+.palm .wrap{max-width:780px}
+.palm .bar{border-bottom:3px solid var(--fg)}
+.palm .brand{font-weight:400;font-size:1.3rem;letter-spacing:0}
+.palm .study-heading h1{font-size:2rem;border-bottom:2px solid var(--fg);font-weight:400}
+.palm .data-row,.palm .article-list article{border-bottom:1px dotted var(--fg)}
+.palm button{border:1px solid var(--fg);border-radius:14px;background:transparent}
+.palm .metric{font:400 4rem ui-monospace,monospace}

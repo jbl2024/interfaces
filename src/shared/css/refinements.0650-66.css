@@ -1,0 +1,13 @@
+/* 66 — Soft UI: gentle surface separation without Neumorphism's sculpted relief. */
+.soft-ui .wrap{max-width:1200px;padding:38px}
+.soft-ui .study-heading{max-width:none;padding:26px 0}
+.soft-ui .study-heading h1{font-size:clamp(2.8rem,5vw,4.4rem);font-weight:400;line-height:1.08;letter-spacing:-.045em;max-width:16ch}
+.soft-ui .capsule-layout{border:1px solid #c6cdbd;border-radius:28px;background:#f8f6ed;padding:32px;box-shadow:0 8px 20px #3d4d3615;gap:30px}
+.soft-ui .capsule-layout>.weather-section{border-right:1px solid #c6cdbd;padding:26px}
+.soft-ui .metric{font-size:clamp(5rem,9vw,7.5rem);font-weight:400;letter-spacing:-.065em}
+.soft-ui .console-screen,.soft-ui .console-record,.soft-ui .console-controls{background:#f8f6ed;border:1px solid #c6cdbd;border-radius:22px;padding:26px;box-shadow:0 5px 15px #3d4d3612}
+.soft-ui .article-list article{padding:28px 0;border-top:1px solid #c6cdbd}
+.soft-ui .system-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:25px}
+.soft-ui .component-demo{background:#f8f6ed;border:1px solid #c6cdbd;border-radius:22px;padding:26px;box-shadow:0 5px 15px #3d4d3612}
+.soft-ui .component-demo>h2{font-size:1.05rem;font-weight:500}
+.soft-ui .reference-index{background:#f8f6ed;border:1px solid #c6cdbd;border-radius:18px;padding:20px}

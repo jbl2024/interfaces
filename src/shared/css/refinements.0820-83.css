@@ -1,0 +1,14 @@
+/* 83 — Windows 3.1: nested groups inside the Program Manager, blue active titles. */
+.windows31 .wrap{max-width:1240px;padding:30px}
+.windows31 .study-heading{max-width:none;padding:26px;border:3px outset #ddd;background:#c0c0c0}
+.windows31 .study-heading h1{font:500 clamp(2.5rem,4.5vw,3.8rem)/1.1 var(--font-display,var(--font));letter-spacing:-.035em}
+.windows31 .program-manager{border:3px outset #ddd;padding:8px 20px 24px;background:#c0c0c0}
+.windows31 .manager-title{background:#000080;color:white;margin:0 -12px 20px;padding:8px 12px;font-weight:600}
+.windows31 .program-group-layout{gap:25px}
+.windows31 .program-group{padding:24px;background:#fff;border:3px inset #ddd}
+.windows31 .data-row{padding:24px 0}
+.windows31 .system-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;background:#c0c0c0;border:3px outset #ddd;padding:22px}
+.windows31 .component-demo{background:#fff;border:3px inset #ddd;padding:22px}
+.windows31 .component-demo>h2{background:#000080;color:#fff;padding:8px 12px;margin:-19px -19px 0;font-size:.95rem;font-weight:600}
+.windows31 .reference-mast{background:#c0c0c0;border:3px outset #ddd;padding:26px}
+.windows31 .reference-index{background:#c0c0c0;border:3px outset #ddd;padding:20px}

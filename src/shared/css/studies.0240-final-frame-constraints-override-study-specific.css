@@ -1,0 +1,16 @@
+/* Final frame constraints override study-specific desktop geometry. */
+@media(max-width:650px){
+ .study .study-heading{margin-left:0;padding-left:0;max-width:100%}
+ .study .study-heading h1{overflow-wrap:break-word}
+ .bento .module-layout{grid-template-columns:minmax(0,1fr)}
+ .bento .module-layout>.study-section{grid-column:auto;grid-row:auto}
+ .constructivism .daily-montage-layout .article-list{grid-template-columns:minmax(0,1fr)}
+ .memphis .wrap,.corporate-dystopian .wrap{border-left-width:8px;border-right-width:8px}
+ .corporate-dystopian .study-heading{margin-bottom:32px}
+ .corporate-dystopian .bureau-heading{display:block}
+ .spatial-computing .spatial-field{padding:16px}
+ .spatial-computing .spatial-field>.weather-section{margin-top:0}
+ .study .study-section{scroll-margin-top:12px}
+ .deconstructivism .montage-side{margin-top:0}
+}
+

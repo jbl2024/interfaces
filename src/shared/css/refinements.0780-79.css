@@ -1,0 +1,15 @@
+/* 79 — Spatial Computing: anchored work areas and an explicit, honest task legend. */
+.spatial-computing .wrap{max-width:1280px;padding:34px}
+.spatial-computing .study-heading{max-width:none;padding:26px 0;border-bottom:2px solid #416d55}
+.spatial-computing .study-heading h1{font-size:clamp(3rem,5.5vw,4.8rem);font-weight:400;letter-spacing:-.05em;max-width:16ch}
+.spatial-computing .spatial-layout{grid-template-columns:180px minmax(0,1fr);gap:24px}
+.spatial-computing .spatial-field{background-image:none;background:#d3ded5;border:1px solid #97ada1;border-radius:28px;padding:32px;gap:26px}
+.spatial-computing .spatial-field>.study-section{border:1px solid #97ada1;border-radius:18px;padding:28px;box-shadow:0 10px 24px #29473718;background:#f7f6e5}
+.spatial-computing .spatial-field>.weather-section{margin-top:30px}
+.spatial-computing .map-legend{grid-column:2;background:#f7f6e5;border:1px solid #97ada1;border-radius:15px;padding:20px}
+.spatial-computing .article-list article{border-top:2px solid #416d55;padding-top:30px}
+.spatial-computing .archive-spatial-layout .data-row{border:1px solid #97ada1;border-left:6px solid #416d55;border-radius:14px;padding:24px;background:#f7f6e5}
+.spatial-computing .system-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;padding:30px;border:1px solid #97ada1;border-radius:28px;background:#d3ded5}
+.spatial-computing .component-demo{background:#f7f6e5;border:1px solid #97ada1;border-radius:18px;padding:26px;box-shadow:0 8px 20px #29473718}
+.spatial-computing .component-demo>h2{font-size:1rem;font-weight:500}
+.spatial-computing .reference-index{border:1px solid #97ada1;border-radius:18px;background:#f7f6e5;padding:20px}

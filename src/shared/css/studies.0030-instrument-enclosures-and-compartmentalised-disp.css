@@ -1,0 +1,15 @@
+/* Instrument enclosures and compartmentalised displays. */
+.study .instrument-deck{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:24px;padding:24px;background:var(--surface);border:1px solid var(--edge)}
+.study .primary-instrument{display:flex;align-items:center;text-align:center;justify-content:center;border-right:1px solid var(--edge);padding-right:20px}
+.study .primary-instrument .actions{justify-content:center}
+.study .measurement-bank>.study-section+.study-section{border-top:1px solid var(--edge)}
+.study .console-layout{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:20px;padding:24px;border:6px solid var(--edge)}
+.study .console-screen{padding:24px;border:2px solid var(--edge);background:var(--surface);min-width:0}
+.study .console-controls{min-width:0;padding:18px}
+.study .archive-console-layout{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:20px}
+.study .archive-console-layout>.query-section{grid-column:1/-1}
+.study .console-record{padding:16px;border:1px solid var(--edge)}
+.study .daily-console-layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:20px}
+.study .daily-console-layout .filter{display:block}
+.study .daily-console-layout label{display:flex;margin-bottom:12px}
+.study .daily-console-layout .filter label:first-child{min-width:0}

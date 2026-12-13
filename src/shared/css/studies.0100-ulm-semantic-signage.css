@@ -1,0 +1,21 @@
+/* Ulm: semantic signage — pictogram tiles on a route line, sign bars on sections. */
+.ulm .bar{border-top:14px solid var(--accent);border-bottom:0;padding:16px 0}
+.ulm .brand{font-weight:400;letter-spacing:0}
+.ulm h1{font-weight:400;letter-spacing:-.05em}
+.ulm .study-contents{display:flex;flex-direction:column;gap:10px;padding:0}
+.ulm .study-contents a{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid #d8dcd4;padding:10px 14px;text-decoration:none;font-weight:600;color:var(--fg)}
+.ulm .study-contents a:hover{background:#eef3f5}
+.ulm .study-contents a::before{content:'';width:24px;height:24px;flex:0 0 auto;background:var(--accent)}
+.ulm .study-contents a[href="#weather"]::before{border-radius:50%}
+.ulm .study-contents a[href="#energy"]::before{background:var(--sign2);clip-path:polygon(62% 0,18% 56%,44% 56%,36% 100%,82% 42%,56% 42%)}
+.ulm .study-contents a[href="#systems"]::before{background-color:#20282b;background-image:repeating-linear-gradient(180deg,#f5f5ef 0 3px,transparent 3px 8px)}
+.ulm .section-number{background:var(--accent);color:#fff;padding:3px 8px;min-width:3em}
+.ulm .route-stops{border-left:3px solid var(--accent);padding-left:24px}
+.ulm .route-stops>.study-section>.section-title{display:flex;align-items:center;gap:10px;background:#20282b;color:#fff;padding:8px 12px;font-weight:600;letter-spacing:.04em}
+.ulm #weather>.section-title::before,.ulm .route-stops>.study-section#weather>.section-title::before{content:'';width:16px;height:16px;background:#fff;border-radius:50%}
+.ulm #energy>.section-title::before{content:'';width:16px;height:16px;background:#fff;clip-path:polygon(62% 0,18% 56%,44% 56%,36% 100%,82% 42%,56% 42%)}
+.ulm #systems>.section-title::before{content:'';width:16px;height:16px;background-image:repeating-linear-gradient(180deg,#20282b 0 3px,transparent 3px 7px);background-color:#fff}
+.ulm button{border:1px solid #20282b;background:#fff;border-radius:2px;padding:.5rem 1rem;font-weight:600;color:var(--fg)}
+.ulm button:hover:not(:disabled){filter:none;background:#eef3f5}
+.ulm .actions button[aria-pressed=true],.ulm button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#fff}
+.ulm .story-number{font-size:2rem;color:var(--accent)}

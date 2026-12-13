@@ -1,0 +1,15 @@
+/* 37 — Cyberpunk: active dispatch panes, acid wayfinding, no invented telemetry. */
+.cyberpunk .wrap{max-width:1280px;padding:32px}
+.cyberpunk .study-heading{border-left:0;border-bottom:1px solid #859559;padding:20px 0 28px;max-width:none}
+.cyberpunk .study-heading h1{font:600 clamp(3.2rem,7vw,6rem)/.95 var(--font-display,var(--font));letter-spacing:-.025em;text-transform:uppercase;max-width:14ch}
+.cyberpunk .dispatch-layout{grid-template-columns:.8fr 1.5fr;gap:28px}
+.cyberpunk .dispatch-lead{border-left:8px solid #e6f071;background:#222b31;padding:24px}
+.cyberpunk .dispatch-reading{border:1px solid #859559;padding:28px;background:#171d24}
+.cyberpunk .metric{font-size:clamp(4.5rem,9vw,8rem);color:#e6f071;letter-spacing:-.06em}
+.cyberpunk .article-list article{border-top:1px solid #859559;padding-top:28px}
+.cyberpunk .data-row{border-left:4px solid #e6f071;background:#222b31;padding:22px;margin-bottom:16px}
+.cyberpunk .fixture-id{color:#e6f071}
+.cyberpunk .system-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.cyberpunk .component-demo{border:1px solid #859559;border-top:6px solid #e6f071;padding:24px;background:#222b31;clip-path:polygon(0 0,calc(100% - 12px) 0,100% 12px,100% 100%,0 100%)}
+.cyberpunk .component-demo>h2{font:600 1.15rem var(--font-display,var(--font));letter-spacing:.08em;text-transform:uppercase}
+.cyberpunk .reference-mast{border-top:6px solid #e6f071;padding-top:24px}

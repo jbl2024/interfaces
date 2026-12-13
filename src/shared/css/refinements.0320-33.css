@@ -1,0 +1,13 @@
+/* 33 — HyperCard: a stack has an index, a card and a real navigation row. */
+.hypercard .wrap{max-width:1160px;padding:28px;margin:20px auto}
+.hypercard .study-heading{padding:28px 0 10px}
+.hypercard .study-heading h1{font-size:clamp(2.5rem,5vw,4rem);font-weight:500;letter-spacing:-.04em}
+.hypercard .card-stack{padding:26px;margin:24px 0;box-shadow:5px 5px #fff,7px 7px #181818}
+.hypercard .card-index{border-bottom:1px solid #777;padding-bottom:20px}
+.hypercard .stack-card{padding:28px 0;border-top:0;min-height:180px}
+.hypercard .stack-card h2{font-size:clamp(2rem,3.8vw,3rem);line-height:1.15;max-width:24ch}
+.hypercard .system-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.hypercard .component-demo{border:2px solid #181818;border-radius:8px;padding:24px;box-shadow:3px 3px #fff,5px 5px #181818}
+.hypercard .component-demo>h2{border-bottom:2px dotted #777;padding-bottom:14px;font-size:1.1rem}
+.hypercard .reference-mast{border-bottom:2px solid #181818}
+.hypercard .reference-index{border:2px solid #181818;border-radius:8px;padding:20px}

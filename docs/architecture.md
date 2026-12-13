@@ -13,13 +13,17 @@ dist/                   # the published site, built by tools/build_site.py and s
                         # generated styles/ and journal/ pages live only here, never at the root
 showroom/               # standalone application and component HTML entry points
 assets/site.css         # editorial design system
-assets/specimen.css     # isolated style rules and tokens
+assets/specimen.css     # generated from src/ — isolated style rules and tokens
 assets/catalog.js       # generated catalogue, dnaMeta and local search index
 assets/routes.js        # shared route builders and validated return-context helpers (window.InterfacesRoutes)
 assets/site.js          # discovery, showroom and laboratory orchestration
 assets/search-index.js  # catalogue matching, ranking, grouping and pagination
 assets/search.js        # search page rendering and URL state
-assets/apps.js          # deterministic fixtures, domain actions, visual renderers
+assets/apps.js          # generated from src/ — deterministic fixtures, domain actions, visual renderers
+src/                    # editable specimen sources: src/shared/ (js slices, css fragments) and
+                        # src/styles/<id>/ (style.css, optional renderer.js, bundle fragments);
+                        # tools/build_specimens.py assembles the committed assets/ snapshots above
+                        # (byte-parity gate; see docs/specimen-refactor.md)
 assets/*.svg            # original graphic plates
 assets/previews/        # static captured application previews (see tools/)
 tools/                  # development-only tooling (dev server, capture, sitemap)

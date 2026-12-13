@@ -1,0 +1,16 @@
+/* 08 — Constructivism: an agitational headline and a disciplined register. */
+.constructivism .study-heading{margin-left:8%;border-left:0;border-top:12px solid var(--accent);padding:18px 0 0;max-width:80%;}
+.constructivism .study-heading h1{font-size:clamp(3.4rem,7vw,6.3rem);line-height:.92;max-width:11ch}
+.constructivism .dispatch-layout{grid-template-columns:.75fr 1.5fr;gap:28px}
+.constructivism .dispatch-lead{background:#171719;color:#f7ecd5;padding:20px}
+.constructivism .dispatch-reading{border-top:12px solid var(--accent);padding:22px}
+.constructivism .article-list{grid-template-columns:1.5fr 1fr;gap:24px}
+.constructivism .folio-illustration{background:var(--accent);color:#f7ecd5;transform:skewY(-3deg);margin:12px 0 26px}
+.constructivism .article-list article:nth-child(2) .folio-illustration{background:#171719}
+.constructivism .data-row{border-bottom:2px solid #171719}
+.constructivism .fixture-id{font:700 1.2rem var(--font-display,var(--font));color:var(--accent)}
+.constructivism .system-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:0 28px}
+.constructivism .component-demo{border:0;border-top:6px solid var(--fg);padding:24px 0}
+.constructivism .component-demo:nth-child(3n+1){border-top-color:var(--accent)}
+.constructivism .component-demo>h2{font:600 1.5rem var(--font-display,var(--font));text-transform:uppercase}
+.constructivism .reference-mast{border-top:15px solid var(--accent);padding-top:22px}

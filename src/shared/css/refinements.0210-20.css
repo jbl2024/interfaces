@@ -1,0 +1,11 @@
+/* 20 — Xerox Star: document objects and explicit command edges. */
+.xerox-star .study-heading{background:#fff;border:2px solid #101410;padding:26px;box-shadow:4px 4px #101410;max-width:none}
+.xerox-star .study-heading h1{font-size:clamp(2.5rem,4.5vw,4rem);font-weight:600;letter-spacing:-.04em}
+.xerox-star .document-layout{grid-template-columns:170px minmax(0,1fr);gap:30px}
+.xerox-star .document-sheets{gap:26px}
+.xerox-star .document-sheets>.study-section{border:2px solid #101410;padding:24px;box-shadow:4px 4px #101410}
+.xerox-star .system-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
+.xerox-star .component-demo{background:#fff;border:2px solid #101410;box-shadow:4px 4px #101410;padding:22px}
+.xerox-star .component-demo>h2{background:#101410;color:#fff;margin:-22px -22px 0;padding:10px 14px;font-weight:600}
+.xerox-star .reference-mast{background:#fff;border:2px solid #101410;padding:24px;box-shadow:4px 4px #101410}
+.xerox-star .reference-index a{border:1px solid #101410;padding:4px 8px;background:#fff}

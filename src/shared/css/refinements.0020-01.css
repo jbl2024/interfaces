@@ -1,0 +1,21 @@
+/* 01 — Swiss: a working typographic grid, red used as a locator. */
+.swiss .wrap{max-width:1280px;padding:32px clamp(20px,4vw,60px)}
+.swiss .bar{margin:28px 0 46px;align-items:baseline;border-bottom:1px solid var(--fg);padding-bottom:12px}
+.swiss .bar .brand{font-size:1.1rem;letter-spacing:-.02em}
+.swiss #app>h1{font-size:clamp(3rem,7.5vw,6.6rem);font-weight:600;letter-spacing:-.065em;max-width:12ch;line-height:.98;margin-bottom:48px}
+.swiss .pulse-layout{gap:28px}
+.swiss .pulse-layout>.lead{border-top:10px solid var(--accent);padding-top:25px}
+.swiss .metric{font-size:clamp(5rem,9vw,9rem);font-weight:500;letter-spacing:-.08em;line-height:1.05}
+.swiss .panel{border:0;border-top:1px solid var(--fg);padding:24px 0}
+.swiss .archive-layout{grid-template-columns:1.7fr 1fr;gap:48px}
+.swiss .data-row{display:grid;grid-template-columns:minmax(0,1fr) auto;border-top:1px solid var(--fg);padding:22px 0}
+.swiss .row-title{font-size:1.5rem;font-weight:500}
+.swiss .fixture-id{color:var(--accent)}
+.swiss .article-list{display:grid;grid-template-columns:1.4fr 1fr;gap:24px 40px}
+.swiss .article-list article:first-child{grid-row:span 2}
+.swiss .folio-illustration{background:#d6d3c8;border-top:8px solid var(--accent)}
+.swiss .system-grid{grid-template-columns:repeat(12,minmax(0,1fr));gap:36px 24px}
+.swiss .component-demo{grid-column:span 4;border:0;border-top:2px solid var(--fg);padding:18px 0}
+.swiss .component-demo:nth-child(6){grid-column:span 8}
+.swiss .component-demo>h2{font-size:1.1rem;font-weight:500}
+.swiss .component-number{color:var(--accent);opacity:1}

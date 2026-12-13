@@ -1,0 +1,14 @@
+/* 54 — Web Brutalism: plain hypertext, unmediated tools, forceful text hierarchy. */
+.web-brutalism .wrap{padding:24px;max-width:1440px}
+.web-brutalism .study-heading{border-bottom:5px solid #151515;padding:24px 0;max-width:none}
+.web-brutalism .study-heading h1{font:bold clamp(3rem,7vw,6rem)/.98 Arial,sans-serif;letter-spacing:-.06em;max-width:16ch}
+.web-brutalism .hypertext-layout{display:grid;grid-template-columns:1fr 1fr;gap:35px}
+.web-brutalism .hypertext-layout>.study-section:first-child{grid-column:1/-1}
+.web-brutalism .metric{font-size:clamp(5rem,10vw,8rem);letter-spacing:-.07em}
+.web-brutalism .data-row{border-top:2px solid #151515;padding:24px 0}
+.web-brutalism .article-list article{border-top:3px solid #151515;padding:26px 0}
+.web-brutalism .system-grid{display:block;max-width:1000px}
+.web-brutalism .component-demo{display:grid;grid-template-columns:260px minmax(0,1fr);gap:32px;border:0;border-top:3px solid #151515;padding:26px 0}
+.web-brutalism .component-demo>h2{font:bold 1.5rem Arial,sans-serif;padding-top:16px}
+.web-brutalism .reference-mast h1{font:bold clamp(3rem,7vw,6rem)/1 Arial,sans-serif;letter-spacing:-.06em}
+.web-brutalism .reference-index a{font-size:1rem}

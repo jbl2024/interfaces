@@ -1,0 +1,15 @@
+/* 06 — Terminal: command reference and aligned output, no decorative CRT effects. */
+.terminal .wrap{max-width:1120px;padding:28px}
+.terminal .bar{padding:16px 0;border-top:1px solid var(--fg);border-bottom:1px solid var(--fg)}
+.terminal h1{font-size:clamp(1.7rem,3vw,2.7rem);line-height:1.25}
+.terminal .metric{font-size:clamp(3.5rem,6vw,6rem);letter-spacing:-.05em}
+.terminal .panel{border:1px solid var(--edge);padding:24px;margin-top:24px}
+.terminal .article-list article{padding:24px 0;border-top:1px dashed var(--edge)}
+.terminal .data-row{border-bottom:1px dashed var(--edge);padding:20px 0}
+.terminal .fixture-id::before{content:'['}.terminal .fixture-id::after{content:']'}
+.terminal .reference-mast h1{font:500 clamp(1.8rem,4vw,3rem) var(--font-mono,ui-monospace,Menlo,monospace);letter-spacing:-.04em}
+.terminal .reference-index{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--edge);padding:20px}
+.terminal .reference-index a::before{content:'> ';color:var(--accent)}
+.terminal .system-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.terminal .component-demo{border:1px solid var(--edge);padding:22px}
+.terminal .component-demo>h2{font-family:var(--font-mono,ui-monospace,Menlo,monospace);color:var(--accent)}

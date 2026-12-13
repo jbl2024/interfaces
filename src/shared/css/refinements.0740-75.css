@@ -1,0 +1,15 @@
+/* 75 — Typographic Computing: aligned textual commands and a dominant actionable title. */
+.typographic-computing .wrap{max-width:1260px;padding:34px}
+.typographic-computing .study-heading{max-width:none;padding:24px 0;border-bottom:2px solid #1e2827}
+.typographic-computing .study-heading h1{font:400 clamp(3.2rem,7vw,6rem)/1.02 var(--font-display,var(--font));letter-spacing:-.05em;max-width:16ch}
+.typographic-computing .typewall-layout>.weather-section{display:grid;grid-template-columns:1.5fr 1fr;gap:16px 35px;align-items:center;padding:30px 0}
+.typographic-computing .typewall-layout>.weather-section .section-title{grid-column:1/-1}
+.typographic-computing .metric{font:500 clamp(6rem,15vw,12rem)/1 var(--font);letter-spacing:-.08em}
+.typographic-computing .typewall-data{gap:35px;border-top:3px solid #1e2827}
+.typographic-computing .article-list h2{font:400 clamp(2.5rem,5vw,4rem)/1.05 var(--font-display,var(--font));letter-spacing:-.04em}
+.typographic-computing .data-row{padding:26px 0;border-top:2px solid #1e2827}
+.typographic-computing .row-title{font:400 clamp(1.8rem,3.5vw,2.7rem)/1.1 var(--font-display,var(--font))}
+.typographic-computing .system-grid{display:block}
+.typographic-computing .component-demo{display:grid;grid-template-columns:300px minmax(0,1fr);gap:36px;border:0;border-top:2px solid #1e2827;padding:28px 0}
+.typographic-computing .component-demo>h2{font:400 clamp(1.8rem,3vw,2.6rem)/1.05 var(--font-display,var(--font));letter-spacing:-.04em;padding-top:16px}
+.typographic-computing .component-number{color:#8b2f24;opacity:1}

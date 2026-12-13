@@ -1,0 +1,15 @@
+/* 76 — Civic Futurism: public-service branches and visible route numbers. */
+.civic-futurism .wrap{max-width:1240px;padding:34px}
+.civic-futurism .study-heading{max-width:none;padding:26px 0;border-bottom:1px solid #91b0ad}
+.civic-futurism .study-heading h1{font-size:clamp(3rem,5.5vw,4.8rem);font-weight:500;line-height:1.05;letter-spacing:-.05em;max-width:16ch}
+.civic-futurism .service-layout>.systems-section{border:1px solid #91b0ad;border-left:10px solid #00637d;padding:26px;background:#fafff4}
+.civic-futurism .service-branches{border-top:6px solid #00637d;gap:30px}
+.civic-futurism .service-branches>.study-section{border-left:6px solid #00637d;padding:26px;background:#fafff4}
+.civic-futurism .metric{font-size:clamp(5rem,9vw,8rem);font-weight:400;letter-spacing:-.065em}
+.civic-futurism .article-list article{border-top:5px solid #00637d;padding:28px 0}
+.civic-futurism .data-row{padding:24px 0;border-bottom:1px solid #91b0ad}
+.civic-futurism .fixture-id{background:#00637d;color:white;padding:3px 10px;border-radius:3px}
+.civic-futurism .system-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;border-top:12px solid #00637d;padding-top:25px}
+.civic-futurism .component-demo{background:#fafff4;border:1px solid #91b0ad;border-left:6px solid #00637d;padding:25px}
+.civic-futurism .component-demo>h2{font-size:1.05rem;font-weight:500}
+.civic-futurism .component-number{background:#00637d;color:white;padding:3px 7px;border-radius:3px;opacity:1}

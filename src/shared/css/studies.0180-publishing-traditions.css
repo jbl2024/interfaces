@@ -1,0 +1,39 @@
+/* Publishing traditions. */
+.academic .brand{font:400 1.8rem var(--font-display,var(--font));letter-spacing:0}
+.academic h1,.academic h2{font-family:var(--font-display,var(--font));font-weight:400}
+.academic .section-title{font:700 .8rem var(--font-display,var(--font));letter-spacing:0;text-transform:none}
+.academic .marginalia-layout>.main-text{font-family:var(--font-display,var(--font));font-size:1.1rem}
+.academic .story-number{font-style:italic;border-bottom:1px solid var(--edge);padding-bottom:8px}
+.academic .daily-reference-layout>aside{font-size:.8rem}
+.luxury-editorial .wrap{padding-top:48px;max-width:1080px}
+.luxury-editorial .bar{margin-bottom:70px;border-bottom:1px solid #b9ad9a}
+.luxury-editorial .brand{font:400 2.8rem var(--font-display,var(--font));letter-spacing:-.08em}
+.luxury-editorial .study-heading{text-align:center;margin:0 auto 60px}
+.luxury-editorial .study-heading h1{font:400 clamp(2.5rem,6vw,5rem) var(--font-display,var(--font))}
+.luxury-editorial .article-list h2{font:400 clamp(2rem,4vw,3rem) var(--font-display,var(--font))}
+.luxury-editorial .article-list article{padding:40px 0}
+.luxury-editorial button{background:transparent;border:0;border-bottom:1px solid #79624a;padding:.7rem 0}
+.modernist-book .wrap{max-width:1000px}
+.modernist-book .brand{font:400 1.6rem var(--font-display,var(--font));letter-spacing:0}
+.modernist-book .study-heading{margin:40px auto}
+.modernist-book h1,.modernist-book .article-list h2{font-family:var(--font-display,var(--font));font-weight:400}
+.modernist-book .section-title{font-size:.75rem;letter-spacing:.13em}
+.modernist-book .book-layout>.study-section{margin-top:20px}
+.punk-zine .bar{border-bottom:7px solid #161716}
+.punk-zine .brand{background:#161716;color:#f8f6eb;padding:6px 12px;text-transform:uppercase;letter-spacing:.05em}
+.punk-zine .study-heading h1{font-family:var(--font-display,var(--font));font-weight:900;max-width:9ch;border-bottom:16px solid #a11b31}
+.punk-zine .section-title{background:#161716;color:#f8f6eb;padding:8px 12px;display:inline-block}
+.punk-zine .story-number{font-size:3rem;display:inline-block;border:3px dashed #161716;padding:8px}
+.punk-zine .daily-montage-layout article:nth-child(2) h2{font-family:var(--font-mono,ui-monospace,monospace);font-size:2rem}
+.technical-manual .wrap{border-top:12px solid #26343c}
+.technical-manual .bar{border-bottom:3px double #26343c}
+.technical-manual .brand{font:700 1.3rem ui-monospace,monospace;letter-spacing:0}
+.technical-manual .study-heading h1{font-size:2.6rem;font-weight:400}
+.technical-manual .study-contents{border-right:1px solid #9baab0;padding-right:15px}
+.technical-manual .section-title{font-family:var(--font-mono,ui-monospace,monospace);background:#e4e9e5;padding:8px 10px}
+.technical-manual .article-list .story-number{border-bottom:1px solid #9baab0;padding-bottom:8px}
+.archival-design .bar{border-top:4px solid #744535;border-bottom:1px solid #b4a07c}
+.archival-design h1,.archival-design h2{font-family:var(--font-display,var(--font));font-weight:400}
+.archival-design .data-row{padding:20px;background:#fbf3dc;border:1px solid #b4a07c;margin-bottom:12px;box-shadow:0 2px 0 #c6b591}
+.archival-design .record-section{padding:22px;background:repeating-linear-gradient(0deg,transparent 0 29px,#b4a07c22 29px 30px),#fbf3dc;border:1px solid #b4a07c}
+.archival-design .story-number{font-family:var(--font-mono,ui-monospace,monospace);color:#744535;letter-spacing:.16em}

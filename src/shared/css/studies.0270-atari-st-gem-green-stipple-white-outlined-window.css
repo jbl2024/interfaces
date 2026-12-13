@@ -1,0 +1,21 @@
+/* Atari ST / GEM: green stipple, white outlined windows, directory plus info. */
+.atari-st{--bg:#21845d;--fg:#111;--surface:#fff;--edge:#111;--accent:#111;--on-accent:#fff;--focus:#000077;--font:'IBM Plex Sans', Arial, Helvetica, sans-serif;background:repeating-conic-gradient(#21845d 0 25%,#298c65 0 50%) 0/4px 4px;--font-display:'Pixelify Sans', Arial, Helvetica, sans-serif}
+.atari-st .bar,.atari-st .retro-command-strip{background:#fff;border:2px solid #111;padding:8px 14px}
+.atari-st .brand{font:700 1.25rem ui-monospace,Menlo,monospace;letter-spacing:0}
+.atari-st .study-heading{background:#fff;border:2px solid #111;padding:18px 22px;max-width:none}
+.atari-st .study-heading h1{font-weight:400;font-size:clamp(1.8rem,4vw,2.8rem)}
+.atari-st .gem-desktop{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:26px;align-items:start}
+.atari-st .gem-window{background:#fff;border:2px solid #111;padding:18px 22px;min-width:0;box-shadow:2px 2px 0 #111}
+.atari-st .gem-query{margin-bottom:26px}
+.atari-st .gem-window .section-title,.atari-st .retro-window-title{margin:-18px -22px 18px;padding:9px 16px;text-align:center;border-bottom:2px solid #111;background:#f2f2eb;font:700 .85rem/1.5 ui-monospace,Menlo,monospace;letter-spacing:0;text-transform:none}
+.atari-st .gem-readings>.study-section+.study-section{border-top:2px solid #111;margin-top:18px}
+.atari-st .gem-readings>.study-section:first-child{padding-top:0}
+.atari-st .gem-directory .data-row{border-bottom:1px dotted #111;padding:14px 0}
+.atari-st .data-row h2:before{content:'';display:inline-block;width:12px;height:17px;border:1px solid #111;margin-right:8px;vertical-align:middle;background:linear-gradient(#fff 0 4px,#111 4px 5px,#fff 5px 8px,#111 8px 9px,#fff 9px)}
+.atari-st button,.atari-st select{border:2px solid #111;border-radius:0;background:#fff;color:#111;box-shadow:none}
+.atari-st button[aria-pressed=true]{background:#111;color:#fff}
+.atari-st .footer{background:#fff;border:2px solid #111;padding:12px}
+.atari-st .article-list{display:block;max-width:75ch;margin:auto}
+.atari-st .article-list article{border-bottom:2px solid #111}
+.atari-st .specimen{background:#fff;border:3px double #111;box-shadow:3px 3px #111}
+.atari-st .specimen dialog{background:#fff;border:3px double #111;box-shadow:4px 4px #111}

@@ -1,0 +1,15 @@
+/* 77 — Post-Dashboard: priority is a behaviour, not a decorative headline. */
+.post-dashboard .wrap{max-width:1120px;padding:36px 44px}
+.post-dashboard .study-heading{max-width:70ch;padding:24px 0}
+.post-dashboard .study-heading h1{font:400 clamp(2.8rem,5vw,4.3rem)/1.12 var(--font-display,var(--font));letter-spacing:-.04em}
+.post-dashboard .priority-explanation{border-top:1px solid #a6b6ac;border-bottom:1px solid #a6b6ac;padding:16px 0;max-width:75ch}
+.post-dashboard .priority-layout>.study-section{padding:30px;margin-bottom:24px;border:1px solid #a6b6ac;background:#fbfcf1}
+.post-dashboard .priority-layout.incident-visible>.systems-section{border-left:10px solid #a24327;box-shadow:none}
+.post-dashboard .priority-layout>.study-section:first-child{border-top:5px solid #a24327}
+.post-dashboard .article-list article{border-top:1px solid #a6b6ac;padding:30px 0}
+.post-dashboard .data-row{border-bottom:1px solid #a6b6ac;padding:25px 0}
+.post-dashboard .system-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
+.post-dashboard .component-demo{border:0;border-top:1px solid #a6b6ac;padding:26px 0}
+.post-dashboard .component-demo[data-component=alert]{grid-column:1/-1;background:#fbfcf1;padding:26px;border-left:8px solid #a24327}
+.post-dashboard .component-demo>h2{font:400 1.3rem var(--font-display,var(--font))}
+.post-dashboard .reference-mast{border-bottom:1px solid #a6b6ac}

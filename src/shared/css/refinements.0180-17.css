@@ -1,0 +1,13 @@
+/* 17 — Architectural Brutalism: inhabited bays, deep reveals, monumental type. */
+.architectural-brutalism .wrap{max-width:1300px;padding:36px}
+.architectural-brutalism .study-heading{border-top:20px solid #202421;padding-top:28px;max-width:none}
+.architectural-brutalism .study-heading h1{font-size:clamp(3.2rem,7vw,6.6rem);font-weight:700;line-height:.98;letter-spacing:-.055em;max-width:13ch}
+.architectural-brutalism .mass-layout{border:10px solid #5d655e;gap:0;background:#5d655e}
+.architectural-brutalism .mass-layout>.study-section{padding:30px;background:#dedbd1;border-right:8px solid #5d655e;box-shadow:inset 6px 0 #aaa99f}
+.architectural-brutalism .mass-layout>.study-section:last-child{border-right:0}
+.architectural-brutalism .metric{font-size:clamp(4.5rem,8vw,8rem);letter-spacing:-.07em}
+.architectural-brutalism .archive-field-layout{border-top:16px solid #5d655e;gap:35px}
+.architectural-brutalism .article-list article{border-top:10px solid #5d655e;padding-top:28px}
+.architectural-brutalism .system-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;background:#5d655e;border:8px solid #5d655e}
+.architectural-brutalism .component-demo{border:0;padding:28px;background:#dedbd1;box-shadow:inset 5px 0 #b2b1a6}
+.architectural-brutalism .component-demo>h2{text-transform:uppercase;letter-spacing:-.02em;font-size:1.15rem}

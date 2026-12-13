@@ -1,0 +1,29 @@
+/* 21 — Macintosh: monochrome desktop windows with stippled title strips. */
+.macintosh{background-image:repeating-conic-gradient(#bbb 0 25%,#ccc 0 50%);background-size:4px 4px}
+.macintosh .study-heading{background:#fff;border:2px solid #111;padding:26px;box-shadow:3px 3px #111;max-width:none}
+.macintosh .study-heading h1{font:500 clamp(2.6rem,5vw,4rem)/1.1 var(--font-display,var(--font));letter-spacing:-.03em}
+.macintosh .desktop-window,.macintosh .record-browser,.macintosh .record-inspector,.macintosh .command-window{border:2px solid #111;box-shadow:3px 3px #111;background:#fff;padding:22px}
+.macintosh .desktop-window .section-title,.macintosh .component-demo>h2{background:repeating-linear-gradient(#fff 0 2px,#111 2px 3px,#fff 3px 5px);border-bottom:2px solid #111;padding:8px 12px}
+.macintosh .component-demo>h2{margin:-22px -22px 0}
+.macintosh .component-demo>h2 .component-number{background:#fff;opacity:1;padding:2px 4px}
+.macintosh .component-demo>h2{background-color:#fff;text-shadow:1px 0 #fff,-1px 0 #fff,0 1px #fff,0 -1px #fff;font-family:var(--font-display,var(--font));font-size:1.15rem}
+.macintosh .system-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
+.macintosh .component-demo{background:#fff;border:2px solid #111;box-shadow:3px 3px #111;padding:22px}
+.macintosh .reference-mast{background:#fff;border:2px solid #111;padding:25px;box-shadow:3px 3px #111}
+.macintosh .reference-index{background:#fff;border:2px solid #111;padding:16px}
+.nextstep .study-heading h1{font-size:clamp(2.6rem,5vw,4rem);font-weight:600;letter-spacing:-.04em}
+.nextstep .study-contents a{background:#303033;color:#fff;border:3px outset #8c8c8d;padding:12px;text-decoration:none}
+.nextstep .main-window,.nextstep .inspector-window,.nextstep .record-browser,.nextstep .record-inspector,.nextstep .command-window,.nextstep .desktop-window{background:#c5c5c5;color:#111;border:3px outset #ddd;padding:24px;box-shadow:4px 4px #29292b}
+.nextstep .system-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:25px}
+.nextstep .component-demo{background:#c5c5c5;color:#111;border:3px outset #ddd;box-shadow:4px 4px #29292b;padding:22px}
+.nextstep .component-demo>h2{background:#222;color:white;margin:-19px -19px 0;padding:10px 12px;font-size:.95rem;font-weight:600}
+.nextstep .reference-mast{color:white;border-color:#aaa}
+.nextstep .reference-index{background:#333;color:white;padding:18px;border:2px outset #999}
+.unix-workstation .study-heading h1{font-size:clamp(2.6rem,5vw,4rem);font-weight:600}
+.unix-workstation .workstation-status,.unix-workstation .workstation-panes>.study-section,.unix-workstation .record-browser,.unix-workstation .record-inspector,.unix-workstation .command-window,.unix-workstation .desktop-window{background:#c8c4ba;color:#141b25;border:4px outset #dedbd1;padding:24px;box-shadow:4px 4px #243a40}
+.unix-workstation .section-title{background:#74581d;color:#fff;padding:9px 12px;margin-bottom:20px;letter-spacing:.02em}
+.unix-workstation .system-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.unix-workstation .component-demo{background:#c8c4ba;color:#141b25;border:4px outset #dedbd1;padding:22px;box-shadow:4px 4px #243a40}
+.unix-workstation .component-demo>h2{background:#74581d;color:#fff;padding:9px 12px;margin:-18px -18px 0}
+.unix-workstation .reference-mast{color:white;border-color:#c8c4ba}
+.unix-workstation .reference-index{background:#c8c4ba;color:#141b25;border:3px outset #dedbd1;padding:18px}

@@ -1,0 +1,21 @@
+/* Printed sequences and annotation systems. */
+.study .archive-manual-layout{display:grid;grid-template-columns:160px minmax(0,1fr);gap:28px}
+.study .archive-register-layout,.study .register-columns{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px}
+.study .archive-register-layout>aside{border-left:1px solid var(--edge);padding-left:24px}
+.study .daily-reference-layout{display:grid;grid-template-columns:200px minmax(0,1fr);gap:36px}
+.study .daily-reference-layout>aside{border-right:1px solid var(--edge);padding-right:20px}
+.study .daily-reference-layout .filter{display:block}
+.study .daily-reference-layout .filter label{display:flex;min-width:0;margin-bottom:12px}
+.study .marginalia-layout{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:36px}
+.study .marginalia-layout>aside{border-left:1px solid var(--edge);padding-left:22px;font-size:.85rem}
+.study .book-layout,.study .daily-book-layout,.study .archive-reading-layout{max-width:74ch;margin:0 auto}
+.study .book-layout>.study-contents{border-bottom:1px solid var(--edge)}
+.study .book-layout .study-section{padding:32px 0;border-bottom:1px solid var(--edge)}
+.study .book-page{border-top:3px double var(--edge);padding:24px 0}
+.study.composition-book .article-list h2{font-weight:400}
+.study .daily-register-layout{display:grid;grid-template-columns:150px minmax(0,1fr);gap:28px}
+.study .daily-register-layout>aside{border-right:1px solid var(--edge);padding-right:18px}
+.study .laboratory-layout{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:36px}
+.study .lab-figure{border:1px solid var(--edge);padding:24px}
+.study .lab-observations{font-size:.9rem}
+.study .lab-observations .metric{font-size:3.6rem}

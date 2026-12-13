@@ -1,0 +1,15 @@
+/* 51 — Letterpress: two inks, heavy impression rules and compact printed matter. */
+.letterpress .wrap{max-width:1180px;padding:36px}
+.letterpress .study-heading{max-width:none;border-bottom:6px solid #39382d;padding:25px 0 32px}
+.letterpress .study-heading h1{font:900 clamp(2.8rem,5.5vw,4.6rem)/1.08 var(--font-display,var(--font));letter-spacing:-.04em;max-width:17ch;text-shadow:0 1px #fff9}
+.letterpress .manual-layout{grid-template-columns:180px minmax(0,1fr);gap:35px}
+.letterpress .section-title{border-bottom:3px solid #7f3425;font-size:.85rem}
+.letterpress .article-list h2{font:900 clamp(2rem,4vw,3rem)/1.13 var(--font-display,var(--font));letter-spacing:-.03em}
+.letterpress .folio-illustration{background:#eee7d6;border-top:6px solid #7f3425;color:#7f3425}
+.letterpress .data-row{padding:25px 0;border-bottom:2px solid #39382d}
+.letterpress .fixture-id{color:#7f3425;font:900 1.15rem var(--font-display,var(--font))}
+.letterpress .system-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.letterpress .component-demo{border:0;border-top:6px solid #39382d;padding:24px 0}
+.letterpress .component-demo>h2{font:900 1.3rem var(--font-display,var(--font));text-shadow:0 1px #fff9}
+.letterpress .component-number{color:#7f3425;opacity:1}
+.letterpress .reference-mast{border-bottom:6px solid #39382d}

@@ -1,0 +1,47 @@
+/* Xerox Star: monochrome desktop objects, document sheets with title strip and folded corner, boxed commands. */
+.xerox-star .bar{border:2px solid #101410;background:#fff;padding:10px 14px;box-shadow:4px 4px #101410;margin-bottom:22px}
+.xerox-star .document-sheets{gap:26px}
+.xerox-star .document-sheets>.study-section,.xerox-star .object-field>.study-section,.xerox-star .archive-object-layout>aside>.study-section{position:relative;border:2px solid #101410;background:#fff;padding:0 20px 20px}
+.xerox-star .document-sheets>.study-section{box-shadow:6px 6px #101410}
+.xerox-star .object-field>.study-section,.xerox-star .archive-object-layout>aside>.study-section{box-shadow:5px 5px #101410}
+.xerox-star .document-sheets>.study-section::after,.xerox-star .object-field>.study-section::after,.xerox-star .archive-object-layout>aside>.study-section::after{content:'';position:absolute;top:-2px;right:-2px;width:0;height:0;border-top:22px solid #d4d4c9;border-left:22px solid #101410}
+.xerox-star .study-section>.section-title{margin:0 -20px 16px;background:#101410;color:#fff;padding:7px 12px;font:700 .78rem var(--font-mono,monospace);letter-spacing:.1em;text-transform:uppercase}
+.xerox-star button{border:2px solid #101410;background:#fff;border-radius:0;padding:.45rem .95rem;font-weight:700;box-shadow:3px 3px #101410}
+.xerox-star button:hover:not(:disabled){filter:none;background:#efefe8}
+.xerox-star button:active:not(:disabled){transform:translate(2px,2px);box-shadow:none}
+.xerox-star .actions button[aria-pressed=true],.xerox-star button[aria-pressed=true]{background:#101410;color:#fff;box-shadow:none}
+.xerox-star .study-contents a{display:flex;gap:.6rem;text-decoration:none;border:2px solid #101410;background:#fff;padding:8px 12px;box-shadow:3px 3px #101410;margin-bottom:10px}
+.xerox-star .study-contents a:hover{background:#efefe8;text-decoration:none}
+.xerox-star .study-contents .section-number{font-family:var(--font-mono,monospace)}
+.xerox-star .object-field .data-row{border:2px solid #101410;background:#fff;box-shadow:4px 4px #101410;padding:12px 14px}
+.xerox-star .object-field .data-row h2:before{content:'';display:inline-block;width:18px;height:22px;border:2px solid #101410;background:linear-gradient(135deg,#fff 0 68%,#101410 68% 76%,#d4d4c9 76%);margin-right:10px;vertical-align:-6px}
+.xerox-star .daily-document-layout .article-list article{position:relative;border:2px solid #101410;background:#fff;box-shadow:4px 4px #101410;padding:16px 18px}
+.xerox-star .daily-document-layout .article-list article::after{content:'';position:absolute;top:-2px;right:-2px;width:0;height:0;border-top:18px solid #d4d4c9;border-left:18px solid #101410}
+.xerox-star .art{display:none}
+.xerox-star .text-button,.xerox-star .article-list h2 button{border:0;border-radius:0;background:none;box-shadow:none;padding:0;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:.2em}
+.xerox-star .text-button:hover:not(:disabled),.xerox-star .article-list h2 button:hover:not(:disabled){filter:none;background:none}
+.xerox-star .text-button:active:not(:disabled),.xerox-star .article-list h2 button:active:not(:disabled){transform:none}
+.macintosh .bar{border:2px solid black;background:repeating-linear-gradient(0deg,#fff 0 1px,#bbb 1px 2px);padding:8px 14px}
+.macintosh .brand{background:white;border:1px solid black;padding:0 14px;letter-spacing:0}
+.macintosh .desktop-window,.macintosh .command-window{border:2px solid black;box-shadow:3px 3px black}
+.macintosh button{border:2px solid black;border-radius:4px;background:white;box-shadow:1px 1px black}
+.macintosh .article-list article{border-bottom:2px dotted black}
+.nextstep .bar{padding:10px 16px;background:#1f1f20;color:white;border:2px outset #ddd}
+.nextstep .brand{font-size:1.25rem;letter-spacing:0}
+.nextstep .study-heading{color:#fff}
+.nextstep button,.nextstep select{border:2px outset #ececec;background:#c8c8c8;color:#111;box-shadow:1px 1px #222}
+.nextstep button:active,.nextstep button[aria-pressed=true]{border-style:inset;background:#999;color:#111}
+.nextstep .main-window,.nextstep .inspector-window,.nextstep .record-browser,.nextstep .record-inspector{border:3px ridge #ddd}
+.nextstep .inspector-window>.study-section>.section-title,.nextstep .record-inspector .section-title{background:#222;color:white;padding:8px}
+.nextstep .footer,.nextstep>.wrap>.inspector-layout>.study-contents{color:#fff}
+.unix-workstation .bar{background:#b8a879;border:3px outset #dacaa1;color:#171c22;padding:8px 12px}
+.unix-workstation .desktop-window,.unix-workstation .command-window,.unix-workstation .workstation-status,.unix-workstation .workstation-panes>.study-section{border:4px ridge #c8c2b5}
+.unix-workstation .section-title{background:#8c7947;color:#fff8df;padding:8px}
+.unix-workstation button,.unix-workstation select{border:3px outset #d6d1c6;background:#c0bbb0}
+.unix-workstation .study-heading,.unix-workstation .footer{color:#fff5da}
+.early-web .wrap{max-width:none;padding:16px}
+.early-web .study-heading h1{font:700 2rem var(--font-display,var(--font))}
+.early-web .brand{font:700 1.4rem var(--font-display,var(--font));letter-spacing:0}
+.early-web a,.early-web .text-button,.early-web .article-list h2 button{color:#0000aa;text-decoration:underline}
+.early-web .section-title{font:700 1.4rem var(--font-display,var(--font));text-transform:none;letter-spacing:0}
+.early-web button,.early-web select{background:#eee;border:2px outset #ddd}

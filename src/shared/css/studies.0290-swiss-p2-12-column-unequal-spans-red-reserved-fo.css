@@ -1,0 +1,12 @@
+/* Swiss (P2): 12-column unequal spans, red reserved for selection markers. */
+.swiss .pulse-layout{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:1.5rem}
+.swiss .pulse-layout>.lead{grid-column:span 5}
+.swiss .pulse-layout>div{display:contents}
+.swiss .pulse-layout .panel.energy{grid-column:span 4}
+.swiss .pulse-layout .panel.digest{grid-column:span 3}
+.swiss .data-row>div{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:1rem;align-items:baseline}
+.swiss .wrap{counter-reset:sec}
+.swiss .study-section>.section-title::before{content:counter(sec,decimal-leading-zero) ' / ';counter-increment:sec}
+.swiss .actions button[aria-pressed=true]{background:var(--surface);color:var(--fg);border-color:var(--fg)}
+.swiss .actions button[aria-pressed=true]::before{content:'';display:inline-block;width:.55em;height:.55em;background:var(--accent);margin-right:.45em}
+@media(max-width:760px){.swiss .pulse-layout>.lead,.swiss .pulse-layout .panel.energy,.swiss .pulse-layout .panel.digest{grid-column:1/-1}.swiss .pulse-layout>div{display:block}}

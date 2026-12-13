@@ -1,0 +1,14 @@
+/* Routes, manuals and continuous ribbons. */
+.study .route-layout,.study .manual-layout,.study .ribbon-layout{display:grid;grid-template-columns:170px minmax(0,1fr);gap:32px}
+.study .route-stops{border-left:6px solid var(--accent);padding-left:24px}
+.study .route-stops>.study-section{border-bottom:1px solid var(--edge)}
+.study .route-stops .section-title{background:var(--accent);color:var(--on-accent);padding:10px 14px}
+.study .manual-sections>.study-section{border-top:2px solid var(--fg);counter-increment:section}
+.study .manual-sections .section-title{font-family:var(--font-mono,ui-monospace,Menlo,monospace)}
+.study .ribbon-layout>.study-contents,.study .archive-route-layout>.study-contents{padding:28px 18px;background:var(--accent);color:var(--on-accent);border-radius:50px 0 0 50px}
+.study .ribbon-content{border-top:18px solid var(--accent);border-bottom:18px solid var(--accent);padding:4px 20px}
+.study .archive-route-layout{display:grid;grid-template-columns:140px minmax(0,1.1fr) minmax(0,1fr);gap:22px}
+.study .daily-route-layout{display:grid;grid-template-columns:210px minmax(0,1fr);gap:32px}
+.study .daily-route-layout .filter{display:block}
+.study .daily-route-layout .filter label{display:flex;margin-bottom:12px}
+.study .daily-route-layout .filter label:first-child{min-width:0}

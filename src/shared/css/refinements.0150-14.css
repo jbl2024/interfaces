@@ -1,0 +1,15 @@
+/* 14 — Braun: a single matte chassis, dark numeric windows, deliberate keys. */
+.braun .wrap{max-width:1180px;padding:32px}
+.braun .study-heading h1{font-size:clamp(2.6rem,5vw,4.2rem);font-weight:400;letter-spacing:-.035em}
+.braun .instrument-deck{border:1px solid #b1aa9c;border-radius:12px;padding:32px;gap:32px;background:#eeeae0;box-shadow:inset 0 1px #fff,0 6px 12px #504b3620}
+.braun .primary-instrument{border:0;border-right:1px solid #b1aa9c;padding:25px}
+.braun .primary-instrument .metric{font-size:clamp(4rem,8vw,7.5rem);background:#263029;color:#e5e9d7;padding:15px 20px;box-shadow:inset 0 4px 8px #1119;border-radius:4px;line-height:1.15}
+.braun .measurement-bank{padding:10px 0}
+.braun .archive-console-layout,.braun .daily-console-layout{background:#eeeae0;border:1px solid #b1aa9c;border-radius:12px;padding:28px;gap:28px}
+.braun .console-screen,.braun .console-record{border:1px solid #b9b3a5;background:#f8f6ee;padding:24px}
+.braun .data-row{padding:24px 0}
+.braun .system-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:#b1aa9c;border:1px solid #b1aa9c;border-radius:10px;overflow:hidden}
+.braun .component-demo{border:0;background:#eeeae0;padding:26px}
+.braun .component-demo>h2{font-size:.8rem;text-transform:lowercase;letter-spacing:.03em}
+.braun .component-body [role=status]{background:#263029;color:#e5e9d7;padding:10px;font-family:var(--font-mono,ui-monospace,Menlo,monospace)}
+.braun .reference-mast{border-bottom:1px solid #b1aa9c}

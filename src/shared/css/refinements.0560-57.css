@@ -1,0 +1,15 @@
+/* 57 — Glass: transparent framing with opaque reading wells, no floating bare text. */
+.glass{background:radial-gradient(ellipse at 10% 10%,#c2d5cf,transparent 60%),#6f929e}
+.glass .wrap{max-width:1250px;padding:32px}
+.glass .study-heading{padding:28px;border:1px solid #ffffffe0;background:#f2fbfff0;border-radius:20px;max-width:none;backdrop-filter:blur(16px)}
+.glass .study-heading h1{font-size:clamp(2.8rem,5vw,4.5rem);font-weight:500;letter-spacing:-.05em;max-width:15ch}
+.glass .orbital-layout{grid-template-columns:1fr 1.4fr;gap:28px}
+.glass .orbital-layout>.weather-section{border:1px solid #ffffffe0;background:#f2fbfff0;border-radius:28px;padding:35px;box-shadow:0 10px 24px #1c3e4d25;backdrop-filter:blur(16px)}
+.glass .orbital-satellites>.study-section{border:1px solid #ffffffe0;background:#f2fbfff0;border-radius:20px;padding:26px;margin-bottom:24px;box-shadow:0 8px 18px #1c3e4d20}
+.glass .article-list article,.glass .collection-section,.glass .record-section{background:#f2fbfff0;border:1px solid #ffffffe0;border-radius:18px;padding:26px;color:#17343d}
+.glass .article-list article{margin-bottom:20px}
+.glass .system-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.glass .component-demo{background:#f2fbfff0;border:1px solid #ffffffe0;border-radius:20px;box-shadow:0 8px 20px #1c3e4d25;padding:26px;backdrop-filter:blur(16px)}
+.glass .component-demo>h2{font-size:1.05rem;border-bottom:1px solid #a6c2c9;padding-bottom:12px}
+.glass .reference-mast,.glass .reference-index{background:#f2fbfff0;border:1px solid #ffffffe0;border-radius:20px;padding:26px}
+.glass .footer{color:#102f39;background:#f2fbfff0;padding:16px;border-radius:12px}

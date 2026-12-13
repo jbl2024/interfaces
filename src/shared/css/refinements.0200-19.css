@@ -1,0 +1,16 @@
+/* 19 — Japanese Functional Minimalism: paper, measured silence and one reading axis. */
+.japanese-minimalism .wrap{max-width:1080px;padding:36px clamp(24px,6vw,80px)}
+.japanese-minimalism .bar{border:0;padding:24px 0 36px;margin-bottom:32px}
+.japanese-minimalism .study-heading{border-left:1px solid #b8b2a1;padding-left:28px;margin-bottom:56px}
+.japanese-minimalism .study-heading h1{font-size:clamp(2.4rem,4.5vw,3.8rem);font-weight:400;max-width:14ch;line-height:1.25;letter-spacing:-.035em}
+.japanese-minimalism .quiet-layout{max-width:60ch}
+.japanese-minimalism .metric{font-family:var(--font);font-size:clamp(5rem,9vw,8rem);font-weight:400;line-height:1.2;letter-spacing:-.06em}
+.japanese-minimalism .quiet-layout>.weather-section{padding:30px 0 64px}
+.japanese-minimalism .data-row{padding:28px 0;border-bottom:1px solid #c3bfb0}
+.japanese-minimalism .fixture-id{margin-right:12px;color:#655c40}
+.japanese-minimalism .article-list article{padding:34px 0;border-top:1px solid #c3bfb0}
+.japanese-minimalism .article-list h2{font-weight:400;line-height:1.4}
+.japanese-minimalism .system-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:42px 54px}
+.japanese-minimalism .component-demo{padding:22px 0;border:0;border-top:1px solid #c3bfb0}
+.japanese-minimalism .component-demo>h2{font-weight:400;font-size:1rem}
+.japanese-minimalism .reference-mast{padding:20px 0 45px;border:0}

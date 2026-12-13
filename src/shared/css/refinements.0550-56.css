@@ -1,0 +1,15 @@
+/* 56 — Material: tonal navigation and discrete content sheets, flat text actions. */
+.material .wrap{max-width:1280px;padding:28px}
+.material .study-heading{padding:25px 0;max-width:none}
+.material .study-heading h1{font-size:clamp(2.8rem,5vw,4.5rem);font-weight:400;letter-spacing:-.04em;max-width:16ch}
+.material .sheet-layout{grid-template-columns:150px minmax(0,1.5fr) minmax(0,1fr);gap:24px}
+.material .sheet-main{padding:0;background:none;box-shadow:none}
+.material .sheet-main>.study-section{padding:28px;margin-bottom:24px}
+.material .metric{font-size:clamp(5rem,8vw,7.5rem);font-weight:400}
+.material .record-browser,.material .record-inspector{padding:26px}
+.material .article-list article{padding:26px 12px}
+.material .system-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.material .component-demo{border:0;border-radius:20px;background:#fff;padding:26px;box-shadow:0 1px 2px #1c1b221a,0 2px 6px #1c1b2214}
+.material .component-demo>h2{font-size:1.05rem;font-weight:500;border-bottom:1px solid #d5d8e6;padding-bottom:14px}
+.material .reference-index{background:#eceef9;border-radius:20px;padding:20px;border:0}
+.material .reference-mast{border:0;padding:24px 0}

@@ -1,0 +1,16 @@
+/* 45 — Punk Zine: pasted headings, photocopied figures and an operable document. */
+.punk-zine .wrap{max-width:1240px;padding:32px}
+.punk-zine .study-heading{border:0;border-bottom:9px solid #161716;padding:25px 0;max-width:none}
+.punk-zine .study-heading h1{font:900 clamp(3.5rem,8vw,7rem)/.9 var(--font-display,var(--font));letter-spacing:-.055em;max-width:13ch;transform:rotate(-1deg);transform-origin:left}
+.punk-zine .typewall-layout>.weather-section{border-bottom:8px solid #a11b31;padding:25px 0}
+.punk-zine .typewall-data{gap:35px;border-top:0}
+.punk-zine .metric{font-size:clamp(6rem,17vw,12rem);line-height:1}
+.punk-zine .article-list article{border-top:5px solid #161716;padding:28px 0}
+.punk-zine .article-list article:nth-child(2n) h2{background:#161716;color:#f8f6eb;transform:rotate(1deg);padding:10px}
+.punk-zine .data-row{border-top:3px solid #161716;padding:24px 0}
+.punk-zine .fixture-id{background:#161716;color:#f8f6eb;padding:3px 9px}
+.punk-zine .system-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:30px}
+.punk-zine .component-demo{border:0;border-top:6px solid #161716;padding:24px 0}
+.punk-zine .component-demo>h2{display:inline-flex;background:#161716;color:#f8f6eb;padding:8px 10px;font:900 1.3rem var(--font-display,var(--font));transform:rotate(-1deg)}
+.punk-zine .component-demo:nth-child(even)>h2{background:#a11b31;transform:rotate(1deg)}
+.punk-zine .reference-mast{border-bottom:8px solid #a11b31}

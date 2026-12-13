@@ -1,0 +1,21 @@
+/* 07 — Bauhaus: circle, plane and linear counterpoint across tasks. */
+.bauhaus .study-heading{display:grid;grid-template-columns:90px 1fr;column-gap:24px;max-width:none;align-items:end}
+.bauhaus .study-heading::before{content:'';grid-row:1/4;align-self:start;width:88px;height:88px;background:var(--accent);border-radius:50%}
+.bauhaus .study-heading h1{font-weight:600;letter-spacing:-.05em}
+.bauhaus .module-layout{grid-template-columns:1.2fr 1fr;gap:0;border:3px solid var(--fg)}
+.bauhaus .module-layout>.study-section{padding:28px;border:0}
+.bauhaus .module-layout>.weather-section{background:#b32c20;color:white}
+.bauhaus .module-layout>.energy-section{background:#edbd35;color:#1c2023}
+.bauhaus .module-layout>.systems-section{background:var(--surface);border-top:3px solid var(--fg)}
+.bauhaus .article-list{gap:30px}
+.bauhaus .folio-illustration{background:#edbd35;border-left:20px solid #224c7c}
+.bauhaus .article-list article:first-child .folio-illustration{background:#b32c20;color:white;border-left:0;border-radius:50% 50% 0 0}
+.bauhaus .archive-field-layout{grid-template-columns:1.5fr 1fr;border-top:10px solid #224c7c;padding-top:24px}
+.bauhaus .data-row{border-bottom:2px solid var(--fg)}
+.bauhaus .fixture-id{width:30px;height:30px;border-radius:50%;background:#edbd35;color:var(--fg);display:grid;place-items:center}
+.bauhaus .system-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border:2px solid var(--fg)}
+.bauhaus .component-demo{padding:24px;border:1px solid var(--fg)}
+.bauhaus .component-demo:nth-child(1){background:#b32c20;color:#fff}
+.bauhaus .component-demo:nth-child(6){background:#edbd35}
+.bauhaus .component-demo:nth-child(9){background:#224c7c;color:#fff}
+.bauhaus .reference-mast{border-bottom:10px solid var(--fg)}

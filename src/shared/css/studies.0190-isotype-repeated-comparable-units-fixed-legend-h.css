@@ -1,0 +1,42 @@
+/* ISOTYPE: repeated comparable units, fixed legend, honest quantity encoding. */
+.isotype .bar{border-top:12px solid var(--accent);border-bottom:0}
+.isotype .module-layout{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;align-items:start}
+.isotype .module-layout>.study-section{background:var(--surface);border:2px solid #252a27;padding:20px}
+.isotype .section-title{font-weight:700;letter-spacing:.05em;text-transform:uppercase;font-size:.8rem;border-bottom:3px solid #252a27;padding-bottom:8px}
+.isotype .section-number{background:var(--accent);color:#fff8e4;padding:6px 8px}
+.isotype .story-number{font-size:3rem;border-left:15px solid var(--accent);padding-left:16px}
+.isotype .metric{font-weight:400}
+.isotype .chart{border:1px solid #252a27;background:#fff8e4;padding:8px}
+.isotype .chart rect{fill:#252a27;opacity:.85}
+.isotype .chart rect.peak{fill:var(--accent);opacity:1}
+.isotype .chart text{fill:#252a27}
+.isotype .energy-section::after{content:'Legend: one bar = one interval sample · 12 samples · values in kWh.';display:block;font-size:.72rem;color:#6b6f66;margin-top:8px}
+.isotype .weather-section .metric::after{content:' · one fixed reading';font-size:.32em;letter-spacing:0;color:#6b6f66}
+.isotype .data-row h2:before{content:'';display:inline-block;width:14px;height:14px;background:var(--accent);margin-right:10px;vertical-align:-2px}
+.isotype button{border:2px solid #252a27;background:#fff8e4;border-radius:0;padding:.5rem 1rem;font-weight:700;color:var(--fg)}
+.isotype button:hover:not(:disabled){filter:none;background:#f1e9cf}
+.isotype .actions button[aria-pressed=true],.isotype button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#fff}
+.isotype .text-button,.isotype .article-list h2 button{border:0;border-radius:0;background:none;padding:0;font-weight:700;color:inherit;text-decoration:underline;text-underline-offset:.2em}
+.typographic-maximalism .bar{border-bottom:8px solid #221e25}
+.typographic-maximalism .brand{font-size:3rem;letter-spacing:-.08em}
+.typographic-maximalism .study-heading h1{font-size:clamp(3rem,9vw,7rem);font-weight:900;max-width:10ch}
+.typographic-maximalism .section-title{font-size:1rem}
+.typographic-maximalism .story-number{font:900 4rem/1 var(--font-display,var(--font));color:#7d214c}
+.typographic-maximalism .article-list h2{letter-spacing:-.06em;font-weight:900}
+.arts-crafts .wrap{border:6px double #7c845f;max-width:calc(100% - 24px);margin:12px auto}
+.arts-crafts .bar{border-bottom:4px double #7c845f}
+.arts-crafts .brand{font:700 2rem var(--font-display,var(--font));letter-spacing:.04em}
+.arts-crafts h1,.arts-crafts h2{font-family:var(--font-display,var(--font))}
+.arts-crafts .section-title:before{content:'';display:inline-block;width:18px;height:10px;border:1px solid #7c845f;border-radius:100% 0;margin-right:8px}
+.arts-crafts .book-page{border-top:6px double #7c845f}
+.letterpress .brand{font:700 2.3rem var(--font-display,var(--font));text-shadow:0 1px #fff8}
+.letterpress .bar{border-bottom:6px solid #39382d}
+.letterpress h1,.letterpress .article-list h2{font-family:var(--font-display,var(--font));font-weight:900;text-shadow:0 1px #fff9}
+.letterpress .section-title{border-bottom:3px solid #7f3425;padding-bottom:10px}
+.letterpress button{border:2px solid #39382d;background:transparent;font-family:var(--font-display,var(--font))}
+.scientific-publishing .bar{border-bottom:3px double #243542}
+.scientific-publishing h1{font:400 2.5rem var(--font-display,var(--font))}
+.scientific-publishing .section-title{font:700 .85rem var(--font-display,var(--font));text-transform:none;letter-spacing:0}
+.scientific-publishing .lab-figure .chart{border:1px solid #a5b1b8;padding:12px;max-height:230px}
+.scientific-publishing .lab-observations{font-family:var(--font-display,var(--font))}
+.scientific-publishing .article-body{font:1.1rem/1.7 var(--font-display,var(--font))}

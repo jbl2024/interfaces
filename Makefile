@@ -14,8 +14,8 @@ help:
 	@echo "make down      Remove the Compose containers and network"
 	@echo "make dist      Generate the static publication in dist/ using uv"
 	@echo "make homepage  Rebuild dist/ with the two newest Journal essays and refresh the catalogue"
-	@echo "make generate  Refresh dist/ and the committed catalogue (assets/catalog.js) using uv"
-	@echo "make check     Validate sources and the committed catalogue snapshot"
+	@echo "make generate  Refresh dist/ and the committed snapshots (assets/catalog.js + assets/ assembled from src/)"
+	@echo "make check     Validate sources and the committed catalogue and specimen snapshots"
 	@echo "make test      Run checks and the regression suite"
 	@echo 'make substack ARGS="dark-mode"               Export a journal essay as Substack-ready Markdown (dev-only, no API)'
 	@echo 'make new-style STYLE=my-style NAME="My Style"  Create an unpublished design draft'

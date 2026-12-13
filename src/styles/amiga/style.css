@@ -1,0 +1,114 @@
+/* Amiga Workbench 1.3 specimen — ported from the user-supplied standalone
+   example and scoped under .amiga so it cannot leak into the publication.
+   State is JS-driven (data-action + aria-pressed/hidden) instead of the
+   example's :has() toggles, to keep the shared fixture/action contract and
+   laboratory synchronisation working. Loads after specimen/studies/refinements. */
+body.amiga{color-scheme:light;margin:0;background:var(--bg);color:var(--fg);font:500 17px/1.45 var(--font);font-variant-numeric:tabular-nums}
+.amiga .wrap{max-width:none;margin:0;padding:0}
+.amiga a{color:inherit}
+.amiga button,.amiga input,.amiga summary{font:inherit}
+.amiga button,.amiga summary,.amiga label{cursor:pointer}
+.amiga button:focus-visible,.amiga a:focus-visible,.amiga summary:focus-visible,.amiga input:focus-visible+label{outline:2px dashed var(--accent);outline-offset:4px}
+.amiga [hidden]{display:none!important}
+/* Screen bar */
+.amiga .screen{display:flex;align-items:center;background:var(--surface);color:#0055aa;min-height:32px;gap:12px;padding-left:9px;border-bottom:2px solid #0055aa;font-weight:bold;line-height:1.1}
+.amiga .screen .screen-date{margin-left:auto;font-size:14px}
+.amiga .screen-end{display:flex;align-self:stretch}
+.amiga .screen-end .gadget{height:auto}
+.amiga .gadget{width:26px;height:24px;flex:none;position:relative;background:var(--surface);border:2px solid #0055aa;display:inline-block}
+.amiga .gadget:before,.amiga .gadget:after{content:"";position:absolute}
+.amiga .gadget.close:before{inset:3px;border:2px solid #0055aa}
+.amiga .gadget.close:after{width:5px;height:5px;left:8px;top:7px;background:#000}
+.amiga .gadget.depth:before{width:13px;height:10px;left:3px;top:2px;border:2px solid #0055aa;background:var(--surface)}
+.amiga .gadget.depth:after{width:12px;height:11px;right:2px;bottom:2px;background:#000}
+.amiga .gadget.back:before{width:12px;height:10px;left:2px;top:2px;background:#000}
+.amiga .gadget.back:after{width:13px;height:11px;right:2px;bottom:2px;background:var(--surface);border:2px solid #0055aa}
+/* Desktop */
+.amiga .desktop{max-width:1280px;margin:0 auto;padding:34px 32px 28px}
+.amiga .desk-grid{display:flex;flex-direction:column;gap:22px}
+.amiga .workspace{min-width:0;width:100%}
+.amiga .desk-icons{order:-1;display:flex;flex-direction:row;align-items:center;flex-wrap:wrap;gap:14px}
+.amiga .desk-icon{text-decoration:none;display:flex;flex-direction:column;align-items:center;gap:7px;font-size:14px;line-height:1.2;text-align:center;padding:5px 2px;min-width:100px}
+.amiga .desk-icon:hover,.amiga .desk-icon:focus-visible{background:var(--surface);color:#0055aa}
+.amiga .desk-icon svg{width:64px;height:48px;display:block;shape-rendering:crispEdges}
+.amiga .intro{display:flex;justify-content:space-between;align-items:end;gap:20px;margin:0 0 20px}
+.amiga .intro h1{font-size:26px;line-height:1.1;margin:0 0 5px;letter-spacing:-.7px}
+.amiga .intro p{font-size:14px;margin:0}
+.amiga .intro .meta{text-align:right;font-size:13px;line-height:1.5}
+.amiga .windows{display:grid;grid-template-columns:minmax(0,1fr);gap:20px;align-items:start}
+.amiga .left-stack{display:grid;gap:20px;min-width:0}
+/* Windows */
+.amiga .window{border:3px solid var(--surface);min-width:0;background:var(--bg);scroll-margin-top:12px;position:relative}
+.amiga .window:target{outline:3px solid var(--accent);outline-offset:3px}
+.amiga .titlebar{display:flex;align-items:center;height:28px;background:var(--surface);color:#0055aa;gap:3px;padding:0;line-height:1;font-weight:bold}
+.amiga .wtitle{margin:0;white-space:nowrap;font-size:16px;padding:0 4px;line-height:1.2}
+.amiga .stripe{height:20px;flex:1;min-width:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='8' height='8' viewBox='0 0 8 8'%3E%3Cpath d='M0 4 2 1 4 4 6 1 8 4M0 8 2 5 4 8 6 5 8 8' fill='none' stroke='%230055aa' stroke-width='1.5'/%3E%3C/svg%3E");background-repeat:repeat;image-rendering:pixelated}
+.amiga .window:not(.active) .stripe{background:repeating-linear-gradient(to bottom,var(--surface) 0 3px,var(--bg) 3px 5px,var(--surface) 5px 8px)}
+.amiga .content{padding:18px 20px 20px;min-width:0}
+.amiga .window-foot{height:17px;border-top:2px solid var(--surface);display:flex;align-items:center;gap:2px;background:var(--surface);color:#0055aa;font-weight:bold;font-size:15px;line-height:1}
+.amiga .window-foot .track{border:2px solid #0055aa;height:13px;background:var(--surface);flex:1}
+.amiga .window-foot .corner{width:16px;height:15px;border:2px solid #0055aa;position:relative}
+.amiga .window-foot .corner:after{content:"";position:absolute;right:1px;bottom:1px;width:5px;height:5px;border:1px solid #0055aa}
+.amiga .window-foot .arrow{padding:0 2px}
+/* Content */
+.amiga .section-label{font-size:13px;text-transform:uppercase;letter-spacing:.04em;margin:0 0 9px}
+.amiga .reading{display:flex;align-items:center;gap:16px;margin:8px 0 4px}
+.amiga .reading svg{width:60px;height:60px;flex:none;shape-rendering:crispEdges}
+.amiga .temperature{font-size:42px;font-weight:bold;letter-spacing:-2px;line-height:1.1}
+.amiga .description{margin:8px 0 14px;font-size:16px}
+.amiga .control-row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.amiga button{border:2px solid var(--surface);background:var(--bg);color:var(--fg);padding:5px 12px;border-radius:0}
+.amiga button:active{background:var(--surface);color:#0055aa}
+.amiga .toggle{border:2px solid var(--surface);padding:4px 11px;line-height:1.3;display:inline-block;color:var(--fg);background:var(--bg)}
+.amiga .toggle[aria-pressed="true"]{background:var(--surface);color:#0055aa;font-weight:bold;box-shadow:inset 0 -3px var(--accent)}
+.amiga .toggle:focus-visible{outline:2px dashed var(--accent);outline-offset:3px}
+.amiga .systems{list-style:none;padding:0;margin:0 0 13px}
+.amiga .systems li{display:flex;align-items:center;gap:8px;padding:8px 0;border-bottom:1px dashed var(--surface);font-size:15px}
+.amiga .systems li:last-child{border-bottom:0}
+.amiga .status-mark{width:15px;height:15px;border:2px solid var(--surface);position:relative;flex:none}
+.amiga .status-mark.ok:after{content:"";position:absolute;inset:2px;background:var(--surface)}
+.amiga .status-mark.alert{background:var(--accent);border-color:var(--accent);color:#000;font:bold 12px/11px var(--font);text-align:center}
+.amiga .alert-text{color:var(--fg);font-weight:bold}
+.amiga .notice{border-left:6px solid var(--accent);padding:8px 10px;margin:10px 0;font-size:14px;background:var(--bg);outline:1px solid var(--surface);outline-offset:-1px}
+.amiga .notice strong{color:var(--accent)}
+.amiga .checkline{display:flex;gap:8px;align-items:center;font-size:14px;margin-top:12px}
+.amiga .hidden-notice{font-size:14px;margin:10px 0}
+.amiga .energy-top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.amiga .total{font-size:30px;font-weight:bold;line-height:1.2;letter-spacing:-.8px}
+.amiga .chart-caption{display:flex;justify-content:space-between;align-items:center;font-size:13px;margin:24px 0 7px;gap:8px}
+.amiga .chart-box{border:2px solid var(--surface);padding:12px 12px 8px;min-width:0}
+.amiga .plot{display:grid;grid-template-columns:37px minmax(0,1fr);height:222px;gap:6px}
+.amiga .ticks{position:relative;font-size:12px}
+.amiga .ticks span{position:absolute;right:2px;transform:translateY(-50%)}
+.amiga .bars{display:flex;align-items:end;gap:clamp(3px,1vw,10px);position:relative;border-left:2px solid var(--surface);border-bottom:2px solid var(--surface);padding:0 7px;background:repeating-linear-gradient(to top,transparent 0 calc(33.333% - 1px),var(--surface) calc(33.333% - 1px) 33.333%)}
+.amiga .bar{flex:1;min-width:0;background:var(--surface);border:1px solid var(--surface);z-index:1}
+.amiga .bar.peak{background:var(--accent);border-color:var(--accent)}
+.amiga .axis{display:flex;justify-content:space-between;padding-left:43px;font-size:12px;margin:7px 0 0}
+.amiga .peak-legend{display:flex;gap:8px;align-items:center;margin:15px 0 0;font-size:13px}
+.amiga .peak-legend:before{content:"";width:13px;height:13px;background:var(--accent);flex:none}
+.amiga .data-table{font-size:13px;margin-top:18px}
+.amiga .data-table summary{text-decoration:underline;text-underline-offset:3px}
+.amiga .data-table table{width:100%;border-collapse:collapse;margin-top:8px}
+.amiga .data-table th,.amiga .data-table td{padding:3px 5px;text-align:left;border-bottom:1px dashed var(--surface)}
+.amiga .data-table td:last-child,.amiga .data-table th:last-child{text-align:right}
+/* Generic shared blocks inside Workbench windows */
+.amiga .window .filter label{color:var(--fg)}
+.amiga .window input[type="text"],.amiga .window input[type="search"],.amiga .window select{border-color:#0055aa;color:#0055aa}
+.amiga .window .data-row,.amiga .window .article-list article{border-color:var(--surface)}
+.amiga .window .article-list h2 button,.amiga .window .text-button{color:var(--fg)}
+.amiga .window .detail{border-top-color:var(--surface)}
+.amiga .window .component-demo{background:transparent;border:0;box-shadow:none;color:inherit;padding:0}
+.amiga .window .component-demo>h2{border-bottom:1px dashed var(--surface);color:var(--fg)}
+.amiga .reference-index{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.amiga .reference-index a{border:2px solid var(--surface);padding:4px 10px;text-decoration:none;font-size:13px}
+.amiga .reference-index a:hover,.amiga .reference-index a:focus-visible{background:var(--surface);color:#0055aa}
+.amiga .system-grid{display:grid;gap:20px;align-items:start}
+.amiga .reference-reset{margin-top:18px}
+/* Footer */
+.amiga .footer{display:flex;justify-content:space-between;align-items:center;gap:12px;border-top:2px solid var(--surface);padding-top:12px;margin-top:24px;font-size:13px;flex-wrap:wrap}
+.amiga .footer button{font-size:14px}
+.amiga .footer a{text-underline-offset:3px}
+.amiga .footer .disclaimer{max-width:65%}
+@media(max-width:950px){.amiga .desktop{padding:25px 20px}.amiga .desk-icon{min-width:80px}.amiga .content{padding:15px}.amiga .temperature{font-size:35px}.amiga .reading{gap:9px}.amiga .reading svg{width:44px;height:44px}.amiga .system-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){body.amiga{font-size:15px}.amiga .system-grid{grid-template-columns:minmax(0,1fr)}.amiga .screen{min-height:29px;font-size:13px;gap:6px}.amiga .screen .screen-date{font-size:10px}.amiga .screen-end .gadget{width:22px}.amiga .desktop{padding:18px 12px}.amiga .desk-grid{gap:12px}.amiga .desk-icons{gap:8px;width:100%;justify-content:space-between}.amiga .desk-icon{min-width:0;flex:1;font-size:11px}.amiga .desk-icon svg{width:44px;height:33px}.amiga .intro{align-items:start;gap:8px}.amiga .intro h1{font-size:22px}.amiga .intro p,.amiga .intro .meta{font-size:11px}.amiga .windows{gap:14px}.amiga .left-stack{gap:14px}.amiga .content{padding:14px}.amiga .wtitle{font-size:15px}.amiga .plot{height:180px;grid-template-columns:30px minmax(0,1fr)}.amiga .axis{padding-left:36px}.amiga .chart-box{padding:10px 7px}.amiga .bars{gap:4px;padding:0 4px}.amiga .footer .disclaimer{max-width:100%}.amiga .footer{font-size:12px}.amiga .gadget{width:25px}}
+@media(prefers-reduced-motion:reduce){html:has(body.amiga){scroll-behavior:auto}}

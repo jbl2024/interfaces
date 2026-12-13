@@ -1,0 +1,77 @@
+/* Original Interfaces studies. */
+.institutional-modernism .bar{border-top:18px solid #005d87;border-bottom:2px solid #005d87}
+.institutional-modernism .study-heading h1{font-weight:400;max-width:11ch}
+.institutional-modernism .section-number{font-size:1.1rem;padding:4px 8px;background:#005d87;color:white}
+.institutional-modernism .route-stops{border-left:10px solid #005d87}
+.institutional-modernism button{border:2px solid #005d87;background:#fafbf0;font-weight:bold}
+.scientific-rationalism .bar{border-top:3px solid #213d48;border-bottom:1px solid #9fb5bd}
+.scientific-rationalism .lab-figure{border:1px solid #9fb5bd;border-top:10px solid #1b6279}
+.scientific-rationalism .section-title{font-family:var(--font-mono,ui-monospace,monospace);text-transform:none;letter-spacing:0}
+.scientific-rationalism .chart{max-height:240px;border-bottom:2px solid #213d48}
+.scientific-rationalism .article-list article{border-top:1px solid #213d48}
+.paper-computing .bar{border-bottom:1px solid #9d947d}
+.paper-computing .brand{font:italic 1.9rem var(--font-display,var(--font));letter-spacing:0}
+.paper-computing .document-sheets>.study-section{box-shadow:2px 3px 0 #b8af97,3px 4px 0 #fff8e7}
+.paper-computing .object-field .data-row{border-top:6px solid #d1c6a9;box-shadow:0 3px 0 #b8af97}
+.paper-computing .article-list article{border-top:5px solid #d1c6a9;box-shadow:0 3px 0 #b8af97}
+.quiet-computing .wrap{max-width:950px;padding-top:55px}
+.quiet-computing .bar{border-bottom:0;margin-bottom:55px}
+.quiet-computing .brand{font:400 1.2rem var(--font-display,var(--font));letter-spacing:.1em}
+.quiet-computing h1{font-family:var(--font-display,var(--font));font-weight:400;font-size:2.5rem}
+.quiet-computing .metric{font-weight:400;font-size:5rem}
+.quiet-computing button{border:1px solid #bdc5b6;background:none;border-radius:2px}
+.mechanical-digitalism .wrap{border:8px ridge #939f8d;max-width:calc(100% - 24px);margin:12px auto}
+.mechanical-digitalism .brand{font:700 1.2rem ui-monospace,monospace;letter-spacing:.1em}
+.mechanical-digitalism .instrument-deck{background:#4c5550;border:2px solid #939f8d}
+.mechanical-digitalism .primary-instrument{background:#efe4c5;color:#2d382e;border:5px inset #a6ad94;padding:25px}
+.mechanical-digitalism button{border:3px outset #c7c9b5;background:#c7c9b5;color:#263126}
+.mechanical-digitalism .section-title{letter-spacing:.18em}
+.archival-computing .brand{font:400 1.8rem var(--font-display,var(--font));letter-spacing:0}
+.archival-computing .data-row{border-top:1px solid #aba68d;border-bottom:0;background:#faf5df;padding:20px;margin-bottom:12px}
+.archival-computing .record-section{border:1px solid #aba68d;padding:25px;background:#faf5df}
+.archival-computing .register-layout>.systems-section{border-top:5px double #655736;border-bottom:1px solid #aba68d}
+.archival-computing .section-title{font-family:var(--font-mono,ui-monospace,monospace);letter-spacing:.12em}
+.domestic-futurism .bar{border-bottom:5px solid #8a481f}
+.domestic-futurism .brand{font:400 1.8rem var(--font-display,var(--font));letter-spacing:0}
+.domestic-futurism .instrument-deck{border:5px solid #a89a7e;border-radius:16px;background:#eee3c8}
+.domestic-futurism .measurement-bank{background:#343e32;color:#fff4d8;border-radius:10px;padding:20px}
+.domestic-futurism button{border-radius:20px;background:#eee3c8;border:2px solid #a89a7e}
+.typographic-computing .bar{border-bottom:3px solid #1e2827}
+.typographic-computing .brand{font-size:2.8rem;letter-spacing:-.08em}
+.typographic-computing .study-heading h1{font:400 clamp(3rem,7vw,5rem) var(--font-display,var(--font));max-width:11ch}
+.typographic-computing .section-title{letter-spacing:.18em}
+.typographic-computing .article-list h2{font:400 clamp(2rem,4vw,3.8rem) var(--font-display,var(--font))}
+.typographic-computing button{border:0;border-bottom:2px solid #8b2f24;background:none;padding:.6rem .1rem}
+.civic-futurism .bar{border-top:15px solid #00637d;border-bottom:0}
+.civic-futurism .brand{font-weight:400;letter-spacing:.01em}
+.civic-futurism .route-stops{border-left:8px solid #00637d;border-radius:0 0 0 30px}
+.civic-futurism .section-number{padding:4px 8px;background:#00637d;color:white;border-radius:3px}
+.civic-futurism button{border:2px solid #00637d;border-radius:5px;background:#fafff4}
+.post-dashboard .bar{border-bottom:1px solid #a6b6ac}
+.post-dashboard .brand{font:400 1.8rem var(--font-display,var(--font));letter-spacing:0}
+.post-dashboard .study-heading h1{font-weight:400;font-size:2.7rem}
+.post-dashboard .priority-explanation{font:.8rem/1.5 ui-monospace,monospace;padding:12px 0}
+.post-dashboard .priority-layout.incident-visible>.systems-section{border-left:10px solid #a24327;padding-left:25px}
+.post-dashboard .priority-layout>.study-section:first-child .section-title{font-size:1rem}
+.post-dashboard .priority-layout .study-section{background:var(--surface);border:1px solid var(--edge);padding:20px;margin-bottom:16px}
+.post-dashboard .priority-layout.incident-visible>.systems-section{box-shadow:6px 6px 0 rgba(162,67,39,.25)}
+.post-dashboard .notice{background:#a24327;color:#fffef2;padding:.7rem 1rem;font-weight:600;border-radius:2px}
+.post-dashboard .text-button,.post-dashboard .article-list h2 button{border:0;background:none;padding:0;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:.2em}
+.technical-romanticism .bar{border-top:6px double #264249;border-bottom:1px solid #9aafb0}
+.technical-romanticism .brand{font:italic 1.9rem var(--font-display,var(--font));letter-spacing:0}
+.technical-romanticism .study-heading h1{font:400 clamp(2.5rem,5vw,4rem) var(--font-display,var(--font))}
+.technical-romanticism .manual-sections>.study-section{border-top:1px solid #9aafb0;border-left:1px solid #9aafb0;padding-left:24px;margin-top:24px}
+.technical-romanticism .section-title{color:#366a72;letter-spacing:.16em}
+.technical-romanticism .chart{border:1px solid #9aafb0;padding:16px;max-height:220px}
+.spatial-computing .bar{border-bottom:2px solid #416d55}
+.spatial-computing .study-contents{background:#f7f6e5;padding:20px;border:1px solid #97ada1}
+.spatial-computing .spatial-field{padding:35px;background-size:70px 70px}
+.spatial-computing .spatial-field>.weather-section{margin-top:50px}
+.spatial-computing .archive-spatial-layout .data-row{border-left:8px solid #416d55}
+.spatial-computing .section-number{border:1px solid #416d55;padding:3px 7px}
+.deconstructivism .bar{border-bottom:12px solid #21292b}
+.deconstructivism .study-heading{padding-left:12%;border-top:10px solid #a82420}
+.deconstructivism .study-heading h1{font-family:var(--font-display,var(--font));font-weight:400;letter-spacing:-.07em;max-width:8ch}
+.deconstructivism .montage-side{border-top:2px solid #21292b;margin-top:45px}
+.deconstructivism .daily-montage-layout article:nth-child(2n) h2{font-family:var(--font-mono,ui-monospace,monospace);font-size:1.9rem}
+.deconstructivism .story-number{font-size:3.3rem;letter-spacing:.15em;color:#a82420}

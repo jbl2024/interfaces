@@ -1,0 +1,33 @@
+/* Narrow frames need reflow, not a scaled-down desktop. */
+@media(max-width:850px){
+ .study .inspector-layout,.study .sheet-layout{grid-template-columns:130px minmax(0,1fr)}
+ .study .inspector-window,.study .sheet-layout>aside{grid-column:2}
+ .study .mass-layout{grid-template-columns:1fr}
+ .study .mass-layout>.study-section{border-right:0;border-bottom:8px solid var(--edge)}
+ .study .mass-layout>.study-section:last-child{border-bottom:0}
+ .study .archive-route-layout{grid-template-columns:130px minmax(0,1fr)}
+ .study .archive-route-layout>aside{grid-column:2}
+}
+@media(max-width:650px){
+ .study .wrap{padding:16px}
+ .study .route-layout,.study .manual-layout,.study .ribbon-layout,.study .archive-route-layout,.study .daily-route-layout,.study .instrument-deck,.study .console-layout,.study .archive-console-layout,.study .daily-console-layout,.study .inspector-layout,.study .archive-inspector-layout,.study .archive-object-layout,.study .document-layout,.study .document-sheets,.study .desktop-layout,.study .daily-workstation-layout,.study .workstation-panes,.study .archive-manual-layout,.study .archive-register-layout,.study .register-columns,.study .daily-reference-layout,.study .marginalia-layout,.study .daily-register-layout,.study .laboratory-layout,.study .module-layout,.study .plane-layout,.study .dispatch-layout,.study .montage-layout,.study .archive-dispatch-layout,.study .daily-montage-layout .article-list,.study .object-layout,.study .service-branches,.study .writing-layout,.study .ceremony-pair,.study .typewall-data,.study .spatial-layout,.study .spatial-field,.study .archive-spatial-layout,.study .sheet-layout,.study .archive-field-layout,.study .daily-field-layout .article-list,.study .archive-stack-layout,.study .stack-layout,.study .daily-document-layout .article-list,.study .orbital-layout,.study .environment-layout,.study .capsule-layout{grid-template-columns:minmax(0,1fr)}
+ .study .inspector-window,.study .sheet-layout>aside,.study .archive-route-layout>aside,.study .module-layout>.weather-section,.study .spatial-field>.systems-section,.study .wide-window,.study .archive-console-layout>.query-section,.study .archive-inspector-layout>.query-section{grid-column:auto;grid-row:auto}
+ .study .document-sheets>.study-section:first-child,.study .object-layout>.weather-section,.study .plane-layout>.weather-section,.study .daily-field-layout .article-list article:first-child{grid-row:auto}
+ .study .primary-instrument,.study .capsule-layout>.weather-section{border-right:0;border-bottom:1px solid var(--edge);padding-right:0}
+ .study .study-contents{flex-direction:row;flex-wrap:wrap;gap:12px 20px}
+ .study .study-contents a{flex:1 1 130px}
+ .study .archive-register-layout>aside,.study .marginalia-layout>aside,.study .daily-register-layout>aside,.study .daily-reference-layout>aside{border-left:0;border-right:0;padding:0}
+ .study .object-field .collection-section,.study .archive-spatial-layout .collection-section{grid-template-columns:minmax(0,1fr)}
+ .study .object-field .section-title,.study .object-field .collection-section>.kicker,.study .archive-spatial-layout .collection-section>h2,.study .archive-spatial-layout .collection-section>.kicker{grid-column:auto}
+ .study .montage-side,.study .archive-dispatch-layout>.record-section{padding-top:20px}
+ .study .daily-montage-layout .article-list article:nth-child(even),.study .object-layout>.weather-section{margin-top:0}
+ .study .instrument-deck,.study .console-layout,.study .capsule-layout,.study .handheld-layout{padding:16px}
+ .study .route-stops{padding-left:16px}
+ .study .data-row{grid-template-columns:minmax(0,1fr)}
+ .study .data-row>button{justify-self:start}
+ .study .filter{display:flex!important;flex-wrap:wrap}
+ .study .filter label{min-width:0!important;flex:1 1 140px}
+}
+
+.study button,.study select,.study input{color:var(--fg)}
+.study button[aria-pressed=true]{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}

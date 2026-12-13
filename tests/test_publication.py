@@ -53,6 +53,18 @@ class PublicationTests(unittest.TestCase):
             catalog = json.loads((ROOT / 'content/catalog.json').read_text())
             catalog['order'] = ['swiss']
             (root / 'content/catalog.json').write_text(json.dumps(catalog))
+            # Minimal specimen sources: the publication assembles assets/apps.js
+            # and the shared stylesheets from src/ (tools/build_specimens.py).
+            js = root / 'src/shared/js'
+            js.mkdir(parents=True)
+            (js / '0010-head.js').write_text('/* head */\n')
+            (js / '9990-tail.js').write_text('/* tail */\n')
+            css = root / 'src/shared/css'
+            css.mkdir(parents=True)
+            for bundle in ('specimen', 'studies', 'refinements'):
+                (css / f'{bundle}.0010-base.css').write_text(f'/* {bundle} */\n')
+            (root / 'src/styles/swiss').mkdir(parents=True)
+            (root / 'src/styles/swiss/style.css').write_text('/* swiss */\n')
             source = root / 'content/styles/swiss/article.md'
             source.write_text(source.read_text().replace('editorial.html', 'swiss.html')
                               .replace('terminal.html', 'swiss.html'))
@@ -75,6 +87,11 @@ class PublicationTests(unittest.TestCase):
             self.assertFalse((dist / 'content').exists())
             self.assertFalse((dist / 'templates').exists())
             self.assertTrue((dist / 'assets/catalog.js').exists())
+            # Specimen snapshots are assembled from src/ into dist only here.
+            self.assertEqual((dist / 'assets/apps.js').read_text(), '/* head */\n/* tail */\n')
+            self.assertEqual((dist / 'assets/specimen.css').read_text(), '/* specimen */\n')
+            self.assertEqual((dist / 'assets/swiss.css').read_text(), '/* swiss */\n')
+            self.assertFalse((root / 'assets/apps.js').exists())
             self.assertFalse((root / 'styles').exists())
             source.write_text('Revised introduction.\n\n' + source.read_text())
             self.assertNotEqual(before, revision(root))
@@ -82,14 +99,17 @@ class PublicationTests(unittest.TestCase):
             self.assertIn('Revised introduction.', (dist / 'styles/swiss.html').read_text())
             build_site.build(root, update=True)
             build_site.build(root, check=True)
-            # Generated pages are never written to the repo root; only the
-            # committed catalogue snapshot is refreshed and checked.
+            # Generated pages are never written to the repo root; the committed
+            # catalogue and specimen snapshots are refreshed and checked.
             self.assertFalse((root / 'styles').exists())
             self.assertFalse((root / 'journal').exists())
+            self.assertTrue((root / 'assets/apps.js').exists())  # refreshed by --update
             (root / 'assets/catalog.js').write_text('outdated')
+            (root / 'assets/apps.js').write_text('outdated')
             with self.assertRaisesRegex(ValueError, 'Stale outputs'):
                 build_site.build(root, check=True)
             self.assertEqual((root / 'assets/catalog.js').read_text(), 'outdated')
+            self.assertEqual((root / 'assets/apps.js').read_text(), 'outdated')
 
     def test_generated_pages_live_only_in_dist(self):
         self.assertFalse((ROOT / 'styles').exists())

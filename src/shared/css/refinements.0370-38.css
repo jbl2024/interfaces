@@ -1,0 +1,14 @@
+/* 38 — Solarpunk: branching section rules and warm collective reading surfaces. */
+.solarpunk .wrap{max-width:1200px;padding:36px}
+.solarpunk .study-heading{border-bottom:2px solid #326748;padding-bottom:30px;max-width:none}
+.solarpunk .study-heading h1{font-size:clamp(2.8rem,5.5vw,4.8rem);font-weight:500;letter-spacing:-.05em;max-width:15ch}
+.solarpunk .environment-layout{grid-template-columns:1.2fr 1fr;gap:32px}
+.solarpunk .environment-layout>.weather-section{border:1px solid #a8b48e;border-radius:0 80px 0 0;background:#f8f5e1;padding:36px}
+.solarpunk .environment-detail>.study-section{border-left:5px solid #326748;padding:26px;margin-bottom:20px;background:#f8f5e1}
+.solarpunk .metric{font-size:clamp(5rem,9vw,8rem);font-weight:400;letter-spacing:-.06em}
+.solarpunk .article-list article{border-top:3px solid #326748;padding-top:28px}
+.solarpunk .data-row{padding:24px;background:#f8f5e1;border-left:5px solid #326748;margin-bottom:14px}
+.solarpunk .system-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;border-left:5px solid #326748;padding-left:24px}
+.solarpunk .component-demo{background:#f8f5e1;border:1px solid #a8b48e;border-radius:0 28px 0 0;padding:24px}
+.solarpunk .component-demo>h2{font-size:1rem;font-weight:500}
+.solarpunk .reference-mast{border-bottom:2px solid #326748}

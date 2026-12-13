@@ -1,0 +1,41 @@
+/* Expanded collection. Layout vocabularies establish hierarchy before finish.
+   Individual studies below refine composition, type and control affordances. */
+.study .wrap{max-width:1180px;padding:clamp(16px,3vw,40px)}
+.study .bar{margin-bottom:26px}
+.study .study-heading{margin-bottom:28px;max-width:65ch}
+.study .study-heading h1{font-size:clamp(2rem,4.8vw,4.2rem);line-height:1.04}
+.study .study-heading>p:last-child{font-size:.85rem}
+.study .study-section{min-width:0;padding:20px 0}
+.study .section-title{font:700 .72rem/1.5 var(--font);letter-spacing:.07em;text-transform:uppercase;margin-bottom:16px}
+.study .study-section .panel{border:0;padding:0;background:transparent}
+.study .panel,.study .detail,.study .study-section,.study .article-list article,.study aside{min-width:0}
+.study .study-contents{display:flex;flex-direction:column;gap:12px;padding:16px 0;font-size:.8rem}
+.study .study-contents a{display:block;text-underline-offset:.2em}
+.study .section-number{display:inline-block;min-width:2.2em;font:700 .85rem/1.5 ui-monospace,Menlo,monospace}
+.study .data-row{padding:16px 0}
+.study .detail{margin:0;padding:20px 0}
+.study .detail p{margin:14px 0}
+.study .text-button{line-height:1.4}
+.study .article-list h2{line-height:1.15;font-size:clamp(1.5rem,3vw,2.4rem)}
+.study .article-list h2 button{max-width:100%;overflow-wrap:break-word}
+.study .article-list article{position:relative;padding:20px 0}
+.study .story-number{font:700 .75rem ui-monospace,Menlo,monospace;margin-bottom:12px}
+.study .article-body h1{font-size:clamp(2rem,4vw,3.8rem);line-height:1.12}
+.study .reading-surface{min-width:0}
+.study .filter{margin:0 0 16px}
+.study .filter label{max-width:100%}
+.study .footer{margin-top:32px}
+.study button,.study select,.study input{min-height:40px}
+.study :focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.study .state::before{flex-shrink:0}
+.study .specimen{padding:24px;min-height:220px;border-top:4px solid var(--accent)}
+.study .specimen>.kicker{padding-bottom:18px;border-bottom:1px solid var(--edge);margin-bottom:22px}
+.study .specimen form{display:flex;gap:12px;flex-wrap:wrap;align-items:end}
+.study .specimen form label{display:flex;flex-direction:column;align-items:start}
+.study .specimen [role=status]{margin-top:20px}
+.study .specimen details{padding:12px 0;border-bottom:1px solid var(--edge)}
+.study .specimen summary{cursor:pointer}
+.study .specimen progress{height:16px;margin-top:12px}
+.study .specimen input[type=range]{margin:14px 0;min-height:24px}
+.study dialog{padding:28px;box-shadow:none}
+.study dialog::backdrop{background:#10182099}

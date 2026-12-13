@@ -1,0 +1,91 @@
+/* Wide layouts yield before text and controls shrink. These constraints also
+   apply in monograph and laboratory frames, not only top-level windows. */
+@media(max-width:1050px){
+ .quality .system-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .quality .system-grid>.component-demo{grid-column:auto}
+ .swiss .system-grid,.bento .system-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .material .sheet-layout{grid-template-columns:140px minmax(0,1fr)}
+ .material .sheet-layout>aside{grid-column:2}
+ .quality .component-demo{padding-left:22px;padding-right:22px}
+ .quality .system-grid[style]{max-width:100%}
+}
+@media(max-width:800px){
+ .quality .system-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+ .quality .system-grid .component-demo{grid-column:auto}
+ .quality .reference-index{column-count:2}
+ .quality .reference-index a{overflow-wrap:anywhere}
+ .quality .component-demo form{display:flex;flex-direction:column;align-items:start;gap:12px}
+ .quality .component-demo form label{width:100%}
+ .quality .component-demo>h2{overflow-wrap:normal}
+ .quality .component-demo{min-width:0}
+ .quality .component-demo .actions{flex-wrap:wrap}
+ .quality .reference-mast h1{font-size:clamp(2.5rem,7vw,4.5rem)}
+ .quality .archive-layout{grid-template-columns:minmax(0,1fr)}
+ .quality .pulse-layout{grid-template-columns:minmax(0,1fr)}
+ .quality .component-demo:where(.academic *,.technical-manual *,.scientific-publishing *,.corporate-dystopian *,.typographic-computing *,.archival-computing *,.web-brutalism *){grid-template-columns:1fr}
+}
+@media(max-width:650px){
+ .quality .wrap{padding:20px 16px;max-width:100%;width:100%;margin:0 auto}
+ .quality .study-heading{margin-left:0;max-width:100%;padding-left:0;padding-right:0}
+ .quality .study-heading h1{font-size:clamp(2.5rem,9vw,3.5rem);max-width:100%;line-height:1.08;letter-spacing:-.035em}
+ .quality .reference-mast{margin-left:0;padding:24px 0;max-width:100%}
+ .quality .system-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;padding-left:0;padding-right:0;border-left-width:0}
+ .quality .system-grid>.component-demo{grid-column:auto;grid-row:auto;margin-top:0}
+ .quality .component-demo{display:block;padding:22px}
+ .quality .component-demo>h2{padding-top:0}
+ .quality .reference-index{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-count:1;gap:12px 16px;padding:16px 0}
+ .quality .reference-index a{font-size:.8rem}
+ .quality .reference-mast h1{font-size:clamp(2.5rem,10vw,3.8rem);line-height:1}
+ .quality .reference-mast p{font-size:.85rem}
+ .quality .article-list{display:block!important}
+ .quality .article-list article{margin-top:0!important;margin-bottom:28px;grid-row:auto;padding:22px 0}
+ .quality .article-list article:first-child{grid-row:auto;grid-column:auto;border-right:0;padding-right:0}
+ .quality .article-list h2,.quality .article-list article:first-child h2{font-size:clamp(1.9rem,7vw,2.7rem);line-height:1.15}
+ .quality :is(.article-body,.stack-card) h1,.quality :is(.article-body,.stack-card) h2{font-size:2rem}
+ .quality :is(.study-section,.module-layout>.study-section,.plane-layout>.study-section){grid-column:auto;grid-row:auto}
+ .quality :is(.module-layout,.plane-layout,.capsule-layout,.instrument-deck,.mass-layout,.orbital-layout,.environment-layout,.dispatch-layout,.register-columns,.archive-field-layout,.archive-console-layout,.archive-register-layout,.archive-object-layout,.archive-spatial-layout,.archive-stack-layout,.archive-route-layout,.daily-console-layout,.daily-reference-layout,.daily-workstation-layout,.document-sheets,.workbench-desk,.workbench-drawers,.workbench-record-layout,.program-group-layout,.sheet-layout,.laboratory-layout,.marginalia-layout,.typewall-data,.spatial-layout,.spatial-field,.inspector-layout,.desktop-layout,.workstation-panes,.writing-layout,.manual-layout,.ribbon-layout,.service-branches,.ceremony-pair){grid-template-columns:minmax(0,1fr);gap:24px}
+ .quality .primary-instrument{border-right:0;padding:22px}
+ .quality .capsule-layout{border-radius:28px 8px 28px 8px;padding:20px}
+ .quality .capsule-layout>.weather-section{border-right:0}
+ .quality .orbital-layout>.weather-section{border-radius:100px 100px 24px 24px;padding:35px 20px}
+ .quality .spatial-field>.study-section{margin-top:0}
+ .quality .map-legend,.quality .sheet-layout>aside{grid-column:auto}
+ .quality .typewall-layout>.weather-section{display:block}
+ .quality .typewall-layout .metric{font-size:clamp(5rem,23vw,8rem)}
+ .quality .mass-layout>.study-section{border-right:0;border-bottom:6px solid var(--edge)}
+ .quality .study-heading::before{display:none}
+ .quality .study-heading{display:block}
+ .quality .archive-route-layout>aside{grid-column:auto}
+ .quality .data-row{grid-template-columns:minmax(0,1fr);padding-top:22px;padding-bottom:22px}
+ .quality .bar{margin-top:20px;margin-bottom:28px;gap:12px;flex-wrap:wrap}
+ .quality .filter{display:flex!important;flex-wrap:wrap;gap:16px}
+ .quality .filter label{min-width:0!important;flex:1 1 100%;width:100%}
+ .quality .filter input,.quality .filter select{width:100%;min-width:0}
+ .quality .footer{flex-wrap:wrap;gap:16px}
+ .quality .fixture-id{margin-bottom:10px}
+ .quality :is(.daily-reference-layout,.daily-register-layout)>aside{padding:0;border:0}
+ .swiss .component-demo,.editorial .component-demo,.terminal .component-demo,.retro .component-demo,.new-wave .component-demo,.ulm .component-demo,.olivetti .component-demo,.japanese-minimalism .component-demo,.academic .component-demo,.luxury-editorial .component-demo,.modernist-book .component-demo,.letterpress .component-demo,.technical-manual .component-demo,.scientific-publishing .component-demo,.radical-minimalism .component-demo,.quiet-computing .component-demo,.typographic-computing .component-demo,.institutional-modernism .component-demo,.post-dashboard .component-demo{padding-left:0;padding-right:0}
+ .memphis .wrap{padding-left:26px;background-size:10px 100%}
+ .corporate-dystopian .wrap{border-left-width:10px}
+ .olivetti .wrap{border-left-width:10px}
+ .high-tech .wrap{border-left-width:5px;border-right-width:5px}
+ .cassette .wrap,.mechanical-digitalism .wrap,.instrumentation .wrap{border-width:5px;padding:20px 12px}
+ .art-deco .wrap,.arts-crafts .wrap{border:0;outline:0}
+ .palm .wrap{border-width:6px;border-radius:0;padding:20px 14px}
+ .skeuo .component-demo{padding:12px}.skeuo .system-grid{gap:12px}
+ .lcars .system-grid{padding-left:16px;border-left-width:18px;border-radius:35px 0 0 0}
+ .lcars .ribbon-layout>.study-contents,.lcars .archive-route-layout>.study-contents{padding:25px 18px;border-radius:35px 0 0 0}
+ .lcars .ribbon-content{padding:20px 12px}
+ .de-stijl .article-list article,.de-stijl .study-section,.brutal .article-list article,.clay .article-list article,.corporate-memphis .article-list article,.glass .article-list article,.paper-computing .article-list article{padding:22px}
+ .neumorphism .wrap{padding:24px}
+ .neumorphism .system-grid{gap:32px}
+ .bento .module-layout>.study-section{grid-column:auto;grid-row:auto}
+ .bento .article-list article{padding:24px}
+ .deconstructivism .register-layout>.systems-section{margin-left:0;padding-left:20px}
+ .deconstructivism .data-row:nth-child(even),.new-wave .data-row:nth-child(even){margin-left:0}
+ .anti-design .study-heading{border-left-width:10px;padding-left:18px}
+ .anti-design .reference-mast{border-left-width:10px;padding-left:18px}
+ .quality .system-grid>.component-demo>h2{max-width:none}
+ .macintosh .component-demo>h2,.aqua .component-demo>h2{margin-left:-22px;margin-right:-22px}
+}
+@media(prefers-reduced-motion:reduce){.quality *,.quality *::before,.quality *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}

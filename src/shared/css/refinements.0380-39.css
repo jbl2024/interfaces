@@ -1,0 +1,16 @@
+/* 39 — LCARS-inspired: broad task elbows carry real navigation. */
+.lcars .wrap{max-width:1260px;padding:30px}
+.lcars .study-heading{padding:26px 0;max-width:none;border-bottom:8px solid #b78cab}
+.lcars .study-heading h1{font:500 clamp(3rem,6vw,5rem)/1 var(--font-display,var(--font));letter-spacing:-.03em;max-width:16ch}
+.lcars .ribbon-layout{grid-template-columns:190px minmax(0,1fr);gap:14px}
+.lcars .ribbon-layout>.study-contents,.lcars .archive-route-layout>.study-contents{background:#b78cab;color:#10151f;border-radius:70px 0 0 0;padding:36px 20px;gap:16px}
+.lcars .ribbon-content{border-top:14px solid #e9b46b;border-bottom:14px solid #b78cab;border-radius:0 0 0 50px;padding:20px 28px 36px}
+.lcars .metric{font:500 clamp(5rem,10vw,8rem)/1.1 var(--font-display,var(--font));letter-spacing:-.045em}
+.lcars .article-list article{padding:28px 0;border-bottom:2px solid #b78cab}
+.lcars .data-row{border-bottom:2px solid #b78cab;padding:24px 0}
+.lcars .fixture-id{background:#b78cab;color:#10151f;border-radius:20px;padding:3px 12px}
+.lcars .system-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;border-left:40px solid #b78cab;border-radius:65px 0 0 0;padding:35px 0 0 25px}
+.lcars .component-demo{border:0;border-top:10px solid #e9b46b;padding:24px 0}
+.lcars .component-demo:nth-child(3n){border-top-color:#b78cab}
+.lcars .component-demo>h2{font:500 1.2rem var(--font-display,var(--font));text-transform:uppercase}
+.lcars .reference-index{border-top:12px solid #b78cab;border-bottom:0;padding:20px 0}

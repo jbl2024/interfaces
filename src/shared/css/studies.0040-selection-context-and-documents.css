@@ -1,0 +1,26 @@
+/* Selection, context and documents. */
+.study .inspector-layout{display:grid;grid-template-columns:125px minmax(0,1.6fr) minmax(0,1fr);gap:16px}
+.study .main-window,.study .inspector-window,.study .desktop-window,.study .command-window{background:var(--surface);border:2px solid var(--edge);padding:20px}
+.study .inspector-window .section-title,.study .desktop-window .section-title{border-bottom:2px solid var(--edge);padding-bottom:12px}
+.study .archive-inspector-layout{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:16px}
+.study .archive-inspector-layout>.query-section{grid-column:1/-1;border-bottom:2px solid var(--edge)}
+.study .record-browser,.study .record-inspector{background:var(--surface);border:2px solid var(--edge);padding:18px;min-width:0}
+.study .archive-object-layout{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:22px}
+.study .object-field .collection-section{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.study .object-field .section-title,.study .object-field .collection-section>.kicker{grid-column:1/-1}
+.study .object-field .data-row{display:block;padding:18px;background:var(--surface);border:1px solid var(--edge)}
+.study .object-field .data-row>button{margin-top:14px}
+.study .document-layout{display:grid;grid-template-columns:160px minmax(0,1fr);gap:24px}
+.study .document-sheets{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:start}
+.study .document-sheets>.study-section{background:var(--surface);border:1px solid var(--edge);padding:24px}
+.study .document-sheets>.study-section:first-child{grid-row:span 2}
+.study .desktop-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:start}
+.study .wide-window{grid-column:1/-1}
+.study .daily-workstation-layout{display:grid;grid-template-columns:225px minmax(0,1fr);gap:18px;align-items:start}
+.study .command-window .filter{display:block}
+.study .command-window .filter label{display:flex;margin-bottom:12px;min-width:0}
+.study .workstation-status{border:2px solid var(--edge);background:var(--surface);padding:0 20px;margin-bottom:18px}
+.study .workstation-status .list{display:flex;gap:24px;flex-wrap:wrap}
+.study .workstation-status .list li{border:0}
+.study .workstation-panes{display:grid;grid-template-columns:1fr 1.4fr;gap:20px}
+.study .workstation-panes>.study-section{padding:24px;border:2px solid var(--edge);background:var(--surface)}

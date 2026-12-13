@@ -1,0 +1,20 @@
+/* Cartographic: graticule field, layer tints, map-label section titles, legend, scale bar. */
+.cartographic .bar{border-top:6px double #303e42;border-bottom:1px solid #b9b29a}
+.cartographic .study-contents{padding:20px;background:#f8f4dc;border:1px solid #b9b29a}
+.cartographic .spatial-field{position:relative;background-color:#ece5cd;background-image:linear-gradient(rgba(48,62,66,.14) 1px,transparent 1px),linear-gradient(90deg,rgba(48,62,66,.14) 1px,transparent 1px),linear-gradient(rgba(48,62,66,.3) 1px,transparent 1px),linear-gradient(90deg,rgba(48,62,66,.3) 1px,transparent 1px);background-size:35px 35px,35px 35px,175px 175px,175px 175px;border:1px solid #b9b29a}
+.cartographic .spatial-field::after{content:'';position:absolute;left:18px;bottom:14px;width:140px;height:7px;border-left:2px solid #303e42;border-right:2px solid #303e42;border-bottom:2px solid #303e42;opacity:.75;pointer-events:none}
+.cartographic .spatial-field .study-section{position:relative;border:1px solid var(--edge);box-shadow:2px 3px 0 rgba(48,62,66,.18);padding:18px}
+.cartographic #weather{background:#dcebf2;border-color:#2f7191}
+.cartographic #energy{background:#f3e2d4;border-color:#b86b3d}
+.cartographic #systems{background:#e4e7e5;border-color:#303e42}
+.cartographic .archive-spatial-layout #collection{background:#dcebf2;border-color:#2f7191}
+.cartographic .archive-spatial-layout #record{background:#f3e2d4;border-color:#b86b3d}
+.cartographic .section-title{display:inline-block;font-family:var(--font-display,var(--font));font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:.78rem;background:rgba(248,244,220,.92);border:1px solid currentColor;padding:3px 10px}
+.cartographic .map-legend{background:#f8f4dc;border:1px solid #b9b29a;padding:14px 16px;font-size:.8rem}
+.cartographic .map-legend .list li{display:flex;align-items:center;gap:8px;border:0;padding:.35rem 0}
+.cartographic .legend-swatch{display:inline-block;width:14px;height:14px;border:1px solid #303e42}
+.cartographic .data-row{border:1px solid #b9b29a;background:#f8f4dc}
+.cartographic button{border:1px solid #303e42;background:#f8f4dc;border-radius:4px;padding:.5rem 1rem;font-weight:600;color:#303e42}
+.cartographic .actions button[aria-pressed=true],.cartographic button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#fff}
+.cartographic .text-button,.cartographic .article-list h2 button{border:0;border-radius:0;background:none;padding:0;font-weight:700;color:inherit;text-decoration:underline;text-underline-offset:.2em}
+.cartographic .text-button:hover:not(:disabled),.cartographic .article-list h2 button:hover:not(:disabled){filter:none;background:none}

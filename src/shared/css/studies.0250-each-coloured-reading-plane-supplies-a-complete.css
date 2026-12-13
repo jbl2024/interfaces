@@ -1,0 +1,17 @@
+/* Each coloured reading plane supplies a complete local control palette. */
+.bauhaus .weather-section{--fg:#fff4db;--surface:#b32c20;--accent:#edc636;--on-accent:#1c2023;--edge:#fff4db;--focus:#fff4db}
+.constructivism .dispatch-lead,.constructivism .archive-dispatch-layout>.record-section{--fg:#fff3dc;--surface:#ae261e;--accent:#fff3dc;--on-accent:#ae261e;--edge:#fff3dc;--focus:#fff3dc}
+.de-stijl .weather-section{--fg:#fff9e0;--surface:#b82021;--accent:#fff9e0;--on-accent:#141414;--edge:#fff9e0;--focus:#fff9e0}
+.de-stijl .energy-section{--fg:#fff9e0;--surface:#204f9d;--accent:#edc636;--on-accent:#141414;--edge:#9cadd1;--focus:#fff9e0}
+.flat .module-layout>.weather-section{--fg:#fff;--surface:#006573;--accent:#fff;--on-accent:#006573;--edge:#fff;--focus:#fff}
+.flat .module-layout>.weather-section button{background:#006573;color:#fff;border-color:#fff}
+.flat .module-layout>.weather-section button[aria-pressed=true]{background:#fff;color:#006573}
+.y2k .console-screen{--fg:#d4ffff;--surface:#172d32;--edge:#779c9e;--accent:#bcf5cf;--on-accent:#172d32;--focus:#bcf5cf}
+.domestic-futurism .measurement-bank{--fg:#fff4d8;--surface:#343e32;--edge:#a89a7e;--accent:#e7ad6e;--on-accent:#262e25;--focus:#e7ad6e}
+.domestic-futurism .measurement-bank button{background:#eee3c8;color:#302f28}
+.domestic-futurism .measurement-bank button[aria-pressed=true]{background:#e7ad6e;color:#262e25}
+.frutiger-aero .environment-layout>.weather-section::after{content:'';position:absolute;right:16px;bottom:12px;width:130px;height:64px;pointer-events:none;background:radial-gradient(circle at 18% 62%,rgba(255,255,255,.9) 0 7px,rgba(255,255,255,.28) 8px 10px,transparent 12px),radial-gradient(circle at 42% 40%,rgba(255,255,255,.8) 0 5px,rgba(255,255,255,.22) 6px 8px,transparent 10px),radial-gradient(circle at 63% 66%,rgba(255,255,255,.85) 0 6px,rgba(255,255,255,.25) 7px 9px,transparent 11px),radial-gradient(circle at 84% 42%,rgba(255,255,255,.75) 0 4px,rgba(255,255,255,.2) 5px 7px,transparent 9px)}
+.corporate-memphis .study-heading::before{content:'';position:absolute;right:17px;bottom:100px;width:25px;height:25px;background:#a86550;border-radius:50%}
+.instrumentation .primary-instrument,.mechanical-digitalism .primary-instrument{--focus:#902f20}
+.bauhaus .weather-section .metric{display:grid;place-items:center;width:min(100%,290px);aspect-ratio:1;margin:24px auto;border:8px solid #e5b531;border-radius:50%;background:#24488f;color:#fff4db;font-size:clamp(3rem,8vw,7rem);line-height:1;letter-spacing:-.08em}
+

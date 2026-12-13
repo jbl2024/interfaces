@@ -1,0 +1,11 @@
+/* 82 — Atari ST: green desk, white directory windows, fine black rules. */
+.atari-st .wrap{max-width:1240px;padding:30px}
+.atari-st .study-heading{max-width:none;background:#fff;border:2px solid #111;padding:26px;box-shadow:3px 3px #164e3f}
+.atari-st .study-heading h1{font:500 clamp(2.6rem,5vw,4rem)/1.1 var(--font-display,var(--font));letter-spacing:-.03em}
+.atari-st .gem-window{background:#fff;border:2px solid #111;padding:24px;box-shadow:3px 3px #164e3f}
+.atari-st .gem-window .section-title{border-bottom:2px solid #111;padding-bottom:12px;font-family:var(--font-display,var(--font));font-size:1.1rem}
+.atari-st .data-row{padding:24px 0;border-bottom:1px solid #111}
+.atari-st .system-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
+.atari-st .component-demo{background:#fff;border:2px solid #111;padding:24px;box-shadow:3px 3px #164e3f}
+.atari-st .component-demo>h2{font-family:var(--font-display,var(--font));font-size:1.15rem;border-bottom:2px solid #111;padding-bottom:12px}
+.atari-st .reference-mast,.atari-st .reference-index{background:#fff;border:2px solid #111;padding:24px;box-shadow:3px 3px #164e3f}

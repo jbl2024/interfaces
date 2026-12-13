@@ -1,0 +1,21 @@
+/* 43 — Luxury Editorial: scale, margin and a restrained art-directed reading sequence. */
+.luxury-editorial .wrap{max-width:1260px;padding:36px clamp(24px,6vw,80px)}
+.luxury-editorial .bar{border-bottom:1px solid #b7ad9a;padding:20px 0;margin-bottom:50px}
+.luxury-editorial .brand{font-size:1.45rem;font-weight:400;letter-spacing:-.04em}
+.luxury-editorial .study-heading{text-align:center;max-width:none;margin-bottom:65px}
+.luxury-editorial .study-heading h1{font:400 clamp(3.5rem,8vw,7rem)/1.02 var(--font-display,var(--font));max-width:15ch;letter-spacing:-.04em;margin:20px auto}
+.luxury-editorial .ceremony-layout{border:0;max-width:100%}
+.luxury-editorial .ceremony-layout>.weather-section{padding:35px 0 55px}
+.luxury-editorial .metric{font:400 clamp(6rem,13vw,11rem)/1 var(--font-display,var(--font));letter-spacing:-.06em}
+.luxury-editorial .ceremony-pair{border-top:1px solid #b7ad9a;gap:50px}
+.luxury-editorial .article-list article{padding:40px 0;border-bottom:1px solid #b7ad9a}
+.luxury-editorial .article-list h2{font:400 clamp(2.4rem,5vw,4.2rem)/1.06 var(--font-display,var(--font));letter-spacing:-.03em}
+.luxury-editorial .folio-illustration{aspect-ratio:2.4/1;background:#e1d8c7;color:#79624a;padding:18px}
+.luxury-editorial .data-row{border-bottom:1px solid #b7ad9a;padding:28px 0}
+.luxury-editorial .row-title{font:400 1.8rem var(--font-display,var(--font))}
+.luxury-editorial .system-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:45px 60px}
+.luxury-editorial .component-demo{border:0;border-top:1px solid #b7ad9a;padding:26px 0}
+.luxury-editorial .component-demo>h2{font:400 1.7rem var(--font-display,var(--font))}
+.luxury-editorial .reference-mast{text-align:center;padding:35px 0 60px;border:0}
+.luxury-editorial .reference-mast h1{font-size:clamp(3.5rem,8vw,7rem);font-weight:400}
+.luxury-editorial .reference-mast p{margin-left:auto;margin-right:auto}

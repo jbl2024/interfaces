@@ -1,0 +1,13 @@
+/* 58 — Neumorphism: one sculpted surface, raised keys and inset information wells. */
+.neumorphism .wrap{max-width:1220px;padding:40px}
+.neumorphism .study-heading h1{font-size:clamp(2.7rem,5vw,4.2rem);font-weight:500;letter-spacing:-.05em;max-width:16ch}
+.neumorphism .capsule-layout{border:1px solid #b7c5bc;border-radius:30px;background:#d9dedb;padding:32px;box-shadow:9px 9px 20px #aab8af,-9px -9px 20px #fff;gap:32px}
+.neumorphism .capsule-layout>.weather-section{border:1px solid #a4b7aa;border-radius:24px;box-shadow:inset 5px 5px 10px #b1bfb5,inset -5px -5px 10px #fff;padding:30px;background:#d9dedb}
+.neumorphism .metric{font-size:clamp(4.5rem,8vw,7rem);font-weight:500;letter-spacing:-.065em}
+.neumorphism .console-screen,.neumorphism .console-record,.neumorphism .console-controls{border:1px solid #b7c5bc;border-radius:24px;padding:26px;box-shadow:6px 6px 14px #aab8af,-6px -6px 14px #fff;background:#d9dedb}
+.neumorphism input:not([type=checkbox]):not([type=range]),.neumorphism select{background:#d9dedb;border:1px solid #839b91;border-radius:8px;box-shadow:inset 2px 2px 5px #b1bfb5,inset -2px -2px 5px #fff}
+.neumorphism .system-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:30px}
+.neumorphism .component-demo{background:#d9dedb;border:1px solid #b7c5bc;border-radius:24px;padding:26px;box-shadow:6px 6px 14px #aab8af,-6px -6px 14px #fff}
+.neumorphism .component-demo>h2{font-size:.95rem;font-weight:500}
+.neumorphism .component-body [role=status]{border:1px solid #b7c5bc;border-radius:10px;padding:12px;box-shadow:inset 2px 2px 5px #b1bfb5,inset -2px -2px 5px #fff}
+.neumorphism .reference-index{border:1px solid #b7c5bc;border-radius:15px;padding:20px;box-shadow:inset 3px 3px 6px #b1bfb5,inset -3px -3px 6px #fff}

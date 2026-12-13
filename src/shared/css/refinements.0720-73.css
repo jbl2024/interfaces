@@ -1,0 +1,13 @@
+/* 73 — Archival Computing: persistent register, fixture keys and an adjacent reading slip. */
+.archival-computing .wrap{max-width:1220px;padding:36px}
+.archival-computing .study-heading{max-width:none;padding:26px 0;border-bottom:3px double #aba68d}
+.archival-computing .study-heading h1{font:400 clamp(2.7rem,5vw,4.4rem)/1.1 var(--font-display,var(--font));letter-spacing:-.04em;max-width:18ch}
+.archival-computing .register-layout>.systems-section{background:#faf5df;border:1px solid #aba68d;border-top:6px double #655736;padding:26px;margin-bottom:26px}
+.archival-computing .register-columns{gap:36px}
+.archival-computing .data-row{border:1px solid #aba68d;border-left:5px solid #655736;padding:24px;margin-bottom:16px;background:#faf5df}
+.archival-computing .fixture-id{font:500 .85rem var(--font-mono,ui-monospace,Menlo,monospace);color:#655736}
+.archival-computing .record-section{padding:26px;background:#faf5df;border:1px solid #aba68d}
+.archival-computing .system-grid{display:block}
+.archival-computing .component-demo{display:grid;grid-template-columns:220px minmax(0,1fr);gap:30px;border:1px solid #aba68d;border-left:5px solid #655736;background:#faf5df;padding:24px;margin-bottom:20px}
+.archival-computing .component-demo>h2{font:400 1.15rem var(--font-display,var(--font));padding-top:16px}
+.archival-computing .reference-index{background:#faf5df;border:1px solid #aba68d;padding:20px}

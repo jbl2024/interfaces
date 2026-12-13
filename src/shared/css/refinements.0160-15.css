@@ -1,0 +1,14 @@
+/* 15 — Olivetti: a red service rail against warm, humanist paper. */
+.olivetti .wrap{max-width:1240px;padding:36px 40px;border-left:20px solid #ae2e24}
+.olivetti .brand{font-size:1.7rem;font-style:normal;letter-spacing:-.04em}
+.olivetti .study-heading h1{font-size:clamp(3rem,6vw,5.5rem);font-weight:500;line-height:1.02;max-width:13ch;letter-spacing:-.045em}
+.olivetti .writing-layout{grid-template-columns:210px minmax(0,1fr);gap:30px}
+.olivetti .writing-paper{border-top:0;background:#faf4e9;padding:36px;box-shadow:0 2px 0 #b8ac99}
+.olivetti .metric{font-size:clamp(4.5rem,9vw,8rem);font-weight:500;letter-spacing:-.06em}
+.olivetti .folio-illustration{background:#ae2e24;color:#fff4dd;border-radius:0 30px 0 0}
+.olivetti .data-row{padding:24px 0;border-bottom:1px solid #a8a393}
+.olivetti .fixture-id{font-size:.9rem;color:#ae2e24}
+.olivetti .system-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:0 30px}
+.olivetti .component-demo{border:0;border-top:3px solid #ae2e24;padding:26px 0}
+.olivetti .component-demo>h2{font-size:1.1rem;font-weight:500}
+.olivetti .reference-mast{border-bottom:0;border-top:12px solid #ae2e24;padding-top:24px}

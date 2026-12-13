@@ -1,0 +1,16 @@
+/* 42 — Academic Publishing: argument column, marginal notes and bibliography. */
+.academic .wrap{max-width:1120px;padding:36px 44px}
+.academic .study-heading{border-bottom:3px double #8e9383;padding:25px 0 30px;max-width:none}
+.academic .study-heading h1{font:400 clamp(2.6rem,5vw,4.2rem)/1.12 var(--font-display,var(--font));letter-spacing:-.035em;max-width:18ch}
+.academic .marginalia-layout{grid-template-columns:1.7fr .8fr;gap:45px}
+.academic .main-text>.study-section{border-bottom:1px solid #b9bcae;padding:30px 0}
+.academic .metric{font-family:var(--font-display,var(--font));font-size:clamp(4rem,7vw,6.5rem);font-weight:400}
+.academic .daily-reference-layout{grid-template-columns:200px minmax(0,1fr);gap:40px}
+.academic .article-list article{border-top:1px solid #8e9383;padding:30px 0}
+.academic .article-list h2{font:400 clamp(1.8rem,3vw,2.7rem)/1.2 var(--font-display,var(--font))}
+.academic .data-row{padding:24px 0;border-bottom:1px solid #b9bcae}
+.academic .system-grid{display:block}
+.academic .component-demo{display:grid;grid-template-columns:220px minmax(0,1fr);gap:32px;border:0;border-top:1px solid #b9bcae;padding:28px 0}
+.academic .component-demo>h2{font:400 1.2rem var(--font-display,var(--font));padding-top:16px}
+.academic .reference-index{column-count:3;display:block;padding:18px 0;border-top:3px double #8e9383}
+.academic .reference-index a{display:block;padding:4px 0}
