@@ -30,11 +30,29 @@ Define fictional fixtures, supported tasks, state transitions and reset. Add ren
 
 ## Add an article
 
-Create a static article at `journal/YYYY-MM-DD-slug.html` and put its own images in `assets/journal/YYYY-MM-DD-slug/`. The date is its publication date, fixed when published; editing an article does not change its date or URL. Use a short lowercase hyphenated slug.
+Create `content/journal/<slug>/article.md` — a short lowercase hyphenated slug — and put the article's own images in `assets/journal/YYYY-MM-DD-slug/`. The file starts with Obsidian-style properties in a `---` block (scalar `key: value` pairs; quote values with double quotes; `published` is a bare ISO date):
 
-Add a `kind: "Journal"` search entry in `content/catalog.json` with `published` (ISO date), `slug`, `url`, title and description. Add its static card in `journal.html`. Run `python3 tools/build_journal.py` to synchronize visible dates, publication metadata and the newest-first index, then `python3 tools/make_sitemap.py` and `make generate`. No runtime JSON fetch or build is needed to read the site.
+```text
+---
+title: "Article title"
+description: "One-sentence deck used in search, the index card and the meta description."
+category: "Criticism"
+published: 2026-12-12
+legacy: "old-name.html"
+aliases: "search keywords"
+hero: "hero.webp"
+heroAlt: "..."
+heroCaption: "..."
+---
+```
 
-For a migrated article, `legacyUrl` creates a refresh alias with a complete static article fallback, `noindex,follow` and a relative canonical link. Edit the dated canonical file; regenerate its alias with the tool. Aliases are excluded from the sitemap and catalogue. Keep old route files so bookmarks continue to open the article on static/file hosting. Keep image provenance beside the article assets, and record licences. Update the homepage only if selected for editorial promotion. Keep the editorial shell unchanged.
+Only `key: value` lines are accepted (no inline comments); `legacy`, `aliases`, `hero`/`heroAlt`/`heroCaption` and `lede` are optional, `hero` is a file name from the dated asset folder.
+
+The body is Markdown prose (headings, paragraphs, lists, links); figures, comparison/collection blocks and the editorial note stay as raw HTML blocks. Reference article images as `../assets/journal/YYYY-MM-DD-slug/...`. The publication date is fixed when published and fixes the URL `journal/YYYY-MM-DD-slug.html`; editing an article does not change its date or URL.
+
+Run `make generate` — it renders the essay page, its alias, the `journal.html` index cards, the two newest homepage cards and the catalogue search entries — then `python3 tools/make_sitemap.py`, and commit the generated `journal/*.html` with the source. No runtime JSON fetch or build is needed to read the site.
+
+`legacy` creates a refresh alias with a complete static article fallback, `noindex,follow` and a relative canonical link. Aliases are excluded from the sitemap and catalogue. Keep old route files so bookmarks continue to open the article on static/file hosting. Keep image provenance beside the article assets, and record licences. The two newest essays are promoted on the homepage automatically. Keep the editorial shell unchanged.
 
 ## Review checklist
 

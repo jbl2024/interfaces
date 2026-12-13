@@ -52,7 +52,7 @@ The Dockerfile builds the publication from source with the locked Python depende
 - Self-hosted latin-subset fonts per style (SIL OFL/Apache licensed, provenance in `assets/fonts/README.md`, mapping in [docs/fonts.md](docs/fonts.md)); specimen pages preload only their own faces; journal essays set article text in the self-hosted Source Serif 4 (SIL OFL 1.1, `assets/fonts/sourceserif4/`); all other publication pages keep system fonts.
 - A contact-sheet showroom: static captured previews of all 340 application specimens with Open and Compare links, a live stage, and a dense matrix view. Every specimen page has a static no-JavaScript fallback with a preview image and description.
 - Side-by-side comparison with named scenario presets, subsequent action synchronisation, swap, reset, viewport controls; grid overlay and left accent experiment in an Inspect panel; CSS token export.
-- Nine original editorial essays, grouped local search with aliases, catalogue filtering, curated collection rooms, timeline and related-style links.
+- Four original editorial essays, grouped local search with aliases, catalogue filtering, curated collection rooms, timeline and related-style links.
 - Static `sitemap.xml`, `robots.txt` and a useful `404.html`. Regenerate the sitemap with `python3 tools/make_sitemap.py` and the previews with `python3 tools/capture_previews.py` (development tools).
 - Documentation for design, goals, architecture, editorial standards, contribution and testing.
 

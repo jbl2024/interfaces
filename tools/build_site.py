@@ -12,8 +12,13 @@ from urllib.parse import quote_plus, unquote, urlsplit
 
 import markdown
 
+try:
+    import build_journal
+except ImportError:
+    from tools import build_journal
+
 ROOT = Path(__file__).resolve().parents[1]
-PUBLIC_DIRS = ('assets', 'docs', 'journal', 'showroom')
+PUBLIC_DIRS = ('assets', 'docs', 'showroom')
 PUBLIC_FILES = ('README.md', 'AGENTS.md', 'robots.txt', 'sitemap.xml')
 DIMENSIONS = {
     'structure': 'Structural rigidity', 'ornament': 'Ornamentation',
@@ -188,19 +193,23 @@ def generate(root=ROOT):
             data['styles'].append(meta)
         except (ValueError, KeyError, TypeError, OSError) as exc:
             raise ValueError(f'{key}: {exc}') from exc
-    data['search'] = search + data['search']
+    journal_outputs, journal_search = build_journal.generate(root, templates['journal'])
+    outputs.update(journal_outputs)
+    data['search'] = search + journal_search + data['search']
     require(len({row['url'] for row in data['search']}) == len(data['search']),
             'duplicate search URL')
     outputs['assets/catalog.js'] = 'window.InterfacesCatalog = ' + json.dumps(data, ensure_ascii=False) + ';\n'
     return outputs
 
 
-def public_files(root):
+def public_files(root, exclude=frozenset()):
     paths = list(root.glob('*.html')) + [root / name for name in PUBLIC_FILES]
     for folder in PUBLIC_DIRS:
         paths.extend(p for p in (root / folder).rglob('*') if p.is_file())
     return {p.relative_to(root).as_posix(): p for p in paths
-            if p != root / 'assets/catalog.js' and not any(part.startswith('.') for part in p.relative_to(root).parts)}
+            if p.relative_to(root).as_posix() not in exclude
+            and p != root / 'assets/catalog.js'
+            and not any(part.startswith('.') for part in p.relative_to(root).parts)}
 
 
 def write(path, content):
@@ -212,7 +221,7 @@ def write(path, content):
 def build(root=ROOT, *, check=False, update=False):
     root = root.resolve()
     outputs = generate(root)
-    files = public_files(root)
+    files = public_files(root, exclude=set(outputs))
     for name in PUBLIC_FILES:
         require(files[name].is_file(), f'missing public file {name}')
     for name, body in outputs.items():
@@ -227,6 +236,7 @@ def build(root=ROOT, *, check=False, update=False):
         stale = [name for name, text in outputs.items()
                  if not (root / name).exists() or (root / name).read_text() != text]
         stale += [str(p) for p in (root / 'styles').glob('*.html') if f'styles/{p.name}' not in outputs]
+        stale += [str(p) for p in (root / 'journal').glob('*.html') if f'journal/{p.name}' not in outputs]
         require(not stale, f'Run make generate. Stale outputs: {", ".join(stale)}')
         return
     dist = root / 'dist'

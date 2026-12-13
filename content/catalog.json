@@ -233,45 +233,6 @@
   },
   "search": [
     {
-      "title": "Yes, this website was built with AI",
-      "kind": "Journal",
-      "description": "On AI slop, the democratisation of creation, and the strange experience of having spent decades learning a craft just as machines become capable of practising it.",
-      "url": "journal/2026-12-12-built-with-ai.html",
-      "published": "2026-12-12",
-      "slug": "built-with-ai",
-      "aliases": "AI artificial intelligence AI slop coding agents software creation programming Thomson TO8 Amiga Motorola 68000 product management innovation aluminium photography"
-    },
-    {
-      "title": "Giscardpunk, or the future we were supposed to have",
-      "kind": "Journal",
-      "description": "The French 1970s imagined the future in orange, beige and concrete — and built it. What the Minitel and its dedicated keys still teach us about interfaces that know what they are for.",
-      "url": "journal/2026-12-09-giscardpunk.html",
-      "aliases": "Giscardpunk Florent Deloison Minitel TELETEL videotex uchronia 1981 TGV Thomson HBN cassette futurism retrofuturism France Giscard d'Estaing télématique SOMMAIRE GUIDE RETOUR CONNEXION FIN Kiosque 3615 ULLA messageries roses Mailland Driscoll keys off switch",
-      "published": "2026-12-09",
-      "slug": "giscardpunk",
-      "legacyUrl": "journal/giscardpunk.html"
-    },
-    {
-      "title": "Do sci-fi movies and TV series help us build great interfaces?",
-      "kind": "Journal",
-      "description": "Science fiction can reinvent computing from scratch — no legacy systems, no audits, no angry users — yet many of its screens are ergonomic nightmares. What to borrow from them, and what Black Mirror warns against.",
-      "url": "journal/2026-12-09-science-fiction-interfaces.html",
-      "aliases": "science fiction sci-fi film TV television series screens HAL 9000 2001 A Space Odyssey Minority Report Children of Men Star Trek LCARS Black Mirror Nosedive Arkangel Hang the DJ Common People The Entire History of You Dead Space Her Iron Man g-speak Underkoffler TED gesture holographic transparent display chatbot agent subscription dark patterns SaaS speculative futurism JARVIS Iron Man The Avengers Jayse Hansen expert interfaces cockpit AI assistant",
-      "published": "2026-12-09",
-      "slug": "science-fiction-interfaces",
-      "legacyUrl": "journal/scifi.html"
-    },
-    {
-      "title": "Dark mode, or how we turned off the colours",
-      "kind": "Journal",
-      "description": "Darkness is neither new nor automatically modern — a personal history of light and dark interfaces, and why most of this collection stays light.",
-      "url": "journal/2026-12-12-dark-mode.html",
-      "aliases": "dark mode light mode dark theme OLED LCD display polarity positive negative contrast battery Purdue BBC Ergonomics Atom One Dark Amiga DOS Windows 95 OS/2 CDE colour palette terminal",
-      "published": "2026-12-12",
-      "slug": "dark-mode",
-      "legacyUrl": "journal/darkmode.html"
-    },
-    {
       "title": "Actions",
       "kind": "Component",
       "description": "Interactive Actions across design languages",

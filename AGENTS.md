@@ -25,7 +25,7 @@ Use the repository Makefile. Run `make help` for the command list. A design uses
 ## Editing registered designs
 
 - Edit `content/styles/<id>/article.md` and `metadata.json`, the technical guide in `docs/styles/` and the implementation in `assets/` and `showroom/`. After registration, the draft is no longer an input. Use `make style-previews STYLE=<id>` to refresh canonical previews for a registered design.
-- Keep shared metadata in `content/catalog.json` and the Swiss layout in `templates/monograph.html.tmpl`. Preserve existing section anchors. Run `make generate` and `make test` before committing source changes together with the generated `styles/*.html` and `assets/catalog.js`. Do not hand-edit these snapshots or commit `dist/`.
+- Keep shared metadata in `content/catalog.json` and the Swiss layout in `templates/monograph.html.tmpl`; journal essays are Markdown sources in `content/journal/<slug>/article.md` rendered by `tools/build_journal.py` through `make generate`. Preserve existing section anchors. Run `make generate` and `make test` before committing source changes together with the generated `styles/*.html`, `journal/*.html` and `assets/catalog.js`. Do not hand-edit these snapshots or commit `dist/`.
 - `make serve` generates and watches `dist/`. `make build` and `make run` use the production Dockerfile. The approved Python and uv tools run at build time only.
 
 ## Non-negotiable constraints

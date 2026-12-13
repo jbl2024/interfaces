@@ -1,82 +1,199 @@
-#!/usr/bin/env python3
-"""Sync journal publication metadata, static index and legacy aliases.
+"""Render journal essays from Markdown sources, like styles from content/styles.
 
-Edit canonical dated articles and their Journal entries in content/catalog.json.
-Then run this tool and tools/make_sitemap.py. No runtime dependency or fetch.
+Each essay lives at content/journal/<slug>/article.md with Obsidian-style
+properties in a leading --- block. Supported scalar properties (quote values
+with double quotes; published is a bare ISO date):
+
+    title, description, lede (optional, defaults to description),
+    category, published, legacy (optional alias file name),
+    aliases (optional search keywords),
+    hero, heroAlt, heroCaption (optional hero image in the dated asset folder)
+
+The Markdown body is prose (headings, paragraphs, lists, links); figures,
+comparison blocks and the editorial note stay as raw HTML blocks. Article
+images live in assets/journal/<published>-<slug>/ and are referenced with
+../assets/journal/<published>-<slug>/ paths.
+
+tools/build_site.py calls generate() during make generate / make check:
+it writes journal/<published>-<slug>.html, optional legacy refresh aliases,
+the newest-first cards in journal.html, the two newest promoted cards in
+index.html and the Journal entries of the search catalogue. No runtime
+dependency or fetch.
 """
 import datetime
-import html
+from html import escape
 import json
 from pathlib import Path
 import re
+import struct
 
-ROOT = Path(__file__).resolve().parents[1]
-MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December']
+import markdown
+
+MONTHS = ['January','February','March','April','May','June','July','August',
+          'September','October','November','December']
+PROPERTIES = ('title', 'description', 'lede', 'category', 'published', 'legacy',
+              'aliases', 'hero', 'heroAlt', 'heroCaption')
+
+
+def require(condition, message):
+    if not condition:
+        raise ValueError(message)
 
 
 def time_tag(value):
     day = datetime.date.fromisoformat(value)
-    label = f'{day.day} {MONTHS[day.month-1]} {day.year}'
-    return f'<time datetime="{value}">{label}</time>'
+    return f'<time datetime="{value}">{day.day} {MONTHS[day.month-1]} {day.year}</time>'
 
 
-def main():
-    data = json.loads((ROOT / 'content/catalog.json').read_text())
-    entries = [e for e in data['search'] if e['kind'] == 'Journal']
-    by_url = {e['url']: e for e in entries}
-    for entry in entries:
-        date, slug = entry['published'], entry['slug']
-        datetime.date.fromisoformat(date)
-        if not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*', slug):
-            raise ValueError(f'Invalid journal slug: {slug}')
-        expected = f'journal/{date}-{slug}.html'
-        if entry['url'] != expected:
-            raise ValueError(f'Journal URL must be {expected}')
-        page = ROOT / expected
-        src = page.read_text()
-        # Date remains visible without JavaScript, next to the category.
-        src = re.sub(r'(<header class="intro">.*?<p class="eyebrow">)(.*?)(</p>)',
-                     lambda m: m[1] + re.sub(r' · <time\b.*?</time>', '', m[2]) + ' · ' + time_tag(date) + m[3], src, count=1, flags=re.S)
-        src = re.sub(r'<meta property="article:published_time"[^>]*>', '', src)
-        src = re.sub(r'<link rel="canonical"[^>]*>', '', src)
-        filename = page.name
-        src = src.replace('</head>', f'<meta property="article:published_time" content="{date}"><link rel="canonical" href="{filename}"></head>', 1)
-        page.write_text(src)
-        # Full article fallback keeps static navigation and content available even
-        # where refresh is disabled. The alias is excluded from search/sitemap.
-        if entry.get('legacyUrl'):
-            alias = src.replace('</head>', f'<meta name="journal-alias" content="{filename}"><meta name="robots" content="noindex,follow"><meta http-equiv="refresh" content="0;url={filename}"></head>', 1)
-            (ROOT / entry['legacyUrl']).write_text(alias)
-    index = ROOT / 'journal.html'
+def parse_frontmatter(text):
+    match = re.match(r'---\n(.*?)\n---\n', text, re.S)
+    require(match, 'article.md must start with a --- properties block')
+    props = {}
+    for line in match.group(1).split('\n'):
+        if not line.strip():
+            continue
+        key, sep, value = line.partition(': ')
+        require(sep and key in PROPERTIES, f'unknown or malformed property: {line!r}')
+        require(key not in props, f'duplicate property: {key}')
+        require(value, f'empty property: {key}')
+        if value.startswith('"'):
+            try:
+                props[key] = json.loads(value)
+            except json.JSONDecodeError as exc:
+                raise ValueError(f'malformed quoted property {key}: {line!r} ({exc})') from exc
+        else:
+            props[key] = value
+    return props, text[match.end():]
+
+
+def image_size(path):
+    data = path.read_bytes()[:32]
+    if data[:8] == b'\x89PNG\r\n\x1a\n':
+        return struct.unpack('>II', data[16:24])
+    if data[:4] == b'RIFF' and data[8:12] == b'WEBP':
+        chunk = data[12:16]
+        if chunk == b'VP8X':
+            return (int.from_bytes(data[24:27], 'little') + 1,
+                    int.from_bytes(data[27:30], 'little') + 1)
+        if chunk == b'VP8L':
+            bits = int.from_bytes(data[21:25], 'little')
+            return (bits & 0x3FFF) + 1, ((bits >> 14) & 0x3FFF) + 1
+        if chunk == b'VP8 ':
+            return (int.from_bytes(data[26:28], 'little') & 0x3FFF,
+                    int.from_bytes(data[28:30], 'little') & 0x3FFF)
+    raise ValueError(f'unsupported image format: {path.name}')
+
+
+def render_page(root, template, slug, props, body):
+    for key in ('title', 'description', 'category', 'published'):
+        require(props.get(key), f'{slug}: missing {key}')
+    date = datetime.date.fromisoformat(props['published'])
+    published = props['published']
+    url = f'journal/{published}-{slug}.html'
+    asset_prefix = f'../assets/journal/{published}-{slug}/'
+    hero = ''
+    if props.get('hero'):
+        require(re.fullmatch(r'[a-z0-9][a-z0-9.-]*', props['hero']),
+                f'{slug}: invalid hero file name')
+        for key in ('heroAlt', 'heroCaption'):
+            require(props.get(key), f'{slug}: hero needs {key}')
+        asset = root / 'assets/journal' / f'{published}-{slug}' / props['hero']
+        require(asset.is_file(), f'{slug}: missing hero asset assets/journal/{published}-{slug}/{props["hero"]}')
+        width, height = image_size(asset)
+        hero = (f'<figure class="article-hero"><img src="{asset_prefix}{props["hero"]}" '
+                f'width="{width}" height="{height}" alt="{escape(props["heroAlt"], quote=True)}" '
+                f'fetchpriority="high"><figcaption>{escape(props["heroCaption"])}</figcaption></figure>')
+    body_html = markdown.markdown(body, extensions=['attr_list'])
+    require('<h1' not in body_html, f'{slug}: body must not contain an h1')
+    for ref in re.findall(r'(?:src|href)="([^"]+)"', body_html):
+        if ref.startswith('../assets/journal/'):
+            require(ref.startswith(asset_prefix),
+                    f'{slug}: asset outside its dated folder: {ref}')
+    # Template.substitute inserts mapping values verbatim (it does not rescan
+    # them), so values need no $ escaping; only the template text may use $$.
+    page = template.substitute(
+        title=escape(props['title']),
+        description=escape(props['description'], quote=True),
+        lede=escape(props.get('lede') or props['description']),
+        category=escape(props['category']),
+        published=published,
+        date_label=f'{date.day} {MONTHS[date.month-1]} {date.year}',
+        slug=slug, filename=Path(url).name,
+        hero=hero, body=body_html)
+    return url, page
+
+
+def generate(root, template):
+    """Return (outputs, search entries) for every essay in content/journal/."""
+    folders = root / 'content/journal'
+    if not folders.is_dir():
+        # Miniature checkouts (tests) without journal sources get no journal
+        # outputs; in the full tree a missing directory leaves journal/*.html
+        # stale and make check fails.
+        return {}, []
+    pages = []
+    used_urls = set()
+    for folder in sorted(p for p in folders.iterdir() if p.is_dir()):
+        slug = folder.name
+        require(re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*', slug),
+                f'invalid journal slug: {slug}')
+        source = folder / 'article.md'
+        require(source.is_file(), f'{slug}: missing article.md')
+        props, body = parse_frontmatter(source.read_text())
+        url, page = render_page(root, template, slug, props, body)
+        require(url not in used_urls, f'{slug}: duplicate page URL {url}')
+        used_urls.add(url)
+        entry = dict(title=props['title'], kind='Journal',
+                     description=props['description'], url=url,
+                     published=props['published'], slug=slug)
+        alias_url = alias = None
+        if props.get('legacy'):
+            require(re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*\.html', props['legacy']),
+                    f'{slug}: invalid legacy alias {props["legacy"]}')
+            filename = Path(url).name
+            alias = page.replace('</head>',
+                f'<meta name="journal-alias" content="{filename}">'
+                f'<meta name="robots" content="noindex,follow">'
+                f'<meta http-equiv="refresh" content="0;url={filename}"></head>', 1)
+            alias_url = f'journal/{props["legacy"]}'
+            require(alias_url not in used_urls,
+                    f'{slug}: legacy alias {alias_url} collides with another essay URL')
+            used_urls.add(alias_url)
+            entry['legacyUrl'] = alias_url
+        if props.get('aliases'):
+            entry['aliases'] = props['aliases']
+        pages.append(dict(props=props, url=url, page=page,
+                          alias_url=alias_url, alias=alias, entry=entry))
+    require(pages, 'content/journal/ has no essays')
+    # Newest first; stable slug order within one date.
+    pages.sort(key=lambda item: item['entry']['slug'])
+    pages.sort(key=lambda item: item['entry']['published'], reverse=True)
+    outputs = {}
+    entries = []
+    for item in pages:
+        outputs[item['url']] = item['page']
+        if item['alias_url']:
+            outputs[item['alias_url']] = item['alias']
+        entries.append(item['entry'])
+    cards = ''.join(
+        f'<article class="feature"><p class="meta">Journal / {escape(item["props"]["category"])} · '
+        f'{time_tag(item["entry"]["published"])}</p><h2><a href="{item["url"]}">{escape(item["entry"]["title"])}</a></h2>'
+        f'<p>{escape(item["entry"]["description"])}</p></article>'
+        for item in pages)
+    index = root / 'journal.html'
     src = index.read_text()
+    require('<div class="split">' in src, 'journal.html is missing the <div class="split"> card region')
     start = src.index('<div class="split">') + len('<div class="split">')
     end = src.index('</div>', start)
-    cards = re.findall(r'<article\b.*?</article>', src[start:end], re.S)
-    if len(cards) != len(entries):
-        raise ValueError('Every journal entry needs one static index card')
-    dated = []
-    for card in cards:
-        url = re.search(r'href="([^"]+)"', card)[1]
-        entry = by_url[url]
-        card = re.sub(r'(<p class="meta">)(.*?)(</p>)', lambda m: m[1] + re.sub(r' · <time\b.*?</time>', '', m[2]).replace('Essay /', 'Journal /') + ' · ' + time_tag(entry['published']) + m[3], card, count=1)
-        dated.append((entry['published'], card))
-    dated.sort(key=lambda pair: pair[0], reverse=True)
-    src = src[:start] + ''.join(card for _,card in dated) + src[end:]
-    index.write_text(src)
-    # Date the existing promoted journal links on the homepage as well.
-    home = ROOT / 'index.html'
+    outputs['journal.html'] = src[:start] + cards + src[end:]
+    home = root / 'index.html'
     src = home.read_text()
-    def promote(match):
-        card = match[0]
-        link = re.search(r'href="(journal/[^"]+)"', card)
-        if not link or link[1] not in by_url:
-            return card
-        date = by_url[link[1]]['published']
-        return re.sub(r'(<p class="meta">)(.*?)(</p>)', lambda m: m[1]+re.sub(r' · <time\b.*?</time>', '',m[2])+' · '+time_tag(date)+m[3],card,count=1)
-    src = re.sub(r'<article\b.*?</article>', promote, src, flags=re.S)
-    home.write_text(src)
-    print(f'Synced {len(entries)} dated articles, aliases and newest-first index.')
-
-
-if __name__ == '__main__':
-    main()
+    require('<div class="home-journal">' in src, 'index.html is missing the <div class="home-journal"> promotion region')
+    start = src.index('<div class="home-journal">') + len('<div class="home-journal">')
+    end = src.index('</div>', start)
+    promoted = '\n'.join(
+        f'<article><p class="meta">{escape(item["props"]["category"])} · {time_tag(item["entry"]["published"])}</p>'
+        f'<h3><a href="{item["url"]}">{escape(item["entry"]["title"])}</a></h3><p>{escape(item["entry"]["description"])}</p></article>'
+        for item in pages[:2])
+    outputs['index.html'] = src[:start] + '\n' + promoted + '\n' + src[end:]
+    return outputs, entries

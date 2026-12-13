@@ -41,6 +41,17 @@ class JournalPublicationTests(unittest.TestCase):
                 self.assertTrue(asset.startswith(f"{entry['published']}-{entry['slug']}/"), asset)
                 self.assertTrue((ROOT / 'assets/journal' / asset).is_file())
 
+    def test_every_entry_has_a_markdown_source(self):
+        for entry in ENTRIES:
+            source = ROOT / 'content/journal' / entry['slug'] / 'article.md'
+            self.assertTrue(source.is_file(), str(source))
+            text = source.read_text()
+            self.assertTrue(text.startswith('---\n'), entry['slug'])
+            for prop in ('title', 'description', 'category', 'published'):
+                self.assertRegex(text, rf'(?m)^{prop}: ', entry['slug'])
+            if entry.get('legacyUrl'):
+                self.assertIn(f'legacy: "{Path(entry["legacyUrl"]).name}"', text, entry['slug'])
+
 
 if __name__ == '__main__':
     unittest.main()

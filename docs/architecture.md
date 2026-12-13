@@ -7,10 +7,11 @@ index.html, styles.html, showroom.html, laboratory.html, specimens.html
 journal.html, timeline.html, search.html, collections.html, about.html, 404.html
 content/catalog.json    # catalogue order, apps, DNA context and other search entries
 content/styles/<id>/    # metadata.json and article.md per style
-templates/              # shared Swiss monograph and specimen plate templates
+content/journal/<slug>/ # article.md with Obsidian-style properties per essay
+templates/              # shared Swiss monograph, journal and specimen plate templates
 styles/                 # 85 generated HTML snapshots for direct file opening
 dist/                   # untracked publication, built by tools/build_site.py
-journal/                # dated essays and compatibility aliases
+journal/                # generated essay pages and compatibility aliases
 showroom/               # standalone application and component HTML entry points
 assets/site.css         # editorial design system
 assets/specimen.css     # isolated style rules and tokens
@@ -194,6 +195,6 @@ Pulse preview sizing: canonical captures now use a 1280×800 base viewport and f
 
 All five entries load `assets/clinical-futurism.css` last. Dedicated renderers preserve the supplied pale desk, cloud backdrop, dark cyan instruments, circular humidity scale and coral advisory. Provenance records the source and hash; 100 static dial graduation marks are baked from the supplied generator. Pulse redraws after layout and on resize, keeping canonical twelve-reading arrays across chart, strip and exact table. Week mode remains illustrative. Unit/period controls retain focus through shared state renders. Archive, Daily and component actions and comparison messages remain shared. System typography needs no font downloads. The neutral navigation remains outside the scene.
 
-## Journal publication dates and stable routes (12 December 2026)
+## Journal sources, publication dates and stable routes (12 December 2026)
 
-Journal search entries in `content/catalog.json` own `published`, `slug`, canonical `url` and optional `legacyUrl`. Canonical pages and asset directories share `YYYY-MM-DD-slug`. `tools/build_journal.py` writes semantic dates beside the article category, publication meta, relative canonical links, the newest-first static index and complete legacy refresh fallbacks. It also dates existing promoted homepage links. Legacy aliases retain content/navigation when refresh is disabled and are marked noindex; `tools/make_sitemap.py` excludes them. Dates come from first committed dates for the original essays (8/9 December); the newly added Dark Mode essay is dated 12 December. Editing an essay does not automatically change its publication date or URL.
+Each essay is a Markdown source at `content/journal/<slug>/article.md` with Obsidian-style properties in a leading `---` block: `title`, `description`, optional `lede` (defaults to `description`), `category`, `published` (bare ISO date), optional `legacy` alias file name, optional `aliases` search keywords, and optional `hero`/`heroAlt`/`heroCaption` for a hero image stored in `assets/journal/<published>-<slug>/`. The body is Markdown prose; figures, comparison/collection blocks and the editorial note remain raw HTML blocks. `tools/build_journal.py`, called by `tools/build_site.py` during `make generate`/`make check`, renders `templates/journal.html.tmpl` into `journal/<published>-<slug>.html`, optional legacy refresh aliases, the newest-first cards in `journal.html`, the two newest promoted cards in `index.html`, and the Journal entries of `assets/catalog.js`. Canonical pages and asset directories share `YYYY-MM-DD-slug`. Legacy aliases retain content/navigation when refresh is disabled and are marked noindex; `tools/make_sitemap.py` excludes them. Dates come from first committed dates for the original essays (8/9 December); the Dark Mode essay is dated 12 December. Editing an essay does not automatically change its publication date or URL.
