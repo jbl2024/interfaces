@@ -2,7 +2,9 @@ A contemporary software interpretation. Dense tools inhabit a workspace. Ochre w
 
 ## Origins & context {#origins-context-1}
 
-A workstation organises several specialised tools in a shared environment. This interpretation uses a status strip and two technical panes, with a warmer title treatment separating them from the desktop. It is not a reproduction of one particular IRIX, Motif or CDE release.
+The Common Desktop Environment provides one specific reference among the many desktops used on Unix workstations. Its [product glossary](https://docs.oracle.com/cd/E19504-01/802-6496/802-6496.pdf#page=51) describes a Front Panel present in every workspace. A user changing workspaces could leave an arrangement of windows behind and still find the panel.
+
+Pulse takes a smaller step. A strip of system information sits above two specialised panes. In Archive the query remains available while the inspected document changes. This study has a single browser workspace, so the analogy ends at the stable placement of shared tools.
 
 ## Philosophy {#philosophy-2}
 
@@ -35,6 +37,7 @@ Dense pane boundaries can become clutter unless their functional roles remain di
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [Common Desktop Environment — Product Glossary, Front Panel (Oracle archive, PDF, p. 51)](https://docs.oracle.com/cd/E19504-01/802-6496/802-6496.pdf#page=51)
 - [Wikipedia — Common Desktop Environment (reference context)](https://en.wikipedia.org/wiki/Common_Desktop_Environment)
 
 <p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>

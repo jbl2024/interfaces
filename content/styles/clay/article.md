@@ -2,7 +2,9 @@ A contemporary software interpretation. Soft objects form a workspace. Rounded v
 
 ## Origins & context {#origins-context-1}
 
-Soft volumes establish objects with a thicker, more playful physical character than flat panels. Inner highlights and contact edges distinguish keys from reading wells. The descriptive label does not imply a historical movement or a simulated material engine.
+Michał Malewicz describes [claymorphism](https://hype4.academy/articles/design/claymorphism-in-user-interfaces) through the interaction of shadows inside and outside an object. The outer shadow places the object against a background. The inner modelling makes its edge appear thick even where it meets a surface of similar colour.
+
+That thickness distinguishes this study from the shallow relief of our Neumorphism example. Compare the three groups in Pulse. Each has a silhouette of its own. Only the labelled controls inside those shapes invite a press.
 
 ## Philosophy {#philosophy-2}
 
@@ -35,6 +37,7 @@ Too much apparent softness can weaken boundaries between controls and content.
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [Michał Malewicz — Claymorphism in user interfaces](https://hype4.academy/articles/design/claymorphism-in-user-interfaces)
 - [Wikipedia — Skeuomorph (reference context)](https://en.wikipedia.org/wiki/Skeuomorph)
 
 <p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>

@@ -146,6 +146,7 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
+- [Library of Congress — Navigating Finding Aids](https://guides.loc.gov/finding-aids/navigating)
 - [Wikipedia — Archival science (reference context)](https://en.wikipedia.org/wiki/Archival_science)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

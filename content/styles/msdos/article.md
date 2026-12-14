@@ -2,7 +2,9 @@ A contemporary software interpretation. A screen of explicit commands. Blue text
 
 ## Origins & context {#origins-context-1}
 
-A full-screen text application differs from a scrolling terminal report. This interpretation uses blue compartments, double rules and yellow prompts to keep operations on one coherent screen. Native controls expose the same actions without requiring command memorisation.
+[Microsoft’s source archive](https://github.com/microsoft/MS-DOS/blob/main/README.md) preserves several distinct releases of MS-DOS. To see the system from the typist’s side, the user commands section of [The MS-DOS Encyclopedia](https://msarchive.pcjs.org/mspl13/msdos/encyclopedia/section3/) is a better starting point. Changing directory and listing its contents are separate instructions, CHDIR and DIR. The current directory gives the next instruction its context.
+
+Our screen takes its cue from full-screen text applications that could run in that environment. Archive keeps the query, its results and the inspected item in separate regions. There is deliberately no command prompt waiting for a visitor to guess what will parse.
 
 ## Philosophy {#philosophy-2}
 
@@ -35,6 +37,8 @@ Text density must reflow instead of preserving an obsolete fixed character width
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [Microsoft — MS-DOS source archive, versions 1.25, 2.0 and 4.0](https://github.com/microsoft/MS-DOS/blob/main/README.md)
+- [The MS-DOS Encyclopedia — User Commands, archived by PCjs](https://msarchive.pcjs.org/mspl13/msdos/encyclopedia/section3/)
 - [Wikipedia — MS-DOS (reference context)](https://en.wikipedia.org/wiki/MS-DOS)
 
 <p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>

@@ -2,7 +2,9 @@ A contemporary software interpretation. Group controls by operation. Engraved-st
 
 ## Origins & context {#origins-context-1}
 
-Operational panels separate readings, settings and annunciation. This specimen uses engraved-style headings and distinct measurement wells to make that separation visible. The same task grouping carries into document search and reading.
+[NASA’s history of the Apollo computer](https://www.nasa.gov/wp-content/uploads/static/history/computers/Ch2-7.html) describes the DSKY, a compact display and keyboard. Three signed numerical registers shared the panel with separate windows for the program, verb and noun. A number meant something different depending on where it appeared. Even before reading the digits an operator knew which part of the operation to look for.
+
+The stakes and vocabulary change completely in Pulse. The useful idea is a stable address for each kind of information. Switching the temperature unit should leave the weather reading in place, well clear of the service indicators.
 
 ## Philosophy {#philosophy-2}
 
@@ -35,6 +37,7 @@ Instrument density is useful only while labels remain large enough to scan.
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [NASA — Computers in Spaceflight, the Apollo display and keyboard](https://www.nasa.gov/wp-content/uploads/static/history/computers/Ch2-7.html)
 - [Wikipedia — Control panel (engineering) (reference context)](https://en.wikipedia.org/wiki/Control_panel_(engineering))
 
 <p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>

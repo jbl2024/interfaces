@@ -145,6 +145,7 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
+- [MoMA — The New Typography](https://www.moma.org/calendar/exhibitions/1013)
 - [Wikipedia — Book design (reference context)](https://en.wikipedia.org/wiki/Book_design)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

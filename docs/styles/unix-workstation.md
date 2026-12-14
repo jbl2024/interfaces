@@ -146,6 +146,7 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
+- [Common Desktop Environment — Product Glossary, Front Panel (Oracle archive, PDF, p. 51)](https://docs.oracle.com/cd/E19504-01/802-6496/802-6496.pdf#page=51)
 - [Wikipedia — Common Desktop Environment (reference context)](https://en.wikipedia.org/wiki/Common_Desktop_Environment)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

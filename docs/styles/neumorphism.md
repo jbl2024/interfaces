@@ -145,6 +145,8 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
+- [Michał Malewicz — Neumorphism in user interfaces](https://hype4.academy/articles/design/neumorphism-in-user-interfaces)
+- [W3C Web Accessibility Initiative — Understanding Non-text Contrast](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast)
 - [Wikipedia — Neumorphism (reference context)](https://en.wikipedia.org/wiki/Neumorphism)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

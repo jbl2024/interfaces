@@ -1,8 +1,10 @@
-A contemporary software interpretation. Browse a stack of related cards. A monochrome stack gives contents and the selected record separate card surfaces.
+A stack can be read in sequence or entered through an index. This HyperCard study lets the reader switch between those two ways of finding a document.
 
 ## Origins & context {#origins-context-1}
 
-A stack links a collection index to a selected card. Here opening a record reveals explicit previous and next commands within the filtered results. The card metaphor changes browsing structure without introducing invisible hotspots.
+In 1987 Apple’s Bill Atkinson introduced HyperCard. The [Computer History Museum](https://www.computerhistory.org/timeline/1987/) describes a tool for building applications by assembling stacks and connecting pages through hypertext. The author of a stack could give readers both an order to follow and a way to leave it.
+
+Open a title from the Archive index and then move to the next card. The first action depends on recognising a name, the second on knowing where you are in a sequence. The position indicator becomes especially useful when the next title is unfamiliar. Authoring a stack lies outside this specimen.
 
 ## Philosophy {#philosophy-2}
 
@@ -35,6 +37,7 @@ Card boundaries should not split a continuous text merely to imitate a physical 
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [Computer History Museum — 1987 timeline, Apple HyperCard](https://www.computerhistory.org/timeline/1987/)
 - [Wikipedia — HyperCard (reference context)](https://en.wikipedia.org/wiki/HyperCard)
 
 <p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>

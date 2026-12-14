@@ -147,6 +147,7 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
+- [Royal Society — 350 Years of Publishing at the Royal Society, 1665–2015 (PDF)](https://royalsociety.org/-/media/journals/publishing/publishing-350-exhibition-catalogue.pdf)
 - [Wikipedia — Scientific literature (reference context)](https://en.wikipedia.org/wiki/Scientific_literature)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

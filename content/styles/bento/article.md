@@ -2,7 +2,9 @@ A contemporary software interpretation. Unequal modules share a finite field. A 
 
 ## Origins & context {#origins-context-1}
 
-A finite modular field can assign different amounts of space to different tasks. Weather receives a broad module while status occupies a tall supporting bay. The matrix is an allocation of attention, not a rule that every item needs a card.
+The lunch-box comparison describes the appearance of a divided field. A more precise account of its construction comes from [MDN’s guide to grid layout](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Grid_layout/Basic_concepts). An item can span several tracks while sharing its edges with smaller neighbours. The reader can see the relationship even when the cells hold quite different material.
+
+Pulse gives weather more room than the adjacent controls. When the field collapses into a narrow column, the shared edges disappear. Reading order then has to do the work that relative area did on the wider screen.
 
 ## Philosophy {#philosophy-2}
 
@@ -35,6 +37,7 @@ The grid becomes a conventional dashboard if every module receives equal weight.
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [MDN — Basic concepts of grid layout](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Grid_layout/Basic_concepts)
 - [Wikipedia — Information design (reference context)](https://en.wikipedia.org/wiki/Information_design)
 
 <p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>

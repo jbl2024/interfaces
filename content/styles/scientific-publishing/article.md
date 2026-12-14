@@ -2,7 +2,9 @@ A contemporary software interpretation. Separate observations from interpretatio
 
 ## Origins & context {#origins-context-1}
 
-Scientific presentation separates observations, figures and interpretation. Here a measurement figure sits beside explanatory context and the reading page keeps clear section labels. The fixtures are demonstrations rather than evidence for a research finding.
+The [Royal Society’s publishing history](https://royalsociety.org/-/media/journals/publishing/publishing-350-exhibition-catalogue.pdf) begins in 1665 with Henry Oldenburg and Philosophical Transactions. The work of gathering reports and circulating them through a periodical gave observations made in different places a common editorial setting.
+
+Pulse borrows the convention of a figure that can be examined separately from the surrounding account. Read the consumption plot, then check its unit and the interval to which a mark belongs. A publication-like setting can lend an example undue authority, so the status of these readings as fictional samples matters as much as the caption.
 
 ## Philosophy {#philosophy-2}
 
@@ -35,6 +37,7 @@ Precision of presentation must not imply precision or validity of the underlying
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [Royal Society — 350 Years of Publishing at the Royal Society, 1665–2015 (PDF)](https://royalsociety.org/-/media/journals/publishing/publishing-350-exhibition-catalogue.pdf)
 - [Wikipedia — Scientific literature (reference context)](https://en.wikipedia.org/wiki/Scientific_literature)
 
 <p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>

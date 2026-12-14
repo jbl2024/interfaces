@@ -49,6 +49,14 @@ class CollectionTests(unittest.TestCase):
                         if tag == 'main' and attrs.get('id') == 'app')
             self.assertIn('wrap', main.get('class', '').split(), style)
 
+    def test_monographs_include_a_source_beyond_wikipedia(self):
+        # This checks coverage only. Editors still need to verify the evidence.
+        for style in CATALOG['styles']:
+            hosts = {urlsplit(url).hostname for _, url in style['sources']}
+            self.assertTrue(any(host and host != 'wikipedia.org' and
+                                not host.endswith('.wikipedia.org') for host in hosts),
+                            style['id'])
+
     def test_metadata_destinations(self):
         for style in CATALOG['styles']:
             key = style['id']

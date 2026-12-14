@@ -9,7 +9,7 @@
 
 A document-centred desktop inspired by the Xerox Star office system.
 
-A contemporary software interpretation. Begin with the document. Monochrome document sheets and shared commands organise the collection as objects.
+Choose the document first, then decide what to do with it. Our reading of the Xerox Star puts the objects of office work ahead of the commands.
 
 Document-centred computing makes the object of work more prominent than the surrounding navigation. Here record-shaped objects share a small command vocabulary and open into an inspection area. The browser does not emulate Star or require a mouse-driven desktop.
 
@@ -146,6 +146,7 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
+- [Computer History Museum — The Final Demonstration of the Xerox ‘Star’ Computer, recorded in 1998 (PDF, p. 14)](https://archive.computerhistory.org/resources/access/text/2015/09/102737965-05-01-acc.pdf#page=14)
 - [Wikipedia — Xerox Star (reference context)](https://en.wikipedia.org/wiki/Xerox_Star)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

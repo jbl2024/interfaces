@@ -2,7 +2,9 @@ A contemporary software interpretation. Hierarchy must survive without colour. B
 
 ## Origins & context {#origins-context-1}
 
-An interface can distinguish hierarchy and state without depending on hue. Rules, type weight and different indicator shapes carry those differences here. Selected and warning states remain textual as well as visual.
+The W3C’s [guidance on the use of colour](https://www.w3.org/WAI/WCAG22/Understanding/use-of-color) asks whether a reader can recover the same information through another visual cue. Removing hue altogether makes that question unusually easy to ask. What changes on the page when a record joins a saved collection?
+
+Our monochrome study uses the weight of a rule, the space around a group and the wording of a control to do different jobs. A dark headline establishes rank. A saved state needs its own indication because the headline is just as important before the record is saved.
 
 ## Philosophy {#philosophy-2}
 
@@ -35,6 +37,7 @@ Monochrome is not automatically high contrast; intermediate tones still need rev
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [W3C Web Accessibility Initiative — Understanding Use of Color](https://www.w3.org/WAI/WCAG22/Understanding/use-of-color)
 - [Wikipedia — Information design (reference context)](https://en.wikipedia.org/wiki/Information_design)
 
 <p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>

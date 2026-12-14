@@ -9,7 +9,7 @@
 
 Dense technical information, sharp contrasts and strongly marked alert states.
 
-A contemporary software interpretation. The urgent channel cuts through noise. Asymmetric dark panes, acid rules and compact data fragments privilege the active task.
+A travel warning competes with a dense field of readings. The question for this fictional console is which signal can cut through the noise.
 
 A fragmented information field needs one channel that clearly matters most. This interpretation gives system conditions a strong opening position and uses compact measurement fragments around it. Contrast identifies boundaries rather than pretending that every line is urgent.
 
@@ -147,6 +147,8 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
+- [The Encyclopedia of Science Fiction — William Gibson](https://sf-encyclopedia.com/entry/gibson_william)
+- [Penguin Random House — William Gibson, Neuromancer](https://www.penguinrandomhouse.com/books/538861/neuromancer-by-william-gibson/)
 - [Wikipedia — Cyberpunk (reference context)](https://en.wikipedia.org/wiki/Cyberpunk)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

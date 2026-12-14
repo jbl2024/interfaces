@@ -2,7 +2,9 @@ An original Interfaces study. Engineering detail can carry expressive beauty. Fi
 
 ## Origins & context {#origins-context-1}
 
-Technical Romanticism treats the organisation of a manual as an expressive material. Fine drafting rules and generous annotation space frame real readings and records. Beauty comes from clear relationships rather than imaginary machinery.
+[MIT Libraries](https://libraries.mit.edu/exhibits/diderots-encyclopedia-exhibit-preview/engraving-the-plates/) describes a striking division of space in the engraved plates of Diderot’s Encyclopédie. A scene of work in progress shares a plate with detailed views of the tools. The reader can move from an account of what people do to the shape of the implement that makes it possible.
+
+Our manual uses a similar change of scale. The contents rail gives the whole sequence of operations at a glance. A numbered section lets the reader stop at one measurement. The space in the margin keeps those two views of the instrument available together.
 
 ## Philosophy {#philosophy-2}
 
@@ -35,6 +37,7 @@ Fine linework needs to remain subordinate to text and functional boundaries.
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [MIT Libraries — Engraving the Plates, Diderot’s Encyclopédie](https://libraries.mit.edu/exhibits/diderots-encyclopedia-exhibit-preview/engraving-the-plates/)
 - [Wikipedia — Technical writing (reference context)](https://en.wikipedia.org/wiki/Technical_writing)
 
 <p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>

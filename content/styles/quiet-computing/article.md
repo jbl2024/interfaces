@@ -2,7 +2,9 @@ An original Interfaces study. Demand as little attention as the task allows. A r
 
 ## Origins & context {#origins-context-1}
 
-Quiet Computing asks for attention only when a task needs it. The primary reading appears first, with secondary observations available through disclosure. This is a calm presentation experiment rather than a claim that relevant warnings can be hidden.
+In [Designing Calm Technology](https://people.csail.mit.edu/rudolph/Teaching/weiser.pdf), a 1995 essay from Xerox PARC, Mark Weiser and John Seely Brown describe Natalie Jeremijenko’s Dangling String. A strand of plastic moved in response to traffic on a computer network. Someone passing through the hallway could notice a change without stopping to read a meter.
+
+A browser disclosure works differently. It asks the reader to choose when to bring a detail into view. Our Pulse study puts secondary observations behind that choice while leaving a travel warning where it can attract attention. Deciding what deserves an interruption is the difficult part of the design.
 
 ## Philosophy {#philosophy-2}
 
@@ -35,6 +37,7 @@ Calmness can turn into uncertainty if the user cannot tell what changed.
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [Mark Weiser and John Seely Brown — Designing Calm Technology, 1995 (PDF hosted by MIT)](https://people.csail.mit.edu/rudolph/Teaching/weiser.pdf)
 - [Wikipedia — Calm technology (reference context)](https://en.wikipedia.org/wiki/Calm_technology)
 
 <p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>

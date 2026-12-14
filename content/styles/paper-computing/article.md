@@ -2,7 +2,9 @@ An original Interfaces study. Software as a collection of documents. Paper-like 
 
 ## Origins & context {#origins-context-1}
 
-Paper Computing asks what happens when documents remain the primary objects of software. Shared commands sit outside a field of selectable sheets. The metaphor organises work without importing paper&#x27;s arbitrary limits on size or movement.
+In a [1997 laboratory study](https://www.microsoft.com/en-us/research/publication/a-comparison-of-reading-on-line-and-paper-documents/), Kenton O’Hara and Abigail Sellen compared reading on paper with reading on screen. Readers working with paper could annotate, move quickly through a text and rearrange pages around them. In [The Myth of the Paperless Office](https://www.microsoft.com/en-us/research/publication/myth-paperless-office/), Sellen and Richard Harper pursue the larger question of which activities a material makes possible.
+
+This experiment keeps one of those advantages in view. A reader can inspect a document beside the collection that led to it. The sheets do not support handwritten notes or free arrangement. Their usefulness rests on whether a title can still be found after opening its neighbour.
 
 ## Philosophy {#philosophy-2}
 
@@ -35,6 +37,8 @@ A sheet metaphor can become cumbersome if every piece of metadata becomes anothe
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [Microsoft Research — Abigail Sellen and Richard Harper, The Myth of the Paperless Office](https://www.microsoft.com/en-us/research/publication/myth-paperless-office/)
+- [Kenton O’Hara and Abigail Sellen — A comparison of reading on-line and paper documents, CHI 1997](https://www.microsoft.com/en-us/research/publication/a-comparison-of-reading-on-line-and-paper-documents/)
 - [Wikipedia — Book design (reference context)](https://en.wikipedia.org/wiki/Book_design)
 
 <p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>

@@ -142,6 +142,8 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
+- [Cooper Hewitt, Smithsonian Design Museum — New Designs for the Atomic Age](https://www.cooperhewitt.org/2019/03/05/new-designs-for-the-atomic-age/)
+- [The Henry Ford — Pretzel wall clock, attributed to George Nelson](https://www.thehenryford.org/collections/explore/artifact/257021)
 - [Wikipedia — Retrofuturism (reference context)](https://en.wikipedia.org/wiki/Retrofuturism)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

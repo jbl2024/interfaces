@@ -145,6 +145,7 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
+- [Mark Weiser and John Seely Brown — Designing Calm Technology, 1995 (PDF hosted by MIT)](https://people.csail.mit.edu/rudolph/Teaching/weiser.pdf)
 - [Wikipedia — Calm technology (reference context)](https://en.wikipedia.org/wiki/Calm_technology)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

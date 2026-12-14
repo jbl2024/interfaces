@@ -146,6 +146,8 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
+- [Science Museum Group — Curta Type 2 cylindrical calculator, 1959](https://collection.sciencemuseumgroup.org.uk/objects/co8406386/curta-type-2-cylindrical-calculator)
+- [Computer History Museum — Curta Calculator](https://www.computerhistory.org/revolution/calculators/1/49/206)
 - [Wikipedia — Control panel (engineering) (reference context)](https://en.wikipedia.org/wiki/Control_panel_(engineering))
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

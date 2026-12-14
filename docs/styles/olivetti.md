@@ -151,6 +151,8 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
+- [MoMA — Ettore Sottsass and Perry King, Valentine Portable Typewriter](https://www.moma.org/collection/works/4576)
+- [Design Museum — Ettore Sottsass and Olivetti](https://designmuseum.org/designers/ettore-sottsass)
 - [Wikipedia — Olivetti (reference context)](https://en.wikipedia.org/wiki/Olivetti)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

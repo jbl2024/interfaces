@@ -145,6 +145,8 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
+- [Microsoft Research — Abigail Sellen and Richard Harper, The Myth of the Paperless Office](https://www.microsoft.com/en-us/research/publication/myth-paperless-office/)
+- [Kenton O’Hara and Abigail Sellen — A comparison of reading on-line and paper documents, CHI 1997](https://www.microsoft.com/en-us/research/publication/a-comparison-of-reading-on-line-and-paper-documents/)
 - [Wikipedia — Book design (reference context)](https://en.wikipedia.org/wiki/Book_design)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

@@ -2,7 +2,9 @@ A contemporary software interpretation. Illustration gives way to useful content
 
 ## Origins & context {#origins-context-1}
 
-Friendly abstract figures can introduce a human register around an otherwise functional workspace. The original figures here stay outside the readings and controls. They do not stand in for users, statistics or application actions.
+BUCK describes [Alegria](https://buck.co/work/facebook-alegria) as a system for illustration and animation across Facebook. The commission called for drawings that could work in many contexts while still appearing to belong to one organisation. In [WIRED’s account of the backlash](https://www.wired.com/story/corporate-memphis-design-tech/), illustrators grapple with the opposite problem. A style meant to identify one organisation can become so common that companies look interchangeable. Corporate Memphis is a broader critical label. Using it here implies no commission or line of descent from the Milan furniture group.
+
+Our figures stand outside the controls. In Archive a drawing can lend the page a human scale, but it must leave the title, selection and save action to communicate the state of the record. None of the Alegria artwork is reproduced.
 
 ## Philosophy {#philosophy-2}
 
@@ -35,6 +37,8 @@ Illustration can dominate a small workspace unless its role remains secondary.
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [WIRED — Why does every advert look the same? Blame Corporate Memphis](https://www.wired.com/story/corporate-memphis-design-tech/)
+- [BUCK — Facebook Alegria, project account](https://buck.co/work/facebook-alegria)
 - [Wikipedia — Corporate Memphis (reference context)](https://en.wikipedia.org/wiki/Corporate_Memphis)
 
 <p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>

@@ -9,7 +9,7 @@
 
 Linked cards, stack-based navigation and document-like interaction.
 
-A contemporary software interpretation. Browse a stack of related cards. A monochrome stack gives contents and the selected record separate card surfaces.
+A stack can be read in sequence or entered through an index. This HyperCard study lets the reader switch between those two ways of finding a document.
 
 Each application is a stack: one card visible at a time, a card index (01, 02, 03…) with a pressed state, a "Card n of m" status line, and previous/next card buttons that wrap around. Filters and search re-order the stack; reset returns to the first card. The card metaphor changes browsing structure without introducing invisible hotspots.
 
@@ -147,6 +147,7 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
+- [Computer History Museum — 1987 timeline, Apple HyperCard](https://www.computerhistory.org/timeline/1987/)
 - [Wikipedia — HyperCard (reference context)](https://en.wikipedia.org/wiki/HyperCard)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

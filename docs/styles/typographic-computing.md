@@ -9,7 +9,7 @@
 
 Original study using text, scale and typographic alignment as primary interface elements.
 
-An original Interfaces study. Typography is the interaction material. Large actionable titles and aligned textual readouts establish hierarchy without pictorial widgets.
+A title can name a document and open it. This original Interfaces study asks how scale, alignment and wording can make both roles clear.
 
 Typographic Computing makes scale, alignment and actionable text the primary interface material. Large readings coexist with smaller commands rather than pictorial widgets. A title can be an action while remaining recognisable as a button or link.
 
@@ -95,7 +95,7 @@ This style defines a **single light colour scheme** (tokens above). No `prefers-
 
 ## Principles
 
-Typography is the interaction material. Links and buttons retain visible focus and recognisable action labels.
+Let the words a reader recognises in the index become the control that opens the document. Preserve the full title when it wraps.
 
 ## Visual grammar
 
@@ -147,6 +147,8 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
+- [Home Office Design Manual — Operable, guidance on link text](https://design.homeoffice.gov.uk/accessibility/standard/operable)
+- [GOV.UK Design System — Headings and type hierarchy](https://design-system.service.gov.uk/styles/headings/)
 - [Wikipedia — Typography (reference context)](https://en.wikipedia.org/wiki/Typography)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

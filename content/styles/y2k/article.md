@@ -2,7 +2,9 @@ A contemporary software interpretation. Software becomes an unusual device. Silv
 
 ## Origins & context {#origins-context-1}
 
-An unconventional enclosure can give software a physical identity. Here a silver capsule wraps a central display and separate control compartment. The controls retain ordinary labels and geometry even when the outside silhouette is asymmetric.
+The [Consumer Aesthetics Research Institute](https://cari.institute/attribution-guidelines) credits Evan Collins with assembling early archives of Y2K as a visual style. The name groups objects retrospectively. For a contemporary account, consider how Apple described its own hardware. In April 2001 Apple marked the [shipment of its five millionth iMac](https://www.apple.com/newsroom/2001/04/19Apple-Ships-5-Millionth-iMac/) by drawing attention to the choice of translucent colours and patterns. A computer could take on some of the character of a personal possession simply through its enclosure. The announcement is a contemporary example of how one manufacturer sold that idea.
+
+Our Y2K study puts the same question to a browser window. How much personality can the casing carry before it interferes with a reading? Pulse puts the controls in a separate compartment, so the outline can change direction without bending a line of figures.
 
 ## Philosophy {#philosophy-2}
 
@@ -35,6 +37,8 @@ A distinctive silhouette must yield to reflow on small screens.
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [Consumer Aesthetics Research Institute — Attribution guidelines, Y2K research](https://cari.institute/attribution-guidelines)
+- [Apple — Apple Ships 5 Millionth iMac, 2001](https://www.apple.com/newsroom/2001/04/19Apple-Ships-5-Millionth-iMac/)
 - [Wikipedia — Y2K aesthetic (reference context)](https://en.wikipedia.org/wiki/Y2K_aesthetic)
 
 <p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>

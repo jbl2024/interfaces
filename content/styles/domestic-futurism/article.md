@@ -2,7 +2,9 @@ An original Interfaces study. A future designed for everyday rooms. Warm domesti
 
 ## Origins & context {#origins-context-1}
 
-Domestic Futurism imagines precise information tools belonging to an everyday room. A warm enclosure surrounds a limited number of dark readings and familiar controls. Machinery supports ordinary attention rather than demanding constant supervision.
+The [Design Museum](https://designmuseum.org/designers/dieter-rams) recounts a practical problem with the Braun SK4 radio and record player developed in 1956 by Dieter Rams, Hans Gugelot and their colleagues. A metal cover vibrated in tests. The transparent plastic replacement let a listener see the mechanism that the cover protected.
+
+Our fictional household instrument asks a related question about visibility. The warm case gives it a place in a room. The dark inset lets someone passing by pick out the reading that matters. Only a small bank of controls needs to remain in reach.
 
 ## Philosophy {#philosophy-2}
 
@@ -35,6 +37,7 @@ Warm materials can become decorative nostalgia unless task grouping does useful 
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [Design Museum — Dieter Rams and the development of the Braun SK4](https://designmuseum.org/designers/dieter-rams)
 - [Wikipedia — Dieter Rams (reference context)](https://en.wikipedia.org/wiki/Dieter_Rams)
 
 <p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>

@@ -145,6 +145,8 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
+- [Victoria and Albert Museum — Introducing William Morris](https://www.vam.ac.uk/articles/introducing-william-morris)
+- [Metropolitan Museum of Art — William Morris, The Well at the World’s End](https://www.metmuseum.org/art/collection/search/354288)
 - [Wikipedia — Arts and Crafts movement (reference context)](https://en.wikipedia.org/wiki/Arts_and_Crafts_movement)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

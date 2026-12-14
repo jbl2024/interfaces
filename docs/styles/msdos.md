@@ -147,6 +147,8 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
+- [Microsoft — MS-DOS source archive, versions 1.25, 2.0 and 4.0](https://github.com/microsoft/MS-DOS/blob/main/README.md)
+- [The MS-DOS Encyclopedia — User Commands, archived by PCjs](https://msarchive.pcjs.org/mspl13/msdos/encyclopedia/section3/)
 - [Wikipedia — MS-DOS (reference context)](https://en.wikipedia.org/wiki/MS-DOS)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

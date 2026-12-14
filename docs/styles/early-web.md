@@ -9,7 +9,7 @@
 
 Linked documents, visible hyperlinks, native controls and document-first navigation.
 
-A contemporary software interpretation. Follow the document links. Underlined blue links, serif text and a linked contents list replace application chrome.
+A list of links doubles as a map of the document. Following one takes the reader from a short description to the section it names.
 
 Hypertext organises information through documents and explicit links. A contents list points directly to the available sections, while native forms handle search and selection. The result can remain useful without a permanent application shell.
 
@@ -145,6 +145,7 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
+- [CERN — The birth of the Web](https://home.cern/science/computing/the-birth-of-the-web/)
 - [Wikipedia — Hypertext (reference context)](https://en.wikipedia.org/wiki/Hypertext)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

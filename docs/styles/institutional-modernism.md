@@ -145,6 +145,7 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
+- [Standards Manual — Publication history, New York City Transit Authority Graphics Standards Manual](https://standardsmanual.com/pages/about)
 - [Wikipedia — Wayfinding (reference context)](https://en.wikipedia.org/wiki/Wayfinding)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

@@ -148,6 +148,7 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
+- [NASA — Computers in Spaceflight, the Apollo display and keyboard](https://www.nasa.gov/wp-content/uploads/static/history/computers/Ch2-7.html)
 - [Wikipedia — Control panel (engineering) (reference context)](https://en.wikipedia.org/wiki/Control_panel_(engineering))
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

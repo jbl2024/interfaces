@@ -146,6 +146,7 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
+- [Centre Pompidou — An iconic architecture, the building’s colour code](https://www.centrepompidou.fr/en/centre-pompidou-is-transforming-itself/an-iconic-architecture)
 - [Wikipedia — High-tech architecture (reference context)](https://en.wikipedia.org/wiki/High-tech_architecture)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

@@ -146,6 +146,7 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
+- [BIPM — The International System of Units, ninth edition, writing quantity values (PDF)](https://www.bipm.org/documents/20126/41483022/SI-Brochure-9.pdf/fcf090b2-04e6-88cc-1149-c3e029ad8232#page=146)
 - [Wikipedia — Scientific visualization (reference context)](https://en.wikipedia.org/wiki/Scientific_visualization)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

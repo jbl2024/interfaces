@@ -9,7 +9,7 @@
 
 Photocopy-inspired textures, collage and deliberately irregular typography.
 
-A contemporary software interpretation. The page is an assembly of voices. Rough-edged headline strips, photocopy-like rules and type contrasts interrupt the page.
+A train delay looks like a last-minute intervention on a photocopied page. Rough strips, halftone pictures and handwritten-looking marks divide a bulletin into scraps.
 
 An assembled page can make the presence of different voices visible. Headline strips and sharply contrasting type treatments create that assembly here. Paragraphs and controls remain clean enough to read, rather than inheriting the damage of a photocopy.
 
@@ -152,6 +152,8 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
+- [Museum of Youth Culture — Punk and Anarchy in the UK](https://www.museumofyouthculture.com/punk/)
+- [Duke University Libraries — Zine Collections, Dwayne Dixon collection](https://guides.library.duke.edu/zines/collections)
 - [Wikipedia — Zine (reference context)](https://en.wikipedia.org/wiki/Zine)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

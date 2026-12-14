@@ -2,7 +2,9 @@ A contemporary software interpretation. Pacing gives content its weight. Large s
 
 ## Origins & context {#origins-context-1}
 
-Editorial pacing can make a small amount of content feel consequential. Large serif headlines and generous intervals create a slow sequence of entrances. Utility information remains available in a quieter, readable register.
+Alexey Brodovitch directed the art of Harper’s Bazaar from 1934 to 1958. The [Metropolitan Museum of Art](https://www.metmuseum.org/es/research-centers/leonard-a-lauder-research-center/research-resources/modern-art-index-project/brodovitch) describes how he varied the scale and kind of material across successive pages. A small image could acquire its force from what the reader had just seen on the previous spread.
+
+A scrolling page has no guaranteed page turn. In The Daily we put the pause into the distance between a headline and the next piece of information. The test comes on a phone, where too generous a pause can put the beginning of a story out of sight.
 
 ## Philosophy {#philosophy-2}
 
@@ -35,6 +37,7 @@ The composition becomes empty marketing if typographic drama exceeds the value o
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [Metropolitan Museum of Art — Alexey Brodovitch](https://www.metmuseum.org/es/research-centers/leonard-a-lauder-research-center/research-resources/modern-art-index-project/brodovitch)
 - [Wikipedia — Book design (reference context)](https://en.wikipedia.org/wiki/Book_design)
 
 <p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>

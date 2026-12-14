@@ -145,6 +145,7 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
+- [Barbican Centre — Renewal consultation, foyer materials and construction](https://www.barbican.org.uk/exhibition-guides/barbican-renewal-jan-feb-2025-public-consultation)
 - [Wikipedia — Brutalist architecture (reference context)](https://en.wikipedia.org/wiki/Brutalist_architecture)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

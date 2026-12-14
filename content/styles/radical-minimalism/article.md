@@ -2,7 +2,9 @@ A contemporary software interpretation. Keep only the task and its evidence. A s
 
 ## Origins & context {#origins-context-1}
 
-Reduction is useful when it clarifies the task rather than reducing capability. This specimen keeps the primary reading alone before exposing secondary information. Search, state, selection and reset are still part of the interface.
+[Dieter Rams’s principles](https://designmuseum.org/designers/dieter-rams), published by the Design Museum, include a call to reduce design to what is essential. For an industrial designer, that decision can be embodied in a product for years. In software there is another possibility. An item can be absent from the first view and still be one action away.
+
+Our Pulse specimen makes this trade with a disclosure below the main reading. Count the actions needed to check the second measurement. That extra action is part of the price of the quiet first view. A warning that affects a journey has a stronger claim to immediate space.
 
 ## Philosophy {#philosophy-2}
 
@@ -35,6 +37,7 @@ Discoverability can become the hidden cost of visual reduction.
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [Design Museum — Dieter Rams and the development of the Braun SK4](https://designmuseum.org/designers/dieter-rams)
 - [Wikipedia — Minimalism (reference context)](https://en.wikipedia.org/wiki/Minimalism)
 
 <p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>

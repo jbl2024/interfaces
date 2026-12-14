@@ -1,8 +1,10 @@
-A contemporary software interpretation. Follow the document links. Underlined blue links, serif text and a linked contents list replace application chrome.
+A list of links doubles as a map of the document. Following one takes the reader from a short description to the section it names.
 
 ## Origins & context {#origins-context-1}
 
-Hypertext organises information through documents and explicit links. A contents list points directly to the available sections, while native forms handle search and selection. The result can remain useful without a permanent application shell.
+The first website explained the World Wide Web itself. [CERN](https://home.cern/science/computing/the-birth-of-the-web/) records that Tim Berners-Lee hosted it on his NeXT computer. The subject and the means of publication coincided. Following a reference was one way to discover what a web of documents could do.
+
+Try using only the contents links in Pulse. A heading serves first as a promise in the list and then as a landmark in the document. Archive extends the same idea to a contemporary task, moving between the query, the collection and a selected record.
 
 ## Philosophy {#philosophy-2}
 
@@ -35,6 +37,7 @@ A long document still needs visible headings and a route back from detail.
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [CERN — The birth of the Web](https://home.cern/science/computing/the-birth-of-the-web/)
 - [Wikipedia — Hypertext (reference context)](https://en.wikipedia.org/wiki/Hypertext)
 
 <p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>

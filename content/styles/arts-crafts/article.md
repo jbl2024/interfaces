@@ -2,7 +2,9 @@ A contemporary software interpretation. The page carries a crafted border. Leaf-
 
 ## Origins & context {#origins-context-1}
 
-A crafted border can frame reading without determining every element inside it. Original leaf-like rules and warm ink establish a book-like setting here. Ornament remains a margin condition while the task stays legible.
+William Morris established the Kelmscott Press in 1891. The Metropolitan Museum of Art’s copy of [The Well at the World’s End](https://www.metmuseum.org/art/collection/search/354288) brings two of his occupations together, writing a romance and designing the printed book in which it appeared. The [V&A’s account of Morris](https://www.vam.ac.uk/articles/introducing-william-morris) places the press within his wider commitment to making things by hand.
+
+The leaf rules in our reading column are new drawings. Their job is easiest to judge halfway through a long piece. A reader returning to the screen should be able to pick out a chapter boundary without leaf shapes intruding among the letters.
 
 ## Philosophy {#philosophy-2}
 
@@ -35,6 +37,8 @@ Detailed borders become visual noise if they compete with small labels.
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [Victoria and Albert Museum — Introducing William Morris](https://www.vam.ac.uk/articles/introducing-william-morris)
+- [Metropolitan Museum of Art — William Morris, The Well at the World’s End](https://www.metmuseum.org/art/collection/search/354288)
 - [Wikipedia — Arts and Crafts movement (reference context)](https://en.wikipedia.org/wiki/Arts_and_Crafts_movement)
 
 <p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>

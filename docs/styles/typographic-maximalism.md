@@ -145,6 +145,7 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
+- [Letterform Archive — The Proliferation of Wood Type and Its Impact on Typographic Norms](https://letterformarchive.org/events/view/the-proliferation-of-19th-and-20th-century-wood-type-and-its-impact-on-typographic-norms/)
 - [Wikipedia — Typography (reference context)](https://en.wikipedia.org/wiki/Typography)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

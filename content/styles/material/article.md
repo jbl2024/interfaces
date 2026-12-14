@@ -2,7 +2,9 @@ A contemporary software interpretation. Surfaces express task ownership. A navig
 
 ## Origins & context {#origins-context-1}
 
-Surfaces can express ownership: navigation, results and inspection belong to different task areas. This interpretation explores that layered organisation using restrained elevation. It does not claim to implement the entire Material Design system.
+Google’s [first Material Design guidelines](https://m1.material.io/components/buttons.html) make a distinction between flat and raised buttons. Both can respond with an ink effect when pressed. Elevation gives a control a relationship to the surface underneath it before the user acts.
+
+In our Archive the larger question is which surface owns a command. The query affects the results as a group. A command in the inspector concerns one record. Separating the two work areas gives that difference a visible boundary. This study selects conventions from the earlier guidance and does not implement the complete Google component set.
 
 ## Philosophy {#philosophy-2}
 
@@ -35,6 +37,7 @@ Too many raised surfaces flatten the intended hierarchy into a uniform grid.
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [Google — Material Design 1, Buttons](https://m1.material.io/components/buttons.html)
 - [Wikipedia — Material Design (reference context)](https://en.wikipedia.org/wiki/Material_Design)
 
 <p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>

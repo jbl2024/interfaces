@@ -2,7 +2,9 @@ A contemporary software interpretation. Content gains a reference apparatus. A m
 
 ## Origins & context {#origins-context-1}
 
-A scholarly page distinguishes its main argument from its reference apparatus. This interpretation uses a reading column and a narrower controls-and-context margin. The fictional records do not acquire invented citations, peer review or academic authority.
+The [Modern Language Association](https://style.mla.org/works-cited/citations-by-format/) builds a works-cited entry from a set of recurring elements. Author, title and publication date each have a place when the information is available. That regularity lets a reader scan references for one particular fact without reading each entry as a sentence.
+
+Our Archive tests the same habit of attention. A title in the list identifies the object. The adjacent inspection area lets the reader check its particulars without losing the list. The fields belong to the fictional collection and do not constitute a formal MLA citation.
 
 ## Philosophy {#philosophy-2}
 
@@ -35,6 +37,7 @@ Marginal information needs a clear stacked position when a second column no long
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [MLA Style Center — Works-Cited-List Entries](https://style.mla.org/works-cited/citations-by-format/)
 - [Wikipedia — Academic publishing (reference context)](https://en.wikipedia.org/wiki/Academic_publishing)
 
 <p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>

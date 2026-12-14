@@ -2,7 +2,9 @@ A contemporary software interpretation. Find the procedure, then the detail. Num
 
 ## Origins & context {#origins-context-1}
 
-A manual makes information findable by assigning stable places to procedures and reference details. Here contents links lead through numbered readings, queries and records. The organisation is procedural; it does not invent engineering specifications or extra confirmation steps.
+A numbered list can make two quite different promises. [Google’s technical writing guide](https://developers.google.com/style/procedures) uses numbered steps for a procedure, where each action helps accomplish a task. A section number in a reference manual lets a reader skip directly to a subject.
+
+The numbers in Pulse serve the second purpose. A reader looking for the energy readings need never visit the weather section. Archive comes closer to a procedure as the reader moves from query to index to record, but the contents links still allow a return to any stage.
 
 ## Philosophy {#philosophy-2}
 
@@ -35,6 +37,7 @@ Numbering helps only when the sequence and labels stay consistent across screens
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [Google developer documentation style guide — Procedures](https://developers.google.com/style/procedures)
 - [Wikipedia — Technical writing (reference context)](https://en.wikipedia.org/wiki/Technical_writing)
 
 <p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>

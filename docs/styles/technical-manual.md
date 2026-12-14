@@ -146,6 +146,7 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
+- [Google developer documentation style guide — Procedures](https://developers.google.com/style/procedures)
 - [Wikipedia — Technical writing (reference context)](https://en.wikipedia.org/wiki/Technical_writing)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

@@ -145,6 +145,7 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
+- [Eero Aarnio Originals — Ball Chair, design and exhibition history](https://www.aarniooriginals.com/products/ball-chair)
 - [Wikipedia — Space Age (reference context)](https://en.wikipedia.org/wiki/Space_Age)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

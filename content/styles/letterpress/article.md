@@ -2,7 +2,9 @@ A contemporary software interpretation. Ink and spacing define the page. A limit
 
 ## Origins & context {#origins-context-1}
 
-Limited inks and strong rules can express a page through spacing and impression-like edges. This interpretation uses restrained shadows without damaging letterforms. The digital surface remains plainly a screen, not a claim of physical print texture.
+The depth of a mark in paper can be a misleading clue to the printer’s intentions. [Letterpress Commons](https://letterpresscommons.com/impression/) describes the traditional kiss impression, in which the printer applies just enough pressure for an even transfer of ink. A deep indentation is only one possible finish.
+
+Our screen has no physical depth. The dark rules in The Daily carry the division between sections even if the faint shadow is hard to see. That leaves the smaller type free of an effect that would muddy the counters of the letters.
 
 ## Philosophy {#philosophy-2}
 
@@ -35,6 +37,7 @@ Tactile effects lose their purpose when they reduce legibility.
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [Letterpress Commons — Impression](https://letterpresscommons.com/impression/)
 - [Wikipedia — Letterpress printing (reference context)](https://en.wikipedia.org/wiki/Letterpress_printing)
 
 <p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>

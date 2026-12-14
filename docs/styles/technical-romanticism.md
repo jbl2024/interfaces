@@ -147,6 +147,7 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
+- [MIT Libraries — Engraving the Plates, Diderot’s Encyclopédie](https://libraries.mit.edu/exhibits/diderots-encyclopedia-exhibit-preview/engraving-the-plates/)
 - [Wikipedia — Technical writing (reference context)](https://en.wikipedia.org/wiki/Technical_writing)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

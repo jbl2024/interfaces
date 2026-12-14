@@ -1,8 +1,10 @@
-A contemporary software interpretation. The page is an assembly of voices. Rough-edged headline strips, photocopy-like rules and type contrasts interrupt the page.
+A train delay looks like a last-minute intervention on a photocopied page. Rough strips, halftone pictures and handwritten-looking marks divide a bulletin into scraps.
 
 ## Origins & context {#origins-context-1}
 
-An assembled page can make the presence of different voices visible. Headline strips and sharply contrasting type treatments create that assembly here. Paragraphs and controls remain clean enough to read, rather than inheriting the damage of a photocopy.
+The [Museum of Youth Culture](https://www.museumofyouthculture.com/punk/) places Mark Perry’s *Sniffin’ Glue*, published in 1976 and 1977, alongside independent record releases in its account of British punk. People writing about a scene could also make and circulate its news. The [Dwayne Dixon collection at Duke](https://guides.library.duke.edu/zines/collections) preserves another part of that practice in zines from hardcore and punk music communities.
+
+In [Pulse](../showroom/pulse-punk-zine.html), a red note about the train appears to have been added to an already assembled sheet. Hide the notice and look at the material left behind. The register still has to work when the most emphatic scrap disappears.
 
 ## Philosophy {#philosophy-2}
 
@@ -35,6 +37,8 @@ Collage can interrupt scanning unless one readable order survives underneath it.
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [Museum of Youth Culture — Punk and Anarchy in the UK](https://www.museumofyouthculture.com/punk/)
+- [Duke University Libraries — Zine Collections, Dwayne Dixon collection](https://guides.library.duke.edu/zines/collections)
 - [Wikipedia — Zine (reference context)](https://en.wikipedia.org/wiki/Zine)
 
 <p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>

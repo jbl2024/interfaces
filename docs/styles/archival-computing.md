@@ -146,6 +146,7 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
+- [Society of American Archivists — Dictionary of Archives Terminology, original order](https://dictionary.archivists.org/entry/original-order.html)
 - [Wikipedia — Archival science (reference context)](https://en.wikipedia.org/wiki/Archival_science)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

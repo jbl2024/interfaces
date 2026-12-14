@@ -2,7 +2,9 @@ An original Interfaces study. Public information can be clear and optimistic. Ro
 
 ## Origins & context {#origins-context-1}
 
-Civic Futurism imagines public information as clear, shared and optimistic. Route-like numbering and a stable reading rail connect the available tasks. The study does not invent a city transport network or imply an operational public service.
+For Britain’s motorway signs, Jock Kinneir and Margaret Calvert often made the sign a diagram of the approaching junction. The [Design Museum](https://designmuseum.org/designers/jock-kinneir-and-margaret-calvert) describes how the designers propped signs against trees in Hyde Park to test the distance at which a driver could read them.
+
+The reading distance in our study is much shorter. The useful question is how early someone can recognise the next choice. The blue rail puts the available stops in view before the reader enters a section. The numbers identify parts of the page, with no implied transport service.
 
 ## Philosophy {#philosophy-2}
 
@@ -35,6 +37,7 @@ Wayfinding cues become misleading if their destinations are not stable.
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [Design Museum — Jock Kinneir and Margaret Calvert](https://designmuseum.org/designers/jock-kinneir-and-margaret-calvert)
 - [Wikipedia — Wayfinding (reference context)](https://en.wikipedia.org/wiki/Wayfinding)
 
 <p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>

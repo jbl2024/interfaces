@@ -145,6 +145,7 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
+- [Letterpress Commons — Impression](https://letterpresscommons.com/impression/)
 - [Wikipedia — Letterpress printing (reference context)](https://en.wikipedia.org/wiki/Letterpress_printing)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

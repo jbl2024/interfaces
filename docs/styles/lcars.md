@@ -9,7 +9,7 @@
 
 Continuous coloured navigation structures, labelled functional zones and technical readouts.
 
-A contemporary software interpretation. Navigation is a continuous structure. Broad coloured elbows and a continuous side rail connect the available tasks.
+A long coloured rail turns the corner of the screen and becomes a row of destinations. This study adapts the graphic logic of Star Trek control panels to ordinary browser navigation.
 
 Continuous bands can connect navigation and content without a conventional menu bar. Here coloured elbows terminate in genuine labelled section links. The forms refer to a fictional interface tradition while the tasks remain ordinary browser operations.
 
@@ -150,6 +150,7 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
+- [Ars Technica — Chris Foresman interviews Michael Okuda and the Star Trek production team](https://arstechnica.com/gadgets/2016/09/how-star-trek-artists-imagined-the-ipad-23-years-ago/)
 - [Wikipedia — LCARS (reference context)](https://en.wikipedia.org/wiki/LCARS)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

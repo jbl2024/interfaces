@@ -135,6 +135,8 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
+- [Consumer Aesthetics Research Institute — Frutiger Aero](https://cari.institute/aesthetics/frutiger-aero)
+- [Microsoft — Desktop Window Manager, Blur Behind Overview](https://learn.microsoft.com/en-us/windows/win32/dwm/blur-ovw)
 - [Wikipedia — Frutiger Aero (reference context)](https://en.wikipedia.org/wiki/Frutiger_Aero)
 
 Supplied SVG/CSS provenance is recorded in `assets/frutiger-aero/provenance.json`. References supply context; no external fonts or historical screen assets are required.

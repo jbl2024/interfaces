@@ -2,7 +2,9 @@ A contemporary software interpretation. Keep the record and its context together
 
 ## Origins & context {#origins-context-1}
 
-A record gains usefulness from the context supplied alongside it. Here fixture identifiers, cream slips and a separate inspection column keep supplied metadata close to each title. No accession history or institutional stamp is invented.
+A finding aid describes material at more than one scale. In its [guide to navigating finding aids](https://guides.loc.gov/finding-aids/navigating), the Library of Congress shows readers how to locate a collection, check its identifier and work through its contents. A description of a collection can be useful before anyone opens an individual item.
+
+Our six bibliographic records make a much smaller problem. The register stays beside the inspection slip so a reader can compare the selected title with its neighbours. The short identifiers are local to the example. They are not accession numbers issued by an archive.
 
 ## Philosophy {#philosophy-2}
 
@@ -35,6 +37,7 @@ Paper styling can imply authority; the fictional nature of the collection must r
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [Library of Congress — Navigating Finding Aids](https://guides.loc.gov/finding-aids/navigating)
 - [Wikipedia — Archival science (reference context)](https://en.wikipedia.org/wiki/Archival_science)
 
 <p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>

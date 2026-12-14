@@ -145,6 +145,7 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
+- [GOV.UK Design System — Notification banner, use and limitations](https://design-system.service.gov.uk/components/notification-banner/)
 - [Wikipedia — Information design (reference context)](https://en.wikipedia.org/wiki/Information_design)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

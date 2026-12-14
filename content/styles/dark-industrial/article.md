@@ -2,7 +2,9 @@ A contemporary software interpretation. Dense operations need clear boundaries. 
 
 ## Origins & context {#origins-context-1}
 
-A professional tool can use dark service bays to separate operational groups. Fine steel-like rules and one warm accent organise a dense reading field here. The equipment vocabulary does not imply a live monitoring connection.
+[IBM’s Carbon Design System](https://www.carbondesignsystem.com/building-blocks/foundations/color/overview) documents a useful reversal in its dark themes. Successive layers become lighter as they rise above the background. The difference between two nearby greys can therefore describe which surface sits inside another without spending a strong colour on every division.
+
+Our service display reserves its accent for a condition that deserves attention. With the travel notice hidden, the boundaries between status, weather and energy still have to carry the structure of the panel.
 
 ## Philosophy {#philosophy-2}
 
@@ -35,6 +37,7 @@ A dark setting needs enough separation between adjacent surfaces and controls.
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [IBM Carbon Design System — Colour and layer tokens](https://www.carbondesignsystem.com/building-blocks/foundations/color/overview)
 - [Wikipedia — Control panel (engineering) (reference context)](https://en.wikipedia.org/wiki/Control_panel_(engineering))
 
 <p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>

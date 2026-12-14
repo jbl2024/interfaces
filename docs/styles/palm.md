@@ -9,7 +9,7 @@
 
 Compact monochrome screens, simple forms and task-focused handheld navigation.
 
-A contemporary software interpretation. One compact task at a time. A narrow olive display uses underlined headings, ruled entries and small category controls.
+A compact organiser gives one task the width of the screen. The order of the next few lines matters as much as the controls themselves.
 
 A handheld organiser emphasises a compact task sequence and direct category selection. Here ruled entries and a narrow reading surface retain that focus. The screen reference does not impose stylus-sized targets or a simulated handwriting area.
 
@@ -145,6 +145,7 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
+- [Computer History Museum — 1996 timeline, Palm Pilot is introduced](https://www.computerhistory.org/timeline/1996/)
 - [Wikipedia — Palm OS (reference context)](https://en.wikipedia.org/wiki/Palm_OS)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

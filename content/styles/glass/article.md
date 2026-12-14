@@ -2,7 +2,9 @@ A contemporary software interpretation. Layers remain visible through their fram
 
 ## Origins & context {#origins-context-1}
 
-Translucent framing can reveal that work areas occupy different layers. Essential text stays on an opaque surface, so understanding does not depend on blur support. The effect belongs to the surrounding frame rather than the data itself.
+[HYPE4](https://hype4.academy/tools/glassmorphism-generator) uses the term glassmorphism to group interface treatments that resemble frosted glass. The name covers effects that platform designers describe more precisely. [Microsoft’s Acrylic documentation](https://learn.microsoft.com/en-us/windows/apps/design/style/acrylic) describes both the attraction of a translucent material and the circumstances in which it disappears. In Windows High Contrast mode the user’s chosen background colour takes its place. The example is especially useful because it forces the designer to account for a missing visual effect.
+
+Our glass study gives translucency to the outer frame. Reading surfaces stay opaque. When the colour behind the inspector changes, the words on the selected record should still have a predictable background.
 
 ## Philosophy {#philosophy-2}
 
@@ -35,6 +37,8 @@ Layering becomes ambiguous when too many translucent surfaces overlap.
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [HYPE4 — Glassmorphism generator and account of the term](https://hype4.academy/tools/glassmorphism-generator)
+- [Microsoft — Acrylic material, transparency and fallbacks](https://learn.microsoft.com/en-us/windows/apps/design/style/acrylic)
 - [Wikipedia — Glassmorphism (reference context)](https://en.wikipedia.org/wiki/Glassmorphism)
 
 <p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>

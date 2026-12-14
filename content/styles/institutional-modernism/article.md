@@ -2,7 +2,9 @@ An original Interfaces study. Software as public infrastructure. A numbered publ
 
 ## Origins & context {#origins-context-1}
 
-Public information systems offer a model in which consistency is a service to the reader. This original study combines numbered routes and stable blue information bands. The interface behaves as a shared reference rather than a personalised dashboard.
+Standards Manual credits Massimo Vignelli and Bob Noorda of Unimark with the 1970 [New York City Transit Authority Graphics Standards Manual](https://standardsmanual.com/pages/about). A manual for a network has a different audience from a sign in a station. It must help people making the next sign keep a promise made by the last one.
+
+In this original study the promise is a repeated position for a route number and its heading. Move from Pulse to Archive and look for the first place to act. The subjects have changed from household readings to books, but the rail should still tell you how to begin.
 
 ## Philosophy {#philosophy-2}
 
@@ -35,6 +37,7 @@ Institutional order can feel complete even when the dataset is deliberately smal
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [Standards Manual — Publication history, New York City Transit Authority Graphics Standards Manual](https://standardsmanual.com/pages/about)
 - [Wikipedia — Wayfinding (reference context)](https://en.wikipedia.org/wiki/Wayfinding)
 
 <p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>

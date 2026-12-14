@@ -2,7 +2,9 @@ An original Interfaces study. Software as a precision instrument. A machined dar
 
 ## Origins & context {#origins-context-1}
 
-Mechanical Digitalism makes the interface a precision control surface. Measurement wells and key banks occupy different material regions. The apparatus is legible through grouping, not through an accumulation of decorative screws and knobs.
+The Science Museum Group holds a cylindrical [Curta Type 2 calculator](https://collection.sciencemuseumgroup.org.uk/objects/co8406386/curta-type-2-cylindrical-calculator) made in Liechtenstein in 1959, complete with operating manuals. The [Computer History Museum](https://www.computerhistory.org/revolution/calculators/1/49/206) records an unusual constituency for the hand-cranked calculator. Sports car rally crews continued to use it after electronic alternatives appeared.
+
+Our experiment takes a question from the object. Which parts should the hand seek out and which should the eye return to after an operation? Pulse groups its keys separately from the inset readings. The cursor operates ordinary controls, and the visitor never has to turn a simulated crank.
 
 ## Philosophy {#philosophy-2}
 
@@ -35,6 +37,8 @@ A precision-machine appearance must not imply capabilities beyond the shared fix
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [Science Museum Group — Curta Type 2 cylindrical calculator, 1959](https://collection.sciencemuseumgroup.org.uk/objects/co8406386/curta-type-2-cylindrical-calculator)
+- [Computer History Museum — Curta Calculator](https://www.computerhistory.org/revolution/calculators/1/49/206)
 - [Wikipedia — Control panel (engineering) (reference context)](https://en.wikipedia.org/wiki/Control_panel_(engineering))
 
 <p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>

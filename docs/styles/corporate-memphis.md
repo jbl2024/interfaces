@@ -145,6 +145,8 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
+- [WIRED — Why does every advert look the same? Blame Corporate Memphis](https://www.wired.com/story/corporate-memphis-design-tech/)
+- [BUCK — Facebook Alegria, project account](https://buck.co/work/facebook-alegria)
 - [Wikipedia — Corporate Memphis (reference context)](https://en.wikipedia.org/wiki/Corporate_Memphis)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

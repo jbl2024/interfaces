@@ -147,6 +147,7 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
+- [Vitra Design Museum — Memphis, exhibition notes (PDF)](https://www.design-museum.de/fileadmin/user_upload/Downloads/Presseseite/Pressetexte/VDM-Memphis-Press-release-EN.pdf)
 - [Wikipedia — Maximalism (reference context)](https://en.wikipedia.org/wiki/Maximalism)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

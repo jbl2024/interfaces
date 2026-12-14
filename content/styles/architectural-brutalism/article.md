@@ -2,7 +2,9 @@ A contemporary software interpretation. Weight comes from structure. Deep monoch
 
 ## Origins & context {#origins-context-1}
 
-Monumental structure offers a different model from colourful Neo-Brutalism. Repeated bays and deep monochrome divisions give information a sense of mass. The interpretation translates scale and repetition rather than painting a concrete texture onto ordinary cards.
+At London’s Barbican Centre, opened in 1982, the foyer columns expose the texture left by hammering reinforced concrete by hand. The [centre’s account of the foyers](https://www.barbican.org.uk/exhibition-guides/barbican-renewal-jan-feb-2025-public-consultation) draws attention to a smaller, smoother detail beside them, the brass handrails. The distinction between something that carries weight and something you touch is useful on a screen.
+
+Our Archive gives the register a heavy outline. A title inside it needs a much lighter touch. Making each title as massive as the frame would obscure the difference between the room and the things in it.
 
 ## Philosophy {#philosophy-2}
 
@@ -35,6 +37,7 @@ Heavy rules can crowd controls and need to become simpler when the layout stacks
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [Barbican Centre — Renewal consultation, foyer materials and construction](https://www.barbican.org.uk/exhibition-guides/barbican-renewal-jan-feb-2025-public-consultation)
 - [Wikipedia — Brutalist architecture (reference context)](https://en.wikipedia.org/wiki/Brutalist_architecture)
 
 <p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>

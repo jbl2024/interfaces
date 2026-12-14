@@ -2,7 +2,9 @@ A contemporary software interpretation. A gentle interface can still be explicit
 
 ## Origins & context {#origins-context-1}
 
-Soft UI is an overlapping descriptive label rather than a separate historical lineage from Neumorphism. This version emphasises generous spacing and mild edge relief instead of a dense bank of embossed keys. The contrast is operational as well as visual.
+Soft UI is a loose description of a surface treatment. A practical limit comes from the [W3C’s explanation of non-text contrast](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast). A decorative edge and an edge needed to identify an input have different responsibilities. A designer can soften the first far more freely than the second.
+
+Our Pulse study leaves space around a few controls and hides supplementary readings behind a disclosure. Try finding that disclosure before reading the figures. Its label must remain easy to locate even where a pale edge all but disappears.
 
 ## Philosophy {#philosophy-2}
 
@@ -35,6 +37,7 @@ Gentleness cannot compensate for unclear labels or weak control boundaries.
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [W3C Web Accessibility Initiative — Understanding Non-text Contrast](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast)
 - [Wikipedia — Neumorphism (reference context)](https://en.wikipedia.org/wiki/Neumorphism)
 
 <p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>

@@ -2,7 +2,9 @@ A contemporary software interpretation. Expose the service structure. Functional
 
 ## Origins & context {#origins-context-1}
 
-Exposing service structure can make an interface easier to inspect. Here labelled rails divide system status from measurement branches. The connections describe the organisation of the interface, not a fictional network topology.
+A visitor to the [Centre Pompidou](https://www.centrepompidou.fr/en/centre-pompidou-is-transforming-itself/an-iconic-architecture) in Paris can read part of the building from the street. Blue identifies air, yellow electricity and green water. Red traces the movement of people, including the route of the escalators. The building’s own account explains why two pipes of similar shape can have quite different visual weight.
+
+Pulse borrows the idea of exposing services. Before following a reading into its own bay, the reader encounters the condition of the systems that surround it. The colours on this page are local conventions. The building’s pipe code stays in Paris.
 
 ## Philosophy {#philosophy-2}
 
@@ -35,6 +37,7 @@ Too many exposed boundaries can obscure the reading hierarchy they were meant to
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [Centre Pompidou — An iconic architecture, the building’s colour code](https://www.centrepompidou.fr/en/centre-pompidou-is-transforming-itself/an-iconic-architecture)
 - [Wikipedia — High-tech architecture (reference context)](https://en.wikipedia.org/wiki/High-tech_architecture)
 
 <p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>

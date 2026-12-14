@@ -2,7 +2,9 @@ A contemporary software interpretation. Many signals require a strong hierarchy.
 
 ## Origins & context {#origins-context-1}
 
-A layered information field needs unusually clear hierarchy. Strong headline scale and contrasting blocks give the reader a route through density. The interface remains still, avoiding animated signals that would make every item compete for attention.
+For a useful comparison outside software, consider the [Vitra Design Museum’s account of Memphis](https://www.design-museum.de/fileadmin/user_upload/Downloads/Presseseite/Pressetexte/VDM-Memphis-Press-release-EN.pdf). Pattern and clashing colour let neighbouring objects compete for attention. In a room a visitor can walk closer to one object. On a small screen, the same competition can make a command disappear.
+
+This study gives the loudest type to a reading or a story and sets the reference notes at a much smaller scale. The test is whether the eye can travel back from that small print to the active command. The museum example is a visual comparison, not a proposed history of digital maximalism.
 
 ## Philosophy {#philosophy-2}
 
@@ -35,6 +37,7 @@ Visual density can exceed information density and produce fatigue without adding
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [Vitra Design Museum — Memphis, exhibition notes (PDF)](https://www.design-museum.de/fileadmin/user_upload/Downloads/Presseseite/Pressetexte/VDM-Memphis-Press-release-EN.pdf)
 - [Wikipedia — Maximalism (reference context)](https://en.wikipedia.org/wiki/Maximalism)
 
 <p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>

@@ -2,7 +2,9 @@ A contemporary software interpretation of a neighbourhood almanac: cream paper, 
 
 ## Origins & context {#origins-context-1}
 
-An ecological metaphor can organise information as a connected local system. Warm reading fields and branching section rules link weather, energy and shared status. The sample values remain fictional and carry no claim of measured sustainability.
+For the [anthology Solarpunk](https://www.world-weaver-press.com/store/p3/Solarpunk%3A_Ecological_and_Fantastical_Stories_in_a_Sustainable_World.html), Brazilian editor Gerson Lodi-Ribeiro asked writers to consider what changes for people when the sources of energy change. Fábio Fernandes translated the collection from Portuguese. Its contributors came from Brazil and Portugal. A related publishing project, [Climate Imagination](https://mitpress.mit.edu/9780262553667/climate-imagination/) from MIT Press, brings fiction, essays and images together around the prospects of particular communities.
+
+The small district in our almanac gives the electricity graph some neighbours. Weather, consumption and transport appear within walking distance of one another on the page. The picture invites a reader to connect those observations. The fictional readings cannot tell us whether the district is sustainable.
 
 ## Philosophy {#philosophy-2}
 
@@ -35,6 +37,8 @@ The illustration needs room to breathe; narrow screens stack the almanac while k
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [World Weaver Press — Solarpunk, edited by Gerson Lodi-Ribeiro](https://www.world-weaver-press.com/store/p3/Solarpunk%3A_Ecological_and_Fantastical_Stories_in_a_Sustainable_World.html)
+- [MIT Press — Climate Imagination, a comparison in climate fiction](https://mitpress.mit.edu/9780262553667/climate-imagination/)
 - [Wikipedia — Solarpunk (reference context)](https://en.wikipedia.org/wiki/Solarpunk)
 
 <p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>

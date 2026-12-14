@@ -2,7 +2,9 @@ A contemporary software interpretation. Shape replaces simulated material. Solid
 
 ## Origins & context {#origins-context-1}
 
-Abstraction can distinguish tasks without simulating physical material. Solid fields and clear boundaries do the work here that bevels and texture do elsewhere. Labels and selected states remain explicit even when depth is absent.
+[Nielsen Norman Group](https://www.nngroup.com/articles/flat-ui-less-attention-cause-uncertainty/) compared versions of interfaces with different visual clues to clickability. In its eye-tracking study, weaker clues made it harder for participants to tell where to act. A flat surface can still give a very strong clue through a label, a boundary or a consistent position.
+
+In Archive, try to distinguish the title that opens a record from the details printed beneath it. If the two read as equivalent lines of text until the pointer arrives, the design has removed one distinction too many.
 
 ## Philosophy {#philosophy-2}
 
@@ -35,6 +37,7 @@ Flat surfaces need deliberate hierarchy to avoid making labels and controls look
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [Nielsen Norman Group — Flat UI Elements Attract Less Attention and Cause Uncertainty](https://www.nngroup.com/articles/flat-ui-less-attention-cause-uncertainty/)
 - [Wikipedia — Flat design (reference context)](https://en.wikipedia.org/wiki/Flat_design)
 
 <p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>

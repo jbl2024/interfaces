@@ -145,6 +145,8 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
+- [Consumer Aesthetics Research Institute — Attribution guidelines, Y2K research](https://cari.institute/attribution-guidelines)
+- [Apple — Apple Ships 5 Millionth iMac, 2001](https://www.apple.com/newsroom/2001/04/19Apple-Ships-5-Millionth-iMac/)
 - [Wikipedia — Y2K aesthetic (reference context)](https://en.wikipedia.org/wiki/Y2K_aesthetic)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

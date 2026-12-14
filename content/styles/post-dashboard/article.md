@@ -2,7 +2,9 @@ An original Interfaces study. Relevance can change the entire composition. An ac
 
 ## Origins & context {#origins-context-1}
 
-Post-Dashboard tests a hierarchy that responds to visible information. Showing the travel notice moves systems ahead of weather and energy; hiding it restores the ordinary reading order. Nothing is received from a live service, and the same controls remain available.
+The GOV.UK Design System warns that people can overlook [notification banners](https://design-system.service.gov.uk/components/notification-banner/) and recommends using them sparingly. That observation suggests a different experiment. What if the arrival of important information changed the order of the page itself?
+
+Show the travel notice in Pulse. Systems moves ahead of weather and energy. Hide it and the earlier order returns. This change is our proposal, with a cost the reader can test directly. Bringing the delay to the front also displaces a reading that a regular visitor may expect to find in a familiar place.
 
 ## Philosophy {#philosophy-2}
 
@@ -35,6 +37,7 @@ A changing hierarchy needs reliable focus and must not remove secondary tasks.
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [GOV.UK Design System — Notification banner, use and limitations](https://design-system.service.gov.uk/components/notification-banner/)
 - [Wikipedia — Information design (reference context)](https://en.wikipedia.org/wiki/Information_design)
 
 <p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>

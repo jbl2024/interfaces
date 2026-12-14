@@ -136,6 +136,8 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
+- [World Weaver Press — Solarpunk, edited by Gerson Lodi-Ribeiro](https://www.world-weaver-press.com/store/p3/Solarpunk%3A_Ecological_and_Fantastical_Stories_in_a_Sustainable_World.html)
+- [MIT Press — Climate Imagination, a comparison in climate fiction](https://mitpress.mit.edu/9780262553667/climate-imagination/)
 - [Wikipedia — Solarpunk (reference context)](https://en.wikipedia.org/wiki/Solarpunk)
 
 The supplied SVG and CSS are recorded in `assets/solarpunk/provenance.json`; no external fonts or historical screen assets are required. References supply context.

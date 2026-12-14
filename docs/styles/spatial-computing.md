@@ -145,6 +145,7 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
+- [Apple — Principles of spatial design, WWDC 2023](https://developer.apple.com/videos/play/wwdc2023/10072/)
 - [Wikipedia — Spatial computing (reference context)](https://en.wikipedia.org/wiki/Spatial_computing)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

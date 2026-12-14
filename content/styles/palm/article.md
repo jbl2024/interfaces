@@ -1,8 +1,10 @@
-A contemporary software interpretation. One compact task at a time. A narrow olive display uses underlined headings, ruled entries and small category controls.
+A compact organiser gives one task the width of the screen. The order of the next few lines matters as much as the controls themselves.
 
 ## Origins & context {#origins-context-1}
 
-A handheld organiser emphasises a compact task sequence and direct category selection. Here ruled entries and a narrow reading surface retain that focus. The screen reference does not impose stylus-sized targets or a simulated handwriting area.
+The [Computer History Museum’s account of the 1996 Palm Pilot](https://www.computerhistory.org/timeline/1996/) describes two ways information entered the organiser. A person could write using the Graffiti gesture system or synchronise with a computer through a serial connection. The little screen was one place in a larger routine of recording and retrieving information.
+
+In this interpretation the browser supplies text entry. The constraint worth keeping is the short distance between finding an item and reading it. In Archive a selected record appears directly below the query, ahead of the remaining titles in the column.
 
 ## Philosophy {#philosophy-2}
 
@@ -35,6 +37,7 @@ A narrow container must expand naturally for long titles and larger text setting
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [Computer History Museum — 1996 timeline, Palm Pilot is introduced](https://www.computerhistory.org/timeline/1996/)
 - [Wikipedia — Palm OS (reference context)](https://en.wikipedia.org/wiki/Palm_OS)
 
 <p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>

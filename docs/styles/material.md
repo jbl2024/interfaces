@@ -146,6 +146,7 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
+- [Google — Material Design 1, Buttons](https://m1.material.io/components/buttons.html)
 - [Wikipedia — Material Design (reference context)](https://en.wikipedia.org/wiki/Material_Design)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

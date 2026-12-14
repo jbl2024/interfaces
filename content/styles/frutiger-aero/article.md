@@ -1,8 +1,10 @@
-A contemporary software interpretation. Blue skies, sun flare, grass and a water sheen surround translucent glass panels and glossy gel controls; an original leaf sprig frames the scene.
+A bright landscape lies behind a household display of glassy controls, water and sky. The scene links the weather outside to the services inside.
 
 ## Origins & context {#origins-context-1}
 
-The environmental frame connects household readings to an imagined surrounding world. A supplied SVG landscape and glossy framing surround the weather and opaque workspace. This contemporary interpretation uses the optimistic consumer-software vocabulary without importing stock nature photography.
+The [Consumer Aesthetics Research Institute](https://cari.institute/aesthetics/frutiger-aero) places the popularity of Frutiger Aero roughly between 2005 and 2013. Its catalogue brings together unlikely neighbours, from close photographs of grass to glossy, transparent surfaces. One part of that look has a precise engineering history. [Microsoft’s documentation for the Desktop Window Manager](https://learn.microsoft.com/en-us/windows/win32/dwm/blur-ovw) describes how Windows Vista could blur what lay behind the frame of a window. Even the availability of the effect depended on the edition and configuration of Windows.
+
+That documentation accounts for a treatment of glass. The landscape, water and bright sky in our neighbourhood display belong to a wider visual interpretation. Look at the humidity orb in Pulse. It gives a number a place in the scene while the electricity plot needs a steadier background for comparison.
 
 ## Philosophy {#philosophy-2}
 
@@ -35,6 +37,8 @@ Gloss and environmental imagery can overwhelm small readings if every surface de
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [Consumer Aesthetics Research Institute — Frutiger Aero](https://cari.institute/aesthetics/frutiger-aero)
+- [Microsoft — Desktop Window Manager, Blur Behind Overview](https://learn.microsoft.com/en-us/windows/win32/dwm/blur-ovw)
 - [Wikipedia — Frutiger Aero (reference context)](https://en.wikipedia.org/wiki/Frutiger_Aero)
 
 <p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>

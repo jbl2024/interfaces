@@ -2,7 +2,9 @@ A contemporary software interpretation. The office machine has a human scale. An
 
 ## Origins & context {#origins-context-1}
 
-This contemporary interpretation separates operator controls from printed output. Amber moulded surfaces hold green selection keys; cream paper carries readings, records and stories. The machine metaphor groups real tasks without simulating a printer.
+The Valentine portable typewriter has two dates in the museum record. [MoMA](https://www.moma.org/collection/works/4576) credits Ettore Sottsass and Perry King and dates the design to 1968. [London’s Design Museum](https://designmuseum.org/designers/ettore-sottsass) discusses the red plastic machine under 1969. Both place a conspicuous object in the middle of an ordinary job, putting words on paper.
+
+Our Olivetti study separates the machine from what comes out of it. Look at the weather keys in Pulse, then at the energy report. The keys belong to the operator. The report could leave the desk and still make sense.
 
 ## Philosophy {#philosophy-2}
 
@@ -35,6 +37,8 @@ A machine metaphor can become cumbersome when search and selection need many con
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [MoMA — Ettore Sottsass and Perry King, Valentine Portable Typewriter](https://www.moma.org/collection/works/4576)
+- [Design Museum — Ettore Sottsass and Olivetti](https://designmuseum.org/designers/ettore-sottsass)
 - [Wikipedia — Olivetti (reference context)](https://en.wikipedia.org/wiki/Olivetti)
 
 <p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>

@@ -1,12 +1,14 @@
-An original Interfaces study. Typography is the interaction material. Large actionable titles and aligned textual readouts establish hierarchy without pictorial widgets.
+A title can name a document and open it. This original Interfaces study asks how scale, alignment and wording can make both roles clear.
 
 ## Origins & context {#origins-context-1}
 
-Typographic Computing makes scale, alignment and actionable text the primary interface material. Large readings coexist with smaller commands rather than pictorial widgets. A title can be an action while remaining recognisable as a button or link.
+A heading and a link can contain exactly the same words while asking different things of the reader. The [GOV.UK Design System](https://design-system.service.gov.uk/styles/headings/) explains how heading levels and visual sizes establish a hierarchy. The [Home Office manual](https://design.homeoffice.gov.uk/accessibility/standard/operable) asks whether the wording of a link makes sense when someone encounters it outside the paragraph.
+
+Our study combines those demands in the title of a story. A large headline helps someone scanning the edition decide what matters. The same words must identify what will open when the reader reaches the control by keyboard. A row of identical Read more labels would throw that information away.
 
 ## Philosophy {#philosophy-2}
 
-Typography is the interaction material. Links and buttons retain visible focus and recognisable action labels.
+Let the words a reader recognises in the index become the control that opens the document. Preserve the full title when it wraps.
 
 ## Visual grammar {#visual-grammar-3}
 
@@ -35,6 +37,8 @@ Expressive text must wrap naturally and preserve readable paragraphs.
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [Home Office Design Manual — Operable, guidance on link text](https://design.homeoffice.gov.uk/accessibility/standard/operable)
+- [GOV.UK Design System — Headings and type hierarchy](https://design-system.service.gov.uk/styles/headings/)
 - [Wikipedia — Typography (reference context)](https://en.wikipedia.org/wiki/Typography)
 
 <p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>

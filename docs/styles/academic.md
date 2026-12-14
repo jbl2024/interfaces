@@ -145,6 +145,7 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
+- [MLA Style Center — Works-Cited-List Entries](https://style.mla.org/works-cited/citations-by-format/)
 - [Wikipedia — Academic publishing (reference context)](https://en.wikipedia.org/wiki/Academic_publishing)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.
