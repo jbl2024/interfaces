@@ -15,38 +15,24 @@ Atari TOS combined Digital Research’s GEM interface with the ST operating envi
 
 ## Design tokens
 
-Single source of truth: the custom-property block `.atari-st` in `assets/studies.css`. Components must consume these variables, not hardcoded values.
+The dedicated sheet in `src/styles/atari-st/style.css` is published as `assets/atari-st.css` after the shared styles. It scopes the GEM desktop to this style and keeps publication navigation outside the window.
 
 | Token | Value | Role |
 |---|---|---|
-| `--accent` | `#111` | Accent: selection, primary actions, emphasis |
-| `--bg` | `#21845d` | Page background |
-| `--edge` | `#111` | Borders, rules, separators |
-| `--fg` | `#111` | Primary text and foreground |
-| `--focus` | `#000077` | Keyboard focus ring colour |
-| `--font` | `'IBM Plex Sans', Arial, Helvetica, sans-serif` | Body font stack |
-| `--font-display` | `'Pixelify Sans', Arial, Helvetica, sans-serif` | Display / heading font stack |
-| `--on-accent` | `#fff` | Text/icon colour on accent fills |
-| `--surface` | `#fff` | Panel / raised surface |
-
-**Palette:** `#21845d`, `#111111`, `#111111`, `#ffffff`
+| `--ink` | `#111111` | Type, outlines and selected keys |
+| `--paper` | `#ffffff` | Window and menu surfaces |
+| `--green` | `#00a05b` | Stippled desktop |
+| `--red` | `#bd1818` | Alert and focus indicators |
 
 ## Typography
 
-- **Body:** `--font` = `'IBM Plex Sans', Arial, Helvetica, sans-serif`
-- **Display/headings:** `--font-display` = `'Pixelify Sans', Arial, Helvetica, sans-serif`
-- Base sizes: finished specimens `16px/1.55`; individual reading surfaces retain style-specific measures (see `assets/specimen.css` / `assets/studies.css` `body` rules).
-- Faces are self-hosted WOFF2 (latin subset) under `assets/fonts/`, declared in `assets/fonts/fonts.css`; licences and provenance are in each family directory and `docs/fonts.md`. No font is fetched from the network at runtime.
+PulseRaster is the bitmap-inspired WOFF2 embedded in the supplied `pulse-atari-st-gem.html`. The same embedded data serves all five pages with Courier New and monospace fallbacks. It is an interpretation, not a ROM font.
 
 ## Layout and composition
 
-**Collection finishing pass (8 December 2026):** green desk, white directory windows, fine black rules. The canonical finishing rules live in `assets/refinements.css`, linked after the existing specimen styles. The reference app has a working twelve-section index, numbered component headings and explicit reset. Shared fixture actions remain in `assets/apps.js`; the publication shell is unaffected.
+The dedicated `gem` renderer keeps the screen menu above a stippled desktop. File closes, reopens or resets the document. View jumps to sections, including all twelve examples in the Design System. Options changes window width. The program icon reopens a closed window even at narrow widths. Escape dismisses an open menu.
 
-- Composition profile: `gem` (entry `atari-st` in `assets/study-profiles.js`).
-- Base container: `.study .wrap` — `max-width:1180px;padding:clamp(16px,3vw,40px)` (mobile `padding:16px` under 520px).
-- Style-specific container rules: `.atari-st .study-heading{background:#fff;border:2px solid #111;padding:18px 22px;max-width:none}`; `.atari-st .article-list{display:block;max-width:75ch;margin:auto}`
-- Style-specific grids: `.atari-st .gem-desktop{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:26px;align-items:start}`
-- Finishing breakpoints: 1050px, 800px and 650px in `assets/refinements.css`; reference modules reflow to two columns and then one. Original application breakpoints remain in the base stylesheets. Narrow layouts preserve native controls and complete text.
+At 850px and below the program icon yields its column to the document. At 620px the Pulse panels stack. The chart and total use the shared twelve readings for both periods. Weekly readings are illustrative.
 
 ## Components
 
@@ -65,10 +51,10 @@ All specimens implement the same twelve component categories (shared markup in `
 - **Disclosure** (`accordion`)
 - **Search** (`search`)
 
-- Per-component styling lives in `assets/specimen.css` / `assets/studies.css` under the `.atari-st` scope.
+- Per-component styling lives in `src/styles/atari-st/style.css` under the `.atari-st` scope.
 - Verify any component visually on the Design System page: `showroom/system-atari-st.html`.
 
-Use the same native control contracts as the other specimens: labelled inputs, explicit pressed states, a real dialog, observable progress, sortable rows and resettable notices. The composition class `composition-gem` describes a layout vocabulary, not a required DOM template. Canonical styling is in `assets/studies.css`; application composition is in `assets/apps.js`.
+Use the same native control contracts as the other specimens: labelled inputs, explicit pressed states, a real dialog, observable progress, sortable rows and resettable notices. The composition class `composition-gem` describes a layout vocabulary, not a required DOM template. The style directory contains the dedicated renderer and stylesheet.
 
 ## States and feedback
 
@@ -78,7 +64,7 @@ Use the same native control contracts as the other specimens: labelled inputs, e
 
 ## Colour variants (dark/light)
 
-This style defines a **single dark colour scheme** (tokens above). No `prefers-color-scheme` switching is implemented in the specimens; do not add a dark/light variant without an explicit project decision. The publication shell around specimens stays monochrome and is not themed per style.
+This style defines a **single light colour scheme** (tokens above). No `prefers-color-scheme` switching is implemented in the specimens; do not add a dark/light variant without an explicit project decision. The publication shell around specimens stays monochrome and is not themed per style.
 
 ## Motion
 
@@ -93,7 +79,7 @@ This style defines a **single dark colour scheme** (tokens above). No `prefers-c
 
 ## Principles
 
-An outlined desktop of directories and information windows. The command strip contains real section destinations. A record title opens its information pane with one activation; keyboard access is equivalent. Windows are named regions, without fake close boxes, resize handles or disk icons.
+An outlined desktop of directories and information windows. The command strip contains real section destinations. A record title opens its information pane with one activation; keyboard access is equivalent. The square title-bar control closes the window. Its program icon reopens it, and the diamond switches between normal and expanded widths.
 
 ## Visual grammar
 
@@ -101,7 +87,7 @@ Use a green desktop, fine stipple, white window interiors, black single-pixel-st
 
 ## Interaction
 
-The command strip contains real section destinations. A record title opens its information pane with one activation; keyboard access is equivalent. Windows are named regions, without fake close boxes, resize handles or disk icons.
+The command strip contains real section destinations. A record title opens its information pane with one activation; keyboard access is equivalent. The square title-bar control closes the window. Its program icon reopens it, and the diamond switches between normal and expanded widths.
 
 ## Do and do not
 
@@ -113,7 +99,7 @@ The command strip contains real section destinations. A record title opens its i
 
 ## Application translations
 
-Pulse groups weather and energy in a reading window beside system information. Archive presents a compact directory list and a persistent information window. The Daily uses a broad, plain reading window beneath its query controls.
+Pulse places weather and service status above a full-width consumption chart. Archive pairs a directory with a record inspector. The Daily keeps edition filters beside the headlines or open story. The Design System lists its numbered examples in the View menu.
 
 The Design System page (`showroom/system-atari-st.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
@@ -149,4 +135,4 @@ Subjective editorial assessments of these software interpretations (0–100), no
 - [Wikipedia — GEM (desktop environment)](https://en.wikipedia.org/wiki/GEM_(desktop_environment))
 - [Centre for Computing History — GEM on the Atari ST](https://www.computinghistory.org.uk/det/12441/GEM%20on%20the%20Atari%20ST/)
 
-All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.
+The program icon, title controls, rain symbol and stipple patterns adapt the supplied HTML example. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

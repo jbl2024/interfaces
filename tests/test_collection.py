@@ -144,7 +144,11 @@ class CollectionTests(unittest.TestCase):
         self.assertTrue((ROOT / 'assets/fonts/README.md').is_file())
         for style in CATALOG['styles']:
             self.assertIn('fonts', style)
-            self.assertIn(style['fonts']['body'] or 'system', ['system'] + re.findall(r"font-family:'([^']+)'", fonts_css) + ['VT323'])
+            if style['id'] == 'atari-st':
+                self.assertEqual(style['fonts']['body'], 'PulseRaster')
+                self.assertIn('font-family:PulseRaster;src:url(data:font/woff2;base64,', OUTPUTS['assets/atari-st.css'])
+            else:
+                self.assertIn(style['fonts']['body'] or 'system', ['system'] + re.findall(r"font-family:'([^']+)'", fonts_css) + ['VT323'])
             page_src = (ROOT / f'showroom/pulse-{style["id"]}.html').read_text()
             self.assertIn('../assets/fonts/fonts.css', page_src)
         # Monograph live-specimen frames are scroll-free.

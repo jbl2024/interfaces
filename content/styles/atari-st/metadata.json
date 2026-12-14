@@ -1,16 +1,16 @@
 {
   "id": "atari-st",
-  "cardDescription": "Outlined desktop windows and directory navigation.",
+  "cardDescription": "A green desktop with patterned title bars and pull-down menus.",
   "name": "Atari ST / GEM",
   "family": "Digital archaeology",
   "kind": "Interface paradigm",
   "era": "1980s Atari TOS and GEM reference",
   "date": 0,
-  "tag": "Monochrome desktop conventions, outlined windows and directory-oriented navigation",
+  "tag": "A stippled green desktop, a screen-wide menu bar and white windows with patterned title strips",
   "colors": [
-    "#21845d",
+    "#00a05b",
     "#111111",
-    "#111111",
+    "#bd1818",
     "#ffffff"
   ],
   "density": "High",
@@ -28,8 +28,8 @@
   },
   "composition": "gem",
   "fonts": {
-    "body": "IBM Plex Sans",
-    "display": "Pixelify Sans",
+    "body": "PulseRaster",
+    "display": "PulseRaster",
     "mono": null
   },
   "guidance": [
@@ -46,6 +46,6 @@
       "Require a mouse double-click or preserve a fixed screen resolution."
     ]
   ],
-  "revision": "2026-12-08",
+  "revision": "2026-12-14",
   "aliases": "GEM TOS Atari ST monochrome desktop"
 }

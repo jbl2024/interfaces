@@ -97,15 +97,16 @@ are covered by the unicode-range. Licenses, upstream URLs, font versions and fil
 | Spatial Computing | Space Grotesk, IBM Plex Sans | IBM Plex Sans | Space Grotesk | — |
 | Deconstructivism | Space Grotesk, Barlow Condensed | Space Grotesk | Barlow Condensed | — |
 | Borland / Turbo Vision | IBM Plex Mono, VT323 | IBM Plex Mono | VT323 | IBM Plex Mono |
-| Atari ST / GEM | Pixelify Sans, IBM Plex Sans | IBM Plex Sans | Pixelify Sans | — |
+| Atari ST / GEM | Supplied embedded WOFF2 | PulseRaster | PulseRaster | — |
 | Windows 3.1 | Arimo, IBM Plex Mono | Arimo | — | IBM Plex Mono |
 
 Roboto Flex (§7.56) is substituted by Roboto; Open Sans (§7.55) by Lato; Noto Serif (§7.24) by the
 system serif; Web Brutalism keeps system fonts per §7.54; Amiga Workbench substitutes the system
-monospace stack (Courier New) for its §7 suggestion — Pixelify Sans stays bundled for Classic Macintosh
-and Atari ST, and Topaz is not bundled because its licence is unconfirmed. Substitutions are documented
+monospace stack (Courier New) for its §7 suggestion — Pixelify Sans stays bundled for Classic Macintosh, and Topaz is not bundled because its licence is unconfirmed. Substitutions are documented
 here rather than silently shipped.
 
 Nosedive-inspired Pastel uses the user-supplied system stack (Helvetica Neue / Clear Sans / Arial), without new embedded font assets. Availability and weight rendering depend on installed fonts; no episode typeface fidelity is claimed.
 
 Her follows the supplied Lato / Avenir Next / Helvetica Neue / Arial stack. Lato Light 300 is self-hosted in `assets/fonts/lato/lato-300.ttf` and loaded only by `assets/her.css`; existing local 400/700 faces provide body and emphasis. Source: `https://fonts.gstatic.com/s/lato/v25/S6u9w4BMUTPHh7USew8.ttf` (v25), retrieved 8 December 2026; SHA-256 `28c4399152f47d2699fd28e8f4021cbd897a80b07d5a4b9c74edd96532e212a6`. SIL OFL 1.1 is included in `assets/fonts/lato/OFL.txt`. No programme typeface fidelity is claimed.
+
+PulseRaster comes from the user-supplied `pulse-atari-st-gem.html`. The WOFF2 is embedded unchanged in the Atari ST stylesheet for local use. The example identifies it as an original bitmap-inspired design. No separate font licence was supplied.

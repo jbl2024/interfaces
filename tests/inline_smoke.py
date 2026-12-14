@@ -215,6 +215,18 @@ with sync_playwright() as p:
     page.on('pageerror', lambda e: errors.append(str(e)))
 
     for s in STYLES:
+        if s == 'atari-st':
+            page.goto(base + '/showroom/component-atari-st.html?component=input')
+            field = page.locator('.demo-form input')
+            field.fill('Ada Lovelace')
+            page.locator('.full-box').press('Enter')
+            page.locator('.close-box').press('Enter')
+            assert page.locator('.window').is_hidden()
+            page.locator('.desktop-icon').press('Enter')
+            assert field.input_value() == 'Ada Lovelace'
+            page.locator('.window-status button').click()
+            assert field.input_value() == ''
+            assert page.locator('.full-box').get_attribute('aria-pressed') == 'false'
         pulse_journey(page, s)
         archive_journey(page, s)
         daily_journey(page, s)
