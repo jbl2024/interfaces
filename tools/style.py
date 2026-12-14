@@ -173,7 +173,7 @@ def indexes(stage, meta, catalog):
                 updated = re.sub(r'Full index \(\d+ styles\)', f'Full index ({size} styles)', updated)
                 text = text.replace(block, updated)
         elif path.name == 'timeline.html':
-            row = (f'<article class="timeline-row"><span class="meta">{escape(meta["era"])}</span>'
+            row = (f'<article class="timeline-row" id="style-{key}"><span class="meta">{escape(meta["era"])}</span>'
                    f'<div><p class="meta">{escape(meta["kind"])}</p><h2>{link}</h2><p>{tag}</p></div></article>')
             text = insert(text, '<main ', '</main>', row)
         elif path.name == 'specimens.html':

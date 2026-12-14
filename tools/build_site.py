@@ -147,7 +147,10 @@ def render(root, templates, meta, source, apps, number):
     day = date.fromisoformat(meta['revision'])
     return templates['monograph'].substitute(
         fields, number=f'{number:02}',
-        family_query=quote_plus(meta['family']), collections=escape(', '.join(meta['collections'])),
+        family_query=quote_plus(meta['family']), kind_query=quote_plus(meta['kind']),
+        collections=', '.join(
+            f'<a href="../styles.html?collection={quote_plus(name)}">{escape(name)}</a>'
+            for name in meta['collections']),
         revision=f'{day.day} {day:%B %Y}', plates=''.join(plates),
         contents=contents, article=body, palette=palette)
 

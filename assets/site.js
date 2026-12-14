@@ -32,8 +32,13 @@ if ($('style-grid')) {
   const cards = [...$('style-grid').querySelectorAll(':scope > article[data-style]')];
   const groupHeadings = [...$('style-grid').querySelectorAll(':scope > [data-collection-heading]')];
   const dnaKeys = ['structure', 'ornament', 'density', 'material', 'expression', 'geometry', 'colour'];
-  const ids = ['style-search', 'family', 'density', 'collection', ...dnaKeys.map(k => 'dna-' + k), 'style-sort'];
-  const defaults = { 'style-search': '', family: 'All', density: 'All', collection: 'All', 'style-sort': 'curated' };
+  const kind = $('kind');
+  for (const value of [...new Set(styles.map(s => s.kind))].sort()) {
+    kind.add(new Option(value, value));
+  }
+  kind.parentElement.hidden = false;
+  const ids = ['style-search', 'family', 'kind', 'density', 'collection', ...dnaKeys.map(k => 'dna-' + k), 'style-sort'];
+  const defaults = { 'style-search': '', family: 'All', kind: 'All', density: 'All', collection: 'All', 'style-sort': 'curated' };
   dnaKeys.forEach(k => defaults['dna-' + k] = 'all');
   const urlKey = id => id === 'style-search' ? 'q' : id === 'style-sort' ? 'sort' : id;
   const readParams = () => { const p = P(); const v = {}; ids.forEach(id => { const el = $(id); if (!el) return; const raw = p.get(urlKey(id)); if (el.tagName === 'SELECT') pick(id, raw, defaults[id]); else el.value = raw || ''; }); return v; };
@@ -44,6 +49,7 @@ if ($('style-grid')) {
     cards.forEach((el, i) => {
       const s = byId.get(el.dataset.style) || styles[i];
       const matches = el.dataset.search.toLowerCase().includes(term)
+        && (kind.value === 'All' || kind.value === s.kind)
         && (family === 'All' || family === s.family)
         && (density === 'All' || density === s.density)
         && (collection === 'All' || (s.collections || [s.collection]).includes(collection))
@@ -63,7 +69,7 @@ if ($('style-grid')) {
   function advancedSummary() {
     const det = $('advanced-filters'), sum = $('advanced-summary');
     if (!det || !sum) return;
-    const advanced = ['density', ...dnaKeys.map(k => 'dna-' + k)];
+    const advanced = ['kind', 'density', ...dnaKeys.map(k => 'dna-' + k)];
     const active = advanced.filter(id => $(id) && $(id).value !== defaults[id]).length;
     sum.textContent = active ? `Advanced filters (${active} active)` : 'Advanced filters';
     if (active) det.open = true;

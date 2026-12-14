@@ -601,3 +601,11 @@ Environment: macOS arm64, node v26, uv-locked Python, Playwright Chromium 1259 (
 ## Design System side spacing — 14 December 2026
 
 Measured visible text clearance and horizontal overflow in Chrome on all 85 embedded Design System pages at 390, 768 and 1440px. Swiss, Neo-Brutalism and Terminal had text at the viewport edge. Skeuomorphism had 5px clearance. After restoring their existing wrap class, all four had at least 16px of text clearance and no horizontal overflow at those widths. Checked headings, twelve component sections, Tab focus and screenshots on these four. Reviewed the four regenerated canonical previews. On standalone dist pages at 390 and 1440px, checked navigation presence and section targets and pressed Enter on Continue and reset. The 75 unit tests passed. No full comparison replay or other browser engines tested in this pass.
+
+## Swiss monograph links — 14 December 2026
+
+Chrome with JavaScript disabled at 390px and 1440px showed no horizontal overflow on the built Swiss page. Confirmed five links in the historical paragraph and four specimen links in Digital translation. All 75 unit tests passed.
+
+## Monograph metadata navigation — 14 December 2026
+
+All 76 unit tests passed, including generated destinations and unique timeline anchors for every style. In Chrome at 1440px and 390px, captured all 85 metadata blocks, checked for overflowing values and confirmed every catalogue filter value was available. On Swiss, verified hover, keyboard activation, touch underlines, timeline target, filtered cards, return context, clear and history restoration under a subdirectory. Other browsers were not tested.

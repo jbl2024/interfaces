@@ -25,7 +25,7 @@ window.InterfacesRoutes = (() => {
      and unknown keys. Returns a site-root-relative path or null. */
   const RETURN_ROUTES = {
     'showroom.html': ['app', 'collection', 'q', 'view', 'style', 'viewport'],
-    'styles.html': ['q', 'family', 'density', 'collection', 'sort', 'style',
+    'styles.html': ['q', 'family', 'kind', 'density', 'collection', 'sort', 'style',
       'dna-structure', 'dna-ornament', 'dna-density', 'dna-material', 'dna-expression', 'dna-geometry', 'dna-colour']
   };
   function sanitizeReturn(value) {

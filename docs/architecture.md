@@ -231,3 +231,7 @@ The build adds `type`, `styleId` and, for specimens, `applicationId` to search r
 Search requires every query token and scores each token once, giving titles priority over aliases, metadata, descriptions and essay text. Counts precede filtering. All ranks each style by its strongest match, keeps Journal articles in a separate section and paginates the combined list in batches of 20. The other filters paginate individual records. Legacy component and reference links appear separately under Related references.
 
 Search URLs use `q`, `type` (style, application, design-system, article), `sort` (az, za or newest, oldest for articles) and `page`. Default values are omitted. Typing replaces the URL, explicit actions push a new entry, and history traversal restores controls without writing to history.
+
+## Monograph metadata navigation
+
+The classification, family and individual collection values link to the catalogue using `kind`, `family` and `collection`. The Classification select in Advanced filters takes its options from catalogue metadata. Catalogue filtering requires JavaScript. Without it, readers can still browse the complete catalogue. Period / inspiration links to the static `timeline.html#style-<id>` row. Revision is informational. The separate back link retains the original browsing context.

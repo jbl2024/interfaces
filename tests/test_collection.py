@@ -5,7 +5,7 @@ import json
 import re
 from pathlib import Path
 import unittest
-from urllib.parse import unquote, urlsplit
+from urllib.parse import quote_plus, unquote, urlsplit
 import xml.etree.ElementTree as ET
 
 from tools import build_site, make_sitemap
@@ -48,6 +48,20 @@ class CollectionTests(unittest.TestCase):
             main = next(attrs for tag, attrs in Elements(page).elements
                         if tag == 'main' and attrs.get('id') == 'app')
             self.assertIn('wrap', main.get('class', '').split(), style)
+
+    def test_metadata_destinations(self):
+        for style in CATALOG['styles']:
+            key = style['id']
+            mono = OUTPUTS[f'styles/{key}.html']
+            meta = mono.split('class="mono-meta">')[1].split('</dl>')[0]
+            links = [attrs['href'] for tag, attrs in Elements(meta).elements if tag == 'a']
+            self.assertEqual(links, [
+                '../styles.html?kind=' + quote_plus(style['kind']),
+                '../timeline.html#style-' + key,
+                '../styles.html?family=' + quote_plus(style['family']),
+                *('../styles.html?collection=' + quote_plus(c) for c in style['collections']),
+            ], key)
+            self.assertEqual(OUTPUTS['timeline.html'].count(f'id="style-{key}"'), 1)
 
     def test_inventory_and_profiles(self):
         styles = CATALOG['styles']
