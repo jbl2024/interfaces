@@ -1,12 +1,12 @@
 {
   "id": "amiga",
-  "cardDescription": "Workbench screen bar, striped window titlebars, desktop icons and orange selection.",
+  "cardDescription": "Striped windows and labelled drawers on a blue desktop.",
   "name": "Amiga Workbench",
   "family": "Digital archaeology",
   "kind": "Interface paradigm",
   "era": "Workbench 1.x colour-interface reference",
   "date": 0,
-  "tag": "Blue Workbench desktop with striped window titlebars, gadgets and desktop icons",
+  "tag": "Striped title bars divide a blue desktop into working windows, with orange highlights for selection",
   "colors": [
     "#0055aa",
     "#ffffff",
@@ -46,6 +46,6 @@
       "Present this software translation as a historical reconstruction or an emulation."
     ]
   ],
-  "revision": "2026-12-08",
-  "aliases": "Commodore Workbench blue orange drawers"
+  "revision": "2026-12-14",
+  "aliases": "Commodore Workbench 1.3 Intuition AmigaOS blue orange drawers"
 }

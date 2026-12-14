@@ -625,3 +625,7 @@ Chrome at 390px and 1440px with 2× pixel density confirmed the SVG centre match
 ## Atari ST / GEM desktop and article — 14 December 2026
 
 Adapted the supplied pulse-atari-st-gem.html. Chrome checks on all five pages at 320, 390, 768, 900 and 1440px covered menu destinations, Escape, width toggle, closing and reopening with Enter, reset and retention of a typed name. Verified twelve week bars and the notice toggle. Captured narrow and wide screenshots and regenerated all four canonical previews. The targeted Atari inline smoke run passed application tasks, twelve component demos and unit synchronisation with Swiss. On the built monograph with JavaScript disabled, Chrome showed ten section headings, 21 article links and no horizontal overflow at 390 and 1440px. Verified both comparison URL parameters. All 76 unit tests passed. Other browser engines and the complete cross-style matrix were not tested.
+
+## Amiga Workbench article — 14 December 2026
+
+Chrome at 390px and 1440px with JavaScript disabled showed ten headings, twenty article links, both guide page fragments and no horizontal overflow. With JavaScript enabled, checked Energy and Weather drawer navigation, the Week control and opening an Archive record in Information. All 76 unit tests passed.
