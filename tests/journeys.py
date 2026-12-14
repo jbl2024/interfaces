@@ -134,7 +134,11 @@ def main():
         assert '85 of 85 styles' in page.locator('#sheet-count').inner_text()
 
         # Journey D — search alias -> monograph; monograph back link with return context.
+        page.goto(base + '/search.html')
+        page.keyboard.type('Amiga')
+        assert page.locator('#global-search').input_value() == 'Amiga'
         page.goto(base + '/search.html?q=Giscardpunk')
+        assert page.locator('#global-search:focus').input_value() == 'Giscardpunk'
         assert page.locator('#search-results article').count() > 0
         page.goto(base + '/styles.html?q=swiss')
         card = page.locator('#style-grid article:not([hidden]) a').first

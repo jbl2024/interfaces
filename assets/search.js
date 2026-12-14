@@ -264,4 +264,5 @@
   });
   window.addEventListener('popstate', () => update(readURL()));
   update(readURL(), 'replace');
+  input.focus({ preventScroll: true });
 })();
