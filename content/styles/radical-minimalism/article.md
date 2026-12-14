@@ -20,7 +20,9 @@ Keep search, status and reset visible; reduction cannot remove capabilities.
 
 ## Digital translation {#digital-translation-5}
 
-Pulse shows its main reading before a native disclosure containing secondary readings. Archive places record inspection before the collection. The Daily uses a single measured reading column.
+[Pulse](../showroom/pulse-radical-minimalism.html) shows its main reading before a native disclosure containing secondary readings. [Archive](../showroom/archive-radical-minimalism.html) places record inspection before the collection. [The Daily](../showroom/daily-radical-minimalism.html) uses a single measured reading column.
+
+In the [Design System](../showroom/system-radical-minimalism.html), compare the visible and expanded states of the disclosure. What clue remains when the text is hidden?
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -32,8 +34,8 @@ Discoverability can become the hidden cost of visual reduction.
 
 ## Related languages {#related-languages-9}
 
-- [Neo-Brutalism](brutal.html) — editorial comparison.
-- [Web Brutalism](web-brutalism.html) — editorial comparison.
+- [Neo-Brutalism](brutal.html) — [find the reading that receives the most space](../laboratory.html?app=pulse&left=radical-minimalism&right=brutal).
+- [Web Brutalism](web-brutalism.html) — [locate the secondary controls](../laboratory.html?app=pulse&left=radical-minimalism&right=web-brutalism).
 
 ## References & further reading {#references-amp-further-reading-10}
 

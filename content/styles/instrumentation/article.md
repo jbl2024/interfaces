@@ -20,7 +20,9 @@ Every warning includes text and every state can be reset.
 
 ## Digital translation {#digital-translation-5}
 
-Pulse separates an instrument readout from a measurement and status bank. Archive places query keys beside a recessed results well. The Daily separates selection controls from its reading display.
+[Pulse](../showroom/pulse-instrumentation.html) separates an instrument readout from a measurement and status bank. [Archive](../showroom/archive-instrumentation.html) places query keys beside a recessed results well. [The Daily](../showroom/daily-instrumentation.html) separates selection controls from its reading display.
+
+The [Design System](../showroom/system-instrumentation.html) progress control offers two ways to judge the same value. Estimate it from the bar, then read the percentage.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -32,8 +34,8 @@ Instrument density is useful only while labels remain large enough to scan.
 
 ## Related languages {#related-languages-9}
 
-- [Skeuomorphism](skeuo.html) — editorial comparison.
-- [Braun Functionalism](braun.html) — editorial comparison.
+- [Skeuomorphism](skeuo.html) — [compare how each reading is calibrated](../laboratory.html?app=pulse&left=instrumentation&right=skeuo).
+- [Braun Functionalism](braun.html) — [change units and find the selected control](../laboratory.html?app=pulse&left=instrumentation&right=braun).
 
 ## References & further reading {#references-amp-further-reading-10}
 

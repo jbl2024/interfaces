@@ -20,7 +20,9 @@ Keep ornament in the margins rather than weaving it through body text.
 
 ## Digital translation {#digital-translation-5}
 
-Pulse is a sequence of chapter-like sections. Archive becomes a linked reference page. The Daily uses a book-like reading measure without simulated pagination.
+[Pulse](../showroom/pulse-arts-crafts.html) is a sequence of chapter-like sections. [Archive](../showroom/archive-arts-crafts.html) becomes a linked reference page. [The Daily](../showroom/daily-arts-crafts.html) uses a book-like reading measure without simulated pagination.
+
+Open the disclosure in the [Design System](../showroom/system-arts-crafts.html) and see how the text below it moves, as it would when an editor inserts another paragraph.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -32,8 +34,8 @@ Detailed borders become visual noise if they compete with small labels.
 
 ## Related languages {#related-languages-9}
 
-- [Newspaper Editorial](editorial.html) — editorial comparison.
-- [Academic Publishing](academic.html) — editorial comparison.
+- [Newspaper Editorial](editorial.html) — [compare the opening of a story](../laboratory.html?app=daily&left=arts-crafts&right=editorial).
+- [Academic Publishing](academic.html) — [follow the section headings into the article](../laboratory.html?app=daily&left=arts-crafts&right=academic).
 
 ## References & further reading {#references-amp-further-reading-10}
 

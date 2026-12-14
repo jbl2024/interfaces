@@ -2,7 +2,7 @@ An original interpretation of the soft, pristine pastel world of Black Mirror’
 
 ## Origins & context {#origins-context-1}
 
-In WePresent’s interviews with the episode’s designers, Erica McEwan connects its pastel interface palette to the production design of Joel Collins and James Foster and the direction of Joe Wright. Collins describes soft, matte technology. Those comments inform this interpretation; the layouts, graphics and controls here are original browser designs, not reproductions of the programme’s screens.
+In [WePresent’s interviews](https://wepresent.wetransfer.com/stories/designing-fictional-ui-for-tv-and-film) with the episode’s designers, Erica McEwan connects its pastel interface palette to the production design of Joel Collins and James Foster and the direction of Joe Wright. In [an interview with Pushing Pixels](https://www.pushing-pixels.org/2017/02/22/production-design-of-black-mirror-interview-with-joel-collins.html), Collins describes soft, matte technology. Those comments inform this interpretation; the layouts, graphics and controls here are original browser designs, not reproductions of the programme’s screens.
 
 ## Philosophy {#philosophy-2}
 
@@ -18,7 +18,7 @@ Use labelled native controls, underlined selected states and clear textual feedb
 
 ## Digital translation {#digital-translation-5}
 
-Pulse places weather and services in a left column beside energy, below a fictional household profile and section links. The Daily is a clear personal edition with author initials and a prominent lead. Archive puts search beside a ruled reading list and a persistent inspection sheet. The Design System uses a two-column control reference with a real section index.
+[Pulse](../showroom/pulse-nosedive.html) places weather and services in a left column beside energy, below a fictional household profile and section links. [The Daily](../showroom/daily-nosedive.html) is a clear personal edition with author initials and a prominent lead. [Archive](../showroom/archive-nosedive.html) puts search beside a ruled reading list and a persistent inspection sheet. The [Design System](../showroom/system-nosedive.html) uses a two-column control reference with a real section index.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -36,8 +36,8 @@ Pastels need dark reading text and visible boundaries. Large circles must yield 
 
 ## Related languages {#related-languages-10}
 
-- [Soft UI](soft-ui.html) — nearest surface contrast.
-- [Corporate Dystopian](corporate-dystopian.html) — administrative restraint contrasted with pastel friendliness.
+- [Soft UI](soft-ui.html) — [compare the treatment of the travel warning](../laboratory.html?app=pulse&left=nosedive&right=soft-ui).
+- [Corporate Dystopian](corporate-dystopian.html) — [follow a selection from the list to its detail view](../laboratory.html?app=archive&left=nosedive&right=corporate-dystopian).
 
 ## References & further reading {#references-amp-further-reading-11}
 

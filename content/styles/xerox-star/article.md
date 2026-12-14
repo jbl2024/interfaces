@@ -20,7 +20,9 @@ Document-shaped buttons open records; decoration is never a fake file action.
 
 ## Digital translation {#digital-translation-5}
 
-Pulse becomes a set of labelled sheets with shared contents. Archive separates selectable documents from a reading pane. The Daily treats the edition as a collection of document objects.
+[Pulse](../showroom/pulse-xerox-star.html) becomes a set of labelled sheets with shared contents. [Archive](../showroom/archive-xerox-star.html) separates selectable documents from a reading pane. [The Daily](../showroom/daily-xerox-star.html) treats the edition as a collection of document objects.
+
+The confirmation dialog in the [Design System](../showroom/system-xerox-star.html) asks about a record. Read the question before deciding which object the command concerns.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -32,8 +34,8 @@ The object metaphor must remain usable without dragging or spatial memory.
 
 ## Related languages {#related-languages-9}
 
-- [Terminal UI](terminal.html) — editorial comparison.
-- [Classic Macintosh](macintosh.html) — editorial comparison.
+- [Terminal UI](terminal.html) — [compare how a document becomes the active object](../laboratory.html?app=archive&left=xerox-star&right=terminal).
+- [Classic Macintosh](macintosh.html) — [follow a document from list to inspector](../laboratory.html?app=archive&left=xerox-star&right=macintosh).
 
 ## References & further reading {#references-amp-further-reading-10}
 

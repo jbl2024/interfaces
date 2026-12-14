@@ -20,7 +20,9 @@ Circular framing cannot crop essential text at narrow widths.
 
 ## Digital translation {#digital-translation-5}
 
-Pulse centres the weather reading and places secondary readings beside it. Archive gives the record a distinct work area. The Daily uses geometric framing without circular text or clipped content.
+[Pulse](../showroom/pulse-space-age.html) centres the weather reading and places secondary readings beside it. [Archive](../showroom/archive-space-age.html) gives the record a distinct work area. [The Daily](../showroom/daily-space-age.html) uses geometric framing without circular text or clipped content.
+
+Adjust the progress control in the [Design System](../showroom/system-space-age.html). Compare its straight track with the rounded enclosure around the main reading.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -32,8 +34,8 @@ A pod-shaped enclosure needs a plain stacked fallback on narrow screens.
 
 ## Related languages {#related-languages-9}
 
-- [Giscardpunk](retro.html) — editorial comparison.
-- [Cassette Futurism](cassette.html) — editorial comparison.
+- [Giscardpunk](retro.html) — [compare the shape of the temperature display](../laboratory.html?app=pulse&left=space-age&right=retro).
+- [Cassette Futurism](cassette.html) — [look at the space separating the readings](../laboratory.html?app=pulse&left=space-age&right=cassette).
 
 ## References & further reading {#references-amp-further-reading-10}
 

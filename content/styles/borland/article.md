@@ -2,7 +2,7 @@ A Borland-inspired text interface: a stippled blue desktop, numbered windows, gr
 
 ## Origins & context {#origins-context-1}
 
-Borland’s Turbo Vision organised character interfaces around a desktop, menus, windows, dialogs and a status line. This interpretation translates that architecture into a browser reading workspace and a separate query or inspection dialog. It is not a compiler, code editor or DOS emulator.
+[Borland’s Turbo Vision](https://bitsavers.org/pdf/borland/Turbo_Vision_Version_2.0_Programming_Guide_1992.pdf) organised character interfaces around a desktop, menus, windows, dialogs and a status line. This interpretation translates that architecture into a browser reading workspace and a separate query or inspection dialog. It is not a compiler, code editor or DOS emulator.
 
 ## Philosophy {#philosophy-2}
 
@@ -18,7 +18,7 @@ The Window menu and status line link to each numbered pane. Tab moves between co
 
 ## Digital translation {#digital-translation-5}
 
-Pulse puts weather, energy, systems and a session log in four windows. Archive places the query above the results and record inspector. The Daily pairs a bulletin with a reading list. Design System gives each control group its own window.
+[Pulse](../showroom/pulse-borland.html) puts weather, energy, systems and a session log in four windows. [Archive](../showroom/archive-borland.html) places the query above the results and record inspector. [The Daily](../showroom/daily-borland.html) pairs a bulletin with a reading list. [Design System](../showroom/system-borland.html) gives each control group its own window.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -30,8 +30,8 @@ Historical character grids and exact keyboard bindings are not emulated. Long ti
 
 ## Related languages {#related-languages-9}
 
-- [MS-DOS TUI](msdos.html) — editorial comparison.
-- [Terminal UI](terminal.html) — editorial comparison.
+- [MS-DOS TUI](msdos.html) — [compare the search prompt and results](../laboratory.html?app=archive&left=borland&right=msdos).
+- [Terminal UI](terminal.html) — [follow a selection into the record inspector](../laboratory.html?app=archive&left=borland&right=terminal).
 
 ## References & further reading {#references-amp-further-reading-10}
 

@@ -20,7 +20,7 @@ Use atomic motifs as framing, never fabricated scientific data.
 
 ## Digital translation {#digital-translation-5}
 
-Pulse sets the thermometer beside an energy register and a bank of service lamps. The Daily opens with a full-width lead above two columns. Archive sets the collection beside an inset inspector. The Design System fits the controls into twelve modules within the same enamel case.
+[Pulse](../showroom/pulse-atompunk.html) sets the thermometer beside an energy register and a bank of service lamps. [The Daily](../showroom/daily-atompunk.html) opens with a full-width lead above two columns. [Archive](../showroom/archive-atompunk.html) sets the collection beside an inset inspector. The [Design System](../showroom/system-atompunk.html) fits the controls into twelve modules within the same enamel case.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -32,8 +32,8 @@ Familiar fictional imagery can imply capabilities the application does not have.
 
 ## Related languages {#related-languages-9}
 
-- [Giscardpunk](retro.html) — editorial comparison.
-- [Cassette Futurism](cassette.html) — editorial comparison.
+- [Giscardpunk](retro.html) — [compare the temperature displays](../laboratory.html?app=pulse&left=atompunk&right=retro).
+- [Cassette Futurism](cassette.html) — [find the controls among the instrument panels](../laboratory.html?app=pulse&left=atompunk&right=cassette).
 
 ## References & further reading {#references-amp-further-reading-10}
 

@@ -20,7 +20,9 @@ Never draw a knob that suggests dragging when no such action exists.
 
 ## Digital translation {#digital-translation-5}
 
-Pulse separates an instrument readout from a measurement and status bank. Archive places query keys beside a recessed results well. The Daily separates selection controls from its reading display.
+[Pulse](../showroom/pulse-mechanical-digitalism.html) separates an instrument readout from a measurement and status bank. [Archive](../showroom/archive-mechanical-digitalism.html) places query keys beside a recessed results well. [The Daily](../showroom/daily-mechanical-digitalism.html) separates selection controls from its reading display.
+
+Move the [Design System](../showroom/system-mechanical-digitalism.html) slider a little at a time. Watch the continuous motion of the thumb turn into whole percentage points.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -32,8 +34,8 @@ A precision-machine appearance must not imply capabilities beyond the shared fix
 
 ## Related languages {#related-languages-9}
 
-- [Institutional Modernism](institutional-modernism.html) — editorial comparison.
-- [Scientific Rationalism](scientific-rationalism.html) — editorial comparison.
+- [Institutional Modernism](institutional-modernism.html) — [read the temperature and its unit together](../laboratory.html?app=pulse&left=mechanical-digitalism&right=institutional-modernism).
+- [Scientific Rationalism](scientific-rationalism.html) — [compare how a change of period affects the chart](../laboratory.html?app=pulse&left=mechanical-digitalism&right=scientific-rationalism).
 
 ## References & further reading {#references-amp-further-reading-10}
 

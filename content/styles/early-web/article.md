@@ -20,7 +20,9 @@ Use real fragment navigation rather than decorative menus.
 
 ## Digital translation {#digital-translation-5}
 
-Pulse uses a linked contents list and ordinary document sections. Archive links query, collection and record without extra chrome. The Daily links story headings from a contents margin.
+[Pulse](../showroom/pulse-early-web.html) uses a linked contents list and ordinary document sections. [Archive](../showroom/archive-early-web.html) links query, collection and record without extra chrome. [The Daily](../showroom/daily-early-web.html) links story headings from a contents margin.
+
+In the [Design System](../showroom/system-early-web.html), open the disclosure and watch the next heading move down the document.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -32,8 +34,8 @@ A long document still needs visible headings and a route back from detail.
 
 ## Related languages {#related-languages-9}
 
-- [Terminal UI](terminal.html) — editorial comparison.
-- [Xerox PARC / Star](xerox-star.html) — editorial comparison.
+- [Terminal UI](terminal.html) — [follow the links from query to results](../laboratory.html?app=archive&left=early-web&right=terminal).
+- [Xerox PARC / Star](xerox-star.html) — [compare the route from a title to its record](../laboratory.html?app=archive&left=early-web&right=xerox-star).
 
 ## References & further reading {#references-amp-further-reading-10}
 

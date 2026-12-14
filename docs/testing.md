@@ -672,3 +672,15 @@ The MIT licence link opened with Enter in Chrome at 320px and 1440px with JavaSc
 `make generate` and `make test` passed (79 tests). The feed tests parse all six XML documents, compare canonical entry IDs and content across formats, check publication dates and update ordering, and verify local article, image and specimen targets. The combined feed includes 85 monographs and four essays. Legacy redirects are excluded.
 
 `make test-browser` passed the desktop and mobile journeys, all 85 styles, laboratory synchronisation and embedded component checks. A separate local Chrome check served the build under /dist/ with JavaScript disabled at 390 and 1440 pixels. Captured the home, Journal, Collections, Swiss Style, Dark mode and Feeds pages. All six pages fit the viewport and exposed six alternate links. The Feeds page returned six successful XML requests. Tab and Enter opened the combined Atom feed. No production deployment or third-party reader was tested.
+
+## Ulm monograph links · 14 December 2026
+
+Checked the five historical destinations against the source pages, including the Lufthansa entry on page 80 of the HfG archive catalogue. At 390 and 1440 pixels in Chrome, the monograph and all four specimens fit the viewport. Captured each page, verified keyboard focus between inline citations and opened both Pulse comparisons with Ulm on the left and Bauhaus or Swiss Style on the right. The five inline historical links also appear in the references.
+
+## Collection-wide monograph links · 14 December 2026
+
+Compared all 85 Markdown articles with the previous revision. Existing bibliography entries and section anchors were retained. All four specimen destinations appear in each article body. The new regression check compares inline citations with the bibliography, allowing PDF page fragments, and checks application and style parameters for each related monograph. `make generate` and `make test` passed (80 tests).
+
+The Chromium release audit checked 529 local routes and recorded 680 specimen captures with zero findings. Separate Chrome checks captured 85 monographs at both 390 and 1440 pixels with JavaScript off, checked horizontal overflow and tabbed from the first inline source to the next link. With JavaScript enabled, all 175 article comparison links loaded the requested application and style pair, including two scenario links. These checks cover routing and focus, not every interaction or the accuracy of every historical claim.
+
+Of 222 distinct bibliography URLs, 150 returned HTTP 200 on direct automated requests, 18 returned 403 and 54 returned 429. Follow-up source lookups included indexed records for the Borland manual, the Library of Congress atlas and sheet, Hara Design Institute, Flat design and the Aesthetics Wiki. Direct access to all external destinations remains unconfirmed.

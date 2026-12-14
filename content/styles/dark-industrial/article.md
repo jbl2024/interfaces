@@ -20,7 +20,9 @@ Do not invent live monitoring, alarms or uptime figures.
 
 ## Digital translation {#digital-translation-5}
 
-Pulse exposes system status before the two measurement branches. Archive gives query and results their own framed bays. The Daily arranges the edition within an operational reading field.
+[Pulse](../showroom/pulse-dark-industrial.html) exposes system status before the two measurement branches. [Archive](../showroom/archive-dark-industrial.html) gives query and results their own framed bays. [The Daily](../showroom/daily-dark-industrial.html) arranges the edition within an operational reading field.
+
+The [Design System](../showroom/system-dark-industrial.html) places Operational and Delayed side by side. Read them first by colour and then by label.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -32,8 +34,8 @@ A dark setting needs enough separation between adjacent surfaces and controls.
 
 ## Related languages {#related-languages-9}
 
-- [Neo-Brutalism](brutal.html) — editorial comparison.
-- [Web Brutalism](web-brutalism.html) — editorial comparison.
+- [Neo-Brutalism](brutal.html) — [find the first sign of an interruption](../laboratory.html?app=pulse&left=dark-industrial&right=brutal).
+- [Web Brutalism](web-brutalism.html) — [compare the boundaries of the results area](../laboratory.html?app=archive&left=dark-industrial&right=web-brutalism).
 
 ## References & further reading {#references-amp-further-reading-10}
 

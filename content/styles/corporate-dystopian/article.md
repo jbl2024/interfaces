@@ -2,7 +2,7 @@ A contemporary fictional workstation interpretation. An ivory institutional hous
 
 ## Origins & context {#origins-context-1}
 
-The supplied study combines an original fictional department and seal with physical terminal materials. These are contemporary browser graphics, not production artwork or a historical reconstruction.
+How much can a desk tell you about the organisation that owns it? [The Credits’ account of the production design of *Severance*](https://www.motionpictures.org/2022/06/severance-production-designer-jeremy-hindle/) offers a comparison for this fictional office. We invented the department and its seal. The recessed screen and the separate bank of controls give the operator a place in that hierarchy.
 
 ## Philosophy {#philosophy-2}
 
@@ -18,7 +18,7 @@ Preserve user agency; no fake approvals, surveillance or deliberately blocked ac
 
 ## Digital translation {#digital-translation-5}
 
-Pulse displays environmental and electrical records with an exact interval matrix. Archive separates record query, index and inspection. The Daily uses an internal bulletin reader. The Design System is a numbered operator manual inside the same workstation.
+[Pulse](../showroom/pulse-corporate-dystopian.html) displays environmental and electrical records with an exact interval matrix. [Archive](../showroom/archive-corporate-dystopian.html) separates record query, index and inspection. [The Daily](../showroom/daily-corporate-dystopian.html) uses an internal bulletin reader. The [Design System](../showroom/system-corporate-dystopian.html) is a numbered operator manual inside the same workstation.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -30,8 +30,8 @@ An oppressive visual setting must never become an oppressive interaction contrac
 
 ## Related languages {#related-languages-9}
 
-- [Giscardpunk](retro.html) — editorial comparison.
-- [Cassette Futurism](cassette.html) — editorial comparison.
+- [Giscardpunk](retro.html) — [follow the search results into a record](../laboratory.html?app=archive&left=corporate-dystopian&right=retro).
+- [Cassette Futurism](cassette.html) — [locate the service delay on each console](../laboratory.html?app=pulse&left=corporate-dystopian&right=cassette).
 
 ## References & further reading {#references-amp-further-reading-10}
 

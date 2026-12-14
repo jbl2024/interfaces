@@ -20,7 +20,9 @@ Reordering follows explicit user state and keeps all tasks available.
 
 ## Digital translation {#digital-translation-5}
 
-Pulse changes its document order when the travel notice is shown or hidden. Archive places query, collection and inspection in a shared field. The Daily retains the complete edition and reading view.
+[Pulse](../showroom/pulse-post-dashboard.html) changes its document order when the travel notice is shown or hidden. [Archive](../showroom/archive-post-dashboard.html) places query, collection and inspection in a shared field. [The Daily](../showroom/daily-post-dashboard.html) retains the complete edition and reading view.
+
+Dismiss and restore the notice in the [Design System](../showroom/system-post-dashboard.html). See whether the space it leaves changes what you read next.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -32,8 +34,8 @@ A changing hierarchy needs reliable focus and must not remove secondary tasks.
 
 ## Related languages {#related-languages-9}
 
-- [Institutional Modernism](institutional-modernism.html) — editorial comparison.
-- [Scientific Rationalism](scientific-rationalism.html) — editorial comparison.
+- [Institutional Modernism](institutional-modernism.html) — [hide the travel notice and check what moves](../laboratory.html?app=pulse&left=post-dashboard&right=institutional-modernism).
+- [Scientific Rationalism](scientific-rationalism.html) — [compare what remains visible after dismissing the notice](../laboratory.html?app=pulse&left=post-dashboard&right=scientific-rationalism).
 
 ## References & further reading {#references-amp-further-reading-10}
 

@@ -20,7 +20,9 @@ Diagrams explain existing fixtures rather than inventing mechanisms or specifica
 
 ## Digital translation {#digital-translation-5}
 
-Pulse is a numbered reference document with a linked contents rail. Archive proceeds from query to index to record. The Daily places a contents-and-controls margin beside the text.
+[Pulse](../showroom/pulse-technical-romanticism.html) is a numbered reference document with a linked contents rail. [Archive](../showroom/archive-technical-romanticism.html) proceeds from query to index to record. [The Daily](../showroom/daily-technical-romanticism.html) places a contents-and-controls margin beside the text.
+
+Set the [Design System](../showroom/system-technical-romanticism.html) progress bar near halfway. Read the percentage to check your estimate from the graphic.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -32,8 +34,8 @@ Fine linework needs to remain subordinate to text and functional boundaries.
 
 ## Related languages {#related-languages-9}
 
-- [Institutional Modernism](institutional-modernism.html) — editorial comparison.
-- [Scientific Rationalism](scientific-rationalism.html) — editorial comparison.
+- [Institutional Modernism](institutional-modernism.html) — [compare the route to the energy controls](../laboratory.html?app=pulse&left=technical-romanticism&right=institutional-modernism).
+- [Scientific Rationalism](scientific-rationalism.html) — [compare the detail around the measuring scale](../laboratory.html?app=pulse&left=technical-romanticism&right=scientific-rationalism).
 
 ## References & further reading {#references-amp-further-reading-10}
 

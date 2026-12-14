@@ -20,7 +20,9 @@ Do not invent citations, peer review or scholarly authority for fictional record
 
 ## Digital translation {#digital-translation-5}
 
-Pulse has main readings and a status margin. Archive keeps records and metadata inspection adjacent. The Daily puts selection and contents into a narrow margin beside the article.
+[Pulse](../showroom/pulse-academic.html) has main readings and a status margin. [Archive](../showroom/archive-academic.html) keeps records and metadata inspection adjacent. [The Daily](../showroom/daily-academic.html) puts selection and contents into a narrow margin beside the article.
+
+Sort the table by year in the [Design System](../showroom/system-academic.html) and follow the dates down the right column.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -32,8 +34,8 @@ Marginal information needs a clear stacked position when a second column no long
 
 ## Related languages {#related-languages-9}
 
-- [Newspaper Editorial](editorial.html) — editorial comparison.
-- [Luxury Editorial](luxury-editorial.html) — editorial comparison.
+- [Newspaper Editorial](editorial.html) — [find the lead story and its section label](../laboratory.html?app=daily&left=academic&right=editorial).
+- [Luxury Editorial](luxury-editorial.html) — [compare the space given to a record’s date and title](../laboratory.html?app=archive&left=academic&right=luxury-editorial).
 
 ## References & further reading {#references-amp-further-reading-10}
 

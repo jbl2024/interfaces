@@ -6,9 +6,9 @@ Cartography encompasses many traditions of making and reading maps. Our referenc
 
 ### Historical references {#historical-references}
 
-In 1874 the US Census Office and Francis Amasa Walker published a *Statistical Atlas of the United States* drawing on the 1870 census. The Library of Congress copy brings maps of physical features together with charts of settlement. Look at the sheet comparing area, population and average density across successive censuses. A territory can occupy a great deal of space on the page and contain comparatively few people. Choosing which quantity to show changes the comparison.
+In 1874 the US Census Office and Francis Amasa Walker published a *Statistical Atlas of the United States* drawing on the 1870 census. The [Library of Congress copy](https://www.loc.gov/item/05019329/) brings maps of physical features together with charts of settlement. Look at the [sheet comparing area, population and average density](https://www.loc.gov/resource/g3701gm.gct00008/?sp=32) across successive censuses. A territory can occupy a great deal of space on the page and contain comparatively few people. Choosing which quantity to show changes the comparison.
 
-The US Geological Survey began its topographic mapping programme in 1884. Its archive of printed editions lets a reader return to the same ground at different dates. The modern US Topo symbol guide explains another way to make comparisons on a single sheet. Contours connect places of equal elevation. Where the interval is constant, a narrow gap between successive contours indicates a steeper slope.
+The US Geological Survey began its topographic mapping programme in 1884. Its [archive of printed editions](https://www.usgs.gov/programs/national-geospatial-program/historical-topographic-maps-preserving-past) lets a reader return to the same ground at different dates. The modern [US Topo symbol guide](https://www.usgs.gov/ngp-standards-and-specifications/us-topo-map-symbol-guide) explains another way to make comparisons on a single sheet. Contours connect places of equal elevation. Where the interval is constant, a narrow gap between successive contours indicates a steeper slope.
 
 ## Philosophy {#philosophy-2}
 
@@ -24,9 +24,9 @@ In Pulse the key explains the colours and the contents links take you to a secti
 
 ## Digital translation {#digital-translation-5}
 
-Pulse assigns blue to weather, ochre to energy and grey to systems. Archive reuses the first two tints for the collection and the inspector. Each application needs its own key because the meanings change.
+[Pulse](../showroom/pulse-cartographic.html) assigns blue to weather, ochre to energy and grey to systems. [Archive](../showroom/archive-cartographic.html) reuses the first two tints for the collection and the inspector. Each application needs its own key because the meanings change.
 
-The Daily drops the key altogether. A small outlined number identifies each story in the current list. Filtering changes that sequence, so the headline remains the reliable way to recognise a particular article. The Design System lays its demonstrations over a common grid, with an index for finding a control by name.
+[The Daily](../showroom/daily-cartographic.html) drops the key altogether. A small outlined number identifies each story in the current list. Filtering changes that sequence, so the headline remains the reliable way to recognise a particular article. The [Design System](../showroom/system-cartographic.html) lays its demonstrations over a common grid, with an index for finding a control by name.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -38,13 +38,14 @@ The tints help a reader return to the inspector after scanning the collection. P
 
 ## Related languages {#related-languages-9}
 
-- [Newspaper Editorial](editorial.html) — compare the significance of position when it signals editorial priority.
-- [Academic Publishing](academic.html) — compare the work done by a figure label and by a map key.
+- [Newspaper Editorial](editorial.html) — [compare the significance of position when it signals editorial priority](../laboratory.html?app=daily&left=cartographic&right=editorial).
+- [Academic Publishing](academic.html) — [compare the work done by a figure label and by a map key](../laboratory.html?app=pulse&left=cartographic&right=academic).
 
 ## References & further reading {#references-amp-further-reading-10}
 
 - [Library of Congress — US Census Office and Francis Amasa Walker, Statistical Atlas, 1874, sheet on settlement](https://www.loc.gov/resource/g3701gm.gct00008/?sp=32)
 - [US Geological Survey — Historical Topographic Map Collection, programme from 1884](https://www.usgs.gov/programs/national-geospatial-program/historical-topographic-maps-preserving-past)
 - [US Geological Survey — US Topo Map Symbol Guide](https://www.usgs.gov/ngp-standards-and-specifications/us-topo-map-symbol-guide)
+- [Library of Congress — *Statistical Atlas of the United States*, 1874, catalogue record](https://www.loc.gov/item/05019329/)
 
 <p class="note">These links lead to the atlas, historical map archive and current specifications. Image reuse has not been assessed. The specimen contains no scans or geographic data.</p>

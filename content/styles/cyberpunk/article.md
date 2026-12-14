@@ -20,7 +20,9 @@ Density must not conceal labels, focus or the source of a warning.
 
 ## Digital translation {#digital-translation-5}
 
-Pulse leads with system conditions rather than the largest number. Archive places the inspection brief beside the query and list. The Daily favours a lead story with secondary dispatches.
+[Pulse](../showroom/pulse-cyberpunk.html) leads with system conditions rather than the largest number. [Archive](../showroom/archive-cyberpunk.html) places the inspection brief beside the query and list. [The Daily](../showroom/daily-cyberpunk.html) favours a lead story with secondary dispatches.
+
+Dismiss the notice in the [Design System](../showroom/system-cyberpunk.html). Watch where the control for restoring it appears among the other signals.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -32,8 +34,8 @@ High visual pressure can fatigue reading unless secondary information stays subo
 
 ## Related languages {#related-languages-9}
 
-- [Giscardpunk](retro.html) — editorial comparison.
-- [Cassette Futurism](cassette.html) — editorial comparison.
+- [Giscardpunk](retro.html) — [find the transit warning](../laboratory.html?app=pulse&left=cyberpunk&right=retro).
+- [Cassette Futurism](cassette.html) — [compare the space reserved for the selected record](../laboratory.html?app=archive&left=cyberpunk&right=cassette).
 
 ## References & further reading {#references-amp-further-reading-10}
 

@@ -2,7 +2,7 @@ A contemporary software interpretation. A future built from replaceable modules.
 
 ## Origins & context {#origins-context-1}
 
-Bulky modular hardware suggests replaceable displays, control banks and clearly bounded equipment. This interpretation separates status and energy from the weather controls. The future it proposes is deliberately compartmentalised, without simulated scanlines or hardware failure.
+The [Consumer Aesthetics Research Institute’s collection of Cassette Futurism](https://cari.institute/aesthetics/cassette-futurism) offers a useful point of comparison. Look at where one piece of equipment ends and the next begins. Bulky modular hardware suggests replaceable displays, control banks and clearly bounded equipment. This interpretation separates status and energy from the weather controls. The future it proposes is deliberately compartmentalised, without simulated scanlines or hardware failure.
 
 ## Philosophy {#philosophy-2}
 
@@ -18,7 +18,9 @@ Do not add scanlines, blinking text or simulated telemetry.
 
 ## Digital translation {#digital-translation-5}
 
-Pulse separates a status-and-energy screen from the weather control bank. Archive uses separate query, result and record compartments. The Daily keeps selectors outside the reading screen.
+[Pulse](../showroom/pulse-cassette.html) separates a status-and-energy screen from the weather control bank. [Archive](../showroom/archive-cassette.html) uses separate query, result and record compartments. [The Daily](../showroom/daily-cassette.html) keeps selectors outside the reading screen.
+
+The [Design System](../showroom/system-cassette.html) separates a switch from its status text. Enable notifications and check both indicators.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -30,8 +32,8 @@ A heavy enclosure uses space quickly; its borders should shrink before its text 
 
 ## Related languages {#related-languages-9}
 
-- [Giscardpunk](retro.html) — editorial comparison.
-- [Space Age Modernism](space-age.html) — editorial comparison.
+- [Giscardpunk](retro.html) — [compare the position of the unit controls](../laboratory.html?app=pulse&left=cassette&right=retro).
+- [Space Age Modernism](space-age.html) — [trace the edges of the weather display](../laboratory.html?app=pulse&left=cassette&right=space-age).
 
 ## References & further reading {#references-amp-further-reading-10}
 

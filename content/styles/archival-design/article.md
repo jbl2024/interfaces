@@ -20,7 +20,9 @@ Do not invent provenance, acquisition dates or institutional stamps.
 
 ## Digital translation {#digital-translation-5}
 
-Pulse separates a status register from two reading columns. Archive maintains a list beside a selected record slip. The Daily separates edition information from story text.
+[Pulse](../showroom/pulse-archival-design.html) separates a status register from two reading columns. [Archive](../showroom/archive-archival-design.html) maintains a list beside a selected record slip. [The Daily](../showroom/daily-archival-design.html) separates edition information from story text.
+
+Compare the spacing of titles and dates in the [Design System](../showroom/system-archival-design.html) table with the spacing in the record list.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -32,8 +34,8 @@ Paper styling can imply authority; the fictional nature of the collection must r
 
 ## Related languages {#related-languages-9}
 
-- [Newspaper Editorial](editorial.html) — editorial comparison.
-- [Academic Publishing](academic.html) — editorial comparison.
+- [Newspaper Editorial](editorial.html) — [scan the titles for one document](../laboratory.html?app=archive&left=archival-design&right=editorial).
+- [Academic Publishing](academic.html) — [compare the position of dates in the list](../laboratory.html?app=archive&left=archival-design&right=academic).
 
 ## References & further reading {#references-amp-further-reading-10}
 

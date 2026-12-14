@@ -20,7 +20,7 @@ Keep the reading surface clean and the tab order predictable.
 
 ## Digital translation {#digital-translation-5}
 
-Pulse leads with a halftone rail collage and a red delay annotation above weather, service and meter scraps. Archive stacks alternating record clippings beside a copied inspection panel. The Daily pastes a lead headline over an illustrated fragment and reading scrap. Design System uses a cuttings index and twelve working scraps.
+Pulse leads with a halftone rail collage and a red delay annotation above weather, service and meter scraps. [Archive](../showroom/archive-punk-zine.html) stacks alternating record clippings beside a copied inspection panel. [The Daily](../showroom/daily-punk-zine.html) pastes a lead headline over an illustrated fragment and reading scrap. [Design System](../showroom/system-punk-zine.html) uses a cuttings index and twelve working scraps.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -32,8 +32,8 @@ Collage can interrupt scanning unless one readable order survives underneath it.
 
 ## Related languages {#related-languages-9}
 
-- [Newspaper Editorial](editorial.html) — editorial comparison.
-- [Academic Publishing](academic.html) — editorial comparison.
+- [Newspaper Editorial](editorial.html) — [compare the first headline and its surrounding notices](../laboratory.html?app=daily&left=punk-zine&right=editorial).
+- [Academic Publishing](academic.html) — [follow the article past the surrounding material](../laboratory.html?app=daily&left=punk-zine&right=academic).
 
 ## References & further reading {#references-amp-further-reading-10}
 

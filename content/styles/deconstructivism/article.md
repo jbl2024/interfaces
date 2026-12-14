@@ -2,7 +2,7 @@ A contemporary software interpretation. Expose the tension between competing ord
 
 ## Origins & context {#origins-context-1}
 
-In 1988 the Museum of Modern Art in New York brought work by seven architects together under the title *Deconstructivist Architecture*. The catalogue by Philip Johnson and Mark Wigley and the museum’s announcement are two accounts of the same curatorial proposal. The exhibition supplies a reference point for this entry. Neither document sets out a method for designing software.
+In 1988 the Museum of Modern Art in New York brought work by seven architects together under the title *Deconstructivist Architecture*. The [catalogue by Philip Johnson and Mark Wigley](https://www.moma.org/documents/moma_catalogue_1813_300062863.pdf) and the [museum’s announcement](https://www.moma.org/momaorg/shared/pdfs/docs/press_archives/6526/releases/MOMA_1988_0029_29.pdf) are two accounts of the same curatorial proposal. The exhibition supplies a reference point for this entry. Neither document sets out a method for designing software.
 
 Our graphic experiment asks what would happen if the visible frame and the order in which the reader moves through it disagreed. The headline breaks across displaced strips. The text below still follows a single reading order. In Archive the test comes when a title is selected. If the reader has to hunt for the displaced result as well as decipher the heading, the interruption has spread too far.
 
@@ -20,7 +20,9 @@ This graphic interpretation is not architectural deconstructivism or a replica o
 
 ## Digital translation {#digital-translation-5}
 
-Pulse sets energy against a separate weather-and-status column. Archive gives the selected record an offset position. The Daily uses varied headline placement while retaining a normal reading order.
+[Pulse](../showroom/pulse-deconstructivism.html) sets energy against a separate weather-and-status column. [Archive](../showroom/archive-deconstructivism.html) gives the selected record an offset position. [The Daily](../showroom/daily-deconstructivism.html) uses varied headline placement while retaining a normal reading order.
+
+Tab through the [Design System](../showroom/system-deconstructivism.html) form. Compare the route taken by the focus indicator with the order suggested by the page’s edges.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -32,8 +34,8 @@ Displacement needs enough underlying structure for the reader to recover the int
 
 ## Related languages {#related-languages-9}
 
-- [Swiss Style](swiss.html) — editorial comparison.
-- [Bauhaus](bauhaus.html) — editorial comparison.
+- [Swiss Style](swiss.html) — [follow the reading order across the headlines](../laboratory.html?app=daily&left=deconstructivism&right=swiss).
+- [Bauhaus](bauhaus.html) — [locate the selected record relative to its neighbours](../laboratory.html?app=archive&left=deconstructivism&right=bauhaus).
 
 ## References & further reading {#references-amp-further-reading-10}
 

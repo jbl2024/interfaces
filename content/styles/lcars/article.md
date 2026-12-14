@@ -20,7 +20,7 @@ Rail segments are real labelled anchors, not decorative numerical buttons.
 
 ## Digital translation {#digital-translation-5}
 
-Pulse connects atmosphere, energy, systems and transit advisory to a continuous labelled rail. Archive connects query, collection and inspection zones. The Daily pairs selection and reading-list controls with a bulletin register. Design System links its twelve working studies from the same rail.
+[Pulse](../showroom/pulse-lcars.html) connects atmosphere, energy, systems and transit advisory to a continuous labelled rail. [Archive](../showroom/archive-lcars.html) connects query, collection and inspection zones. [The Daily](../showroom/daily-lcars.html) pairs selection and reading-list controls with a bulletin register. [Design System](../showroom/system-lcars.html) links its twelve working studies from the same rail.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -32,8 +32,8 @@ Wide bands compete with content on small screens and must become shorter horizon
 
 ## Related languages {#related-languages-9}
 
-- [Giscardpunk](retro.html) — editorial comparison.
-- [Cassette Futurism](cassette.html) — editorial comparison.
+- [Giscardpunk](retro.html) — [find the control for changing units](../laboratory.html?app=pulse&left=lcars&right=retro).
+- [Cassette Futurism](cassette.html) — [compare the grouping of search and results](../laboratory.html?app=archive&left=lcars&right=cassette).
 
 ## References & further reading {#references-amp-further-reading-10}
 

@@ -20,7 +20,9 @@ Use linked headings and explicit return actions instead of hidden hotspots.
 
 ## Digital translation {#digital-translation-5}
 
-Pulse is a stack of labelled information cards. Archive places the selected record next to its index and offers previous/next card commands within filtered results. The Daily becomes a stack of readable story cards.
+[Pulse](../showroom/pulse-hypercard.html) is a stack of labelled information cards. [Archive](../showroom/archive-hypercard.html) places the selected record next to its index and offers previous/next card commands within filtered results. [The Daily](../showroom/daily-hypercard.html) becomes a stack of readable story cards.
+
+Open the [Design System](../showroom/system-hypercard.html) dialog. Close it and check which control receives focus back on the underlying page.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -32,8 +34,8 @@ Card boundaries should not split a continuous text merely to imitate a physical 
 
 ## Related languages {#related-languages-9}
 
-- [Terminal UI](terminal.html) — editorial comparison.
-- [Xerox PARC / Star](xerox-star.html) — editorial comparison.
+- [Terminal UI](terminal.html) — [follow a title to the next view](../laboratory.html?app=archive&left=hypercard&right=terminal).
+- [Xerox PARC / Star](xerox-star.html) — [compare how much of the collection stays in sight](../laboratory.html?app=archive&left=hypercard&right=xerox-star).
 
 ## References & further reading {#references-amp-further-reading-10}
 

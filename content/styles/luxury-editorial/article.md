@@ -20,7 +20,9 @@ Keep utility controls legible instead of reducing them to hairline text.
 
 ## Digital translation {#digital-translation-5}
 
-Pulse puts weather on the main axis before secondary readings. Archive starts with the selected reading slip. The Daily uses a generous central reading surface.
+[Pulse](../showroom/pulse-luxury-editorial.html) puts weather on the main axis before secondary readings. [Archive](../showroom/archive-luxury-editorial.html) starts with the selected reading slip. [The Daily](../showroom/daily-luxury-editorial.html) uses a generous central reading surface.
+
+In the [Design System](../showroom/system-luxury-editorial.html), compare the spacing around the small status badges with the space around a story title.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -32,8 +34,8 @@ The composition becomes empty marketing if typographic drama exceeds the value o
 
 ## Related languages {#related-languages-9}
 
-- [Newspaper Editorial](editorial.html) — editorial comparison.
-- [Academic Publishing](academic.html) — editorial comparison.
+- [Newspaper Editorial](editorial.html) — [compare the pause between headlines](../laboratory.html?app=daily&left=luxury-editorial&right=editorial).
+- [Academic Publishing](academic.html) — [find the first record beneath the search controls](../laboratory.html?app=archive&left=luxury-editorial&right=academic).
 
 ## References & further reading {#references-amp-further-reading-10}
 

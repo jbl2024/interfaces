@@ -20,7 +20,7 @@ Do not present the fictional energy sample as measured environmental impact.
 
 ## Digital translation {#digital-translation-5}
 
-Pulse pairs weather with an imagined district and a consumption register. Archive uses a ruled collection with an inspection column. The Daily pairs edition controls with the district illustration above lead and digest stories. Design System is a numbered field guide to twelve working component studies.
+[Pulse](../showroom/pulse-solarpunk.html) pairs weather with an imagined district and a consumption register. [Archive](../showroom/archive-solarpunk.html) uses a ruled collection with an inspection column. [The Daily](../showroom/daily-solarpunk.html) pairs edition controls with the district illustration above lead and digest stories. [Design System](../showroom/system-solarpunk.html) is a numbered field guide to twelve working component studies.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -32,8 +32,8 @@ The illustration needs room to breathe; narrow screens stack the almanac while k
 
 ## Related languages {#related-languages-9}
 
-- [Giscardpunk](retro.html) — editorial comparison.
-- [Cassette Futurism](cassette.html) — editorial comparison.
+- [Giscardpunk](retro.html) — [compare how weather and energy share the screen](../laboratory.html?app=pulse&left=solarpunk&right=retro).
+- [Cassette Futurism](cassette.html) — [follow the energy readings across a day](../laboratory.html?app=pulse&left=solarpunk&right=cassette).
 
 ## References & further reading {#references-amp-further-reading-10}
 

@@ -2,7 +2,7 @@ A contemporary software interpretation. A measured sequence of entrances. A step
 
 ## Origins & context {#origins-context-1}
 
-An exhibition planned for Paris in 1915 finally opened a decade later, after the First World War. The 1925 exhibition of decorative and industrial arts gave visitors a chance to see contemporary design at the scale of a furnished room. Among the exhibitors was Émile-Jacques Ruhlmann. The V&A’s account of domestic furnishings and the Met’s survey of Parisian design place his furniture in the company of textiles, lighting and other objects.
+An exhibition planned for Paris in 1915 finally opened a decade later, after the First World War. The 1925 exhibition of decorative and industrial arts gave visitors a chance to see contemporary design at the scale of a furnished room. Among the exhibitors was Émile-Jacques Ruhlmann. The [V&A’s account of domestic furnishings](https://www.vam.ac.uk/articles/art-deco-in-the-home) and the [Met’s survey of Parisian design](https://www.metmuseum.org/exhibitions/listings/2004/art-deco-paris) place his furniture in the company of textiles, lighting and other objects.
 
 Consider the difference between looking at a cabinet in isolation and seeing it from across a room. From the doorway it is the silhouette that counts. Up close, a fine line along a drawer can direct the hand. Our Pulse case uses a stepped outline to hold the whole display together and narrow double rules to mark the transition from one reading to another.
 
@@ -20,7 +20,7 @@ Ornament marks thresholds; controls remain plainly labelled.
 
 ## Digital translation {#digital-translation-5}
 
-Pulse balances weather, electricity and services in three ruled bays. Archive pairs a record register with an inspection slip. The Daily places a centred lead above a three-column digest. Design System presents twelve numbered studies with a working section index.
+[Pulse](../showroom/pulse-art-deco.html) balances weather, electricity and services in three ruled bays. [Archive](../showroom/archive-art-deco.html) pairs a record register with an inspection slip. [The Daily](../showroom/daily-art-deco.html) places a centred lead above a three-column digest. [Design System](../showroom/system-art-deco.html) presents twelve numbered studies with a working section index.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -32,8 +32,8 @@ Wide tracking and formal spacing are expensive on narrow screens; allow headings
 
 ## Related languages {#related-languages-9}
 
-- [Swiss Style](swiss.html) — editorial comparison.
-- [Bauhaus](bauhaus.html) — editorial comparison.
+- [Swiss Style](swiss.html) — [compare the rules around the main reading](../laboratory.html?app=pulse&left=art-deco&right=swiss).
+- [Bauhaus](bauhaus.html) — [look at how symmetry frames the temperature](../laboratory.html?app=pulse&left=art-deco&right=bauhaus).
 
 ## References & further reading {#references-amp-further-reading-10}
 

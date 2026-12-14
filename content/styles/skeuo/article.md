@@ -2,7 +2,7 @@ A design approach that carries familiar characteristics of physical objects into
 
 ## Origins & context {#origins-context-1}
 
-Physical metaphors have long been part of graphical computing. The desktop, folder and trash can helped make abstract computer operations intelligible. In consumer interfaces of the early touchscreen era, recognisable textures and object metaphors became especially visible. Apple’s 2013 iOS 7 redesign marked a prominent shift away from that particular visual treatment.
+Physical metaphors have long been part of graphical computing. The desktop, folder and trash can helped make abstract computer operations intelligible. In consumer interfaces of the early touchscreen era, recognisable textures and [object metaphors](https://blog.logrocket.com/ux-design/skeuomorphism-ux-design-examples/) became especially visible. [Apple’s 2013 iOS 7 redesign](https://www.apple.com/newsroom/2013/06/10Apple-Unveils-iOS-7/) marked a prominent shift away from that particular visual treatment. The [transition guide for developers](https://developer.apple.com/library/archive/documentation/UserExperience/Conceptual/TransitionGuide/) shows what the change meant for individual controls.
 
 ## Philosophy {#philosophy-2}
 
@@ -18,7 +18,7 @@ Raised keys depress when pressed; selected keys stay recessed. A native checkbox
 
 ## Digital translation {#digital-translation-5}
 
-Pulse is a wooden domestic console: a screwed brushed-metal faceplate carries a glazed brass-rimmed Celsius dial, a recessed segmented LCD with a seven-segment counter and a bank of annunciator lamps. Archive is a card-catalogue cabinet: a query tray above an index drawer of cream cards, with the selected record read on an inspection slip. The Daily is a gazette folio: a control tray above a ruled reading sheet of line-illustrated stories with bookmark keys. The Design System is an instrument panel of twelve screwed-in component modules. Every specimen keeps the same tasks and fictional data; only the physical composition differs.
+[Pulse](../showroom/pulse-skeuo.html) is a wooden domestic console: a screwed brushed-metal faceplate carries a glazed brass-rimmed Celsius dial, a recessed segmented LCD with a seven-segment counter and a bank of annunciator lamps. [Archive](../showroom/archive-skeuo.html) is a card-catalogue cabinet: a query tray above an index drawer of cream cards, with the selected record read on an inspection slip. [The Daily](../showroom/daily-skeuo.html) is a gazette folio: a control tray above a ruled reading sheet of line-illustrated stories with bookmark keys. The [Design System](../showroom/system-skeuo.html) is an instrument panel of twelve screwed-in component modules. Every specimen keeps the same tasks and fictional data; only the physical composition differs.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -30,8 +30,8 @@ Can make unfamiliar controls approachable and create tactile character. Realisti
 
 ## Related languages {#related-languages-9}
 
-- [Giscardpunk](retro.html) — shared principles, not necessarily direct influence.
-- [Newspaper Editorial](editorial.html) — shared principles, not necessarily direct influence.
+- [Giscardpunk](retro.html) — [compare the physical cues on the unit controls](../laboratory.html?app=pulse&left=skeuo&right=retro).
+- [Newspaper Editorial](editorial.html) — [find the reading list in each edition](../laboratory.html?app=daily&left=skeuo&right=editorial).
 
 ## References & further reading {#references-amp-further-reading-10}
 

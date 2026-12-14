@@ -20,7 +20,9 @@ Claymorphism is a contemporary descriptive label, not a historical school.
 
 ## Digital translation {#digital-translation-5}
 
-Pulse treats its three functional groups as distinct objects. Archive keeps document objects beside an inspection area. The Daily presents stories as individually selectable reading objects.
+[Pulse](../showroom/pulse-clay.html) treats its three functional groups as distinct objects. [Archive](../showroom/archive-clay.html) keeps document objects beside an inspection area. [The Daily](../showroom/daily-clay.html) presents stories as individually selectable reading objects.
+
+Compare Continue with the unavailable button in the [Design System](../showroom/system-clay.html). How much does the apparent depth of each button tell you about whether it works?
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -32,8 +34,8 @@ Too much apparent softness can weaken boundaries between controls and content.
 
 ## Related languages {#related-languages-9}
 
-- [Neo-Brutalism](brutal.html) — editorial comparison.
-- [Web Brutalism](web-brutalism.html) — editorial comparison.
+- [Neo-Brutalism](brutal.html) — [find the clickable shapes around the weather reading](../laboratory.html?app=pulse&left=clay&right=brutal).
+- [Web Brutalism](web-brutalism.html) — [compare how the search field signals that it accepts text](../laboratory.html?app=archive&left=clay&right=web-brutalism).
 
 ## References & further reading {#references-amp-further-reading-10}
 

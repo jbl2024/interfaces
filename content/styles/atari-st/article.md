@@ -50,5 +50,7 @@ A directory beside a record makes it easy to check several entries in succession
 - [The documentation for TOS — Style guidelines](https://freemint.github.io/tos.hyp/en/guidelines_styles.html)
 - [Centre for Computing History — *GEM on the Atari ST*](https://www.computinghistory.org.uk/det/12441/GEM%20on%20the%20Atari%20ST/)
 - [Wikipedia — Atari TOS](https://en.wikipedia.org/wiki/Atari_TOS)
+- [Wikipedia — Atari ST](https://en.wikipedia.org/wiki/Atari_ST)
+- [Scott Sanders — *The Atari Compendium*, GEM menu guidelines](https://aresluna.org/ui-style-guides/GEM%20and%20TOS/GEM%20User%20Interface%20Guidelines/780.html)
 
 <p class="note">These interactive studies interpret GEM in a modern browser. PulseRaster is a contemporary bitmap-inspired typeface. The applications use fictional data and do not emulate TOS.</p>

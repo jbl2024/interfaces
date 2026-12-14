@@ -20,7 +20,7 @@ Give document content more space than the machinery around it.
 
 ## Digital translation {#digital-translation-5}
 
-Pulse pairs weather and operator keys with a paper energy report. Archive puts query and inspection controls beside a printed record register. The Daily presents its edition on a paper reading surface. Design System pairs a numbered index with twelve working control studies.
+[Pulse](../showroom/pulse-olivetti.html) pairs weather and operator keys with a paper energy report. [Archive](../showroom/archive-olivetti.html) puts query and inspection controls beside a printed record register. [The Daily](../showroom/daily-olivetti.html) presents its edition on a paper reading surface. [Design System](../showroom/system-olivetti.html) pairs a numbered index with twelve working control studies.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -32,8 +32,8 @@ A machine metaphor can become cumbersome when search and selection need many con
 
 ## Related languages {#related-languages-9}
 
-- [Skeuomorphism](skeuo.html) — editorial comparison.
-- [Braun Functionalism](braun.html) — editorial comparison.
+- [Skeuomorphism](skeuo.html) — [compare the transition from control to readout](../laboratory.html?app=pulse&left=olivetti&right=skeuo).
+- [Braun Functionalism](braun.html) — [locate the energy reading on each instrument](../laboratory.html?app=pulse&left=olivetti&right=braun).
 
 ## References & further reading {#references-amp-further-reading-10}
 

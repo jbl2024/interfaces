@@ -20,7 +20,9 @@ Keep warnings visible; calm presentation cannot silently suppress relevant state
 
 ## Digital translation {#digital-translation-5}
 
-Pulse shows its main reading before a native disclosure containing secondary readings. Archive places record inspection before the collection. The Daily uses a single measured reading column.
+[Pulse](../showroom/pulse-quiet-computing.html) shows its main reading before a native disclosure containing secondary readings. [Archive](../showroom/archive-quiet-computing.html) places record inspection before the collection. [The Daily](../showroom/daily-quiet-computing.html) uses a single measured reading column.
+
+In the [Design System](../showroom/system-quiet-computing.html), expand the disclosure. Its closed label is all the information you have when deciding whether to open it.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -32,8 +34,8 @@ Calmness can turn into uncertainty if the user cannot tell what changed.
 
 ## Related languages {#related-languages-9}
 
-- [Institutional Modernism](institutional-modernism.html) — editorial comparison.
-- [Scientific Rationalism](scientific-rationalism.html) — editorial comparison.
+- [Institutional Modernism](institutional-modernism.html) — [find the secondary readings](../laboratory.html?app=pulse&left=quiet-computing&right=institutional-modernism).
+- [Scientific Rationalism](scientific-rationalism.html) — [count the steps needed to reach energy use](../laboratory.html?app=pulse&left=quiet-computing&right=scientific-rationalism).
 
 ## References & further reading {#references-amp-further-reading-10}
 

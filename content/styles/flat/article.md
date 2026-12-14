@@ -20,7 +20,9 @@ Visible borders and text must still distinguish controls from labels.
 
 ## Digital translation {#digital-translation-5}
 
-Pulse gives weather more area than the energy and status modules. Archive divides its collection field from inspection. The Daily gives the lead story a larger module than secondary stories.
+[Pulse](../showroom/pulse-flat.html) gives weather more area than the energy and status modules. [Archive](../showroom/archive-flat.html) divides its collection field from inspection. [The Daily](../showroom/daily-flat.html) gives the lead story a larger module than secondary stories.
+
+In the [Design System](../showroom/system-flat.html), compare the active and unavailable buttons. Can you distinguish them without a raised edge?
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -32,8 +34,8 @@ Flat surfaces need deliberate hierarchy to avoid making labels and controls look
 
 ## Related languages {#related-languages-9}
 
-- [Neo-Brutalism](brutal.html) — editorial comparison.
-- [Web Brutalism](web-brutalism.html) — editorial comparison.
+- [Neo-Brutalism](brutal.html) — [change units and compare the selected state](../laboratory.html?app=pulse&left=flat&right=brutal).
+- [Web Brutalism](web-brutalism.html) — [locate the controls that filter the edition](../laboratory.html?app=daily&left=flat&right=web-brutalism).
 
 ## References & further reading {#references-amp-further-reading-10}
 

@@ -20,7 +20,9 @@ Organic housings must still reflow and expose standard labelled controls.
 
 ## Digital translation {#digital-translation-5}
 
-Pulse encloses a primary reading beside a compact control compartment. Archive separates query and records into bounded work areas. The Daily keeps controls around its central reading display.
+[Pulse](../showroom/pulse-y2k.html) encloses a primary reading beside a compact control compartment. [Archive](../showroom/archive-y2k.html) separates query and records into bounded work areas. [The Daily](../showroom/daily-y2k.html) keeps controls around its central reading display.
+
+In the [Design System](../showroom/system-y2k.html), change the progress value. Compare the moving edge of the bar with the digits that report its position.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -32,8 +34,8 @@ A distinctive silhouette must yield to reflow on small screens.
 
 ## Related languages {#related-languages-9}
 
-- [Terminal UI](terminal.html) — editorial comparison.
-- [Xerox PARC / Star](xerox-star.html) — editorial comparison.
+- [Terminal UI](terminal.html) — [compare the frame around the main reading](../laboratory.html?app=pulse&left=y2k&right=terminal).
+- [Xerox PARC / Star](xerox-star.html) — [locate the active record among the other documents](../laboratory.html?app=archive&left=y2k&right=xerox-star).
 
 ## References & further reading {#references-amp-further-reading-10}
 

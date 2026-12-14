@@ -20,7 +20,9 @@ Name every pane and keep dense controls keyboard accessible.
 
 ## Digital translation {#digital-translation-5}
 
-Pulse places a status strip above two technical panes. Archive separates query, results and inspection. The Daily keeps utility controls in a command window.
+[Pulse](../showroom/pulse-unix-workstation.html) places a status strip above two technical panes. [Archive](../showroom/archive-unix-workstation.html) separates query, results and inspection. [The Daily](../showroom/daily-unix-workstation.html) keeps utility controls in a command window.
+
+Open the dialog in the [Design System](../showroom/system-unix-workstation.html). Which part of the workspace can still receive keyboard input?
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -32,8 +34,8 @@ Dense pane boundaries can become clutter unless their functional roles remain di
 
 ## Related languages {#related-languages-9}
 
-- [Terminal UI](terminal.html) — editorial comparison.
-- [Xerox PARC / Star](xerox-star.html) — editorial comparison.
+- [Terminal UI](terminal.html) — [locate the query beside the results](../laboratory.html?app=archive&left=unix-workstation&right=terminal).
+- [Xerox PARC / Star](xerox-star.html) — [compare the division between list and inspector](../laboratory.html?app=archive&left=unix-workstation&right=xerox-star).
 
 ## References & further reading {#references-amp-further-reading-10}
 

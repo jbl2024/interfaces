@@ -2,7 +2,7 @@ A contemporary web aesthetic that uses assertive borders, strong type, abrupt co
 
 ## Origins & context {#origins-context-1}
 
-Web brutalism became a visible design conversation in the 2010s. Contemporary neobrutalism borrows its rawness while often introducing saturated surfaces, offset shadows and highly explicit graphic components. It is not the architectural New Brutalism movement transplanted intact.
+[Web brutalism](https://www.nngroup.com/articles/brutalism-antidesign/) became a visible design conversation in the 2010s. Contemporary [neobrutalism](https://www.nngroup.com/articles/neobrutalism/) borrows its rawness while often introducing saturated surfaces, offset shadows and highly explicit graphic components. It is not the architectural New Brutalism movement transplanted intact.
 
 ## Philosophy {#philosophy-2}
 
@@ -18,7 +18,9 @@ Buttons depress into their offset shadows when activated. Selection has a distin
 
 ## Digital translation {#digital-translation-5}
 
-Pulse frames the lead metric like a poster and puts system alerts in an explicit block. Archive favours chunky catalogue entries and a highly visible search field. The Daily gives the lead story a bold graphic enclosure.
+[Pulse](../showroom/pulse-brutal.html) frames the lead metric like a poster and puts system alerts in an explicit block. [Archive](../showroom/archive-brutal.html) favours chunky catalogue entries and a highly visible search field. [The Daily](../showroom/daily-brutal.html) gives the lead story a bold graphic enclosure.
+
+Set the [Design System](../showroom/system-brutal.html) slider halfway along its track. Compare the weight of the border with the line showing progress.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -30,8 +32,8 @@ Useful for expressive creative products and memorable tools. It can exhaust atte
 
 ## Related languages {#related-languages-9}
 
-- [Swiss Style](swiss.html) — shared principles, not necessarily direct influence.
-- [Terminal UI](terminal.html) — shared principles, not necessarily direct influence.
+- [Swiss Style](swiss.html) — [compare the emphasis on the main reading](../laboratory.html?app=pulse&left=brutal&right=swiss).
+- [Terminal UI](terminal.html) — [locate the search field in each layout](../laboratory.html?app=archive&left=brutal&right=terminal).
 
 <p class="note">No dedicated English Wikipedia article was found for this web aesthetic; the architecture article provides related terminology, not evidence of a direct lineage.</p>
 

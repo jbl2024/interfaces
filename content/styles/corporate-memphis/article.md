@@ -20,7 +20,9 @@ Illustration never pretends to be a data display or interactive control.
 
 ## Digital translation {#digital-translation-5}
 
-Pulse treats its three functional groups as distinct objects. Archive keeps document objects beside an inspection area. The Daily presents stories as individually selectable reading objects.
+[Pulse](../showroom/pulse-corporate-memphis.html) treats its three functional groups as distinct objects. [Archive](../showroom/archive-corporate-memphis.html) keeps document objects beside an inspection area. [The Daily](../showroom/daily-corporate-memphis.html) presents stories as individually selectable reading objects.
+
+In the [Design System](../showroom/system-corporate-memphis.html), compare the status badges with the action buttons. Which shapes invite a click?
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -32,8 +34,8 @@ Illustration can dominate a small workspace unless its role remains secondary.
 
 ## Related languages {#related-languages-9}
 
-- [Neo-Brutalism](brutal.html) — editorial comparison.
-- [Web Brutalism](web-brutalism.html) — editorial comparison.
+- [Neo-Brutalism](brutal.html) — [compare the image and headline of the lead story](../laboratory.html?app=daily&left=corporate-memphis&right=brutal).
+- [Web Brutalism](web-brutalism.html) — [read the same headline with and without its surrounding graphics](../laboratory.html?app=daily&left=corporate-memphis&right=web-brutalism).
 
 ## References & further reading {#references-amp-further-reading-10}
 

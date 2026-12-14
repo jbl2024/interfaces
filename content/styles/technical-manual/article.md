@@ -20,7 +20,9 @@ Instructions describe real controls; no procedural theatre or fabricated specifi
 
 ## Digital translation {#digital-translation-5}
 
-Pulse is a numbered reference document with a linked contents rail. Archive proceeds from query to index to record. The Daily places a contents-and-controls margin beside the text.
+[Pulse](../showroom/pulse-technical-manual.html) is a numbered reference document with a linked contents rail. [Archive](../showroom/archive-technical-manual.html) proceeds from query to index to record. [The Daily](../showroom/daily-technical-manual.html) places a contents-and-controls margin beside the text.
+
+Find the disclosure in the [Design System](../showroom/system-technical-manual.html). Open it and check whether the next numbered section is still easy to locate.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -32,8 +34,8 @@ Numbering helps only when the sequence and labels stay consistent across screens
 
 ## Related languages {#related-languages-9}
 
-- [Newspaper Editorial](editorial.html) — editorial comparison.
-- [Academic Publishing](academic.html) — editorial comparison.
+- [Newspaper Editorial](editorial.html) — [compare how the contents lead to the text](../laboratory.html?app=daily&left=technical-manual&right=editorial).
+- [Academic Publishing](academic.html) — [follow the sequence from query to record](../laboratory.html?app=archive&left=technical-manual&right=academic).
 
 ## References & further reading {#references-amp-further-reading-10}
 

@@ -20,7 +20,9 @@ This is a two-dimensional original study, not an AR, VR or immersive-computing i
 
 ## Digital translation {#digital-translation-5}
 
-Pulse assigns readings to distinct work areas with a textual legend. Archive arranges record objects beside inspection. The Daily distributes stories spatially; no geographic dataset is implied.
+[Pulse](../showroom/pulse-spatial-computing.html) assigns readings to distinct work areas with a textual legend. [Archive](../showroom/archive-spatial-computing.html) arranges record objects beside inspection. [The Daily](../showroom/daily-spatial-computing.html) distributes stories spatially; no geographic dataset is implied.
+
+Open the [Design System](../showroom/system-spatial-computing.html) dialog with the keyboard. Follow the focus indicator as it enters and leaves the foreground.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -32,8 +34,8 @@ Position alone is unreliable when the collection changes or the screen becomes n
 
 ## Related languages {#related-languages-9}
 
-- [Institutional Modernism](institutional-modernism.html) — editorial comparison.
-- [Scientific Rationalism](scientific-rationalism.html) — editorial comparison.
+- [Institutional Modernism](institutional-modernism.html) — [locate the inspector in relation to the results](../laboratory.html?app=archive&left=spatial-computing&right=institutional-modernism).
+- [Scientific Rationalism](scientific-rationalism.html) — [compare the labels that identify each work area](../laboratory.html?app=pulse&left=spatial-computing&right=scientific-rationalism).
 
 ## References & further reading {#references-amp-further-reading-10}
 

@@ -20,7 +20,9 @@ Use explicit words and shapes for status rather than greys alone.
 
 ## Digital translation {#digital-translation-5}
 
-Pulse separates a status register from two reading columns. Archive maintains a list beside a selected record slip. The Daily separates edition information from story text.
+[Pulse](../showroom/pulse-monochrome.html) separates a status register from two reading columns. [Archive](../showroom/archive-monochrome.html) maintains a list beside a selected record slip. [The Daily](../showroom/daily-monochrome.html) separates edition information from story text.
+
+The [Design System](../showroom/system-monochrome.html) badges put the distinction between Draft and Published to a simple test. Which cue reaches you first, the outline or the word?
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -32,8 +34,8 @@ Monochrome is not automatically high contrast; intermediate tones still need rev
 
 ## Related languages {#related-languages-9}
 
-- [Neo-Brutalism](brutal.html) — editorial comparison.
-- [Web Brutalism](web-brutalism.html) — editorial comparison.
+- [Neo-Brutalism](brutal.html) — [find the active unit without relying on colour](../laboratory.html?app=pulse&left=monochrome&right=brutal).
+- [Web Brutalism](web-brutalism.html) — [read across a row from title to date](../laboratory.html?app=archive&left=monochrome&right=web-brutalism).
 
 ## References & further reading {#references-amp-further-reading-10}
 

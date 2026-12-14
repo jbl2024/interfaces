@@ -20,7 +20,9 @@ The fixture is a demonstration, not experimental evidence or a scientific findin
 
 ## Digital translation {#digital-translation-5}
 
-Pulse treats energy as a labelled figure with observations beside it. Archive uses a collection register and inspection column. The Daily separates edition context from the reading column.
+[Pulse](../showroom/pulse-scientific-publishing.html) treats energy as a labelled figure with observations beside it. [Archive](../showroom/archive-scientific-publishing.html) uses a collection register and inspection column. [The Daily](../showroom/daily-scientific-publishing.html) separates edition context from the reading column.
+
+In the [Design System](../showroom/system-scientific-publishing.html), compare the precision of the percentage label with the estimate you can make from the progress bar alone.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -32,8 +34,8 @@ Precision of presentation must not imply precision or validity of the underlying
 
 ## Related languages {#related-languages-9}
 
-- [Newspaper Editorial](editorial.html) — editorial comparison.
-- [Academic Publishing](academic.html) — editorial comparison.
+- [Newspaper Editorial](editorial.html) — [compare how the lead item is identified](../laboratory.html?app=daily&left=scientific-publishing&right=editorial).
+- [Academic Publishing](academic.html) — [read the relationship between a figure and its label](../laboratory.html?app=pulse&left=scientific-publishing&right=academic).
 
 ## References & further reading {#references-amp-further-reading-10}
 

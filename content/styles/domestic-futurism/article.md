@@ -20,7 +20,9 @@ Keep the machinery secondary to familiar reading and search tasks.
 
 ## Digital translation {#digital-translation-5}
 
-Pulse separates an instrument readout from a measurement and status bank. Archive places query keys beside a recessed results well. The Daily separates selection controls from its reading display.
+[Pulse](../showroom/pulse-domestic-futurism.html) separates an instrument readout from a measurement and status bank. [Archive](../showroom/archive-domestic-futurism.html) places query keys beside a recessed results well. [The Daily](../showroom/daily-domestic-futurism.html) separates selection controls from its reading display.
+
+Enable notifications in the [Design System](../showroom/system-domestic-futurism.html). A short line of text confirms the setting, much as an indicator lamp would on an appliance.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -32,8 +34,8 @@ Warm materials can become decorative nostalgia unless task grouping does useful 
 
 ## Related languages {#related-languages-9}
 
-- [Institutional Modernism](institutional-modernism.html) — editorial comparison.
-- [Scientific Rationalism](scientific-rationalism.html) — editorial comparison.
+- [Institutional Modernism](institutional-modernism.html) — [find the weather controls by their labels](../laboratory.html?app=pulse&left=domestic-futurism&right=institutional-modernism).
+- [Scientific Rationalism](scientific-rationalism.html) — [compare the precision of the energy scale](../laboratory.html?app=pulse&left=domestic-futurism&right=scientific-rationalism).
 
 ## References & further reading {#references-amp-further-reading-10}
 

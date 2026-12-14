@@ -20,7 +20,9 @@ Omit invented certainty, accuracy claims and decorative scientific equations.
 
 ## Digital translation {#digital-translation-5}
 
-Pulse treats energy as a labelled figure with observations beside it. Archive uses a collection register and inspection column. The Daily separates edition context from the reading column.
+[Pulse](../showroom/pulse-scientific-rationalism.html) treats energy as a labelled figure with observations beside it. [Archive](../showroom/archive-scientific-rationalism.html) uses a collection register and inspection column. [The Daily](../showroom/daily-scientific-rationalism.html) separates edition context from the reading column.
+
+Sort the two rows in the [Design System](../showroom/system-scientific-rationalism.html) table. Use the year heading to check which variable determines the order.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -32,8 +34,8 @@ A small fixture can support demonstration, not statistical inference.
 
 ## Related languages {#related-languages-9}
 
-- [Institutional Modernism](institutional-modernism.html) — editorial comparison.
-- [Paper Computing](paper-computing.html) — editorial comparison.
+- [Institutional Modernism](institutional-modernism.html) — [compare the position of the chart legend](../laboratory.html?app=pulse&left=scientific-rationalism&right=institutional-modernism).
+- [Paper Computing](paper-computing.html) — [read a date alongside its title](../laboratory.html?app=archive&left=scientific-rationalism&right=paper-computing).
 
 ## References & further reading {#references-amp-further-reading-10}
 

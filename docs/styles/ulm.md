@@ -102,7 +102,7 @@ Barlow headings and IBM Plex Sans labels give the route a different rhythm from 
 
 ## Interaction
 
-Follow the orange bolt in the contents. At the electricity section, the same bolt appears in white beside the heading. The repetition confirms arrival. Within the section a filled button indicates the chosen period, a separate decision from where you are on the page.
+Choose **02 Energy** beside the orange bolt in the contents. The same bolt appears in white beside the section heading, confirming where you landed. A filled button shows which period the chart covers.
 
 ## Do and do not
 
@@ -120,7 +120,7 @@ The Daily keeps filters and a story count beside a blue line. Open a story and t
 
 ## Limitations
 
-A repeat visitor can find electricity by its bolt before reading a word. Stripes are a less obvious sign for systems. Without the adjacent label they could just as easily suggest a menu. The difference is a useful test of how much work a pictogram can actually do.
+A repeat visitor can find Energy by its bolt before reading a word. Stripes are a less obvious sign for systems. Without the adjacent label they could just as easily suggest a menu. The difference is a useful test of how much work a pictogram can actually do.
 
 ## Implementation acceptance
 

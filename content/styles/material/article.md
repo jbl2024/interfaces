@@ -20,7 +20,9 @@ This is an interpretation, not a complete implementation of Google&#x27;s system
 
 ## Digital translation {#digital-translation-5}
 
-Pulse separates navigation, readings and status across layered work surfaces. Archive gives query, results and inspection distinct panes. The Daily puts controls beside its reading sheet.
+[Pulse](../showroom/pulse-material.html) separates navigation, readings and status across layered work surfaces. [Archive](../showroom/archive-material.html) gives query, results and inspection distinct panes. [The Daily](../showroom/daily-material.html) puts controls beside its reading sheet.
+
+Open the dialog in the [Design System](../showroom/system-material.html) and look at the boundary between the confirmation and the controls behind it.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -32,8 +34,8 @@ Too many raised surfaces flatten the intended hierarchy into a uniform grid.
 
 ## Related languages {#related-languages-9}
 
-- [Neo-Brutalism](brutal.html) — editorial comparison.
-- [Web Brutalism](web-brutalism.html) — editorial comparison.
+- [Neo-Brutalism](brutal.html) — [compare how each surface groups related controls](../laboratory.html?app=pulse&left=material&right=brutal).
+- [Web Brutalism](web-brutalism.html) — [inspect the transition from search to results](../laboratory.html?app=archive&left=material&right=web-brutalism).
 
 ## References & further reading {#references-amp-further-reading-10}
 

@@ -20,7 +20,7 @@ Opaque reading surfaces preserve text clarity beneath translucent framing.
 
 ## Digital translation {#digital-translation-5}
 
-Pulse places weather and a humidity orb over the landscape, above an electricity plot and connected services. Archive uses landscape search controls and a collection/inspection workspace. The Daily places the lead story over the scene with a story-count orb and a digest below. Design System groups twelve working studies in glossy control windows.
+[Pulse](../showroom/pulse-frutiger-aero.html) places weather and a humidity orb over the landscape, above an electricity plot and connected services. [Archive](../showroom/archive-frutiger-aero.html) uses landscape search controls and a collection/inspection workspace. [The Daily](../showroom/daily-frutiger-aero.html) places the lead story over the scene with a story-count orb and a digest below. [Design System](../showroom/system-frutiger-aero.html) groups twelve working studies in glossy control windows.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -32,8 +32,8 @@ Gloss and environmental imagery can overwhelm small readings if every surface de
 
 ## Related languages {#related-languages-9}
 
-- [Terminal UI](terminal.html) — editorial comparison.
-- [Xerox PARC / Star](xerox-star.html) — editorial comparison.
+- [Terminal UI](terminal.html) — [compare the weather symbols and text](../laboratory.html?app=pulse&left=frutiger-aero&right=terminal).
+- [Xerox PARC / Star](xerox-star.html) — [find the selected document in the list](../laboratory.html?app=archive&left=frutiger-aero&right=xerox-star).
 
 ## References & further reading {#references-amp-further-reading-10}
 

@@ -20,7 +20,9 @@ Do not force dragging, paper page sizes or other physical limitations.
 
 ## Digital translation {#digital-translation-5}
 
-Pulse becomes a set of labelled sheets with shared contents. Archive separates selectable documents from a reading pane. The Daily treats the edition as a collection of document objects.
+[Pulse](../showroom/pulse-paper-computing.html) becomes a set of labelled sheets with shared contents. [Archive](../showroom/archive-paper-computing.html) separates selectable documents from a reading pane. [The Daily](../showroom/daily-paper-computing.html) treats the edition as a collection of document objects.
+
+Sort the [Design System](../showroom/system-paper-computing.html) table by year. The column headings stay put while the entries beneath them trade places.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -32,8 +34,8 @@ A sheet metaphor can become cumbersome if every piece of metadata becomes anothe
 
 ## Related languages {#related-languages-9}
 
-- [Institutional Modernism](institutional-modernism.html) — editorial comparison.
-- [Scientific Rationalism](scientific-rationalism.html) — editorial comparison.
+- [Institutional Modernism](institutional-modernism.html) — [follow a record across the sheets](../laboratory.html?app=archive&left=paper-computing&right=institutional-modernism).
+- [Scientific Rationalism](scientific-rationalism.html) — [compare the alignment of dates and titles](../laboratory.html?app=archive&left=paper-computing&right=scientific-rationalism).
 
 ## References & further reading {#references-amp-further-reading-10}
 

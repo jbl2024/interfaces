@@ -20,7 +20,9 @@ Show only relationships supported by the actual data.
 
 ## Digital translation {#digital-translation-5}
 
-Pulse exposes system status before the two measurement branches. Archive gives query and results their own framed bays. The Daily arranges the edition within an operational reading field.
+[Pulse](../showroom/pulse-high-tech.html) exposes system status before the two measurement branches. [Archive](../showroom/archive-high-tech.html) gives query and results their own framed bays. [The Daily](../showroom/daily-high-tech.html) arranges the edition within an operational reading field.
+
+Move the slider in the [Design System](../showroom/system-high-tech.html). Follow the input across the track to the fill level and the percentage reading.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -32,8 +34,8 @@ Too many exposed boundaries can obscure the reading hierarchy they were meant to
 
 ## Related languages {#related-languages-9}
 
-- [Skeuomorphism](skeuo.html) — editorial comparison.
-- [Braun Functionalism](braun.html) — editorial comparison.
+- [Skeuomorphism](skeuo.html) — [trace the connection between controls and readings](../laboratory.html?app=pulse&left=high-tech&right=skeuo).
+- [Braun Functionalism](braun.html) — [compare the placement of the status indicators](../laboratory.html?app=pulse&left=high-tech&right=braun).
 
 ## References & further reading {#references-amp-further-reading-10}
 

@@ -32,8 +32,8 @@ Fixed groups reward repeated use. Once you know where the period keys sit, you c
 
 ## Related languages {#related-languages-9}
 
-- [Skeuomorphism](skeuo.html) — look at how the dial, cabinet and display suggest a physical instrument.
-- [Olivetti Modernism](olivetti.html) — follow the readings from the amber display to the paper output.
+- [Skeuomorphism](skeuo.html) — [look at how the dial, cabinet and display suggest a physical instrument](../laboratory.html?app=pulse&left=braun&right=skeuo).
+- [Olivetti Modernism](olivetti.html) — [follow the readings from the amber display to the paper output](../laboratory.html?app=pulse&left=braun&right=olivetti).
 
 ## References & further reading {#references-amp-further-reading-10}
 
@@ -41,5 +41,6 @@ Fixed groups reward repeated use. Once you know where the period keys sit, you c
 - [Museum of Modern Art — Dietrich Lubs, *Calculator*, 1986](https://www.moma.org/collection/works/3846)
 - [Vitsœ — Dieter Rams’s ten principles for good design](https://www.vitsoe.com/us/about/good-design)
 - [Wikipedia — Dieter Rams](https://en.wikipedia.org/wiki/Dieter_Rams)
+- [Wikipedia — Hans Gugelot](https://en.wikipedia.org/wiki/Hans_Gugelot)
 
 <p class="note">These software specimens are contemporary interpretations of Braun’s industrial design. The readings and stories are fictional.</p>

@@ -2,7 +2,7 @@ A browser adaptation of a Her screen study: warm framing, a vermilion weather fi
 
 ## Origins & context {#origins-context-1}
 
-Geoff McFetridge describes the screen graphics of Her as a tactile world, with functional controls around an expressive centre. This study follows a screen interpretation of the film, not a reconstruction of its operating system.
+[Geoff McFetridge](https://www.pushing-pixels.org/2018/04/05/screen-graphics-of-her-interview-with-geoff-mcfetridge.html) describes the screen graphics of Her as a tactile world, with functional controls around an expressive centre. This study follows a screen interpretation of the film, not a reconstruction of its operating system.
 
 ## Philosophy {#philosophy-2}
 
@@ -18,7 +18,7 @@ Use native labelled controls, explicit pressed states and readable feedback. The
 
 ## Digital translation {#digital-translation-5}
 
-Pulse follows the split-screen composition of the film study. The Daily places a vermilion lead beside a cream reading column. Archive separates a warm query rail, ruled collection and inspection sheet. The Design System uses a paper reference with twelve working sections.
+[Pulse](../showroom/pulse-her.html) follows the split-screen composition of the film study. [The Daily](../showroom/daily-her.html) places a vermilion lead beside a cream reading column. [Archive](../showroom/archive-her.html) separates a warm query rail, ruled collection and inspection sheet. The [Design System](../showroom/system-her.html) uses a paper reference with twelve working sections.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -36,8 +36,8 @@ The red field is reserved for a dominant reading or story. Cream text needs suff
 
 ## Related languages {#related-languages-10}
 
-- [Nosedive-inspired Pastel](nosedive.html) — nearest cinematic contrast.
-- [Domestic Futurism](domestic-futurism.html) — another domestic technology interpretation.
+- [Nosedive-inspired Pastel](nosedive.html) — [compare the colour of the travel notice](../laboratory.html?app=pulse&left=her&right=nosedive).
+- [Domestic Futurism](domestic-futurism.html) — [find the controls around the temperature](../laboratory.html?app=pulse&left=her&right=domestic-futurism).
 
 ## References & further reading {#references-amp-further-reading-11}
 

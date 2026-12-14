@@ -20,7 +20,9 @@ Strong labels and borders compensate for low-contrast surface relief.
 
 ## Digital translation {#digital-translation-5}
 
-Pulse separates an instrument readout from a measurement and status bank. Archive places query keys beside a recessed results well. The Daily separates selection controls from its reading display.
+[Pulse](../showroom/pulse-neumorphism.html) separates an instrument readout from a measurement and status bank. [Archive](../showroom/archive-neumorphism.html) places query keys beside a recessed results well. [The Daily](../showroom/daily-neumorphism.html) separates selection controls from its reading display.
+
+In the [Design System](../showroom/system-neumorphism.html), switch notifications on and off. Check whether the edge of the switch or the status line makes the change clearer.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -32,8 +34,8 @@ The illusion can disappear with different displays, contrast settings or lightin
 
 ## Related languages {#related-languages-9}
 
-- [Neo-Brutalism](brutal.html) — editorial comparison.
-- [Web Brutalism](web-brutalism.html) — editorial comparison.
+- [Neo-Brutalism](brutal.html) — [compare the appearance of a pressed control](../laboratory.html?app=pulse&left=neumorphism&right=brutal).
+- [Web Brutalism](web-brutalism.html) — [find the boundary of the unit selector](../laboratory.html?app=pulse&left=neumorphism&right=web-brutalism).
 
 ## References & further reading {#references-amp-further-reading-10}
 

@@ -20,7 +20,9 @@ Represent only supplied metadata, never invented provenance links.
 
 ## Digital translation {#digital-translation-5}
 
-Pulse separates a status register from two reading columns. Archive maintains a list beside a selected record slip. The Daily separates edition information from story text.
+[Pulse](../showroom/pulse-archival-computing.html) separates a status register from two reading columns. [Archive](../showroom/archive-archival-computing.html) maintains a list beside a selected record slip. [The Daily](../showroom/daily-archival-computing.html) separates edition information from story text.
+
+In the [Design System](../showroom/system-archival-computing.html), sort the table by year. The title and date must still read as one entry after the rows move.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -32,8 +34,8 @@ Sparse metadata should remain sparse rather than being embellished into false au
 
 ## Related languages {#related-languages-9}
 
-- [Institutional Modernism](institutional-modernism.html) — editorial comparison.
-- [Scientific Rationalism](scientific-rationalism.html) — editorial comparison.
+- [Institutional Modernism](institutional-modernism.html) — [follow a record from list to inspector](../laboratory.html?app=archive&left=archival-computing&right=institutional-modernism).
+- [Scientific Rationalism](scientific-rationalism.html) — [compare the order of the catalogue fields](../laboratory.html?app=archive&left=archival-computing&right=scientific-rationalism).
 
 ## References & further reading {#references-amp-further-reading-10}
 

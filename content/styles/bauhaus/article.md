@@ -2,7 +2,7 @@ A contemporary software interpretation. Build from elementary parts. A yellow ci
 
 ## Origins & context {#origins-context-1}
 
-In April 1919 Walter Gropius opened the Bauhaus in Weimar. His founding proclamation imagined architects, painters and sculptors working together in a community of craftspeople. The school’s work went well beyond the elementary shapes now associated with its name. In the weaving workshop, for example, Gunta Stölzl and her students had to consider how a textile would be made and what it would do in a room.
+In April 1919 Walter Gropius [opened the Bauhaus in Weimar](https://www.bauhaus.de/en/discover/article/bauhaus-knowledge-in-a-nutshell/). His founding proclamation imagined architects, painters and sculptors working together in a community of craftspeople. The school’s work went well beyond the elementary shapes now associated with its name. In the [weaving workshop](https://www.metmuseum.org/essays/the-bauhaus-1919-1933), for example, Gunta Stölzl and her students had to consider how a textile would be made and what it would do in a room.
 
 The school moved from Weimar to Dessau and eventually to Berlin, where it closed in 1933 under Nazi pressure. Reducing the work of those different workshops and years to a recipe for a screen would lose much of what made the school interesting.
 
@@ -22,7 +22,7 @@ Geometry separates tasks; it must not replace labels.
 
 ## Digital translation {#digital-translation-5}
 
-Pulse pairs a circular weather reading with a dark energy panel and a geometric service register. Archive separates query controls and blue inspection from a dark record register. The Daily pairs an edition disc with a lead reading panel and ruled digest. Design System uses a numbered index and working control studies.
+[Pulse](../showroom/pulse-bauhaus.html) pairs a circular weather reading with a dark energy panel and a geometric service register. [Archive](../showroom/archive-bauhaus.html) separates query controls and blue inspection from a dark record register. [The Daily](../showroom/daily-bauhaus.html) pairs an edition disc with a lead reading panel and ruled digest. [Design System](../showroom/system-bauhaus.html) uses a numbered index and working control studies.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -34,8 +34,8 @@ Large geometric fields consume space quickly; preserve text measure when they co
 
 ## Related languages {#related-languages-9}
 
-- [Swiss Style](swiss.html) — editorial comparison.
-- [Constructivism](constructivism.html) — editorial comparison.
+- [Swiss Style](swiss.html) — [compare the space given to the largest number](../laboratory.html?app=pulse&left=bauhaus&right=swiss).
+- [Constructivism](constructivism.html) — [trace the eye’s path from headline to caption](../laboratory.html?app=daily&left=bauhaus&right=constructivism).
 
 ## References & further reading {#references-amp-further-reading-10}
 

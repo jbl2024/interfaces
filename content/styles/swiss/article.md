@@ -30,8 +30,8 @@ Consistent alignment helps readers compare values or find a familiar control. Th
 
 ## Related languages {#related-languages-9}
 
-- [Newspaper Editorial](editorial.html) — compare how the two layouts give a lead story prominence.
-- [Terminal UI](terminal.html) — compare how a fixed character width changes the alignment of data.
+- [Newspaper Editorial](editorial.html) — [compare how the two layouts give a lead story prominence](../laboratory.html?app=daily&left=swiss&right=editorial).
+- [Terminal UI](terminal.html) — [compare how a fixed character width changes the alignment of data](../laboratory.html?app=pulse&left=swiss&right=terminal).
 
 ## References & further reading {#references-amp-further-reading-10}
 
@@ -39,5 +39,8 @@ Consistent alignment helps readers compare values or find a familiar control. Th
 - [Poster House — The Swiss Grid](https://swissgrid.posterhouse.org/)
 - [Lars Müller Publishers — *Neue Grafik*, facsimile edition, 1958–1965](https://www.lars-mueller-publishers.com/neue-grafiknew-graphic-designgraphisme-actuel-1958-1965)
 - [About Switzerland — Swiss Style forever](https://www.aboutswitzerland.eda.admin.ch/en/swiss-style-forever-the-story-of-a-graphic-design-tradition)
+- [Wikipedia — Emil Ruder](https://en.wikipedia.org/wiki/Emil_Ruder)
+- [Wikipedia — Josef Müller-Brockmann](https://en.wikipedia.org/wiki/Josef_M%C3%BCller-Brockmann)
+- [Wikipedia — Armin Hofmann](https://en.wikipedia.org/wiki/Armin_Hofmann)
 
 <p class="note">The graphic plates and software implementations are original contemporary interpretations, not historical reproductions.</p>

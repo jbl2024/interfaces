@@ -2,7 +2,7 @@ An original Interfaces interpretation of French domestic télématique: a warm t
 
 ## Origins & context {#origins-context-1}
 
-Minitel provides a concrete reference for French domestic telematics: information services reached through a dedicated terminal, with character-based pages and labelled function keys. This study carries that service-oriented logic into the three fictional applications. Its mix of 1970s industrial optimism and later videotex references is deliberately speculative, not a reconstruction of a particular terminal or service.
+Watch how a user moves between services in the [1985 Minitel demonstration](https://www.youtube.com/watch?v=7u-Q0kJqEVg) from the Forum des images. The keys have names, and the screen gives those names a purpose on each page. This study carries that service-oriented logic into the three fictional applications. Its mix of 1970s industrial optimism and later videotex references is deliberately speculative, not a reconstruction of a particular terminal or service.
 
 ## Philosophy {#philosophy-2}
 
@@ -18,7 +18,7 @@ Contents links jump to real service sections; Guide opens native instructions. L
 
 ## Digital translation {#digital-translation-5}
 
-Pulse pairs an amber energy register with a separate seven-segment weather display and a working unit knob. Archive pairs an amber record directory with olive query and inspection modules. The Daily puts its bulletin on the amber display beside selection and saved-story information. Design System pairs twelve numbered working studies with a contents panel.
+[Pulse](../showroom/pulse-retro.html) pairs an amber energy register with a separate seven-segment weather display and a working unit knob. [Archive](../showroom/archive-retro.html) pairs an amber record directory with olive query and inspection modules. [The Daily](../showroom/daily-retro.html) puts its bulletin on the amber display beside selection and saved-story information. [Design System](../showroom/system-retro.html) pairs twelve numbered working studies with a contents panel.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -30,14 +30,14 @@ The appliance metaphor makes service boundaries and return paths explicit. A ter
 
 ## Typography & provenance {#typography-amp-provenance-9}
 
-The screen uses VT323 by Peter Hull, bundled locally under the SIL Open Font License 1.1. The face is based on DEC VT320 glyphs; it supplies a terminal character without claiming to reproduce a Minitel character ROM. The publication keeps its own typography.
+The screen uses [VT323 by Peter Hull](https://github.com/google/fonts/tree/main/ofl/vt323), bundled locally under the SIL Open Font License 1.1. The face is based on DEC VT320 glyphs; it supplies a terminal character without claiming to reproduce a Minitel character ROM. The publication keeps its own typography.
 
 [Font provenance](../assets/fonts/vt323/README.md) · [Included licence](../assets/fonts/vt323/OFL.txt)
 
 ## Related languages {#related-languages-10}
 
-- [Cassette Futurism](cassette.html) — editorial comparison.
-- [Early Web / Hypertext](early-web.html) — editorial comparison.
+- [Cassette Futurism](cassette.html) — [compare the function keys and unit controls](../laboratory.html?app=pulse&left=retro&right=cassette).
+- [Early Web / Hypertext](early-web.html) — [follow a query into a document](../laboratory.html?app=archive&left=retro&right=early-web).
 
 <p class="note">No dedicated English Wikipedia article was found for this original speculative interpretation; Retrofuturism provides broader context.</p>
 

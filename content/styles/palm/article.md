@@ -20,7 +20,9 @@ The small-device reference must not force small text or stylus-only operation.
 
 ## Digital translation {#digital-translation-5}
 
-Pulse becomes a compact vertical sequence. Archive presents query, the selected record and collection in one column. The Daily uses a single reading surface without requiring a stylus.
+[Pulse](../showroom/pulse-palm.html) becomes a compact vertical sequence. [Archive](../showroom/archive-palm.html) presents query, the selected record and collection in one column. [The Daily](../showroom/daily-palm.html) uses a single reading surface without requiring a stylus.
+
+Open the disclosure in the [Design System](../showroom/system-palm.html) and check how far the next control moves down the narrow column.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -32,8 +34,8 @@ A narrow container must expand naturally for long titles and larger text setting
 
 ## Related languages {#related-languages-9}
 
-- [Terminal UI](terminal.html) — editorial comparison.
-- [Xerox PARC / Star](xerox-star.html) — editorial comparison.
+- [Terminal UI](terminal.html) — [compare how many records fit in view](../laboratory.html?app=archive&left=palm&right=terminal).
+- [Xerox PARC / Star](xerox-star.html) — [open a record and find the list again](../laboratory.html?app=archive&left=palm&right=xerox-star).
 
 ## References & further reading {#references-amp-further-reading-10}
 

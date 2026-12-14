@@ -2,7 +2,7 @@ A way of arranging information through the language of publishing: mastheads, he
 
 ## Origins & context {#origins-context-1}
 
-Newspaper composition evolved through print production, column-based typesetting and the editorial need to organise stories of unequal significance. Contemporary web layout can borrow these structural conventions without reproducing the physical constraints of a printed page.
+Newspaper composition evolved through print production, column-based typesetting and the editorial need to organise stories of unequal significance. [Contemporary web layout](https://www.smashingmagazine.com/2019/11/newspapers-teach-web-design/) can borrow these structural conventions without reproducing the physical constraints of a printed page.
 
 ## Philosophy {#philosophy-2}
 
@@ -18,7 +18,7 @@ Use legible links, section navigation and discreet utility controls. Keep the re
 
 ## Digital translation {#digital-translation-5}
 
-Pulse leads with the transport disruption beside weather, followed by an energy data desk and service digest. The Daily presents a lead story beside a secondary news column. Archive pairs an annotated bibliography with catalogue notes. Design System uses a reference edition with a numbered contents index and working studies.
+[Pulse](../showroom/pulse-editorial.html) leads with the transport disruption beside weather, followed by an energy data desk and service digest. [The Daily](../showroom/daily-editorial.html) presents a lead story beside a secondary news column. [Archive](../showroom/archive-editorial.html) pairs an annotated bibliography with catalogue notes. [Design System](../showroom/system-editorial.html) uses a reference edition with a numbered contents index and working studies.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -30,8 +30,8 @@ Strong for publications, libraries and high-information dashboards. A print-like
 
 ## Related languages {#related-languages-9}
 
-- [Swiss Style](swiss.html) — shared principles, not necessarily direct influence.
-- [Skeuomorphism](skeuo.html) — shared principles, not necessarily direct influence.
+- [Swiss Style](swiss.html) — [compare the lead story’s position](../laboratory.html?app=daily&left=editorial&right=swiss).
+- [Skeuomorphism](skeuo.html) — [compare how a headline invites you to open the story](../laboratory.html?app=daily&left=editorial&right=skeuo).
 
 ## References & further reading {#references-amp-further-reading-10}
 

@@ -20,7 +20,9 @@ Expressive headings may wrap but must not overlap controls.
 
 ## Digital translation {#digital-translation-5}
 
-Pulse contrasts a dominant typographic reading with secondary text fields. Archive puts inspection and query in opposing columns. The Daily builds hierarchy from headline scale.
+[Pulse](../showroom/pulse-typographic-maximalism.html) contrasts a dominant typographic reading with secondary text fields. [Archive](../showroom/archive-typographic-maximalism.html) puts inspection and query in opposing columns. [The Daily](../showroom/daily-typographic-maximalism.html) builds hierarchy from headline scale.
+
+The percentage beside the slider in the [Design System](../showroom/system-typographic-maximalism.html) offers a smaller test of the same hierarchy. Can a short number compete with a large heading?
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -32,8 +34,8 @@ Large type uses space rapidly and must wrap without creating horizontal scroll.
 
 ## Related languages {#related-languages-9}
 
-- [Newspaper Editorial](editorial.html) — editorial comparison.
-- [Academic Publishing](academic.html) — editorial comparison.
+- [Newspaper Editorial](editorial.html) — [compare the scale of the main headline](../laboratory.html?app=daily&left=typographic-maximalism&right=editorial).
+- [Academic Publishing](academic.html) — [find the first line of the article](../laboratory.html?app=daily&left=typographic-maximalism&right=academic).
 
 ## References & further reading {#references-amp-further-reading-10}
 

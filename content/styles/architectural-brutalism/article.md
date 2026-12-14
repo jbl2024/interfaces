@@ -20,7 +20,9 @@ Use contrast and scale instead of distressed concrete textures.
 
 ## Digital translation {#digital-translation-5}
 
-Pulse establishes three heavily divided information bays. Archive uses a substantial register and an inspection block. The Daily repeats structural divisions instead of coloured card decoration.
+[Pulse](../showroom/pulse-architectural-brutalism.html) establishes three heavily divided information bays. [Archive](../showroom/archive-architectural-brutalism.html) uses a substantial register and an inspection block. [The Daily](../showroom/daily-architectural-brutalism.html) repeats structural divisions instead of coloured card decoration.
+
+Open the dialog in the [Design System](../showroom/system-architectural-brutalism.html). Its edge has to distinguish a temporary layer from the heavier divisions already on the page.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -32,8 +34,8 @@ Heavy rules can crowd controls and need to become simpler when the layout stacks
 
 ## Related languages {#related-languages-9}
 
-- [Skeuomorphism](skeuo.html) — editorial comparison.
-- [Braun Functionalism](braun.html) — editorial comparison.
+- [Skeuomorphism](skeuo.html) — [compare the frames around the temperature](../laboratory.html?app=pulse&left=architectural-brutalism&right=skeuo).
+- [Braun Functionalism](braun.html) — [change units and look for the active setting](../laboratory.html?app=pulse&left=architectural-brutalism&right=braun).
 
 ## References & further reading {#references-amp-further-reading-10}
 

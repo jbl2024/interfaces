@@ -20,7 +20,9 @@ Links and buttons retain visible focus and recognisable action labels.
 
 ## Digital translation {#digital-translation-5}
 
-Pulse contrasts a dominant typographic reading with secondary text fields. Archive puts inspection and query in opposing columns. The Daily builds hierarchy from headline scale.
+[Pulse](../showroom/pulse-typographic-computing.html) contrasts a dominant typographic reading with secondary text fields. [Archive](../showroom/archive-typographic-computing.html) puts inspection and query in opposing columns. [The Daily](../showroom/daily-typographic-computing.html) builds hierarchy from headline scale.
+
+In the [Design System](../showroom/system-typographic-computing.html), read the status line beneath the selection control. Compare its type size with the value it repeats.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -32,8 +34,8 @@ Expressive text must wrap naturally and preserve readable paragraphs.
 
 ## Related languages {#related-languages-9}
 
-- [Institutional Modernism](institutional-modernism.html) — editorial comparison.
-- [Scientific Rationalism](scientific-rationalism.html) — editorial comparison.
+- [Institutional Modernism](institutional-modernism.html) — [compare the labels beneath the readings](../laboratory.html?app=pulse&left=typographic-computing&right=institutional-modernism).
+- [Scientific Rationalism](scientific-rationalism.html) — [locate the unit attached to each number](../laboratory.html?app=pulse&left=typographic-computing&right=scientific-rationalism).
 
 ## References & further reading {#references-amp-further-reading-10}
 

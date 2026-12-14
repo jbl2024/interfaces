@@ -26,7 +26,7 @@ State the sample&#x27;s units and avoid invented diagnostic conclusions.
 
 ## Digital translation {#digital-translation-5}
 
-Pulse places atmosphere, consumption and service diagnostics in three instrument regions. Archive separates query controls, the collection register and record inspection. The Daily pairs a lead reading field with secondary dispatches. Design System places a numbered index beside twelve working control studies.
+[Pulse](../showroom/pulse-clinical-futurism.html) places atmosphere, consumption and service diagnostics in three instrument regions. [Archive](../showroom/archive-clinical-futurism.html) separates query controls, the collection register and record inspection. [The Daily](../showroom/daily-clinical-futurism.html) pairs a lead reading field with secondary dispatches. [Design System](../showroom/system-clinical-futurism.html) places a numbered index beside twelve working control studies.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -38,8 +38,8 @@ Sparse data still requires context; empty space is not evidence of accuracy.
 
 ## Related languages {#related-languages-9}
 
-- [Giscardpunk](retro.html) — editorial comparison.
-- [Cassette Futurism](cassette.html) — editorial comparison.
+- [Giscardpunk](retro.html) — [compare the labels beside the measured values](../laboratory.html?app=pulse&left=clinical-futurism&right=retro).
+- [Cassette Futurism](cassette.html) — [read the service status beside the energy display](../laboratory.html?app=pulse&left=clinical-futurism&right=cassette).
 
 ## References & further reading {#references-amp-further-reading-10}
 

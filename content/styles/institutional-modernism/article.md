@@ -20,7 +20,9 @@ Treat the name as an original study, not a documented movement.
 
 ## Digital translation {#digital-translation-5}
 
-Pulse reads as a route through labelled status, weather and energy stops. Archive keeps query, collection and record on a visible route. The Daily gives selection a separate rail beside a numbered reading sequence.
+[Pulse](../showroom/pulse-institutional-modernism.html) reads as a route through labelled status, weather and energy stops. [Archive](../showroom/archive-institutional-modernism.html) keeps query, collection and record on a visible route. [The Daily](../showroom/daily-institutional-modernism.html) gives selection a separate rail beside a numbered reading sequence.
+
+Use the [Design System](../showroom/system-institutional-modernism.html) navigation to move from Overview to Settings. Check how the selected destination is distinguished from the others.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -32,8 +34,8 @@ Institutional order can feel complete even when the dataset is deliberately smal
 
 ## Related languages {#related-languages-9}
 
-- [Scientific Rationalism](scientific-rationalism.html) — editorial comparison.
-- [Paper Computing](paper-computing.html) — editorial comparison.
+- [Scientific Rationalism](scientific-rationalism.html) — [compare the labels guiding you to the energy data](../laboratory.html?app=pulse&left=institutional-modernism&right=scientific-rationalism).
+- [Paper Computing](paper-computing.html) — [find the record after making a selection](../laboratory.html?app=archive&left=institutional-modernism&right=paper-computing).
 
 ## References & further reading {#references-amp-further-reading-10}
 

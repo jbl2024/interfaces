@@ -20,7 +20,9 @@ Keep every real control unobscured and avoid animated visual noise.
 
 ## Digital translation {#digital-translation-5}
 
-Pulse contrasts a dominant typographic reading with secondary text fields. Archive puts inspection and query in opposing columns. The Daily builds hierarchy from headline scale.
+[Pulse](../showroom/pulse-digital-maximalism.html) contrasts a dominant typographic reading with secondary text fields. [Archive](../showroom/archive-digital-maximalism.html) puts inspection and query in opposing columns. [The Daily](../showroom/daily-digital-maximalism.html) builds hierarchy from headline scale.
+
+In the [Design System](../showroom/system-digital-maximalism.html), try to pick out the percentage beside the progress bar before looking at the bar itself.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -32,8 +34,8 @@ Visual density can exceed information density and produce fatigue without adding
 
 ## Related languages {#related-languages-9}
 
-- [Neo-Brutalism](brutal.html) — editorial comparison.
-- [Web Brutalism](web-brutalism.html) — editorial comparison.
+- [Neo-Brutalism](brutal.html) — [compare the density of the lead story](../laboratory.html?app=daily&left=digital-maximalism&right=brutal).
+- [Web Brutalism](web-brutalism.html) — [find the smallest label beside the largest number](../laboratory.html?app=pulse&left=digital-maximalism&right=web-brutalism).
 
 ## References & further reading {#references-amp-further-reading-10}
 

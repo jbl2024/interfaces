@@ -45,8 +45,10 @@ The address of each window is stable. A link to Energy works even when a visitor
 
 - [Greg Donner — *Workbench Nostalgia*, Release 1.3, 1988 screens and disk labels](https://gregdonner.org/workbench/wb_13.html)
 - [AmigaOS manual — Additional Amiga Directories, including the FONTS directory](https://wiki.amigaos.net/wiki/AmigaOS_Manual%3A_AmigaDOS_Additional_Amiga_Directories)
+- [Aresluna — User interface style guides archive](https://aresluna.org/ui-style-guides/)
 - [Commodore — *Amiga User Interface Style Guide*, 1991 (PDF preserved by Aresluna)](https://aresluna.org/ui-style-guides/Commodore%20Amiga/Amiga%20User%20Interface%20Style%20Guide%20%281991%29.pdf)
 - [AmigaOS Documentation Wiki — Using the Workbench](https://wiki.amigaos.net/wiki/Using_the_Workbench)
 - [Wikipedia — Workbench (AmigaOS)](https://en.wikipedia.org/wiki/Workbench_(AmigaOS))
+- [Wikipedia — Intuition (Amiga)](https://en.wikipedia.org/wiki/Intuition_(Amiga))
 
 <p class="note">These browser specimens interpret Workbench 1.3 using fictional data and original graphics. They do not emulate AmigaOS.</p>

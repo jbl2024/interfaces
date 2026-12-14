@@ -5,7 +5,7 @@ import json
 import re
 from pathlib import Path
 import unittest
-from urllib.parse import quote_plus, unquote, urlsplit
+from urllib.parse import parse_qs, quote_plus, unquote, urlsplit
 import xml.etree.ElementTree as ET
 
 from tools import build_site, make_sitemap
@@ -56,6 +56,29 @@ class CollectionTests(unittest.TestCase):
             self.assertTrue(any(host and host != 'wikipedia.org' and
                                 not host.endswith('.wikipedia.org') for host in hosts),
                             style['id'])
+
+    def test_inline_monograph_links(self):
+        for style in CATALOG['styles']:
+            key = style['id']
+            with self.subTest(style=key):
+                article = OUTPUTS[f'styles/{key}.html'].split('class="article-copy">')[1]
+                body, related = article.split('<h2 id="related-languages-')
+                links = [a['href'] for tag, a in Elements(body).elements if tag == 'a']
+                sources = {url.split('#')[0] for _, url in style['sources']}
+                citations = {url.split('#')[0] for url in links if url.startswith('https://')}
+                self.assertTrue(citations)
+                self.assertLessEqual(citations, sources)
+                for app in CATALOG['apps']:
+                    self.assertIn(f'../showroom/{app}-{key}.html', [urlsplit(u).path for u in links])
+                targets = []
+                for tag, attrs in Elements(related.split('<h2 id="references-')[0]).elements:
+                    if tag != 'a' or not attrs['href'].startswith('../laboratory.html?'):
+                        continue
+                    params = parse_qs(urlsplit(attrs['href']).query)
+                    self.assertEqual(params['left'], [key])
+                    self.assertIn(params['app'][0], CATALOG['apps'])
+                    targets.extend(params['right'])
+                self.assertCountEqual(targets, style['related'])
 
     def test_metadata_destinations(self):
         for style in CATALOG['styles']:

@@ -20,7 +20,9 @@ Reflow modules in reading order instead of shrinking the desktop mosaic.
 
 ## Digital translation {#digital-translation-5}
 
-Pulse gives weather more area than the energy and status modules. Archive divides its collection field from inspection. The Daily gives the lead story a larger module than secondary stories.
+[Pulse](../showroom/pulse-bento.html) gives weather more area than the energy and status modules. [Archive](../showroom/archive-bento.html) divides its collection field from inspection. [The Daily](../showroom/daily-bento.html) gives the lead story a larger module than secondary stories.
+
+In the [Design System](../showroom/system-bento.html), dismiss the rail notice and restore it. Watch how much of the surrounding layout changes with one small block.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -32,8 +34,8 @@ The grid becomes a conventional dashboard if every module receives equal weight.
 
 ## Related languages {#related-languages-9}
 
-- [Neo-Brutalism](brutal.html) — editorial comparison.
-- [Web Brutalism](web-brutalism.html) — editorial comparison.
+- [Neo-Brutalism](brutal.html) — [compare the relative size of the three readings](../laboratory.html?app=pulse&left=bento&right=brutal).
+- [Web Brutalism](web-brutalism.html) — [see how each design groups the search controls](../laboratory.html?app=archive&left=bento&right=web-brutalism).
 
 ## References & further reading {#references-amp-further-reading-10}
 

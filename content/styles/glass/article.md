@@ -20,7 +20,9 @@ Always provide an opaque fallback and preserve contrast without blur support.
 
 ## Digital translation {#digital-translation-5}
 
-Pulse separates navigation, readings and status across layered work surfaces. Archive gives query, results and inspection distinct panes. The Daily puts controls beside its reading sheet.
+[Pulse](../showroom/pulse-glass.html) separates navigation, readings and status across layered work surfaces. [Archive](../showroom/archive-glass.html) gives query, results and inspection distinct panes. [The Daily](../showroom/daily-glass.html) puts controls beside its reading sheet.
+
+Open the [Design System](../showroom/system-glass.html) dialog and check which layer now accepts keyboard input.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -32,8 +34,8 @@ Layering becomes ambiguous when too many translucent surfaces overlap.
 
 ## Related languages {#related-languages-9}
 
-- [Neo-Brutalism](brutal.html) — editorial comparison.
-- [Web Brutalism](web-brutalism.html) — editorial comparison.
+- [Neo-Brutalism](brutal.html) — [compare the separation between results and inspector](../laboratory.html?app=archive&left=glass&right=brutal).
+- [Web Brutalism](web-brutalism.html) — [find the controls against the background](../laboratory.html?app=pulse&left=glass&right=web-brutalism).
 
 ## References & further reading {#references-amp-further-reading-10}
 

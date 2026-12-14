@@ -20,7 +20,9 @@ Reflow the page; do not simulate pagination that hides content.
 
 ## Digital translation {#digital-translation-5}
 
-Pulse is a sequence of chapter-like sections. Archive becomes a linked reference page. The Daily uses a book-like reading measure without simulated pagination.
+[Pulse](../showroom/pulse-modernist-book.html) is a sequence of chapter-like sections. [Archive](../showroom/archive-modernist-book.html) becomes a linked reference page. [The Daily](../showroom/daily-modernist-book.html) uses a book-like reading measure without simulated pagination.
+
+Open the disclosure in the [Design System](../showroom/system-modernist-book.html). Follow the left margin from its heading into the newly visible text.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -32,8 +34,8 @@ A measured page must still adapt to larger text and narrow screens.
 
 ## Related languages {#related-languages-9}
 
-- [Newspaper Editorial](editorial.html) — editorial comparison.
-- [Academic Publishing](academic.html) — editorial comparison.
+- [Newspaper Editorial](editorial.html) — [compare the hierarchy of headings in a story](../laboratory.html?app=daily&left=modernist-book&right=editorial).
+- [Academic Publishing](academic.html) — [compare the width of the reading column](../laboratory.html?app=daily&left=modernist-book&right=academic).
 
 ## References & further reading {#references-amp-further-reading-10}
 

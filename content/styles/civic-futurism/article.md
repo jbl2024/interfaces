@@ -20,7 +20,9 @@ Do not invent transit routes or imply real civic-service data.
 
 ## Digital translation {#digital-translation-5}
 
-Pulse reads as a route through labelled status, weather and energy stops. Archive keeps query, collection and record on a visible route. The Daily gives selection a separate rail beside a numbered reading sequence.
+[Pulse](../showroom/pulse-civic-futurism.html) reads as a route through labelled status, weather and energy stops. [Archive](../showroom/archive-civic-futurism.html) keeps query, collection and record on a visible route. [The Daily](../showroom/daily-civic-futurism.html) gives selection a separate rail beside a numbered reading sequence.
+
+Choose Details in the [Design System](../showroom/system-civic-futurism.html) navigation. The selected label should tell you where you are even when you cannot see the other destinations.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -32,8 +34,8 @@ Wayfinding cues become misleading if their destinations are not stable.
 
 ## Related languages {#related-languages-9}
 
-- [Institutional Modernism](institutional-modernism.html) — editorial comparison.
-- [Scientific Rationalism](scientific-rationalism.html) — editorial comparison.
+- [Institutional Modernism](institutional-modernism.html) — [follow the route from query to record](../laboratory.html?app=archive&left=civic-futurism&right=institutional-modernism).
+- [Scientific Rationalism](scientific-rationalism.html) — [find the label that explains the energy chart](../laboratory.html?app=pulse&left=civic-futurism&right=scientific-rationalism).
 
 ## References & further reading {#references-amp-further-reading-10}
 

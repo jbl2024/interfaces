@@ -20,7 +20,9 @@ Do not erode letterforms or claim a digital surface has physical texture.
 
 ## Digital translation {#digital-translation-5}
 
-Pulse is a sequence of chapter-like sections. Archive becomes a linked reference page. The Daily uses a book-like reading measure without simulated pagination.
+[Pulse](../showroom/pulse-letterpress.html) is a sequence of chapter-like sections. [Archive](../showroom/archive-letterpress.html) becomes a linked reference page. [The Daily](../showroom/daily-letterpress.html) uses a book-like reading measure without simulated pagination.
+
+Sort the [Design System](../showroom/system-letterpress.html) table and follow the line from each title to its year. The gap between the columns has to hold the pair together.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -32,8 +34,8 @@ Tactile effects lose their purpose when they reduce legibility.
 
 ## Related languages {#related-languages-9}
 
-- [Newspaper Editorial](editorial.html) — editorial comparison.
-- [Academic Publishing](academic.html) — editorial comparison.
+- [Newspaper Editorial](editorial.html) — [compare the weight of the first headline](../laboratory.html?app=daily&left=letterpress&right=editorial).
+- [Academic Publishing](academic.html) — [trace the left edge of an open article](../laboratory.html?app=daily&left=letterpress&right=academic).
 
 ## References & further reading {#references-amp-further-reading-10}
 

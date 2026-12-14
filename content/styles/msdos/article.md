@@ -20,7 +20,9 @@ Keep visible native controls; no commands need to be memorised.
 
 ## Digital translation {#digital-translation-5}
 
-Pulse separates a status-and-energy screen from the weather control bank. Archive uses separate query, result and record compartments. The Daily keeps selectors outside the reading screen.
+[Pulse](../showroom/pulse-msdos.html) separates a status-and-energy screen from the weather control bank. [Archive](../showroom/archive-msdos.html) uses separate query, result and record compartments. [The Daily](../showroom/daily-msdos.html) keeps selectors outside the reading screen.
+
+In the [Design System](../showroom/system-msdos.html), sort by year and read the status line before checking the new row order.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -32,8 +34,8 @@ Text density must reflow instead of preserving an obsolete fixed character width
 
 ## Related languages {#related-languages-9}
 
-- [Terminal UI](terminal.html) — editorial comparison.
-- [Xerox PARC / Star](xerox-star.html) — editorial comparison.
+- [Terminal UI](terminal.html) — [compare the prompts for a search](../laboratory.html?app=archive&left=msdos&right=terminal).
+- [Xerox PARC / Star](xerox-star.html) — [follow a title into its record](../laboratory.html?app=archive&left=msdos&right=xerox-star).
 
 ## References & further reading {#references-amp-further-reading-10}
 

@@ -2,7 +2,7 @@ A contemporary software interpretation. Repeated units make comparison possible.
 
 ## Origins & context {#origins-context-1}
 
-In Vienna in the 1920s a team working with Otto Neurath developed ways to explain social statistics through pictures. The University of Reading preserves evidence of two distinct kinds of work behind those charts. Gerd Arntz brought the economy of a printmaker to the symbols. Marie Neurath worked as a transformer, deciding how to organise information so a reader could make a comparison. The method became known as Isotype, the International System of Typographic Picture Education.
+In Vienna in the 1920s a team working with Otto Neurath developed ways to explain social statistics through pictures. The University of Reading preserves evidence of two distinct kinds of work behind those charts. [Gerd Arntz](https://collections.reading.ac.uk/art-collections/collections/arntz-gerd/) brought the economy of a printmaker to the symbols. [Marie Neurath](https://collections.reading.ac.uk/special-collections/collections/marie-neurath-collection/) worked as a transformer, deciding how to organise information so a reader could make a comparison. The method became known as Isotype, the International System of Typographic Picture Education.
 
 Choosing what one picture stands for is an editorial decision. Give a plug too large a value and two different intervals appear identical. Make its value very small and the reader has to count dozens of marks. Enlarging the plug introduces another question. Is the quantity supposed to follow its height or its area?
 
@@ -24,7 +24,7 @@ Equal shapes represent equal values; never substitute pictograms for exact readi
 
 ## Digital translation {#digital-translation-5}
 
-Pulse is a pictorial statistics plate: equal-sized plugs encode grouped canonical energy readings, drops show humidity and clocks show the travel delay. Archive and The Daily pair filtered records and stories with exact category tallies. The Design System uses a numbered control register and a pictorial completion scale with an explicit unit.
+[Pulse](../showroom/pulse-isotype.html) is a pictorial statistics plate: equal-sized plugs encode grouped canonical energy readings, drops show humidity and clocks show the travel delay. [Archive](../showroom/archive-isotype.html) and [The Daily](../showroom/daily-isotype.html) pair filtered records and stories with exact category tallies. The [Design System](../showroom/system-isotype.html) uses a numbered control register and a pictorial completion scale with an explicit unit.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -36,8 +36,8 @@ A pictorial system is misleading when the reader cannot recover the exact value 
 
 ## Related languages {#related-languages-9}
 
-- [Newspaper Editorial](editorial.html) — editorial comparison.
-- [Academic Publishing](academic.html) — editorial comparison.
+- [Newspaper Editorial](editorial.html) — [compare the numbering of stories](../laboratory.html?app=daily&left=isotype&right=editorial).
+- [Academic Publishing](academic.html) — [compare the key with the chart it explains](../laboratory.html?app=pulse&left=isotype&right=academic).
 
 ## References & further reading {#references-amp-further-reading-10}
 
