@@ -2,6 +2,7 @@
 !Dockerfile
 !*.html
 !README.md
+!LICENSE.txt
 !AGENTS.md
 !sitemap.xml
 !robots.txt

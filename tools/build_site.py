@@ -26,7 +26,7 @@ PUBLIC_DIRS = ('assets', 'docs', 'showroom')
 # snapshots assembled from src/ (tools/build_specimens.py) are committed at the
 # repo root so a fresh checkout opens standalone specimens without a build.
 COMMITTED_OUTPUTS = ('assets/catalog.js',)
-PUBLIC_FILES = ('README.md', 'AGENTS.md', 'robots.txt', 'sitemap.xml')
+PUBLIC_FILES = ('README.md', 'AGENTS.md', 'LICENSE.txt', 'robots.txt', 'sitemap.xml')
 # Hand-maintained publication stylesheets (not specimen snapshots).
 PUBLICATION_CSS = frozenset({'site', 'navigation', 'home', 'journal-index', 'search'})
 DIMENSIONS = {

@@ -24,7 +24,7 @@ def revision(root):
     """Detect edits, additions and deletions without watching editor/Git files."""
     root = Path(root)
     paths = list(root.glob("*.html")) + [root / name for name in
-                                        ("README.md", "AGENTS.md", "robots.txt", "sitemap.xml")]
+                                        ("README.md", "AGENTS.md", "LICENSE.txt", "robots.txt", "sitemap.xml")]
     for directory in WATCH_DIRS:
         paths.extend(path for path in (root / directory).rglob("*") if path.is_file())
     digest = hashlib.sha256()

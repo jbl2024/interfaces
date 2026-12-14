@@ -660,3 +660,9 @@ Read the linked material for the new context sections, including object catalogu
 Chrome with JavaScript disabled opened the 51 generated monographs at 320×700 and 1440×900. Verified exact reference labels, order and URLs against the catalogue, internal fragment targets, focus on the first citation, Tab to the second and no horizontal document overflow. Captured 102 reference views under the ignored `release-qa/monographs/` folder. Inspected sample images from Olivetti, Solarpunk, Frutiger Aero, Mechanical Digitalism and Xerox Star. No specimen rendering or interaction code changed.
 
 Follow-up on inline citations. Chrome checked that all 66 external links in the revised Origins sections match their full reference entries. Repeated the 320px and 1440px no-script checks for overflow, local fragments and keyboard focus across 51 articles. Inspected the narrow Punk Zine view and verified the additional Pulse link points to its published specimen.
+
+## About rewrite — 14 December 2026
+
+Compared the generated About text and supplied hyperlinks with the author's Markdown. Chrome with scripts disabled resolved local targets, opened Project documentation with Enter and showed no horizontal overflow at 320, 390, 768, 1024, 1440 and 1920px. With scripts enabled, keyboard navigation from the comparison link loaded the Amiga and Atari ST Archive panes. All four external destinations returned HTTP 200.
+
+The MIT licence link opened with Enter in Chrome at 320px and 1440px with JavaScript disabled. The published LICENSE.txt matched the repository file byte for byte. All 77 tests passed.

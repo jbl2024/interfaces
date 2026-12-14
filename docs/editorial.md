@@ -22,7 +22,7 @@ Distinguish historical movement, design tradition/philosophy, interface paradigm
 
 ## Sources and assets
 
-Include at least one source beyond Wikipedia. Use primary or institutional sources where available, then credible design publications. Link the source name, work or object where it supports a claim. Keep the full citation in References & further reading as well. For an original study, distinguish a useful comparison from a documented influence. Verify links and accurately paraphrase. Do not present invented references as factual. Distinguish interpretation from established evidence. Original SVG plates and fictional app content are not historical reconstructions. Record rights for third-party images and fonts; do not hotlink essential assets. Public release requires an explicit licence decision.
+Include at least one source beyond Wikipedia. Use primary or institutional sources where available, then credible design publications. Link the source name, work or object where it supports a claim. Keep the full citation in References & further reading as well. For an original study, distinguish a useful comparison from a documented influence. Verify links and accurately paraphrase. Do not present invented references as factual. Distinguish interpretation from established evidence. Original SVG plates and fictional app content are not historical reconstructions. Record rights for third-party images and fonts; do not hotlink essential assets. The [MIT licence](../LICENSE.txt) covers the project’s code, writing and original artwork. Document third-party terms separately.
 
 ## Journal
 

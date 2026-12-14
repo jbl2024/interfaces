@@ -30,7 +30,7 @@ The [article inventory](release-1-inventory.md) identifies every entry, weak sou
 | P0 · Cartographic and Spatial Computing Archive | The legend named weather and energy while showing bibliographic results. | Replaced the links with record destinations. Keyboard selection must reach the results and inspection areas. |
 | P0 · Aqua companion pages | Pulse had a functioning window while the other routes lacked the same desktop. | Shared the working window, retained the inspector and reading sheet, isolated chart rules and refreshed four captures. Minimise, reopen and zoom must keep the selection and return focus. |
 | P0 · Compare | A style change cleared both readiness flags. Reset left the scenario in the URL. The disruption preset hid the notice. | Track only changing panes, restore scenarios on history traversal and clear the reset URL. Six pairs must find the same record and restore the scenario on Back. |
-| P0 · Rights and credits | No general project licence. Supplied Journal images have separate provenance. The font inventory mislabelled two families. | Bundled 51 missing family licence texts and recorded the WOFF2 notices. Confirm publication rights for supplied illustrations and comparisons. Decide whether to retain the current reuse restriction or issue a licence before announcing. |
+| P0 · Rights and credits | The MIT licence covers the project’s own work. Supplied Journal images have separate provenance. The font inventory mislabelled two families. | Bundled 51 missing family licence texts and recorded the WOFF2 notices. Confirm publication rights for supplied illustrations and comparisons. |
 | P0 · Hosted site | HTTPS and gzip work. A live missing URL returned the 153-byte default server response. | The local image now returns the publication 404 and revalidates unversioned code. After an authorised deployment, check the exact release, headers, nested error links, previews, sitemap and canonical URLs from outside the host. |
 | P0 · Final inspection | Contact sheets show the first viewport. They cannot establish full-page readability, all focus paths or historical fidelity. | Review the eight homepage examples and priority desktops at reading size, including a long record and an open dialog. Resolve any critical clipping, inaccessible tasks or factual errors. Record author approval and availability. |
 | P1 · Remaining articles | The 51 formerly Wikipedia-only entries now have additional sources and revised context. Web Brutalism, Anti-Design and Her each have one specialist reference. | Look for a distinct second perspective on those three. Replace generic periods only with defensible dates. |
@@ -59,7 +59,7 @@ Review in order of Pulse, Daily, Archive and System. Score identity and composit
 - [x] AI assistance and editorial responsibility are disclosed.
 - [x] Priority historical entries contain multiple sources.
 - [ ] Resolve remaining period and classification questions in the inventory.
-- [ ] Confirm supplied asset rights and final reuse policy.
+- [ ] Confirm supplied asset rights.
 
 ### Design
 
