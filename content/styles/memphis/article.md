@@ -2,7 +2,9 @@ A contemporary software interpretation. Contrasting objects share a room. Patter
 
 ## Origins & context {#origins-context-1}
 
-The Memphis Group was founded in Milan in December 1981 by the architect and designer Ettore Sottsass, with a circle of young designers. The name came from Bob Dylan’s song “Stuck Inside of Mobile with the Memphis Blues Again”, played at the first meeting. The group’s furniture and objects rejected the grey austerity of modernist functionalism in favour of plastic laminate, saturated colour, pattern and irony — a postmodern position that treated designed objects as expressive and deliberately temporary rather than universal and permanent. The group disbanded in 1988, but its vocabulary of laminates, squiggles and bold geometry remains widely referenced in graphic and interface design.
+The Memphis Group first met on 11 December 1980 at the home of architect and designer Ettore Sottsass in Milan. The name came from Bob Dylan’s song “Stuck Inside of Mobile with the Memphis Blues Again”, played at the first meeting. On 19 September 1981, the group held its first public exhibition at Milan’s Arc ’74 gallery.
+
+The group’s furniture and objects rejected the grey austerity of modernist functionalism in favour of plastic laminate, saturated colour, pattern and irony — a postmodern position that treated designed objects as expressive and deliberately temporary rather than universal and permanent. The group disbanded in 1988, but its vocabulary of laminates, squiggles and bold geometry remains widely referenced in graphic and interface design.
 
 ## Philosophy {#philosophy-2}
 
@@ -38,6 +40,7 @@ Strong object identities can fragment a task that needs continuous reading.
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [Memphis Milano — History](https://memphis.it/en/history/)
 - [Wikipedia — Memphis Group (reference context)](https://en.wikipedia.org/wiki/Memphis_Group)
 
 <p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>
