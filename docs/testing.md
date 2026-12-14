@@ -609,3 +609,7 @@ Chrome with JavaScript disabled at 390px and 1440px showed no horizontal overflo
 ## Monograph metadata navigation — 14 December 2026
 
 All 76 unit tests passed, including generated destinations and unique timeline anchors for every style. In Chrome at 1440px and 390px, captured all 85 metadata blocks, checked for overflowing values and confirmed every catalogue filter value was available. On Swiss, verified hover, keyboard activation, touch underlines, timeline target, filtered cards, return context, clear and history restoration under a subdirectory. Other browsers were not tested.
+
+## Publication paper and Swiss white — 14 December 2026
+
+Chrome at 390 and 1440px confirmed #fafaf8 on Home, Collection, Journal, Search and the Swiss monograph, #ffffff on all five Swiss specimens and no horizontal overflow on those pages. Captured Swiss screens, checked Tab focus and inspected the monochrome DNA meters and uncropped, top-aligned Pulse plate. Refreshed all four Swiss previews. All 76 unit tests and journeys A–E passed. The inline smoke run restricted to Swiss passed application tasks, component checks, sync and 6,561 local references. Other specimen styles and browser engines were not exhaustively checked.

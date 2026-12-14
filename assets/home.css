@@ -1,5 +1,5 @@
 @import "navigation.css";
-:root{--paper:#f6f5ef;--ink:#191a18;--muted:#595a52;--line:#bcbab1;--serif:Georgia,'Times New Roman',serif;--sans:Arial,Helvetica,sans-serif;--mono:'SFMono-Regular',Consolas,'Liberation Mono',monospace}
+:root{--paper:#fafaf8;--ink:#191919;--muted:#62625e;--line:#cecec9;--serif:Georgia,'Times New Roman',serif;--sans:Arial,Helvetica,sans-serif;--mono:'SFMono-Regular',Consolas,'Liberation Mono',monospace}
 
 *{box-sizing:border-box}
 body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 var(--sans);-webkit-font-smoothing:antialiased}

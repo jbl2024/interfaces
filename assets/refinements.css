@@ -59,7 +59,7 @@
 .swiss .fixture-id{color:var(--accent)}
 .swiss .article-list{display:grid;grid-template-columns:1.4fr 1fr;gap:24px 40px}
 .swiss .article-list article:first-child{grid-row:span 2}
-.swiss .folio-illustration{background:#d6d3c8;border-top:8px solid var(--accent)}
+.swiss .folio-illustration{background:#cccccc;border-top:8px solid var(--accent)}
 .swiss .system-grid{grid-template-columns:repeat(12,minmax(0,1fr));gap:36px 24px}
 .swiss .component-demo{grid-column:span 4;border:0;border-top:2px solid var(--fg);padding:18px 0}
 .swiss .component-demo:nth-child(6){grid-column:span 8}

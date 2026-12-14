@@ -8,10 +8,10 @@ Interfaces is the exhibition space, not the exhibition. It should resemble a con
 
 | Role | Value |
 |---|---|
-| Paper | `#f7f6f1` |
-| Ink | `#1d1d1b` |
-| Secondary | `#625e57` |
-| Rule | `#c9c6bd` |
+| Paper | `#fafaf8` |
+| Ink | `#191919` |
+| Secondary | `#62625e` |
+| Rule | `#cecec9` |
 | Display / reading | Georgia, Times New Roman, serif |
 | Utility | Arial, Helvetica, sans-serif |
 | Technical | ui-monospace, Menlo, monospace |

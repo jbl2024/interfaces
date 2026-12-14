@@ -13,21 +13,21 @@ A rational visual language in which the grid, typography and alignment make comp
 
 ## Design tokens
 
-Single source of truth: the custom-property block `.swiss` in `assets/specimen.css`. Components must consume these variables, not hardcoded values.
+All five specimens use white paper, near-black text and red accents. Pulse defines its own sheet in `src/styles/swiss/style.css`, with Helvetica Neue and a blue keyboard focus ring. The other specimens inherit the Swiss tokens in the shared specimen stylesheet.
 
 | Token | Value | Role |
 |---|---|---|
-| `--accent` | `#b62920` | Accent: selection, primary actions, emphasis |
-| `--bg` | `#f3f1e8` | Page background |
-| `--edge` | `#aaa79e` | Borders, rules, separators |
+| `--accent` | `#c52b22` | Accent: selection, primary actions, emphasis |
+| `--bg` | `#ffffff` | Page background |
+| `--edge` | `#cccccc` | Borders, rules, separators |
 | `--fg` | `#171717` | Primary text and foreground |
-| `--focus` | `#b62920` | Keyboard focus ring colour |
+| `--focus` | `#c52b22` | Keyboard focus ring colour |
 | `--font` | `'Inter', Arial, Helvetica, sans-serif` | Body font stack |
 | `--font-display` | `'Archivo', Arial, Helvetica, sans-serif` | Display / heading font stack |
 | `--on-accent` | `#fff` | Text/icon colour on accent fills |
-| `--surface` | `#f3f1e8` | Panel / raised surface |
+| `--surface` | `#ffffff` | Panel / raised surface |
 
-**Palette:** `#f3f1e8`, `#171717`, `#b62920`, `#d6d3c8`
+**Palette:** `#ffffff`, `#171717`, `#c52b22`, `#cccccc`
 
 ## Typography
 

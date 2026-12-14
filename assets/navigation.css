@@ -4,7 +4,7 @@
   margin: auto;
   padding: 0 48px;
   color: var(--ink);
-  --ink: #191a18;
+  --ink: #191919;
   font: 15px/1.5 var(--sans);
   -webkit-font-smoothing: antialiased;
 }
@@ -19,7 +19,7 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  border-bottom: 1px solid #bcbab1;
+  border-bottom: 1px solid #cecec9;
   padding: 11px 0 10px;
 }
 
@@ -39,7 +39,7 @@
 }
 
 .mast-stats {
-  color: #595a52;
+  color: #62625e;
   padding-bottom: 4px;
   text-align: right;
 }
