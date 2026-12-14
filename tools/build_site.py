@@ -13,9 +13,11 @@ from urllib.parse import quote_plus, unquote, urlsplit
 import markdown
 
 try:
+    import build_feeds
     import build_journal
     import build_specimens
 except ImportError:
+    from tools import build_feeds
     from tools import build_journal
     from tools import build_specimens
 
@@ -69,6 +71,7 @@ def validate(meta, key):
     require(all(isinstance(row, list) and len(row) == 2 and
                 all(isinstance(cell, str) and cell.strip() for cell in row)
                 for row in meta['guidance']), 'invalid guidance pair')
+    date.fromisoformat(meta['published'])
     date.fromisoformat(meta['revision'])
 
 
@@ -202,6 +205,7 @@ def generate(root=ROOT):
     outputs = {}
     data['styles'] = []
     search = []
+    style_items = []
     for number, key in enumerate(order, 1):
         try:
             require(re.fullmatch('[a-z0-9-]+', key), 'invalid style id')
@@ -217,6 +221,8 @@ def generate(root=ROOT):
             require(len(ids) == len(set(ids)), 'duplicate HTML id')
             require(set(re.findall('href="#([^"]+)"', page)) <= set(ids), 'broken fragment')
             outputs[f'styles/{key}.html'] = page
+            style_items.append(build_feeds.style_entry(meta, data['apps']))
+            meta.pop('published')
             meta.pop('_review')
             search.extend(search_entries(meta, data['apps']))
             if isinstance(meta['aliases'], str):
@@ -228,7 +234,11 @@ def generate(root=ROOT):
             data['styles'].append(meta)
         except (ValueError, KeyError, TypeError, OSError) as exc:
             raise ValueError(f'{key}: {exc}') from exc
-    journal_outputs, journal_search = build_journal.generate(root, templates['journal'])
+    feed_bodies = {}
+    journal_outputs, journal_search = build_journal.generate(
+        root, templates['journal'], feed_bodies=feed_bodies)
+    journal_items = [build_feeds.journal_entry(row, feed_bodies[row['url']]) for row in journal_search]
+    feeds = build_feeds.generate(journal_items, style_items)
     outputs.update(journal_outputs)
     # Journal generation has already populated the home and Journal index shells.
     for path in root.glob('*.html'):
@@ -247,13 +257,18 @@ def generate(root=ROOT):
                 tags = [f'<meta property="og:url" content="{url}">',
                         f'<meta property="og:title" content="{escape(plain(title[1]))}">',
                         '<meta property="og:type" content="website">']
+                tags.append(build_feeds.discovery(route, feeds))
                 if 'rel="canonical"' not in page:
                     tags.append(f'<link rel="canonical" href="{url}">')
                 if route.startswith('styles/'):
                     key = Path(route).stem
                     tags.append(f'<meta property="og:image" content="https://interfaces.apps.jbl2024.com/assets/previews/pulse-{key}.png">')
                 page = page.replace('</head>', '\n'.join(tags) + '\n</head>', 1)
-            outputs[route] = page
+            prefix = '../' if '/' in route else ''
+            subscriptions = (f' · <a href="{prefix}feeds.html">Feeds</a> · '
+                             f'<a href="{prefix}feed.xml">RSS</a> · <a href="{prefix}atom.xml">Atom</a>')
+            outputs[route] = page.replace('</span></footer>', subscriptions + '</span></footer>')
+    outputs.update(feeds)
     data['search'] = search + journal_search + data['search']
     require(len({row['url'] for row in data['search']}) == len(data['search']),
             'duplicate search URL')

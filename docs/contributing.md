@@ -84,3 +84,11 @@ Pulse preview sizing: canonical captures now use a 1280×800 base viewport and f
 ## Release acceptance for a revised design
 
 Review one task across Pulse, The Daily, Archive, the Design System and standalone components. Check the keyboard path, visible state, reset, comparison and the narrowest layout. Explain the distinguishing composition in the monograph and guide. Verify dates and reference objects with primary or institutional sources, and record reuse terms before copying images. Check palette, search descriptions, family, timeline and the current DNA review record. Regenerate snapshots and canonical previews, then inspect mobile and desktop contact sheets from the [release checks](release-1.md). A passing suite cannot establish historical or visual quality.
+
+## Publishing to the feeds
+
+The site build creates matching RSS and Atom feeds for the Journal, the Collection and the combined publication. Run `make dist` to preview them locally via `feeds.html`. The XML files are generated in `dist/` and stay out of Git.
+
+- For a new monograph, check `published` in `metadata.json` before registration. The draft starts with the creation date. Set it to the first publication date in YYYY-MM-DD format and keep it stable. The original 85 entries use 8 December 2026, the day their HTML pages first appeared in Git.
+- Set `revision` when publishing a substantial change. The historical `date` and `era` describe the design. Feed ordering uses the later of publication and revision. The canonical page URL identifies the entry across revisions, so readers can update it in place. Some RSS readers only surface new items.
+- Journal entries use the essay’s `published` date and canonical URL. Keep the date and slug stable. The feed includes the introduction, hero and full body. Check illustrations and inline links in the rendered essay before publishing.

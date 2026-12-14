@@ -1,26 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://interfaces.apps.jbl2024.com/about.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/collections.html</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/index.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/journal.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/journal/2026-12-09-giscardpunk.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/journal/2026-12-09-science-fiction-interfaces.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/journal/2026-12-12-built-with-ai.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/journal/2026-12-12-dark-mode.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/laboratory.html</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/search.html</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/showroom.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/about.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/collections.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/feeds.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/index.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/journal.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/journal/2026-12-09-giscardpunk.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/journal/2026-12-09-science-fiction-interfaces.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/journal/2026-12-12-built-with-ai.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/journal/2026-12-12-dark-mode.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/laboratory.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/search.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/showroom.html</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/archive-academic.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/archive-amiga.html</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/archive-anti-design.html</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/showroom/archive-aqua.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/showroom/archive-aqua.html</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/archive-architectural-brutalism.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/archive-archival-computing.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/archive-archival-design.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/archive-art-deco.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/archive-arts-crafts.html</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/showroom/archive-atari-st.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/showroom/archive-atari-st.html</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/archive-atompunk.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/archive-bauhaus.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/archive-bento.html</loc><lastmod>2026-12-09</lastmod></url>
@@ -99,13 +100,13 @@
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/component-academic.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/component-amiga.html</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/component-anti-design.html</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/showroom/component-aqua.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/showroom/component-aqua.html</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/component-architectural-brutalism.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/component-archival-computing.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/component-archival-design.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/component-art-deco.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/component-arts-crafts.html</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/showroom/component-atari-st.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/showroom/component-atari-st.html</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/component-atompunk.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/component-bauhaus.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/component-bento.html</loc><lastmod>2026-12-09</lastmod></url>
@@ -184,13 +185,13 @@
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/daily-academic.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/daily-amiga.html</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/daily-anti-design.html</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/showroom/daily-aqua.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/showroom/daily-aqua.html</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/daily-architectural-brutalism.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/daily-archival-computing.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/daily-archival-design.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/daily-art-deco.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/daily-arts-crafts.html</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/showroom/daily-atari-st.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/showroom/daily-atari-st.html</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/daily-atompunk.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/daily-bauhaus.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/daily-bento.html</loc><lastmod>2026-12-09</lastmod></url>
@@ -275,7 +276,7 @@
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/pulse-archival-design.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/pulse-art-deco.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/pulse-arts-crafts.html</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/showroom/pulse-atari-st.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/showroom/pulse-atari-st.html</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/pulse-atompunk.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/pulse-bauhaus.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/pulse-bento.html</loc><lastmod>2026-12-09</lastmod></url>
@@ -354,19 +355,19 @@
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/system-academic.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/system-amiga.html</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/system-anti-design.html</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/showroom/system-aqua.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/showroom/system-aqua.html</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/system-architectural-brutalism.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/system-archival-computing.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/system-archival-design.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/system-art-deco.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/system-arts-crafts.html</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/showroom/system-atari-st.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/showroom/system-atari-st.html</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/system-atompunk.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/system-bauhaus.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/system-bento.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/system-borland.html</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/system-braun.html</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/showroom/system-brutal.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/showroom/system-brutal.html</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/system-cartographic.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/system-cassette.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/system-civic-futurism.html</loc><lastmod>2026-12-09</lastmod></url>
@@ -418,15 +419,15 @@
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/system-retro.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/system-scientific-publishing.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/system-scientific-rationalism.html</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/showroom/system-skeuo.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/showroom/system-skeuo.html</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/system-soft-ui.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/system-solarpunk.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/system-space-age.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/system-spatial-computing.html</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/showroom/system-swiss.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/showroom/system-swiss.html</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/system-technical-manual.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/system-technical-romanticism.html</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/showroom/system-terminal.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/showroom/system-terminal.html</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/system-typographic-computing.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/system-typographic-maximalism.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/system-ulm.html</loc><lastmod>2026-12-09</lastmod></url>
@@ -436,92 +437,92 @@
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/system-windows95.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/system-xerox-star.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://interfaces.apps.jbl2024.com/showroom/system-y2k.html</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/specimens.html</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles.html</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/academic.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/amiga.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/anti-design.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/aqua.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/architectural-brutalism.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/archival-computing.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/archival-design.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/art-deco.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/arts-crafts.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/atari-st.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/atompunk.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/bauhaus.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/bento.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/borland.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/braun.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/brutal.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/cartographic.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/cassette.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/civic-futurism.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/clay.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/clinical-futurism.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/constructivism.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/corporate-dystopian.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/corporate-memphis.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/cyberpunk.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/dark-industrial.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/de-stijl.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/deconstructivism.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/digital-maximalism.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/domestic-futurism.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/early-web.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/editorial.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/flat.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/frutiger-aero.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/glass.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/her.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/high-tech.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/hypercard.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/institutional-modernism.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/instrumentation.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/isotype.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/japanese-minimalism.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/lcars.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/letterpress.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/luxury-editorial.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/macintosh.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/material.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/mechanical-digitalism.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/memphis.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/modernist-book.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/monochrome.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/msdos.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/neumorphism.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/new-wave.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/nextstep.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/nosedive.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/olivetti.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/os2.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/palm.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/paper-computing.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/post-dashboard.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/punk-zine.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/quiet-computing.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/radical-minimalism.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/retro.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/scientific-publishing.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/scientific-rationalism.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/skeuo.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/soft-ui.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/solarpunk.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/space-age.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/spatial-computing.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/swiss.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/technical-manual.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/technical-romanticism.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/terminal.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/typographic-computing.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/typographic-maximalism.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/ulm.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/unix-workstation.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/web-brutalism.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/windows31.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/windows95.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/xerox-star.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/styles/y2k.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://interfaces.apps.jbl2024.com/timeline.html</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/specimens.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/academic.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/amiga.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/anti-design.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/aqua.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/architectural-brutalism.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/archival-computing.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/archival-design.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/art-deco.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/arts-crafts.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/atari-st.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/atompunk.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/bauhaus.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/bento.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/borland.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/braun.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/brutal.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/cartographic.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/cassette.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/civic-futurism.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/clay.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/clinical-futurism.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/constructivism.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/corporate-dystopian.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/corporate-memphis.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/cyberpunk.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/dark-industrial.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/de-stijl.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/deconstructivism.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/digital-maximalism.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/domestic-futurism.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/early-web.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/editorial.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/flat.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/frutiger-aero.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/glass.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/her.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/high-tech.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/hypercard.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/institutional-modernism.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/instrumentation.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/isotype.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/japanese-minimalism.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/lcars.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/letterpress.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/luxury-editorial.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/macintosh.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/material.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/mechanical-digitalism.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/memphis.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/modernist-book.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/monochrome.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/msdos.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/neumorphism.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/new-wave.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/nextstep.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/nosedive.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/olivetti.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/os2.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/palm.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/paper-computing.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/post-dashboard.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/punk-zine.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/quiet-computing.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/radical-minimalism.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/retro.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/scientific-publishing.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/scientific-rationalism.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/skeuo.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/soft-ui.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/solarpunk.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/space-age.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/spatial-computing.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/swiss.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/technical-manual.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/technical-romanticism.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/terminal.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/typographic-computing.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/typographic-maximalism.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/ulm.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/unix-workstation.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/web-brutalism.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/windows31.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/windows95.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/xerox-star.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/styles/y2k.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://interfaces.apps.jbl2024.com/timeline.html</loc><lastmod>2026-12-14</lastmod></url>
 </urlset>

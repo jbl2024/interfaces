@@ -129,7 +129,8 @@ def render_page(root, template, slug, props, body):
     # Keep punctuation adjacent to linked and emphasised words in excerpts.
     text = re.sub(r'</?(?:a|em|strong|code|span|i|b)\b[^>]*>', '', body_html)
     text = unescape(re.sub(r'<[^>]+>', ' ', text))
-    return url, page, ' '.join(text.split()), dimensions
+    feed_html = f'<p>{escape(props.get("lede") or props["description"])}</p>{hero}{body_html}'
+    return url, page, ' '.join(text.split()), dimensions, feed_html
 
 
 def home_card(item):
@@ -218,7 +219,7 @@ def index_pages(shell, entries):
         yield index_url(number), page
 
 
-def generate(root, template):
+def generate(root, template, *, feed_bodies=None):
     """Return (outputs, search entries) for every essay in content/journal/."""
     folders = root / 'content/journal'
     if not folders.is_dir():
@@ -235,7 +236,9 @@ def generate(root, template):
         source = folder / 'article.md'
         require(source.is_file(), f'{slug}: missing article.md')
         props, body = parse_frontmatter(source.read_text())
-        url, page, text, dimensions = render_page(root, template, slug, props, body)
+        url, page, text, dimensions, feed_html = render_page(root, template, slug, props, body)
+        if feed_bodies is not None:
+            feed_bodies[url] = feed_html
         require(url not in used_urls, f'{slug}: duplicate page URL {url}')
         used_urls.add(url)
         entry = dict(title=props['title'], kind='Journal', type='article',

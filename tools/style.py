@@ -56,7 +56,7 @@ def new_style(root, key, name, catalog):
                 era='TODO', date=0, tag='TODO', colors=[], density='TODO',
                 dna=dict.fromkeys(build_site.DIMENSIONS), composition='manual',
                 collections=[], fonts=dict(body='system', display='system', mono=None),
-                guidance=[['TODO', 'TODO']], revision=date.today().isoformat(), aliases='TODO')
+                guidance=[['TODO', 'TODO']], published=date.today().isoformat(), revision=date.today().isoformat(), aliases='TODO')
     headings = re.findall(r'^## .*$', (root / 'content/styles/swiss/article.md').read_text(), re.M)
     blocks = ['TODO introduction']
     for heading in headings:

@@ -156,8 +156,8 @@ class NavigationContractTests(unittest.TestCase):
             self.assertIn('browse', body, name)
         lab = (ROOT / 'laboratory.html').read_text()
         self.assertIn('workspace', re.search(r'<body[^>]*class="([^"]*)"', lab).group(1))
-        reading = [rel for rel in OUTPUTS if rel.startswith(('styles/', 'journal/'))]
-        for rel in reading + ['about.html']:
+        reading = [rel for rel in OUTPUTS if rel.endswith('.html') and rel.startswith(('styles/', 'journal/'))]
+        for rel in reading + ['about.html', 'feeds.html']:
             body = re.search(r'<body[^>]*class="([^"]*)"', OUTPUTS.get(rel) or (ROOT / rel).read_text()).group(1)
             self.assertIn('reading', body, rel)
 

@@ -666,3 +666,9 @@ Follow-up on inline citations. Chrome checked that all 66 external links in the 
 Compared the generated About text and supplied hyperlinks with the author's Markdown. Chrome with scripts disabled resolved local targets, opened Project documentation with Enter and showed no horizontal overflow at 320, 390, 768, 1024, 1440 and 1920px. With scripts enabled, keyboard navigation from the comparison link loaded the Amiga and Atari ST Archive panes. All four external destinations returned HTTP 200.
 
 The MIT licence link opened with Enter in Chrome at 320px and 1440px with JavaScript disabled. The published LICENSE.txt matched the repository file byte for byte. All 77 tests passed.
+
+## RSS and Atom · 14 December 2026
+
+`make generate` and `make test` passed (79 tests). The feed tests parse all six XML documents, compare canonical entry IDs and content across formats, check publication dates and update ordering, and verify local article, image and specimen targets. The combined feed includes 85 monographs and four essays. Legacy redirects are excluded.
+
+`make test-browser` passed the desktop and mobile journeys, all 85 styles, laboratory synchronisation and embedded component checks. A separate local Chrome check served the build under /dist/ with JavaScript disabled at 390 and 1440 pixels. Captured the home, Journal, Collections, Swiss Style, Dark mode and Feeds pages. All six pages fit the viewport and exposed six alternate links. The Feeds page returned six successful XML requests. Tab and Enter opened the combined Atom feed. No production deployment or third-party reader was tested.

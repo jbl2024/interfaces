@@ -223,7 +223,7 @@ class CollectionTests(unittest.TestCase):
                 section = source.split(f'<select id="{ident}">', 1)[1].split('</select>', 1)[0]
                 values = {a['value'] for tag, a in Elements(section).elements if tag == 'option'}
                 self.assertEqual(values - {'all'}, expected)
-        collection_links = {a['href'] for tag, a in Elements((ROOT / 'collections.html').read_text()).elements if tag == 'a' and a.get('href', '').startswith('styles/')}
+        collection_links = {a['href'] for tag, a in Elements((ROOT / 'collections.html').read_text()).elements if tag == 'a' and a.get('href', '').startswith('styles/') and a['href'].endswith('.html')}
         self.assertEqual(collection_links, {f'styles/{ident}.html' for ident in expected})
         search_urls = {entry['url'] for entry in CATALOG['search']}
         self.assertTrue({f'styles/{ident}.html' for ident in expected}.issubset(search_urls))

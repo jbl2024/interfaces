@@ -70,6 +70,18 @@ The Dockerfile builds the publication from source with the locked Python depende
 - Static `sitemap.xml`, `robots.txt` and a custom `404.html`.
 - Documentation for design, goals, architecture, editorial standards, contribution and testing.
 
+## Subscribe
+
+The [feeds page](https://interfaces.apps.jbl2024.com/feeds.html) lists three subscriptions. Choose one format per subscription.
+
+| Subscription | RSS 2.0 | Atom |
+| --- | --- | --- |
+| All of Interfaces | [RSS](https://interfaces.apps.jbl2024.com/feed.xml) | [Atom](https://interfaces.apps.jbl2024.com/atom.xml) |
+| Full Journal essays | [RSS](https://interfaces.apps.jbl2024.com/journal/feed.xml) | [Atom](https://interfaces.apps.jbl2024.com/journal/atom.xml) |
+| Collection previews and monograph links | [RSS](https://interfaces.apps.jbl2024.com/styles/feed.xml) | [Atom](https://interfaces.apps.jbl2024.com/styles/atom.xml) |
+
+The static build generates the six XML files in `dist/`. The feeds use absolute production URLs so links and illustrations work in external readers.
+
 ## How the comparisons work
 
 The fictional records, stories, energy readings and initial state are defined in `src/shared/js/0010-setup.js`. Each interpretation uses the same tasks and data. A renderer in `src/styles/<id>/renderer.js` can supply its own layout and local interactions. The shared runtime in `src/shared/js/9990-runtime.js` applies actions such as selecting a record and resetting the specimen. Compare forwards actions between two frames when synchronisation is enabled. See the [application contracts](docs/architecture.md#application-contracts).
