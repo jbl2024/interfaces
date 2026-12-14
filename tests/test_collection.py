@@ -42,6 +42,13 @@ class Elements(HTMLParser):
 
 
 class CollectionTests(unittest.TestCase):
+    def test_system_pages_use_their_existing_gutters(self):
+        for style in ('swiss', 'brutal', 'terminal', 'skeuo'):
+            page = (ROOT / f'showroom/system-{style}.html').read_text()
+            main = next(attrs for tag, attrs in Elements(page).elements
+                        if tag == 'main' and attrs.get('id') == 'app')
+            self.assertIn('wrap', main.get('class', '').split(), style)
+
     def test_inventory_and_profiles(self):
         styles = CATALOG['styles']
         self.assertEqual([s['id'] for s in styles], json.loads((ROOT / 'content/catalog.json').read_text())['order'])
