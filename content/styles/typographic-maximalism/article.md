@@ -14,7 +14,7 @@ Oversized headings, tight leading and small reference text share a dense typogra
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Expressive headings may wrap but must not overlap controls. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Expressive headings may wrap but must not overlap controls.
 
 ## Digital translation {#digital-translation-5}
 

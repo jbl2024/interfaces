@@ -2,7 +2,9 @@ A contemporary software interpretation. Selection and inspection coexist. A dark
 
 ## Origins & context {#origins-context-1}
 
-Inspection is a spatial relationship: a selection remains visible while its properties occupy a stable neighbouring pane. Grey relief controls and a dark command rail support that relationship here. The inspector is part of the task, not ornamental chrome.
+Steve Jobs introduced the NeXT computer in October 1988. The machine’s unveiling and the release of NeXTSTEP 1.0 were separate events. The version chronology compiled by GUIdebook dates the latter to September 1989. The Computer History Museum’s account of object-oriented programming offers another way into this history, through the tools used to build applications.
+
+We concentrate on one relationship a reader can test without running the original software. Open a record in Archive, then choose its neighbour. The contents of the inspector change while the list stays in place. The grey bevel around a pane is useful to the extent that it helps the reader recognise which part will change next.
 
 ## Philosophy {#philosophy-2}
 
@@ -14,7 +16,7 @@ A dark command rail, grey bevels and a separate inspector give records stable lo
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Keep an inspector visible beside results when width permits. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Keep an inspector visible beside results when width permits.
 
 ## Digital translation {#digital-translation-5}
 
@@ -36,6 +38,8 @@ Adjacent panes need to stack in a clear reading order when space is limited.
 ## References & further reading {#references-amp-further-reading-10}
 
 - [Computer History Museum — The deep history of your apps](https://computerhistory.org/blog/the-deep-history-of-your-apps-steve-jobs-nextstep-and-early-object-oriented-programming/)
+- [Computer History Museum — NeXT computer introduction](https://www.computerhistory.org/tdih/October/12/)
+- [GUIdebook — NeXTSTEP version timeline](https://guidebookgallery.org/timelines/nextstep/)
 - [Wikipedia — NeXTSTEP (reference context)](https://en.wikipedia.org/wiki/NeXTSTEP)
 
 <p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>

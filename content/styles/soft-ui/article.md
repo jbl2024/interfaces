@@ -14,7 +14,7 @@ Quiet neutral surfaces use soft edge relief and generous space around labelled c
 
 ## Interaction grammar {#interaction-grammar-4}
 
-The term overlaps neumorphism; this interpretation emphasises calm spacing over embossed keys. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+The term overlaps neumorphism; this interpretation emphasises calm spacing over embossed keys.
 
 ## Digital translation {#digital-translation-5}
 

@@ -14,7 +14,7 @@ import shutil
 import sys
 from pathlib import Path
 
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import expect, sync_playwright
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -26,6 +26,11 @@ def find_chrome():
     sys.exit('no chromium/google-chrome binary found; set CHROME')
 
 
+class BrowserServer(ThreadingHTTPServer):
+    # Avoid dropping bursts of simultaneous stylesheet, script and font requests.
+    request_queue_size = 128
+
+
 class Quiet(SimpleHTTPRequestHandler):
     def log_message(self, *a):
         pass
@@ -35,7 +40,7 @@ def main():
     # Publication journeys run against the built dist/ (generated styles/ and
     # journal/ pages exist only there); fall back to the checkout for file-mode.
     serve = ROOT / 'dist' if (ROOT / 'dist' / 'styles').is_dir() else ROOT
-    server = ThreadingHTTPServer(('127.0.0.1', 0), partial(Quiet, directory=str(serve)))
+    server = BrowserServer(('127.0.0.1', 0), partial(Quiet, directory=str(serve)))
     Thread(target=server.serve_forever, daemon=True).start()
     base = f'http://127.0.0.1:{server.server_port}'
     errors = []
@@ -142,7 +147,7 @@ def main():
         mob = browser.new_page(viewport={'width': 390, 'height': 844})
         mob.on('pageerror', lambda e: errors.append('mobile: ' + str(e)))
         mob.goto(base + '/showroom/archive-terminal.html')
-        assert mob.locator('.spec-nav').is_visible()
+        mob.locator('.spec-nav').wait_for(state='visible', timeout=5000)
         assert mob.evaluate('document.documentElement.scrollWidth <= 390')
         mob.goto(base + '/laboratory.html?app=pulse&left=swiss&right=brutal')
         assert mob.evaluate('document.documentElement.scrollWidth <= 390')
@@ -198,6 +203,43 @@ def main():
         assert pg2.locator('#right-style').input_value() == 'isotype'
         pg2.frame_locator('#right-frame').get_by_text('12°C', exact=True).wait_for()
         pg2.close()
+        # A local window action must preserve the open document and keyboard focus.
+        for app in ('pulse', 'archive', 'daily', 'system', 'component'):
+            page.goto(base + f'/showroom/{app}-aqua.html?embed=1')
+            if app == 'archive':
+                page.locator('[data-action=select]').first.click()
+            before = page.locator('#window').inner_text()
+            page.locator('#minimize').press('Enter')
+            assert page.locator('#restore:focus').is_visible()
+            page.keyboard.press('Enter')
+            assert page.locator('#zoom:focus').is_visible()
+            assert page.locator('#window').inner_text() == before
+            page.keyboard.press('Enter')
+            assert page.locator('#zoom').get_attribute('aria-pressed') == 'true'
+            page.locator('#close').press('Enter')
+            assert page.locator('#restore:focus').is_visible()
+        for left_id, right_id in [('swiss','memphis'), ('skeuo','radical-minimalism'),
+                                  ('amiga','atari-st'), ('isotype','cyberpunk'),
+                                  ('retro','clinical-futurism'), ('braun','atompunk')]:
+            page.goto(base + f'/laboratory.html?app=pulse&left={left_id}&right={right_id}')
+            page.wait_for_function("document.querySelector('#lab-status').textContent.startsWith('Both ready')")
+            page.locator('#lab-app').select_option('archive')
+            page.locator('#lab-scenario').select_option('find')
+            for frame in (lf, rf):
+                frame.locator('[data-field=query]').first.wait_for()
+                expect(frame.locator('[data-field=query]').first).to_have_value('domestic')
+            page.locator('#lab-reset').click()
+            assert 'scenario=' not in page.url
+            page.go_back()
+            assert page.locator('#lab-scenario').input_value() == 'find'
+        page.locator('#left-style').select_option('amiga')
+        page.wait_for_function("document.querySelector('#lab-status').textContent.startsWith('Both ready')")
+        assert page.locator('#right-style').input_value() == 'atompunk'
+        page.locator('#lab-app').select_option('pulse')
+        page.locator('#lab-scenario').select_option('disruption')
+        lf.locator('#notice-message').wait_for()
+        page.locator('#lab-scenario').select_option('morning')
+        lf.locator('#notice-message').wait_for(state='hidden')
         # display modes at three widths
         for w in (390, 768, 1440):
             vp = browser.new_page(viewport={'width': w, 'height': 900})

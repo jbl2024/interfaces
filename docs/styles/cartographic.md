@@ -1,6 +1,6 @@
 # Cartographic Design
 
-**Classification:** Design tradition · Reference tradition / contemporary interpretation
+**Classification:** Design tradition · 1874–present · selected US atlases and maps
 **Family:** Publishing · **Collections:** The Printed Interface
 **Specimens:** `showroom/pulse-cartographic.html` · `showroom/daily-cartographic.html` · `showroom/archive-cartographic.html` · `showroom/system-cartographic.html` (all twelve component categories on one page) · `showroom/component-cartographic.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.cartographic`; canonical composition profile `map` (`assets/study-profiles.js`).
@@ -9,9 +9,7 @@
 
 Legends, layered information, spatial hierarchy and map-inspired visual conventions.
 
-A contemporary software interpretation. The legend explains the territory. A gridded field and explicit textual legend make relationships spatial.
-
-A spatial display becomes useful when its legend explains what position and symbols mean. Here the legend assigns task areas and record regions, not geographic locations. The grid supports orientation without inventing coordinates.
+A blue line may follow a river. A brown line can join points at the same height, even where a walker would see no line at all. A map asks the reader to understand both kinds of mark.
 
 ## Design tokens
 
@@ -45,7 +43,7 @@ Single source of truth: the custom-property block `.cartographic` in `assets/stu
 
 - Composition profile: `map` (entry `cartographic` in `assets/study-profiles.js`).
 - Base container: `.study .wrap` — `max-width:1180px;padding:clamp(16px,3vw,40px)` (mobile `padding:16px` under 520px).
-- No style-specific container override; use the base `.wrap`.
+- The Cartographic refinement sets a 1260px maximum width with 32px padding before narrow overrides.
 - Composition and reference-module geometry are refined in the style’s named block in `assets/refinements.css`; keep its task hierarchy when extending it.
 - Finishing breakpoints: 1050px, 800px and 650px in `assets/refinements.css`; reference modules reflow to two columns and then one. Original application breakpoints remain in the base stylesheets. Narrow layouts preserve native controls and complete text.
 
@@ -94,33 +92,33 @@ This style defines a **single light colour scheme** (tokens above). No `prefers-
 
 ## Principles
 
-The legend explains the territory. Do not imply that abstract document placement is geographic measurement.
+The reader needs to know which differences carry information. On a US Topo map, blue identifies water and brown identifies relief. A heavy contour gives a labelled reference height. The colour distinguishes kinds of feature, the weight helps the eye find a number, and the spacing describes the ground. Each variable earns its place by answering a different question.
 
 ## Visual grammar
 
-A gridded field and explicit textual legend make relationships spatial.
+Our software borrows the distinction between a ground and a layer of marks. A fine grid continues behind tinted areas. Heavier rules recur every five divisions. Small condensed headings sit on pale patches, like labels kept clear of dense linework. The grid has no unit of distance.
 
 ## Interaction
 
-Do not imply that abstract document placement is geographic measurement. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+In Pulse the key explains the colours and the contents links take you to a section. In Archive the key itself provides a route. Follow Collection to choose a title, then Record inspector to read the selected entry. Those words still describe the destination when a narrow screen separates the two areas.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Explain what position and every visual symbol represent. | Imply measured geography when arranging abstract records. |
-| Do not imply that abstract document placement is geographic measurement. | Override native reading or focus behaviour for a decorative effect. |
-| Keep supplied fixtures and the complete task contract. | Present this software translation as a historical reconstruction or an emulation. |
+| Explain the meaning of each tint in its own application. | Carry the weather key into the document collection. |
+| Label each work area directly. | Ask readers to recall a colour after scrolling past the key. |
+| Keep grid lines behind the labelled areas. | Imply measured distances between records. |
 
 ## Application translations
 
-Pulse assigns readings to distinct work areas with a textual legend. Archive arranges record objects beside inspection. The Daily distributes stories spatially; no geographic dataset is implied.
+Pulse assigns blue to weather, ochre to energy and grey to systems. Archive reuses the first two tints for the collection and the inspector. Each application needs its own key because the meanings change.
 
-The Design System page (`showroom/system-cartographic.html`) renders all twelve component categories together in this style; use it as the component-level reference.
+The Daily drops the key altogether. A small outlined number identifies each story in the current list. Filtering changes that sequence, so the headline remains the reliable way to recognise a particular article. The Design System lays its demonstrations over a common grid, with an index for finding a control by name.
 
 ## Limitations
 
-Spatial placement becomes arbitrary unless a textual route offers the same information.
+The tints help a reader return to the inspector after scanning the collection. Proximity between two records means very little, however. A search can move them closer together without changing anything about their subjects. Neither distance nor direction expresses a relationship in this collection.
 
 ## Implementation acceptance
 
@@ -146,6 +144,6 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
-- [Wikipedia — Cartography (reference context)](https://en.wikipedia.org/wiki/Cartography)
-
-All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.
+- [Library of Congress — US Census Office and Francis Amasa Walker, Statistical Atlas, 1874, sheet on settlement](https://www.loc.gov/resource/g3701gm.gct00008/?sp=32)
+- [US Geological Survey — Historical Topographic Map Collection, programme from 1884](https://www.usgs.gov/programs/national-geospatial-program/historical-topographic-maps-preserving-past)
+- [US Geological Survey — US Topo Map Symbol Guide](https://www.usgs.gov/ngp-standards-and-specifications/us-topo-map-symbol-guide)

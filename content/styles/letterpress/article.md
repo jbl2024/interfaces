@@ -14,7 +14,7 @@ A limited ink palette and heavy rules suggest impression through restrained text
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Do not erode letterforms or claim a digital surface has physical texture. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Do not erode letterforms or claim a digital surface has physical texture.
 
 ## Digital translation {#digital-translation-5}
 

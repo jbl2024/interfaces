@@ -81,8 +81,8 @@ body.amiga{color-scheme:light;margin:0;background:var(--bg);color:var(--fg);font
 .amiga .ticks{position:relative;font-size:12px}
 .amiga .ticks span{position:absolute;right:2px;transform:translateY(-50%)}
 .amiga .bars{display:flex;align-items:end;gap:clamp(3px,1vw,10px);position:relative;border-left:2px solid var(--surface);border-bottom:2px solid var(--surface);padding:0 7px;background:repeating-linear-gradient(to top,transparent 0 calc(33.333% - 1px),var(--surface) calc(33.333% - 1px) 33.333%)}
-.amiga .bar{flex:1;min-width:0;background:var(--surface);border:1px solid var(--surface);z-index:1}
-.amiga .bar.peak{background:var(--accent);border-color:var(--accent)}
+.amiga .energy-bar{flex:1;min-width:0;background:var(--surface);border:1px solid var(--surface);z-index:1}
+.amiga .energy-bar.peak{background:var(--accent);border-color:var(--accent)}
 .amiga .axis{display:flex;justify-content:space-between;padding-left:43px;font-size:12px;margin:7px 0 0}
 .amiga .peak-legend{display:flex;gap:8px;align-items:center;margin:15px 0 0;font-size:13px}
 .amiga .peak-legend:before{content:"";width:13px;height:13px;background:var(--accent);flex:none}

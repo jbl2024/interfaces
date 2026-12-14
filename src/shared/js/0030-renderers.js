@@ -69,7 +69,7 @@ function studyArchive(rows,detail,f,count,items){
  case'marginalia':case'laboratory':case'register':body=`${controls}<div class="archive-register-layout"><div>${index}</div><aside>${record}</aside></div>`;break;
  case'quiet':case'handheld':case'ceremony':body=`<div class="archive-reading-layout">${controls}${record}${index}</div>`;break;
  case'stack':body=`${controls}<div class="archive-stack-layout">${index}${record}</div>`;break;
- case'map':body=`${controls}<div class="archive-spatial-layout">${index}${record}${mapLegend}</div><p class="small">Record positions represent a collection layout, not geographic coordinates.</p>`;break;
+ case'map':body=`${controls}<nav aria-label="Archive legend" class="map-legend"><a href="#collection">Collection</a> · Choose a title. <a href="#record">Record inspector</a> · Read its details.</nav><div class="archive-spatial-layout">${index}${record}</div><p class="small">Record positions represent a collection layout, not geographic coordinates.</p>`;break;
  case'montage':case'dispatch':case'typewall':body=`<div class="archive-dispatch-layout">${record}<div>${controls}${index}</div></div>`;break;
  case'cards':{const cards=items;if(!cards.length){body=`${controls}<p class="notice">No matching documents. Change the filters.</p>`;break;}
  const i=((state.card%cards.length)+cards.length)%cards.length;const d=cards[i];

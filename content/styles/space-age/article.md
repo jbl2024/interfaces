@@ -14,7 +14,7 @@ White instrument pods, circular geometry and a precise central axis order the co
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Circular framing cannot crop essential text at narrow widths. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Circular framing cannot crop essential text at narrow widths.
 
 ## Digital translation {#digital-translation-5}
 

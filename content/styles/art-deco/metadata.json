@@ -4,8 +4,8 @@
   "name": "Art Deco",
   "family": "Modernism",
   "kind": "Historical reference",
-  "era": "Interwar design reference",
-  "date": 0,
+  "era": "1925 · Paris exhibition",
+  "date": 1925,
   "tag": "Stepped geometry, symmetry, ornamental rules and architectural lettering",
   "colors": [
     "#182b2b",
@@ -46,6 +46,6 @@
       "Present this software translation as a historical reconstruction or an emulation."
     ]
   ],
-  "revision": "2026-12-08",
+  "revision": "2026-12-14",
   "aliases": "stepped geometry gold 1920s Gatsby"
 }

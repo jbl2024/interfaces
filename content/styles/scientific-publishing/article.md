@@ -14,7 +14,7 @@ Labelled figures, units and a narrow annotation rail create an evidence-oriented
 
 ## Interaction grammar {#interaction-grammar-4}
 
-The fixture is a demonstration, not experimental evidence or a scientific finding. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+The fixture is a demonstration, not experimental evidence or a scientific finding.
 
 ## Digital translation {#digital-translation-5}
 

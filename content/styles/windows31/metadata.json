@@ -4,8 +4,8 @@
   "name": "Windows 3.1",
   "family": "Digital archaeology",
   "kind": "Interface paradigm",
-  "era": "1992 Windows 3.1 reference",
-  "date": 0,
+  "era": "1992 · Windows 3.1",
+  "date": 1992,
   "tag": "Program groups, framed windows, menu bars and early graphical desktop controls",
   "colors": [
     "#828282",
@@ -46,6 +46,6 @@
       "Hide titles beneath tiny icons or demand double-click navigation."
     ]
   ],
-  "revision": "2026-12-08",
+  "revision": "2026-12-14",
   "aliases": "Win 3.1 Program Manager groups Microsoft"
 }

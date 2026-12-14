@@ -1,6 +1,6 @@
 # Infographic Modernism / ISOTYPE
 
-**Classification:** Design tradition · Reference tradition / contemporary interpretation
+**Classification:** Design tradition · 1920s · Vienna and pictorial statistics
 **Family:** Publishing · **Collections:** The Printed Interface, Systems of Order
 **Specimens:** `showroom/pulse-isotype.html` · `showroom/daily-isotype.html` · `showroom/archive-isotype.html` · `showroom/system-isotype.html` (all twelve component categories on one page) · `showroom/component-isotype.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css` + `assets/refinements.css` + `assets/isotype.css`, scoped to `body.isotype`; canonical composition profile `modules` (`assets/study-profiles.js`).
@@ -148,6 +148,8 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
+- [University of Reading — Marie Neurath Collection](https://collections.reading.ac.uk/special-collections/collections/marie-neurath-collection/)
+- [University of Reading — Gerd Arntz](https://collections.reading.ac.uk/art-collections/collections/arntz-gerd/)
 - [Wikipedia — Isotype (picture language) (reference context)](https://en.wikipedia.org/wiki/Isotype_(picture_language))
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

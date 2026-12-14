@@ -10,7 +10,7 @@ headings and the brand mark) and optionally one data/monospace family (`--font-m
 section titles). All faces use `font-display: swap` with metric-compatible system fallbacks; metrics use
 `font-variant-numeric: tabular-nums`. Glyph coverage is the latin subset; accents, degree signs and arrows
 are covered by the unicode-range. Licenses, upstream URLs, font versions and file hashes are recorded in
-`assets/fonts/README.md` (SIL OFL 1.1, except Roboto/Arimo under Apache-2.0; VT323 was already bundled under OFL).
+`assets/fonts/README.md` (SIL OFL 1.1, except Special Elite under Apache-2.0. See the [embedded notices](../assets/fonts/notices.md)).
 
 ## Style → family map
 

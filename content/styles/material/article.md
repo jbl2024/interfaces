@@ -14,7 +14,7 @@ A navigation rail and raised content sheets distinguish controls, results and in
 
 ## Interaction grammar {#interaction-grammar-4}
 
-This is an interpretation, not a complete implementation of Google&#x27;s system. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+This is an interpretation, not a complete implementation of Google&#x27;s system.
 
 ## Digital translation {#digital-translation-5}
 

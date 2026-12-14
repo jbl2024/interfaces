@@ -11,13 +11,13 @@ const amigaDesk=entries=>`<nav class="desk-icons" aria-label="Desktop drawers">$
 const amigaShell=(left,title,sub,desk,windows,footExtra='')=>`${amigaScreen(left)}<div class="desktop"><div class="desk-grid"><div class="workspace" id="${app}"><header class="intro"><div><h1>${esc(title)}</h1><p>${esc(sub)}</p></div><div class="meta">Workbench 1.3<br>Fictional dataset</div></header><div class="windows">${windows}</div></div>${amigaDesk(desk)}</div><footer class="footer"><span class="disclaimer">Amiga Workbench 1.3 / Original software interpretation · fictional data</span>${footExtra}${btn('Reset','reset')}<a href="../${returnTo||'showroom.html?app='+(appNames[app]?app:'system')}" target="_top">Exit specimen ↗</a></footer></div>`;
 const amigaTgl=(label,action,value,pressed)=>`<button type="button" class="toggle" data-action="${action}" data-value="${esc(value)}" aria-pressed="${pressed}">${esc(label)}</button>`;
 function amigaChartBlock(day){
- const vals=day?energy:energy.map((x,i)=>x*(1.4+(i%3)*.2));
- const max=day?0.6:1.0,peak=Math.max(...vals),total=vals.reduce((a,b)=>a+b,0).toFixed(2);
- const ticks=[0,1,2,3].map(i=>`<span style="top:${(i*100/3).toFixed(10)}%">${(max*i/3).toFixed(1)}</span>`).join('');
- const bars=vals.map(v=>`<span class="bar${v===peak?' peak':''}" style="height:${(v/max*100).toFixed(3)}%" title="${v.toFixed(2)} kWh"></span>`).join('');
+ const vals=energyValues();
+ const max=day?0.6:0.9,peak=Math.max(...vals),total=vals.reduce((a,b)=>a+b,0).toFixed(2);
+ const ticks=[0,1,2,3].map(i=>`<span style="top:${(i*100/3).toFixed(10)}%">${(max*(3-i)/3).toFixed(1)}</span>`).join('');
+ const bars=vals.map(v=>`<span class="energy-bar${v===peak?' peak':''}" style="height:${(v/max*100).toFixed(3)}%" title="${v.toFixed(2)} kWh"></span>`).join('');
  const axis=day?['00:00','24:00']:['01','12'];
  const rows=vals.map((v,i)=>`<tr><td>${day?String(i*2).padStart(2,'0')+'–'+String((i+1)*2).padStart(2,'0')+':00':'Sample '+(i+1)}</td><td>${v.toFixed(2)}</td></tr>`).join('');
- return `<p class="section-label">Energy consumption</p><div class="energy-top"><div class="total">${total} kWh</div><div class="control-row" role="group" aria-label="Reporting period">${amigaTgl('Today','range','today',day)}${amigaTgl('Week','range','week',!day)}</div></div><div class="${day?'day':'week'}"><div class="chart-caption"><span>${day?'2-hour intervals':'Daily readings'}</span><span>kWh / ${day?'interval':'day'}</span></div><div class="chart-box"><div class="plot" role="img" aria-label="${day?'Daily':'Weekly'} energy bar chart, peak ${peak.toFixed(2)} kWh"><div class="ticks" aria-hidden="true">${ticks}</div><div class="bars" aria-hidden="true">${bars}</div></div></div><div class="axis"><span>${axis[0]}</span><span>${axis[1]}</span></div><p class="peak-legend">Peak reading: ${peak.toFixed(2)} kWh</p><details class="data-table"><summary>View readings</summary><table><thead><tr><th scope="col">${day?'Interval':'Day'}</th><th scope="col">kWh</th></tr></thead><tbody>${rows}</tbody></table></details></div>`;
+ return `<p class="section-label">Energy consumption</p><div class="energy-top"><div class="total">${total} kWh</div><div class="control-row" role="group" aria-label="Reporting period">${amigaTgl('Today','range','today',day)}${amigaTgl('Week','range','week',!day)}</div></div><div class="${day?'day':'week'}"><div class="chart-caption"><span>${day?'2-hour intervals':'Illustrative week'}</span><span>kWh / ${day?'interval':'sample'}</span></div><div class="chart-box"><div class="plot" role="img" aria-label="${day?'Daily':'Weekly'} energy bar chart, peak ${peak.toFixed(2)} kWh"><div class="ticks" aria-hidden="true">${ticks}</div><div class="bars" aria-hidden="true">${bars}</div></div></div><div class="axis"><span>${axis[0]}</span><span>${axis[1]}</span></div><p class="peak-legend">Peak reading: ${peak.toFixed(2)} kWh</p><details class="data-table"><summary>View readings</summary><table><thead><tr><th scope="col">${day?'Interval':'Sample'}</th><th scope="col">kWh</th></tr></thead><tbody>${rows}</tbody></table></details></div>`;
 }
 function amigaPulse(){
  const day=state.range!=='week';
@@ -28,7 +28,7 @@ function amigaPulse(){
   [['weather','Weather',amigaIconWeather],['energy','Energy',amigaIconEnergy],['systems','Status',amigaIconStatus],['pulse','Pulse',amigaIconPulse]],
   `<div class="left-stack">${weather}${status}</div>${energyWin}`);
 }
-function amigaArchive(rows,detail,f,count,items){
+function amigaArchive(rows,detail,f,count){
  const query=amigaWin('query','Find',`<p class="section-label">Search and selection</p>${f}`);
  const collection=amigaWin('collection','Collection drawer',`<p class="section-label">The collection</p>${count}${rows}`,true);
  const record=amigaWin('record','Information',`<p class="section-label">Record inspector</p>${detail}`);
@@ -50,11 +50,11 @@ function amigaSystem(only=null){
  const blocks=entries.map(([c,label],i)=>amigaWin('component-'+c,label,`<div class="component-demo" data-component="${c}"><div class="component-body">${(componentHTML[c]||componentHTML.button)()}</div></div>`,only===null&&i===0)).join('');
  const index=only===null?`<nav class="reference-index" aria-label="Component index">${componentOrder.map(([c,label],i)=>`<a href="#component-${c}"><span>${String(i+1).padStart(2,'0')}</span> ${esc(label)}</a>`).join('')}</nav>`:'';
  const body=`<p class="section-label">${names[style]} / component reference</p>${index}<div class="system-grid">${blocks}</div><div class="actions reference-reset"><button type="button" data-demo="reset">${only===null?'Reset components':'Reset component'}</button></div><p class="small"><a href="../specimens.html?style=amiga${only===null?'':'&amp;component='+encodeURIComponent(entries[0][0])}" target="_top">Exit to component specimens ↗</a></p>`;
- const win=amigaWin('system','Design System',body,true);
- return amigaShell('Workbench · Design System','System:Workbench','Twelve working component studies',[['system','Components',amigaIconStatus]],`<div class="left-stack">${win}</div>`);
+ const win=amigaWin('components','Design System',body,true);
+ return amigaShell('Workbench · Design System','System:Workbench','Twelve working component studies',[['components','Components',amigaIconStatus]],`<div class="left-stack">${win}</div>`);
 }
 
 registerStyle("amiga",{component:()=>{{const i=Math.max(0,componentOrder.findIndex(([c])=>c===category));return amigaSystem(i);}},pulse:()=>{return amigaPulse();},system:()=>{return amigaSystem();}});
 styles.amiga.daily=ctx=>amigaDaily(ctx.items,ctx.detail,ctx.f);
-styles.amiga.archive=ctx=>{const index=section('collection','Collection / 06 fictional fixtures',ctx.count+ctx.rows,'collection-section');let inspected=ctx.detail;const record=section('record','Record inspector',inspected,'record-section');const controls=section('query','Search and selection',ctx.f,'query-section');const nav=contents([['query','Query'],['collection','Collection'],['record','Record']]);let body='';return bar('Archive','COLLECTION / 06 RECORDS')+amigaArchive(ctx.rows,ctx.detail,ctx.f,ctx.count,ctx.items)+footer();};
+styles.amiga.archive=ctx=>amigaArchive(ctx.rows,ctx.detail,ctx.f,ctx.count);
 })();

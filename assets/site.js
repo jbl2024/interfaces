@@ -289,7 +289,7 @@ if ($('left-frame')) {
   let labBooted = false;
   let l = $('left-frame'), r = $('right-frame'), token = null, ready = { left: false, right: false }, pendingScenario = P().get('scenario');
   const scenarioActions = {
-    morning: [['reset']], disruption: [['reset'], ['alerts']], week: [['reset'], ['range', 'week']], fahrenheit: [['reset'], ['units', 'f']],
+    morning: [['reset'], ['alerts']], disruption: [['reset']], week: [['reset'], ['range', 'week']], fahrenheit: [['reset'], ['units', 'f']],
     front: [['reset']], story: [['reset'], ['select', 'a']], saved: [['reset'], ['save', 'a'], ['savedOnly']],
     find: [['reset'], ['field', { field: 'query', value: 'domestic' }]], empty: [['reset'], ['field', { field: 'query', value: 'zzzzzz' }]], savedRecords: [['reset'], ['save', 'b'], ['savedOnly']]
   };
@@ -309,10 +309,12 @@ if ($('left-frame')) {
     Object.entries(scenarioLabels[a] || {}).forEach(([v, t]) => { const o = document.createElement('option'); o.value = v; o.textContent = t; sel.append(o); });
   }
   function applyScenario(v) {
-    if (!v || !scenarioActions[v]) return;
+    pendingScenario = v;
+    if (!ready.left || !ready.right) return;
+    pendingScenario = null;
+    if (!v || !Object.hasOwn(scenarioActions, v)) return;
     [l, r].forEach(fr => { scenarioActions[v].forEach(([a, val]) => msg(fr, { type: 'interfaces:action', action: a, value: val === undefined ? null : val })); });
     $('lab-status').textContent = 'Both ready · scenario “' + ((scenarioLabels[$('lab-app').value] || {})[v] || v) + '” sent to both specimens. Use Reset for canonical state.';
-    setURL(labURL());
   }
   function currentDisplay() {
     const pressed = ['view-both', 'view-left', 'view-right'].map(id => $(id)).find(b => b && b.getAttribute('aria-pressed') === 'true');
@@ -346,31 +348,52 @@ if ($('left-frame')) {
     const exp = $('experiment-state'); if (exp) exp.hidden = true;
     $('lab-status').textContent = 'Canonical token restored.';
   }
-  function compare() {
+  function compare(restoring = false) {
     const a = $('lab-app').value, ls = $('left-style').value, rs = $('right-style').value;
-    ready = { left: false, right: false };
+    const previous = $('lab-scenario').value;
     [[l, ls, 'left'], [r, rs, 'right']].forEach(([fr, s, side]) => {
       const u = specimenSrc(a, s, true);
-      if (fr.getAttribute('src') !== u) { fr.src = u; msg(side === 'left' ? r : l, { type: 'interfaces:action', action: 'reset' }); }
+      if (fr.getAttribute('src') !== u) { ready[side] = false; fr.src = u; msg(side === 'left' ? r : l, { type: 'interfaces:action', action: 'reset' }); }
       fr.style.width = $('lab-width').value;
       $(side + '-label').textContent = name(s);
       const open = $(side + '-open'); if (open) open.href = specimenSrc(a, s);
     });
-    setURL(labURL(), !labBooted);
-    fillScenarios(); resetToken(); status();
+    fillScenarios();
+    const scenario = restoring ? pendingScenario : previous;
+    $('lab-scenario').value = scenario || '';
+    if (!restoring || !labBooted) setURL(labURL(), !labBooted);
+    resetToken();
+    status();
+    applyScenario($('lab-scenario').value);
+    if (!$('lab-scenario').value && previous) resetBoth();
   }
   $('lab-app').addEventListener('change', () => { pendingScenario = null; if ($('lab-scenario')) $('lab-scenario').value = ''; compare(); });
-  ['left-style', 'right-style'].forEach(id => $(id).addEventListener('change', compare));
+  ['left-style', 'right-style'].forEach(id => $(id).addEventListener('change', () => compare()));
   $('lab-swap').onclick = () => { const a = $('left-style').value; $('left-style').value = $('right-style').value; $('right-style').value = a; compare(); };
   [['view-both'], ['view-left'], ['view-right']].forEach(([id]) => {
     const b = $(id); if (!b) return;
     b.onclick = () => { applyDisplay(id); setURL(labURL()); };
   });
   $('lab-width').onchange = () => { l.style.width = r.style.width = $('lab-width').value; setURL(labURL()); };
-  $('lab-reset').onclick = () => { [l, r].forEach(fr => msg(fr, { type: 'interfaces:action', action: 'reset' })); resetToken(); };
+  function resetBoth() {
+    pendingScenario = null;
+    [l, r].forEach(fr => msg(fr, { type: 'interfaces:action', action: 'reset' }));
+    resetToken();
+    status();
+  }
+  $('lab-reset').onclick = () => {
+    $('lab-scenario').value = '';
+    resetBoth();
+    setURL(labURL());
+  };
   $('overlay').onchange = () => [l, r].forEach(overlay);
   $('sync').onchange = () => status();
-  $('lab-scenario').onchange = () => applyScenario($('lab-scenario').value);
+  $('lab-scenario').onchange = () => {
+    const scenario = $('lab-scenario').value;
+    if (scenario) applyScenario(scenario);
+    else resetBoth();
+    setURL(labURL());
+  };
   $('accent').oninput = () => { token = $('accent').value; msg(l, { type: 'interfaces:token', key: '--accent', value: token }); const exp = $('experiment-state'); if (exp) exp.hidden = false; $('lab-status').textContent = 'Experimental left accent: ' + token; };
   $('reset-token').onclick = resetToken;
   $('export-token').onclick = () => {
@@ -398,11 +421,11 @@ if ($('left-frame')) {
     pick('right-style', p.get('right'), 'brutal'); pick('lab-width', p.get('width'), '100%');
     pendingScenario = p.get('scenario');
     applyDisplay(p.get('display') === 'left' ? 'view-left' : p.get('display') === 'right' ? 'view-right' : 'view-both');
-    compare();
+    compare(true);
   });
   const bootDisplay = P().get('display');
   if (bootDisplay === 'left' || bootDisplay === 'right') applyDisplay(bootDisplay === 'left' ? 'view-left' : 'view-right');
-  compare(); labBooted = true;
+  compare(true); labBooted = true;
 }
 
 /* ---------- Component specimens (specimens.html) ---------- */

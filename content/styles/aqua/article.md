@@ -2,7 +2,9 @@ A contemporary software interpretation. Controls sit above the document. Pinstri
 
 ## Origins & context {#origins-context-1}
 
-Aqua provides a reference for the contrast between glossy controls and clean document surfaces. Here pinstriped framing and blue buttons surround a white reading well. Material effects stop at the edge of long text.
+Apple presented Aqua in San Francisco in January 2000, more than a year before the scheduled March 2001 retail release of Mac OS X. Its demonstration put applications, documents and even web addresses together in the Dock. That organisational idea is easy to miss if one remembers the interface mainly for the reflections on its buttons.
+
+The distinction matters here. Pulse confines its work to one window. The tab strip changes the reporting period inside it, while the window controls let the reader set the entire instrument aside. We have kept the visual distinction between a control that seems to project towards the reader and a sheet that recedes behind it. The specimen leaves application switching to the browser.
 
 ## Philosophy {#philosophy-2}
 
@@ -14,11 +16,11 @@ Pinstriped framing and glossy blue buttons surround a clean white content well.
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Apply the glossy treatment to controls, not long text. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Apply the glossy treatment to controls, not long text.
 
 ## Digital translation {#digital-translation-5}
 
-Pulse uses a pinstriped household window with a weather group, tabbed energy pane and service register on a blue desktop. Archive separates document objects from inspection. The Daily places selection in a command area beside a reading window.
+Pulse uses a pinstriped household window with a weather group, tabbed energy pane and service register on a blue desktop. In Archive, search runs across the width of the window above two recessed wells. Pick a title on the left to inspect its record on the right. The Daily moves the filters into a narrow palette beside a white reading sheet. Zoom gives the sheet more room. Minimise it and reopen it to return to the same selection. In the Design System the window holds a set of small control panels that rearrange as its width changes.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
@@ -35,6 +37,8 @@ Gradients do not replace explicit focus and pressed states.
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [Apple — Mac OS X unveiling, January 2000](https://www.apple.com/newsroom/2000/01/05Apple-Unveils-Mac-OS-X/)
+- [Apple — Mac OS X manufacturing announcement, March 2001](https://www.apple.com/newsroom/2001/03/07Mac-OS-X-Gold-Master-Released-To-Manufacturing/)
 - [Wikipedia — Aqua (user interface) (reference context)](https://en.wikipedia.org/wiki/Aqua_(user_interface))
 
 <p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>

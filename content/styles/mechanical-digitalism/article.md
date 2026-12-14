@@ -14,7 +14,7 @@ A machined dark enclosure separates labelled key banks from cream measurement we
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Never draw a knob that suggests dragging when no such action exists. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Never draw a knob that suggests dragging when no such action exists.
 
 ## Digital translation {#digital-translation-5}
 

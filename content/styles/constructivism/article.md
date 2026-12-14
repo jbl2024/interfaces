@@ -2,7 +2,11 @@ A contemporary software interpretation of a printed domestic bulletin: a halfton
 
 ## Origins & context {#origins-context-1}
 
-A directional composition asks the reader to enter at a particular point. Here the system brief leads, while measurements sit in a secondary column. The news interpretation uses unequal headline weight rather than treating every story as equally important.
+What work should an artist do after a revolution? Around the October Revolution of 1917, members of the Russian avant-garde began to question the purpose of painting as a form of individual expression. Aleksandr Rodchenko was among the figures who sought a visual language suited to a different social order.
+
+There was more than one answer. Tate’s archive records how Naum Gabo and his brother issued the Realistic Manifesto in Moscow. The breadth of the debate is easy to miss when the movement is represented by a diagonal strip of red.
+
+Our interpretation takes a narrower path through printed communication. A rail image and an angled interruption compete for the reader’s first glance. Turn off the travel notice and look at the dark register of readings. The numbers still need to line up, even when the announcement across the page runs at an angle.
 
 ## Philosophy {#philosophy-2}
 
@@ -14,7 +18,7 @@ Oversized upright display type, diagonal red framing, converging tracks, coarse 
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Angle the framing, never paragraphs or form fields. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Angle the framing, never paragraphs or form fields.
 
 ## Digital translation {#digital-translation-5}
 
@@ -35,6 +39,8 @@ Directional emphasis becomes noise when several elements compete to be the entry
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [MoMA — Constructivism](https://www.moma.org/collection/terms/constructivism)
+- [Tate Archive — Naum Gabo papers, biographical history](https://archive.tate.org.uk/Record.aspx?id=TGA+9313&src=CalmView.Catalog)
 - [Wikipedia — Constructivism (art) (reference context)](https://en.wikipedia.org/wiki/Constructivism_(art))
 
 <p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>

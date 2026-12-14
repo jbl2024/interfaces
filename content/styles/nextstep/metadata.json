@@ -4,8 +4,8 @@
   "name": "NeXTSTEP",
   "family": "Digital archaeology",
   "kind": "Interface paradigm",
-  "era": "Late 1980s–1990s interface reference",
-  "date": 0,
+  "era": "1988–89 · NeXT computer and NeXTSTEP 1.0",
+  "date": 1988,
   "tag": "Grayscale workspaces, bevelled controls, document windows and inspectors",
   "colors": [
     "#626266",
@@ -46,6 +46,6 @@
       "Present this software translation as a historical reconstruction or an emulation."
     ]
   ],
-  "revision": "2026-12-08",
+  "revision": "2026-12-14",
   "aliases": "NeXT NeXTSTEP dock inspector shelf"
 }

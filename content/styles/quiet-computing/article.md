@@ -14,7 +14,7 @@ A restrained text column exposes the current reading before secondary operations
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Keep warnings visible; calm presentation cannot silently suppress relevant state. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Keep warnings visible; calm presentation cannot silently suppress relevant state.
 
 ## Digital translation {#digital-translation-5}
 

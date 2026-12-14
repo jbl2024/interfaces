@@ -14,7 +14,7 @@ A numbered public-information rail and broad dark-blue headings create predictab
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Treat the name as an original study, not a documented movement. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Treat the name as an original study, not a documented movement.
 
 ## Digital translation {#digital-translation-5}
 

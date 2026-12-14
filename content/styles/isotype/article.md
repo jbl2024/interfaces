@@ -2,7 +2,11 @@ A contemporary software interpretation. Repeated units make comparison possible.
 
 ## Origins & context {#origins-context-1}
 
-Systematic visual comparison requires a stable unit. This interpretation pairs exact readings with repeated, consistently scaled forms and numbered routes. It borrows the discipline of explanation rather than reproducing historical pictograms or implying a new dataset.
+In Vienna in the 1920s a team working with Otto Neurath developed ways to explain social statistics through pictures. The University of Reading preserves evidence of two distinct kinds of work behind those charts. Gerd Arntz brought the economy of a printmaker to the symbols. Marie Neurath worked as a transformer, deciding how to organise information so a reader could make a comparison. The method became known as Isotype, the International System of Typographic Picture Education.
+
+Choosing what one picture stands for is an editorial decision. Give a plug too large a value and two different intervals appear identical. Make its value very small and the reader has to count dozens of marks. Enlarging the plug introduces another question. Is the quantity supposed to follow its height or its area?
+
+Pulse keeps its plugs the same size and prints the readings alongside them. That lets the reader use the pictures to find a difference and the numbers to check its size. The plugs are our own drawings. The archives linked below document the people and working methods behind the comparison.
 
 ## Philosophy {#philosophy-2}
 
@@ -16,7 +20,7 @@ Numbered rows and unit-labelled blocks replace decorative data pictures.
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Equal shapes represent equal values; never substitute pictograms for exact readings. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Equal shapes represent equal values; never substitute pictograms for exact readings.
 
 ## Digital translation {#digital-translation-5}
 
@@ -37,6 +41,8 @@ A pictorial system is misleading when the reader cannot recover the exact value 
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [University of Reading — Marie Neurath Collection](https://collections.reading.ac.uk/special-collections/collections/marie-neurath-collection/)
+- [University of Reading — Gerd Arntz](https://collections.reading.ac.uk/art-collections/collections/arntz-gerd/)
 - [Wikipedia — Isotype (picture language) (reference context)](https://en.wikipedia.org/wiki/Isotype_(picture_language))
 
 <p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>

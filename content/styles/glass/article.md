@@ -14,7 +14,7 @@ Translucent outer panels surround opaque text surfaces with crisp boundaries.
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Always provide an opaque fallback and preserve contrast without blur support. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Always provide an opaque fallback and preserve contrast without blur support.
 
 ## Digital translation {#digital-translation-5}
 

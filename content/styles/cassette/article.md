@@ -14,7 +14,7 @@ A charcoal equipment case surrounds pale-green text displays and labelled amber 
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Do not add scanlines, blinking text or simulated telemetry. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Do not add scanlines, blinking text or simulated telemetry.
 
 ## Digital translation {#digital-translation-5}
 

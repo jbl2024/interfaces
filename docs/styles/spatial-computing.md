@@ -113,7 +113,7 @@ This is a two-dimensional original study, not an AR, VR or immersive-computing i
 
 ## Application translations
 
-Pulse assigns readings to distinct work areas with a textual legend. Archive arranges record objects beside inspection. The Daily distributes stories spatially; no geographic dataset is implied.
+Pulse assigns readings to distinct work areas with a textual legend. Archive places a two-link legend above the work area. Collection jumps to the titles and Record inspector jumps to the selected record. Both destinations remain available when the columns stack. The Daily distributes stories spatially; no geographic dataset is implied.
 
 The Design System page (`showroom/system-spatial-computing.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 

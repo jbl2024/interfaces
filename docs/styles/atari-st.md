@@ -1,13 +1,11 @@
 # Atari ST / GEM
 
-**Classification:** Interface paradigm · 1980s Atari TOS and GEM reference
+**Classification:** Interface paradigm · 1985 · Atari ST and GEM
 **Family:** Digital archaeology · **Collections:** Forgotten Computers
 **Specimens:** `showroom/pulse-atari-st.html` · `showroom/daily-atari-st.html` · `showroom/archive-atari-st.html` · `showroom/system-atari-st.html` (all twelve component categories on one page) · `showroom/component-atari-st.html?component=<category>`
-**Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.atari-st`; canonical composition profile `gem` (`assets/study-profiles.js`).
+**Styles:** Shared specimen sheets and `assets/atari-st.css`, scoped to `body.atari-st`; canonical composition profile `gem` (`assets/study-profiles.js`).
 
 ## Overview
-
-Monochrome desktop conventions, outlined windows and directory-oriented navigation.
 
 An Atari ST interpretation built around a green stippled desktop, sharply outlined white windows and direct directory browsing. Common commands remain outside the document field.
 
@@ -131,6 +129,8 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
+- [Jack Powell — *Meet GEM Desktop*, Antic, August 1985, Classic Computer Magazine Archive](https://www.atarimagazines.com/v4n4/gem.php)
+- [*COMPUTE!* — The Editor’s Notes, issue 70, comparing ST and Amiga display modes](https://www.atarimagazines.com/compute/issue70/049_1_Editors_Notes.php)
 - [Wikipedia — Atari TOS](https://en.wikipedia.org/wiki/Atari_TOS)
 - [Wikipedia — GEM (desktop environment)](https://en.wikipedia.org/wiki/GEM_(desktop_environment))
 - [Centre for Computing History — GEM on the Atari ST](https://www.computinghistory.org.uk/det/12441/GEM%20on%20the%20Atari%20ST/)

@@ -1,6 +1,6 @@
 # NeXTSTEP
 
-**Classification:** Interface paradigm · Late 1980s–1990s interface reference
+**Classification:** Interface paradigm · 1988–89 · NeXT computer and NeXTSTEP 1.0
 **Family:** Digital archaeology · **Collections:** Forgotten Computers
 **Specimens:** `showroom/pulse-nextstep.html` · `showroom/daily-nextstep.html` · `showroom/archive-nextstep.html` · `showroom/system-nextstep.html` (all twelve component categories on one page) · `showroom/component-nextstep.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.nextstep`; canonical composition profile `inspector` (`assets/study-profiles.js`).
@@ -147,6 +147,8 @@ Subjective editorial assessments of these software interpretations (0–100), no
 ## Sources
 
 - [Computer History Museum — The deep history of your apps](https://computerhistory.org/blog/the-deep-history-of-your-apps-steve-jobs-nextstep-and-early-object-oriented-programming/)
+- [Computer History Museum — NeXT computer introduction](https://www.computerhistory.org/tdih/October/12/)
+- [GUIdebook — NeXTSTEP version timeline](https://guidebookgallery.org/timelines/nextstep/)
 - [Wikipedia — NeXTSTEP (reference context)](https://en.wikipedia.org/wiki/NeXTSTEP)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

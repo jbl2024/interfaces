@@ -14,7 +14,7 @@ A main text column sits beside labelled notes and a compact record index.
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Do not invent citations, peer review or scholarly authority for fictional records. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Do not invent citations, peer review or scholarly authority for fictional records.
 
 ## Digital translation {#digital-translation-5}
 

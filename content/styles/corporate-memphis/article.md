@@ -14,7 +14,7 @@ Original abstract figures sit outside generous flat panels with rounded geometry
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Illustration never pretends to be a data display or interactive control. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Illustration never pretends to be a data display or interactive control.
 
 ## Digital translation {#digital-translation-5}
 

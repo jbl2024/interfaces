@@ -14,7 +14,7 @@ Cream instrument pods, small orbit marks and orange functional accents recall re
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Use atomic motifs as framing, never fabricated scientific data. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Use atomic motifs as framing, never fabricated scientific data.
 
 ## Digital translation {#digital-translation-5}
 

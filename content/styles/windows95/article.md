@@ -2,7 +2,11 @@ A contemporary software interpretation. Tasks live in explicit windows. Grey rel
 
 ## Origins & context {#origins-context-1}
 
-Explicit work windows separate tasks without demanding that every application become a full desktop simulation. This interpretation uses a navy heading, grey relief controls and named reading areas. Only controls required by the shared contract are drawn.
+Finding a program and finding a window that was already open were different problems for a Windows user. In 1995 Microsoft gave both a permanent address along one edge of the screen. The Start button offered a way into the system. The taskbar gave running programs a place to return to, even when their windows disappeared from view.
+
+Raymond Chen describes what changed below the surface. Earlier versions could leave a minimised window as an icon on the desktop. With the taskbar responsible for switching programs, Windows still had to accommodate software that expected a minimised window to have coordinates. A seemingly small change in navigation reached deep into the window manager.
+
+Our Archive keeps the query and the inspected item in view together. Compare it with the nested groups in [Windows 3.1](windows31.html). Neither page runs programs in the background, so a Start menu or a row of pretend tasks would give the wrong impression.
 
 ## Philosophy {#philosophy-2}
 
@@ -14,7 +18,7 @@ Grey relief borders, navy title bars and compact utility controls divide the wor
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Window titles are headings; do not draw nonfunctional close buttons. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Window titles are headings; do not draw nonfunctional close buttons.
 
 ## Digital translation {#digital-translation-5}
 
@@ -35,6 +39,8 @@ Period styling must not inherit the small target sizes of older screens.
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [Microsoft — Launch of Windows 95](https://news.microsoft.com/announcement/launch-of-windows-95/)
+- [Raymond Chen — Where did windows minimize to before the taskbar was invented?](https://devblogs.microsoft.com/oldnewthing/20041028-00/?p=37453)
 - [Wikipedia — Windows 95 (reference context)](https://en.wikipedia.org/wiki/Windows_95)
 
 <p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>

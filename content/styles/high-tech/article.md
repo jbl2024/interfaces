@@ -14,7 +14,7 @@ Functional rails connect labelled service groups around an open central workspac
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Show only relationships supported by the actual data. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Show only relationships supported by the actual data.
 
 ## Digital translation {#digital-translation-5}
 

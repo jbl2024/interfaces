@@ -34,7 +34,7 @@ GENERATED = set(build_site.generate())  # published under dist/ only; not in a f
 # built into dist/ at publish time, so references to them are skipped here).
 failures = []; count = 0
 for f in ROOT.rglob('*.html'):
-    if 'dist' in f.relative_to(ROOT).parts[:1]:
+    if f.relative_to(ROOT).parts[0] in ('dist', 'release-qa'):
         continue
     soup = BeautifulSoup(f.read_text(), 'html.parser')
     for el in soup.find_all(['a', 'link', 'script', 'img', 'iframe']):
@@ -54,11 +54,16 @@ assert not failures, failures
 print(f'PASS: {count} local asset and navigation references across source HTML files')
 
 
+class BrowserServer(ThreadingHTTPServer):
+    # Avoid dropping bursts of simultaneous stylesheet, script and font requests.
+    request_queue_size = 128
+
+
 class Quiet(SimpleHTTPRequestHandler):
     def log_message(self, *a): pass
 
 
-server = ThreadingHTTPServer(('127.0.0.1', 0), partial(Quiet, directory=str(ROOT)))
+server = BrowserServer(('127.0.0.1', 0), partial(Quiet, directory=str(ROOT)))
 Thread(target=server.serve_forever, daemon=True).start()
 base = f'http://127.0.0.1:{server.server_port}'
 
@@ -134,6 +139,8 @@ def archive_journey(page, s):
     assert first(page, '[data-action=save]').get_attribute('aria-pressed') == 'true'
     first(page, '[data-action=savedOnly]').click()
     assert record_count(page) == 1, 'saved filter lost the record'
+    act(page, 'reset')
+    assert record_count(page) == 6 and not first(page, '[data-field=query]').input_value()
 
 
 def daily_journey(page, s):
@@ -151,6 +158,10 @@ def daily_journey(page, s):
         assert 'card 2 of 4' in page.locator('.card-count').inner_text().lower(), 'card navigation did not change the current card'
     first(page, '[data-action=save]').click()
     assert first(page, '[data-action=save]').get_attribute('aria-pressed') == 'true'
+
+    act(page, 'reset')
+    assert record_count(page) == 4
+    assert first(page, '[data-action=save]').get_attribute('aria-pressed') == 'false'
 
 
 def component_check(c, sc, page):
@@ -210,11 +221,13 @@ def find_chrome():
 with sync_playwright() as p:
     browser = p.chromium.launch(executable_path=find_chrome(), args=['--no-sandbox'])
     page = browser.new_page(viewport={'width': 1440, 'height': 1000})
-    page.set_default_timeout(4000)
+    page.set_default_timeout(12000)
     errors = []
     page.on('pageerror', lambda e: errors.append(str(e)))
 
-    for s in STYLES:
+    requested = sys.argv[1:] or STYLES
+    assert set(requested) <= set(STYLES), 'unknown style id'
+    for s in requested:
         if s == 'atari-st':
             page.goto(base + '/showroom/component-atari-st.html?component=input')
             field = page.locator('.demo-form input')

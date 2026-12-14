@@ -1,6 +1,6 @@
 # Collections and Visual DNA
 
-The catalogue contains 84 implemented visual languages: the original six, all 74 additions from the expansion brief, and Borland / Turbo Vision, Atari ST / GEM and Windows 3.1. Every entry links to Pulse, The Daily, Archive and the twelve component categories. Classification describes the reference being interpreted; it does not certify the historical authenticity of the software.
+The catalogue contains 85 design languages. A historical desktop can be explored as an interface paradigm. Its period identifies the edition in view, its family describes visual affinities and its collections suggest reading paths. Every entry links to Pulse, The Daily, Archive and the twelve component categories. Classification describes the reference being interpreted; it does not certify the historical authenticity of the software.
 
 ## Thematic collections
 
@@ -35,7 +35,7 @@ Filter bands are low (0–33), medium (34–66) and high (67–100). The compari
 
 ### Assessment governance (added 8 December 2026)
 
-Scores carry a version and a status in the `dnaMeta` block of `assets/catalog.js`. The current state is **version 1, status `provisional`, assessed 2026-12-08**: every value is an editorial judgement that still awaits independent re-scoring against the rendered specimens.
+Scores carry a version and a status in the `dnaMeta` block of `assets/catalog.js`. The default is provisional. The per-style review record takes precedence. A rescored entry has received another editorial pass and still awaits independent review. The lists below document earlier rounds, so use the current catalogue for comparisons.
 
 - **Anchors.** If numeric scores are retained, 0/25/50/75/100 are the defined anchor points; intermediate values are interpolations, not measurements.
 - **Status values.** `reviewed` (independently re-scored against rendered specimens), `provisional` (inherited or single-assessor value), `unknown` (no assessment). Unknown is never silently mapped to low.

@@ -1,6 +1,6 @@
 # Classic Macintosh
 
-**Classification:** Interface paradigm · Reference tradition / contemporary interpretation
+**Classification:** Interface paradigm · 1984 · original Macintosh
 **Family:** Digital archaeology · **Collections:** Forgotten Computers
 **Specimens:** `showroom/pulse-macintosh.html` · `showroom/daily-macintosh.html` · `showroom/archive-macintosh.html` · `showroom/system-macintosh.html` (all twelve component categories on one page) · `showroom/component-macintosh.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/macintosh.css`, scoped to `body.macintosh`; canonical composition profile `desktop` (`assets/study-profiles.js`).

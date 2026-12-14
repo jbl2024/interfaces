@@ -14,7 +14,7 @@ Layered gradients build a sky, sun flare, bokeh, water band and grass hills; con
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Opaque reading surfaces preserve text clarity beneath translucent framing. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Opaque reading surfaces preserve text clarity beneath translucent framing.
 
 ## Digital translation {#digital-translation-5}
 

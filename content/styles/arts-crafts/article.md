@@ -14,7 +14,7 @@ Leaf-like original rules and warm ink frame a measured book column.
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Keep ornament in the margins rather than weaving it through body text. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Keep ornament in the margins rather than weaving it through body text.
 
 ## Digital translation {#digital-translation-5}
 

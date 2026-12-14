@@ -22,7 +22,7 @@ A pale layered chassis encloses a dark dotted display. Fine cyan rules separate 
 
 ## Interaction grammar {#interaction-grammar-4}
 
-State the sample&#x27;s units and avoid invented diagnostic conclusions. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+State the sample&#x27;s units and avoid invented diagnostic conclusions.
 
 ## Digital translation {#digital-translation-5}
 

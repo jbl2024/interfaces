@@ -14,7 +14,7 @@ Large serif headlines and unusually generous margins establish a slow reading se
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Keep utility controls legible instead of reducing them to hairline text. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Keep utility controls legible instead of reducing them to hairline text.
 
 ## Digital translation {#digital-translation-5}
 

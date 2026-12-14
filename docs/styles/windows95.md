@@ -1,6 +1,6 @@
 # Windows 95
 
-**Classification:** Interface paradigm · Reference tradition / contemporary interpretation
+**Classification:** Interface paradigm · 1995 · Windows 95
 **Family:** Digital archaeology · **Collections:** Forgotten Computers
 **Specimens:** `showroom/pulse-windows95.html` · `showroom/daily-windows95.html` · `showroom/archive-windows95.html` · `showroom/system-windows95.html` (all twelve component categories on one page) · `showroom/component-windows95.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.windows95`; canonical composition profile `program-manager` (`assets/study-profiles.js`).

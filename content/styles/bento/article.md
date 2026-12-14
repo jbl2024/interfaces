@@ -14,7 +14,7 @@ A compact matrix assigns more area to the current reading than to secondary cont
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Reflow modules in reading order instead of shrinking the desktop mosaic. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Reflow modules in reading order instead of shrinking the desktop mosaic.
 
 ## Digital translation {#digital-translation-5}
 

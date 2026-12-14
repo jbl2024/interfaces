@@ -14,7 +14,7 @@ Route numbers and blue information rails organise a spacious shared display.
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Do not invent transit routes or imply real civic-service data. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Do not invent transit routes or imply real civic-service data.
 
 ## Digital translation {#digital-translation-5}
 

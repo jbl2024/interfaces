@@ -84,7 +84,10 @@ def tables(meta):
         meters.append(f'<tr><th scope="row">{label}</th><td><meter min="0" max="100" '
                       f'value="{score}" aria-label="{label}: {score} out of 100">'
                       f'{score}</meter> {score}</td></tr>')
-    dna = ('<p class="compact status">Editorial assessment of these specimens on a scale of '
+    review = meta.get('_review', {})
+    status = {'rescored': 'Rescored by the editors, pending independent review',
+              'reviewed': 'Independently reviewed'}.get(review.get('status'), 'Provisional')
+    dna = (f'<p class="compact status"><strong>{status}.</strong> Subjective assessment of these specimens on a scale of '
            '0–100. Scores describe this interpretation. See the '
            '<a href="../docs/classification.md">assessment rubric</a> for review status and limits.</p>'
            '<table class="matrix dna-table"><tbody>' + ''.join(meters) + '</tbody></table>')
@@ -205,6 +208,8 @@ def generate(root=ROOT):
             folder = folders / key
             meta = json.loads((folder / 'metadata.json').read_text())
             validate(meta, key)
+            review = data.get("dnaMeta", {}).get("review", {}).get(key, {})
+            meta["_review"] = review
             page = render(root, templates, meta, (folder / 'article.md').read_text(),
                           data['apps'], number)
             require(set(meta['related']) <= set(order), 'unknown related style')
@@ -212,6 +217,7 @@ def generate(root=ROOT):
             require(len(ids) == len(set(ids)), 'duplicate HTML id')
             require(set(re.findall('href="#([^"]+)"', page)) <= set(ids), 'broken fragment')
             outputs[f'styles/{key}.html'] = page
+            meta.pop('_review')
             search.extend(search_entries(meta, data['apps']))
             if isinstance(meta['aliases'], str):
                 meta.pop('aliases')
@@ -234,7 +240,20 @@ def generate(root=ROOT):
         if '<!-- publication-header -->' in page:
             header = render_header(templates['navigation'], route, len(order),
                                    len(order) * (len(data['apps']) - 1))
-            outputs[route] = page.replace('<!-- publication-header -->', header)
+            page = page.replace('<!-- publication-header -->', header)
+            if route != '404.html' and '<meta name="journal-alias"' not in page:
+                url = 'https://interfaces.apps.jbl2024.com/' + route
+                title = re.search(r'<title>(.*?)</title>', page)
+                tags = [f'<meta property="og:url" content="{url}">',
+                        f'<meta property="og:title" content="{escape(plain(title[1]))}">',
+                        '<meta property="og:type" content="website">']
+                if 'rel="canonical"' not in page:
+                    tags.append(f'<link rel="canonical" href="{url}">')
+                if route.startswith('styles/'):
+                    key = Path(route).stem
+                    tags.append(f'<meta property="og:image" content="https://interfaces.apps.jbl2024.com/assets/previews/pulse-{key}.png">')
+                page = page.replace('</head>', '\n'.join(tags) + '\n</head>', 1)
+            outputs[route] = page
     data['search'] = search + journal_search + data['search']
     require(len({row['url'] for row in data['search']}) == len(data['search']),
             'duplicate search URL')

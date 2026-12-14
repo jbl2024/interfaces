@@ -1,6 +1,6 @@
 # Constructivism
 
-**Classification:** Historical reference · Early twentieth-century art reference
+**Classification:** Historical reference · 1917 onward · Russian avant-garde
 **Family:** Modernism · **Collections:** Against the Grid
 **Specimens:** `showroom/pulse-constructivism.html` · `showroom/daily-constructivism.html` · `showroom/archive-constructivism.html` · `showroom/system-constructivism.html` (all twelve component categories on one page) · `showroom/component-constructivism.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.constructivism`; canonical composition profile `dispatch` (`assets/study-profiles.js`).
@@ -137,6 +137,8 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
+- [MoMA — Constructivism](https://www.moma.org/collection/terms/constructivism)
+- [Tate Archive — Naum Gabo papers, biographical history](https://archive.tate.org.uk/Record.aspx?id=TGA+9313&src=CalmView.Catalog)
 - [Wikipedia — Constructivism (art) (reference context)](https://en.wikipedia.org/wiki/Constructivism_(art))
 
 Supplied SVG/CSS provenance is recorded in `assets/constructivism/provenance.json`. References supply context; no historical screen assets or external fonts are required.

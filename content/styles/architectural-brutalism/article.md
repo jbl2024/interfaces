@@ -14,7 +14,7 @@ Deep monochrome divisions and repeated vertical bays establish a monumental hier
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Use contrast and scale instead of distressed concrete textures. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Use contrast and scale instead of distressed concrete textures.
 
 ## Digital translation {#digital-translation-5}
 

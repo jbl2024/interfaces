@@ -8,6 +8,7 @@ export PORT IMAGE STYLE NAME
 .PHONY: help serve build run down dist generate homepage check test test-browser new-style add-style style-previews list-styles substack
 
 help:
+	@echo "make test-release                            Audit dist and capture contact sheets (ARGS='--engine firefox')"
 	@echo "make serve     Build and watch dist/ at http://localhost:$(PORT) (Compose, foreground)"
 	@echo "make run       Build and run the production image (Compose, foreground)"
 	@echo "make build     Build the production image ($(IMAGE)) from source"
@@ -55,6 +56,10 @@ test: check
 test-browser: dist check
 	uv run --locked --with playwright python tests/journeys.py
 	uv run --locked --with playwright --with beautifulsoup4 python tests/inline_smoke.py
+
+.PHONY: test-release
+test-release: dist check
+	uv run --locked --with playwright --with beautifulsoup4 python tests/release.py $(ARGS)
 
 new-style list-styles:
 	$(PYTHON) -m tools.style $@

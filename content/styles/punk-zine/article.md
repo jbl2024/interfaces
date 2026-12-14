@@ -14,7 +14,7 @@ Rough-edged headline strips, photocopy-like rules and type contrasts interrupt t
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Keep the reading surface clean and the tab order predictable. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Keep the reading surface clean and the tab order predictable.
 
 ## Digital translation {#digital-translation-5}
 

@@ -14,7 +14,7 @@ Monochrome document sheets and shared commands organise the collection as object
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Document-shaped buttons open records; decoration is never a fake file action. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Document-shaped buttons open records; decoration is never a fake file action.
 
 ## Digital translation {#digital-translation-5}
 

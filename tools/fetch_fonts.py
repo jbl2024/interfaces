@@ -91,9 +91,6 @@ FAMILIES = {
 }
 del FAMILIES['Cormorant']
 
-# licenses verified against the google/fonts repository layout
-APACHE = {'roboto', 'arimo'}
-
 
 def slug(name):
     return re.sub(r'[^a-z0-9]', '', name.lower())
@@ -198,8 +195,6 @@ def main():
                 "@font-face{font-family:'%s';font-style:%s;font-weight:%s;font-display:swap;"
                 "src:url('%s') format('woff2');unicode-range:%s}" % (name, f['style'], f['weight'], f['file'], f['unicode_range']))
         lic = lic_map.get(s, 'SEE UPSTREAM — not found in google/fonts ofl/apache listing')
-        if s in APACHE:
-            lic = 'Apache License 2.0'
         rows.append({'family': name, 'slug': s, 'license': lic,
                      'upstream': f'https://fonts.google.com/specimen/{fam}',
                      'css2': url, 'version': faces[0]['version'], 'retrieved': today, 'faces': faces})
@@ -225,6 +220,11 @@ def main():
         lines.append(f"| {r['family']} | {r['license']} | {r['version']} | {files} | {r['upstream']} |")
     lines += ['', 'VT323 is bundled separately under `assets/fonts/vt323/` (SIL OFL 1.1, see its README).',
              'Selawik 1.01 is bundled separately under `assets/fonts/selawik/` (SIL OFL 1.1, from the Microsoft GitHub release; see its README).', '']
+    # Preserve manually documented additions and binary licence checks.
+    if README_OUT.exists():
+        _, heading, notes = README_OUT.read_text().partition('### ')
+        if heading:
+            lines.append(heading + notes)
     README_OUT.write_text('\n'.join(lines))
     (OUT / 'manifest.json').write_text(json.dumps({'retrieved': today, 'families': [r['family'] for r in rows], 'failures': failures}, indent=2) + '\n')
     print(f'fonts.css: {len(css_out)-1} @font-face rules, {len(rows)} families')

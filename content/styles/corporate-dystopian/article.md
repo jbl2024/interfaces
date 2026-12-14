@@ -14,7 +14,7 @@ An ivory housing, deep blue bezel, cyan monospaced records, exact interval matri
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Preserve user agency; no fake approvals, surveillance or deliberately blocked actions. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Preserve user agency; no fake approvals, surveillance or deliberately blocked actions.
 
 ## Digital translation {#digital-translation-5}
 

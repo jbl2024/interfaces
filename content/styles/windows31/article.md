@@ -2,7 +2,9 @@ A Windows 3.1 interpretation centred on Program Manager-like groups: grey outer 
 
 ## Origins & context {#origins-context-1}
 
-Windows 3.1 provides a reference for Program Manager groups and application windows, distinct from the later Windows 95 desktop. Here nested groups organise the shared tasks and records. There is no Start menu, taskbar or emulated operating system.
+Microsoft released Windows 3.1 in April 1992. To understand its organisation, start with the question a new user faced on opening Program Manager. Was the icon on screen a program to run, or a group containing other icons? The Windows Basics tutorial preserved by GUIdebook explains that distinction step by step. It comes from the related Windows for Workgroups 3.11 release.
+
+The grouped arrangement matters more to our interpretation than the blue title bands. In Archive, first locate a group of documents and then open a record. The group remains a visible point of return. Compare the same task in [Windows 95](windows95.html), where named work areas share a desktop without that extra level of grouping.
 
 ## Philosophy {#philosophy-2}
 
@@ -35,6 +37,8 @@ Groups are responsive regions rather than movable child windows. The design uses
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [Computer History Museum — Windows 3.1 release](https://www.computerhistory.org/tdih/April/6/)
+- [GUIdebook — Windows for Workgroups 3.11 tutorial](https://guidebookgallery.org/tutorials/windows311forworkgroups/windowsbasicslessons/)
 - [Wikipedia — Windows 3.1](https://en.wikipedia.org/wiki/Windows_3.1)
 - [GUIdebook — Windows 3.1 screenshots (reference only)](https://guidebookgallery.org/screenshots/win31/)
 

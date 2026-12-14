@@ -14,7 +14,7 @@ Black rules, white space and strong typographic contrast separate categories and
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Use explicit words and shapes for status rather than greys alone. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Use explicit words and shapes for status rather than greys alone.
 
 ## Digital translation {#digital-translation-5}
 

@@ -14,7 +14,7 @@ Underlined blue links, serif text and a linked contents list replace application
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Use real fragment navigation rather than decorative menus. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Use real fragment navigation rather than decorative menus.
 
 ## Digital translation {#digital-translation-5}
 

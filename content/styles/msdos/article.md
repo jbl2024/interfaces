@@ -14,7 +14,7 @@ Blue text panels, double rules and yellow prompts organise full-screen operation
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Keep visible native controls; no commands need to be memorised. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Keep visible native controls; no commands need to be memorised.
 
 ## Digital translation {#digital-translation-5}
 

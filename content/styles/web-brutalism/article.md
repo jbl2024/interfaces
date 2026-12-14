@@ -14,7 +14,7 @@ Raw rules, visible links and plain forms expose a deliberately direct page.
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Raw presentation is not permission for broken navigation or inaccessible controls. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Raw presentation is not permission for broken navigation or inaccessible controls.
 
 ## Digital translation {#digital-translation-5}
 

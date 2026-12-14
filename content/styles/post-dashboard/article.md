@@ -14,7 +14,7 @@ An active travel notice moves the status region ahead of weather and energy; hid
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Reordering follows explicit user state and keeps all tasks available. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Reordering follows explicit user state and keeps all tasks available.
 
 ## Digital translation {#digital-translation-5}
 

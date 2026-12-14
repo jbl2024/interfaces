@@ -4,8 +4,8 @@
   "name": "Bauhaus",
   "family": "Modernism",
   "kind": "Historical reference",
-  "era": "1919–1933 school reference",
-  "date": 0,
+  "era": "1919–1933 · Bauhaus school",
+  "date": 1919,
   "tag": "Elementary geometry, functional typography and a limited primary-colour palette",
   "colors": [
     "#f0e9d8",
@@ -46,6 +46,6 @@
       "Present this software translation as a historical reconstruction or an emulation."
     ]
   ],
-  "revision": "2026-12-08",
+  "revision": "2026-12-14",
   "aliases": "Dessau Weimar Kandinsky Klee elementary forms"
 }

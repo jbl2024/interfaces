@@ -14,7 +14,7 @@ A single narrow column uses plain links and decisive whitespace rather than cont
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Keep search, status and reset visible; reduction cannot remove capabilities. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Keep search, status and reset visible; reduction cannot remove capabilities.
 
 ## Digital translation {#digital-translation-5}
 

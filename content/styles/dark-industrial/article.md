@@ -14,7 +14,7 @@ Dark service bays, fine steel rules and a single warning accent support grouped 
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Do not invent live monitoring, alarms or uptime figures. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Do not invent live monitoring, alarms or uptime figures.
 
 ## Digital translation {#digital-translation-5}
 

@@ -14,7 +14,7 @@ A quiet running head, chapter-like divisions and consistent text measure organis
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Reflow the page; do not simulate pagination that hides content. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Reflow the page; do not simulate pagination that hides content.
 
 ## Digital translation {#digital-translation-5}
 

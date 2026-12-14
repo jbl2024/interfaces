@@ -14,7 +14,7 @@ Solid colour fields and flat controls establish hierarchy without relief or text
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Visible borders and text must still distinguish controls from labels. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Visible borders and text must still distinguish controls from labels.
 
 ## Digital translation {#digital-translation-5}
 

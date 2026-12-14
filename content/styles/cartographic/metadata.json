@@ -4,8 +4,8 @@
   "name": "Cartographic Design",
   "family": "Publishing",
   "kind": "Design tradition",
-  "era": "Reference tradition / contemporary interpretation",
-  "date": 0,
+  "era": "1874–present · selected US atlases and maps",
+  "date": 1874,
   "tag": "Legends, layered information, spatial hierarchy and map-inspired visual conventions",
   "colors": [
     "#f0ead8",
@@ -34,18 +34,23 @@
   },
   "guidance": [
     [
-      "Explain what position and every visual symbol represent.",
-      "Imply measured geography when arranging abstract records."
+      "Explain the meaning of each tint in its own application.",
+      "Carry the weather key into the document collection."
     ],
     [
-      "Do not imply that abstract document placement is geographic measurement.",
-      "Override native reading or focus behaviour for a decorative effect."
+      "Label each work area directly.",
+      "Ask readers to recall a colour after scrolling past the key."
     ],
     [
-      "Distinguish documented history from this site’s contemporary interpretation.",
-      "Present this software translation as a historical reconstruction or an emulation."
+      "Keep grid lines behind the labelled areas.",
+      "Imply measured distances between records."
     ]
   ],
-  "revision": "2026-12-08",
-  "aliases": "map legend layers GIS OpenStreetMap spatial"
+  "revision": "2026-12-14",
+  "aliases": "map legend layers GIS OpenStreetMap spatial",
+  "searchDescriptions": {
+    "pulse": "Read weather, energy and systems against a three-colour key.",
+    "daily": "Filter a numbered set of stories on pale reading sheets.",
+    "archive": "Use the tinted key to move from collection to inspector."
+  }
 }

@@ -4,8 +4,8 @@
   "name": "OS/2 Warp",
   "family": "Digital archaeology",
   "kind": "Interface paradigm",
-  "era": "Reference tradition / contemporary interpretation",
-  "date": 0,
+  "era": "1994 · OS/2 Warp",
+  "date": 1994,
   "tag": "Object-oriented desktop conventions, folders and structured workplace views",
   "colors": [
     "#627d85",
@@ -46,6 +46,6 @@
       "Present this software translation as a historical reconstruction or an emulation."
     ]
   ],
-  "revision": "2026-12-08",
+  "revision": "2026-12-14",
   "aliases": "IBM Warp Workplace Shell objects properties"
 }

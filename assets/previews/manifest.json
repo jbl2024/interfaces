@@ -1,6 +1,6 @@
 {
   "tool": "tools/capture_previews.py",
-  "browser": "/Users/jbl2024/Library/Caches/ms-playwright/chromium-1259/chrome-mac-arm64/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing",
+  "browser": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
   "viewport": [
     1280,
     2000

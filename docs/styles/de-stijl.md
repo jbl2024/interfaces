@@ -1,6 +1,6 @@
 # De Stijl
 
-**Classification:** Historical reference · Early twentieth-century graphic reference
+**Classification:** Historical reference · 1917 · first issue of De Stijl
 **Family:** Modernism · **Collections:** Systems of Order
 **Specimens:** `showroom/pulse-de-stijl.html` · `showroom/daily-de-stijl.html` · `showroom/archive-de-stijl.html` · `showroom/system-de-stijl.html` (all twelve component categories on one page) · `showroom/component-de-stijl.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.de-stijl`; canonical composition profile `planes` (`assets/study-profiles.js`).
@@ -145,6 +145,8 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
+- [MoMA — De Stijl](https://www.moma.org/collection/terms/de-stijl)
+- [Rijksmuseum — catalogue record for the journal facsimile](https://www.rijksmuseum.nl/en/collection/publication/De-Stijl-maandblad-voor-de-beeldende-vakken--2ea5e522fbefd7dc4dd15323624d25b0)
 - [Wikipedia — De Stijl (reference context)](https://en.wikipedia.org/wiki/De_Stijl)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

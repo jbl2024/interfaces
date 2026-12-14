@@ -1,5 +1,9 @@
 # Interfaces — Goals and scope
 
+## Public Release 1.0
+
+Freeze the collection at 85 design languages and three applications during launch review. See the [audit and release checklist](release-1.md) for outstanding work.
+
 ## Vision
 
 Interfaces explores the relationship between form, function, culture and technology. It combines an independent editorial publication, design encyclopedia, functioning software showroom, comparison laboratory and reusable implementation reference. Its central proposition is: **same function, different forms, different ways of seeing.**

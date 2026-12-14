@@ -14,7 +14,7 @@ A double ruled paper frame holds a leafy masthead, arched district illustration,
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Do not present the fictional energy sample as measured environmental impact. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Do not present the fictional energy sample as measured environmental impact.
 
 ## Digital translation {#digital-translation-5}
 

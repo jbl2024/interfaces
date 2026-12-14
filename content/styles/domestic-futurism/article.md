@@ -14,7 +14,7 @@ Warm domestic housings meet precise dark readouts and a small set of physical-fe
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Keep the machinery secondary to familiar reading and search tasks. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Keep the machinery secondary to familiar reading and search tasks.
 
 ## Digital translation {#digital-translation-5}
 

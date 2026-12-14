@@ -14,7 +14,7 @@ Broad coloured elbows and a continuous side rail connect the available tasks.
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Rail segments are real labelled anchors, not decorative numerical buttons. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Rail segments are real labelled anchors, not decorative numerical buttons.
 
 ## Digital translation {#digital-translation-5}
 

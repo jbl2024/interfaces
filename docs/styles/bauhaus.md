@@ -1,6 +1,6 @@
 # Bauhaus
 
-**Classification:** Historical reference · 1919–1933 school reference
+**Classification:** Historical reference · 1919–1933 · Bauhaus school
 **Family:** Modernism · **Collections:** Systems of Order
 **Specimens:** `showroom/pulse-bauhaus.html` · `showroom/daily-bauhaus.html` · `showroom/archive-bauhaus.html` · `showroom/system-bauhaus.html` (all twelve component categories on one page) · `showroom/component-bauhaus.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css` + `assets/refinements.css` + `assets/bauhaus.css`, scoped to `body.bauhaus`; canonical composition profile `modules` (`assets/study-profiles.js`).
@@ -150,6 +150,8 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
+- [Bauhaus-Archiv — school history](https://www.bauhaus.de/en/discover/article/bauhaus-knowledge-in-a-nutshell/)
+- [Metropolitan Museum of Art — The Bauhaus, 1919–1933](https://www.metmuseum.org/essays/the-bauhaus-1919-1933)
 - [Wikipedia — Bauhaus (reference context)](https://en.wikipedia.org/wiki/Bauhaus)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

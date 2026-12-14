@@ -14,7 +14,7 @@ Rounded volumes with thick inner highlights separate manipulable controls from d
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Claymorphism is a contemporary descriptive label, not a historical school. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Claymorphism is a contemporary descriptive label, not a historical school.
 
 ## Digital translation {#digital-translation-5}
 

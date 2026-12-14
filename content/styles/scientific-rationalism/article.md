@@ -14,7 +14,7 @@ White measurement fields and precise annotation columns expose units and fixture
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Omit invented certainty, accuracy claims and decorative scientific equations. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Omit invented certainty, accuracy claims and decorative scientific equations.
 
 ## Digital translation {#digital-translation-5}
 

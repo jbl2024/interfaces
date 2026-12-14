@@ -14,7 +14,7 @@ Accession-like fixture identifiers, cream slips and a separate inspection column
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Do not invent provenance, acquisition dates or institutional stamps. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Do not invent provenance, acquisition dates or institutional stamps.
 
 ## Digital translation {#digital-translation-5}
 

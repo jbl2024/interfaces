@@ -4,14 +4,14 @@
   "name": "Apple Aqua",
   "family": "Digital archaeology",
   "kind": "Interface paradigm",
-  "era": "Reference tradition / contemporary interpretation",
-  "date": 0,
+  "era": "2000–01 · Mac OS X",
+  "date": 2000,
   "tag": "Glossy controls, layered translucent surfaces and early Mac OS X styling",
   "colors": [
-    "#dfe5ec",
-    "#203043",
-    "#175fac",
-    "#f4f7fb"
+    "#3569ae",
+    "#202020",
+    "#146ad3",
+    "#f7f7f7"
   ],
   "density": "High",
   "dna": {
@@ -46,6 +46,6 @@
       "Present this software translation as a historical reconstruction or an emulation."
     ]
   ],
-  "revision": "2026-12-08",
+  "revision": "2026-12-14",
   "aliases": "Mac OS X pinstripes brushed metal candy buttons"
 }

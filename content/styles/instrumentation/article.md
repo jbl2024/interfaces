@@ -14,7 +14,7 @@ Engraved-style labels, framed meters and separate annunciator rows organise read
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Every warning includes text and every state can be reset. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Every warning includes text and every state can be reset.
 
 ## Digital translation {#digital-translation-5}
 

@@ -14,7 +14,7 @@ Paper-like sheets and a narrow shared command rail distinguish files from contro
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Do not force dragging, paper page sizes or other physical limitations. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Do not force dragging, paper page sizes or other physical limitations.
 
 ## Digital translation {#digital-translation-5}
 

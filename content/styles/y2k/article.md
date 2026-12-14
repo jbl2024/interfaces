@@ -14,7 +14,7 @@ Silver capsules, acidic accents and narrow technical lettering frame a central d
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Organic housings must still reflow and expose standard labelled controls. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Organic housings must still reflow and expose standard labelled controls.
 
 ## Digital translation {#digital-translation-5}
 

@@ -1,6 +1,6 @@
 # Art Deco
 
-**Classification:** Historical reference · Interwar design reference
+**Classification:** Historical reference · 1925 · Paris exhibition
 **Family:** Modernism · **Collections:** Systems of Order
 **Specimens:** `showroom/pulse-art-deco.html` · `showroom/daily-art-deco.html` · `showroom/archive-art-deco.html` · `showroom/system-art-deco.html` (all twelve component categories on one page) · `showroom/component-art-deco.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css` + `assets/refinements.css` + `assets/art-deco.css`, scoped to `body.art-deco`; canonical composition profile `ceremony` (`assets/study-profiles.js`).
@@ -150,6 +150,8 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
+- [V&A — Art Deco in the home](https://www.vam.ac.uk/articles/art-deco-in-the-home)
+- [Metropolitan Museum of Art — Art Deco Paris](https://www.metmuseum.org/exhibitions/listings/2004/art-deco-paris)
 - [Wikipedia — Art Deco (reference context)](https://en.wikipedia.org/wiki/Art_Deco)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

@@ -1,6 +1,6 @@
 # Windows 3.1
 
-**Classification:** Interface paradigm · 1992 Windows 3.1 reference
+**Classification:** Interface paradigm · 1992 · Windows 3.1
 **Family:** Digital archaeology · **Collections:** Forgotten Computers
 **Specimens:** `showroom/pulse-windows31.html` · `showroom/daily-windows31.html` · `showroom/archive-windows31.html` · `showroom/system-windows31.html` (all twelve component categories on one page) · `showroom/component-windows31.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.windows31`; canonical composition profile `program-manager` (`assets/study-profiles.js`).
@@ -146,6 +146,8 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
+- [Computer History Museum — Windows 3.1 release](https://www.computerhistory.org/tdih/April/6/)
+- [GUIdebook — Windows for Workgroups 3.11 tutorial](https://guidebookgallery.org/tutorials/windows311forworkgroups/windowsbasicslessons/)
 - [Wikipedia — Windows 3.1](https://en.wikipedia.org/wiki/Windows_3.1)
 - [GUIdebook — Windows 3.1 screenshots (reference only)](https://guidebookgallery.org/screenshots/win31/)
 

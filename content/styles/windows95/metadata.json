@@ -4,8 +4,8 @@
   "name": "Windows 95",
   "family": "Digital archaeology",
   "kind": "Interface paradigm",
-  "era": "Reference tradition / contemporary interpretation",
-  "date": 0,
+  "era": "1995 · Windows 95",
+  "date": 1995,
   "tag": "Grey bevelled controls, framed windows and classic desktop conventions",
   "colors": [
     "#008080",
@@ -46,7 +46,7 @@
       "Present this software translation as a historical reconstruction or an emulation."
     ]
   ],
-  "revision": "2026-12-08",
+  "revision": "2026-12-14",
   "aliases": "Win95 Start menu taskbar teal system tray",
   "searchDescriptions": {
     "pulse": "Pulse uses a pinstriped household window with a weather group, tabbed energy pane and service register on a blue desktop. Archive separates document objects from inspection. The Daily places selection in a command area beside a reading window.",

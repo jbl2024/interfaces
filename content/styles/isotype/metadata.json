@@ -4,8 +4,8 @@
   "name": "Infographic Modernism / ISOTYPE",
   "family": "Publishing",
   "kind": "Design tradition",
-  "era": "Reference tradition / contemporary interpretation",
-  "date": 0,
+  "era": "1920s · Vienna and pictorial statistics",
+  "date": 1920,
   "tag": "Pictograms, repeated visual units and systematic presentation of quantities",
   "colors": [
     "#f3ecd9",
@@ -49,7 +49,7 @@
       "Present this software translation as a historical reconstruction or an emulation."
     ]
   ],
-  "revision": "2026-12-08",
+  "revision": "2026-12-14",
   "aliases": "Otto Neurath ISOTYPE Vienna Method pictograms statistics",
   "searchDescriptions": {
     "system": "Pulse is a pictorial statistics plate: equal-sized plugs encode grouped canonical energy readings, drops show humidity and clocks show the travel delay. Archive and The Daily pair filtered records and stories with exact category tallies. The Design System uses a numbered control register and a pictorial completion scale with an explicit unit."

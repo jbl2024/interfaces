@@ -4,7 +4,9 @@ Open [Archive](../showroom/archive-amiga.html) and select a title in the Collect
 
 [Workbench](https://en.wikipedia.org/wiki/Workbench_(AmigaOS)) made its debut with the Amiga 1000 in 1985. It gave people a graphical way to browse disks and launch programs. The underlying [Intuition](https://en.wikipedia.org/wiki/Intuition_(Amiga)) system handled screens, windows, keyboard and mouse input, and the controls that Amiga documentation calls *gadgets*.
 
-Our visual reference is Workbench 1.3, from the blue-and-orange generation of the desktop. The [1991 *Amiga User Interface Style Guide*](https://aresluna.org/ui-style-guides/Commodore%20Amiga/Amiga%20User%20Interface%20Style%20Guide%20%281991%29.pdf#page=7), preserved by [Aresluna](https://aresluna.org/ui-style-guides/), describes the later Release 2. Its opening pages make that distinction explicit.
+Our visual reference is [Workbench 1.3](https://gregdonner.org/workbench/wb_13.html), released in 1988. Greg Donner’s archive shows a useful detail in this edition. Several icons led to different parts of the same Preferences program. A person looking for printer settings could start with the printer icon, even though the same program also handled other settings. That distinction between a program and a way into it informs our own desktop shortcuts.
+
+There is a trap in using a later manual to interpret these images. The [1991 *Amiga User Interface Style Guide*](https://aresluna.org/ui-style-guides/Commodore%20Amiga/Amiga%20User%20Interface%20Style%20Guide%20%281991%29.pdf#page=7), preserved by [Aresluna](https://aresluna.org/ui-style-guides/), describes the later Release 2. Its opening pages make that distinction explicit.
 
 ## Philosophy {#philosophy-2}
 
@@ -13,6 +15,10 @@ Why call a directory a drawer? In [“Metaphor”, on page 13 of the guide](http
 ## Visual grammar {#visual-grammar-3}
 
 Follow the white lines across the blue screen. A continuous bar identifies the application. Shorter, striped bars name the individual windows. Blue continues inside the windows, so the white edges do much of the work of separating one task from another. In our Pulse chart, a single orange bar picks out the highest reading.
+
+Black outlines separate the white faces of drawer icons from their blue surroundings. A single orange mark inside one of them suggests a lightning bolt. Compare that small shape with the solid orange column in the chart. The first helps identify a destination, while the second singles out a value among its neighbours.
+
+The [AmigaOS manual](https://wiki.amigaos.net/wiki/AmigaOS_Manual%3A_AmigaDOS_Additional_Amiga_Directories) describes an unusual guarantee for anyone designing a screen. Two sizes of the default Topaz typeface, 8 and 9, were available in ROM, so the computer could display text even without access to a font disk. Our titles and readings use Courier New where available and otherwise the browser’s monospace face. The figures keep an even advance, but the letterforms and line breaks depend on the machine reading this page.
 
 ## Interaction grammar {#interaction-grammar-4}
 
@@ -24,7 +30,7 @@ Choose the Energy icon in [Pulse](../showroom/pulse-amiga.html#energy) to jump t
 
 ## Strengths & limitations {#strengths-limitations-6}
 
-Separate windows help when you need to keep a list in sight while inspecting an item. On a narrow screen, the same arrangement can put the list and the details several scrolls apart. The labelled desktop links become especially useful when the window you want is out of sight.
+The address of each window is stable. A link to Energy works even when a visitor has never seen the desktop above it. The price is distance. The Information window sits above the Collection drawer, so inspecting a record near the bottom can take you away from the adjacent titles. The labelled desktop links become especially useful when the window you want is out of sight.
 
 ## Do & do not {#practice-guidance}
 
@@ -37,6 +43,8 @@ Separate windows help when you need to keep a list in sight while inspecting an 
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [Greg Donner — *Workbench Nostalgia*, Release 1.3, 1988 screens and disk labels](https://gregdonner.org/workbench/wb_13.html)
+- [AmigaOS manual — Additional Amiga Directories, including the FONTS directory](https://wiki.amigaos.net/wiki/AmigaOS_Manual%3A_AmigaDOS_Additional_Amiga_Directories)
 - [Commodore — *Amiga User Interface Style Guide*, 1991 (PDF preserved by Aresluna)](https://aresluna.org/ui-style-guides/Commodore%20Amiga/Amiga%20User%20Interface%20Style%20Guide%20%281991%29.pdf)
 - [AmigaOS Documentation Wiki — Using the Workbench](https://wiki.amigaos.net/wiki/Using_the_Workbench)
 - [Wikipedia — Workbench (AmigaOS)](https://en.wikipedia.org/wiki/Workbench_(AmigaOS))

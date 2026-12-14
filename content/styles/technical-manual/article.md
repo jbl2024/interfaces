@@ -14,7 +14,7 @@ Numbered sections, a contents rail and cross-reference rules organise every oper
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Instructions describe real controls; no procedural theatre or fabricated specifications. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Instructions describe real controls; no procedural theatre or fabricated specifications.
 
 ## Digital translation {#digital-translation-5}
 

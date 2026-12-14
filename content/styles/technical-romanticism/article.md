@@ -14,7 +14,7 @@ Fine drafting rules and generous annotation space frame numbered instrument and 
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Diagrams explain existing fixtures rather than inventing mechanisms or specifications. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Diagrams explain existing fixtures rather than inventing mechanisms or specifications.
 
 ## Digital translation {#digital-translation-5}
 

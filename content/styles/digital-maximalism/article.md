@@ -14,7 +14,7 @@ Layered headings, contrasting blocks and dense side notes create a deliberate in
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Keep every real control unobscured and avoid animated visual noise. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Keep every real control unobscured and avoid animated visual noise.
 
 ## Digital translation {#digital-translation-5}
 

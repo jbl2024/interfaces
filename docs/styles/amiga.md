@@ -1,19 +1,17 @@
 # Amiga Workbench
 
-**Classification:** Interface paradigm · Workbench 1.x colour-interface reference
+**Classification:** Interface paradigm · 1988 · Workbench 1.3
 **Family:** Digital archaeology · **Collections:** Forgotten Computers
 **Specimens:** `showroom/pulse-amiga.html` · `showroom/daily-amiga.html` · `showroom/archive-amiga.html` · `showroom/system-amiga.html` (all twelve component categories on one page) · `showroom/component-amiga.html?component=<category>`
-**Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.amiga`; canonical composition profile `workbench` (`assets/study-profiles.js`).
+**Styles:** Shared specimen sheets and `assets/amiga.css`, scoped to `body.amiga`; canonical composition profile `workbench` (`assets/study-profiles.js`).
 
 ## Overview
 
-Blue Workbench desktop with striped window titlebars, gadgets and desktop icons.
-
-An Amiga Workbench 1.3 interpretation: a blue desktop with a screen bar and gadgets, white-striped window titlebars, desktop icons on the right and orange selection. Task groups behave as Workbench windows rather than a generic workstation grid.
+Desktop shortcuts across the top lead to separate windows on a blue screen. White stripes identify title bars, and orange picks out the selected setting or peak reading.
 
 ## Design tokens
 
-Single source of truth: the custom-property block `.amiga` in `assets/studies.css`. Components must consume these variables, not hardcoded values.
+Edit the `.amiga` block in `src/shared/css/studies.0080-canonical-material-and-typography-definitions.css` and regenerate `assets/studies.css`. Keep the inline SVG icons in `src/styles/amiga/renderer.js` in step with the palette.
 
 | Token | Value | Role |
 |---|---|---|
@@ -35,16 +33,12 @@ Single source of truth: the custom-property block `.amiga` in `assets/studies.cs
 - **Body:** `--font` = `'Courier New',monospace`
 - **Display/headings:** `--font-display` = `'Courier New',monospace`
 - **Monospace:** `'Courier New',monospace`
-- Base sizes: specimen body `15px/1.5`; study display text `1.1rem/1.7` (see `assets/specimen.css` / `assets/studies.css` `body` rules).
-- Faces are self-hosted WOFF2 (latin subset) under `assets/fonts/`, declared in `assets/fonts/fonts.css`; licences and provenance are in each family directory and `docs/fonts.md`. No font is fetched from the network at runtime.
+
+The dedicated `body.amiga` rule uses 17px with 1.45 line height, dropping to 15px at 650px. Courier New is a local substitute for the original Topaz. No webfont is bundled for this style.
 
 ## Layout and composition
 
-- Composition profile: `workbench` (entry `amiga` in `assets/study-profiles.js`).
-- Base container: `.study .wrap` — `max-width:1180px;padding:clamp(16px,3vw,40px)` (mobile `padding:16px` under 520px).
-- No style-specific container override; use the base `.wrap`.
-- No style-specific grid-template rules; use the base single-column flow.
-- Breakpoints: 520px and 850px media queries in the stylesheets; narrow layouts collapse grids to one column.
+The dedicated renderer and stylesheet live in `src/styles/amiga/`. Inside `.desk-grid`, the icon row appears above the workspace. Each application stacks its windows in one column. The Design System alone nests a three-column grid of examples, falling to two at 950px and one at 650px.
 
 ## Components
 
@@ -63,7 +57,7 @@ All specimens implement the same twelve component categories (shared markup in `
 - **Disclosure** (`accordion`)
 - **Search** (`search`)
 
-- Per-component styling lives in `assets/specimen.css` / `assets/studies.css` under the `.amiga` scope.
+- Per-component styling lives in `src/styles/amiga/style.css` under the `.amiga` scope.
 - Verify any component visually on the Design System page: `showroom/system-amiga.html`.
 
 
@@ -94,23 +88,23 @@ Contrasting work areas remain separate. Drawer boundaries explain task ownership
 
 ## Visual grammar
 
-Use blue surroundings, white outlined drawers, compact white title strips and orange selected controls. Separate the drawer interior from the desktop, and keep black text on the white work surface.
+Use blue surroundings, white outlined drawers, compact white title strips and orange selected controls. Keep white text on blue inside the drawers and blue text on white in editable fields.
 
 ## Interaction
 
-Drawer names are headings; section commands lead to actual content. Titles open records with a single activation, keyboard focus stays visible, and the complete fixtures remain resettable. No decorative disk gauges, memory counters or inactive window gadgets are shown.
+Drawer names are headings; section commands lead to actual content. Titles open records with a single activation, keyboard focus stays visible, and the complete fixtures remain resettable. The window corners and striped title-bar ornaments are hidden from assistive technology and take no focus.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Make selected controls distinct from the surrounding workspace. | Simulate disk activity or memory figures as decoration. |
-| Use distinct selection states without inventing disk or memory activity. | Override native reading or focus behaviour for a decorative effect. |
-| Keep supplied fixtures and the complete task contract. | Present this software translation as a historical reconstruction or an emulation. |
+| Give each drawer a labelled shortcut to its window. | Simulate disk activity or memory figures as decoration. |
+| Pair the orange peak bar with its value in the legend. | Use orange alone to identify a reading. |
+| Keep a record’s details in the Information window. | Replace the directory every time someone inspects a record. |
 
 ## Application translations
 
-Pulse shows status and weather windows beside an active energy window with a bar chart and readings table. Archive places a find window and record inspector beside the collection window. The Daily pairs a reading-list window with the edition window. The Design System lays out the twelve component studies as Workbench windows.
+Pulse stacks Weather, Status and Energy. The chart uses twelve shared readings and labels its scale from zero at the bottom to 0.6 kWh for Today or 0.9 kWh for the illustrative week. Archive puts Find and Information above the Collection drawer. The Daily keeps the Reading list above the Edition drawer while a story is open. The Components shortcut targets the outer Design System window, whose numbered index links to each example.
 
 The Design System page (`showroom/system-amiga.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
@@ -142,6 +136,8 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
+- [Greg Donner — *Workbench Nostalgia*, Release 1.3, 1988 screens and disk labels](https://gregdonner.org/workbench/wb_13.html)
+- [AmigaOS manual — Additional Amiga Directories, including the FONTS directory](https://wiki.amigaos.net/wiki/AmigaOS_Manual%3A_AmigaDOS_Additional_Amiga_Directories)
 - [Wikipedia — Workbench (AmigaOS), Workbench 1.x](https://en.wikipedia.org/wiki/Workbench_(AmigaOS)#Workbench_1.x)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

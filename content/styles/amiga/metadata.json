@@ -4,8 +4,8 @@
   "name": "Amiga Workbench",
   "family": "Digital archaeology",
   "kind": "Interface paradigm",
-  "era": "Workbench 1.x colour-interface reference",
-  "date": 0,
+  "era": "1988 · Workbench 1.3",
+  "date": 1988,
   "tag": "Striped title bars divide a blue desktop into working windows, with orange highlights for selection",
   "colors": [
     "#0055aa",
@@ -34,16 +34,16 @@
   },
   "guidance": [
     [
-      "Make selected controls distinct from the surrounding workspace.",
+      "Give each drawer a labelled shortcut to its window.",
       "Simulate disk activity or memory figures as decoration."
     ],
     [
-      "Use distinct selection states without inventing disk or memory activity.",
-      "Override native reading or focus behaviour for a decorative effect."
+      "Pair the orange peak bar with its value in the legend.",
+      "Use orange alone to identify a reading."
     ],
     [
-      "Distinguish documented history from this site’s contemporary interpretation.",
-      "Present this software translation as a historical reconstruction or an emulation."
+      "Keep a record’s details in the Information window.",
+      "Replace the directory every time someone inspects a record."
     ]
   ],
   "revision": "2026-12-14",

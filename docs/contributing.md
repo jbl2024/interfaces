@@ -80,3 +80,7 @@ When adding a study, update `collections.html`, its collection and DNA metadata,
 
 
 Pulse preview sizing: canonical captures now use a 1280×800 base viewport and full document height, scaled to 800px wide. Homepage images retain their intrinsic proportions within each frame. Complete specimen content stays visible without a long unused background. Other application previews retain their 1280×2000 viewport sample. Pulse capture uses the optional development Playwright installation already used for browser checks.
+
+## Release acceptance for a revised design
+
+Review one task across Pulse, The Daily, Archive, the Design System and standalone components. Check the keyboard path, visible state, reset, comparison and the narrowest layout. Explain the distinguishing composition in the monograph and guide. Verify dates and reference objects with primary or institutional sources, and record reuse terms before copying images. Check palette, search descriptions, family, timeline and the current DNA review record. Regenerate snapshots and canonical previews, then inspect mobile and desktop contact sheets from the [release checks](release-1.md). A passing suite cannot establish historical or visual quality.

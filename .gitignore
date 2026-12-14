@@ -37,3 +37,4 @@ __pycache__/
 
 # Substack export scratch output
 /substack-export/
+/release-qa/

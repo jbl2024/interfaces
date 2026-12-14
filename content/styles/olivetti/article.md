@@ -14,7 +14,7 @@ An amber moulded housing separates tactile operator keys from a cream paper repo
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Give document content more space than the machinery around it. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Give document content more space than the machinery around it.
 
 ## Digital translation {#digital-translation-5}
 

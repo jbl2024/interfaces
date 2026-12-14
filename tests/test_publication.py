@@ -26,6 +26,13 @@ class PublicationTests(unittest.TestCase):
                 offsets = [page.index(marker) for marker in markers]
                 self.assertEqual(offsets, sorted(offsets))
                 self.assertEqual(page.count('<figure>'), 4)
+                url = f'https://interfaces.apps.jbl2024.com/styles/{key}.html'
+                self.assertIn(f'rel="canonical" href="{url}"', page)
+                self.assertIn(f'property="og:url" content="{url}"', page)
+                review = catalog['dnaMeta']['review'].get(key, {})
+                status = {'rescored': 'Rescored by the editors', 'reviewed': 'Independently reviewed'}
+                self.assertIn(status.get(review.get('status'), 'Provisional'), page)
+                self.assertNotIn('_review', style)
                 self.assertIn(f'pulse-{key}.html?embed=1" loading="lazy"', page)
                 self.assertNotIn('<dd>—</dd>', page)
                 self.assertEqual(re.findall(r'background:(#[a-fA-F0-9]+)', page), style['colors'])

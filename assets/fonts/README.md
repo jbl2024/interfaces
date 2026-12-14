@@ -29,7 +29,7 @@ the font version is the `vNN` segment of the gstatic URL. sha256 is truncated to
 | Fredoka | SIL Open Font License 1.1 | fredoka | fredoka/fredoka-var.woff2 `27d49d7c8362279b` 29704B w300 700 | https://fonts.google.com/specimen/Fredoka |
 | Figtree | SIL Open Font License 1.1 | figtree | figtree/figtree-var.woff2 `8330490a01c60c19` 20184B w300 900 | https://fonts.google.com/specimen/Figtree |
 | Pixelify Sans | SIL Open Font License 1.1 | pixelifysans | pixelifysans/pixelifysans-var.woff2 `0f2216c1b7bf13b7` 12008B w400 700 | https://fonts.google.com/specimen/Pixelify+Sans |
-| Arimo | Apache License 2.0 | arimo | arimo/arimo-400.woff2 `f2dd3a54402a0ab9` 20204B w400, arimo/arimo-700.woff2 `f2dd3a54402a0ab9` 20204B w700 | https://fonts.google.com/specimen/Arimo |
+| Arimo | SIL Open Font License 1.1 | arimo | arimo/arimo-400.woff2 `f2dd3a54402a0ab9` 20204B w400, arimo/arimo-700.woff2 `f2dd3a54402a0ab9` 20204B w700 | https://fonts.google.com/specimen/Arimo |
 | Nunito Sans | SIL Open Font License 1.1 | nunitosans | nunitosans/nunitosans-var.woff2 `ba40dacf915737fd` 49612B w200 1000 | https://fonts.google.com/specimen/Nunito+Sans |
 | Nunito | SIL Open Font License 1.1 | nunito | nunito/nunito-var.woff2 `20fc9b6fc618e7c3` 39152B w200 1000 | https://fonts.google.com/specimen/Nunito |
 | Lato | SIL Open Font License 1.1 | lato | lato/lato-400.woff2 `d4ae5188a65370ec` 13980B w400, lato/lato-700.woff2 `7a7ce1a34f3e9944` 14168B w700, lato/lato-900.woff2 `bd9a6192274f8f2f` 13724B w900 | https://fonts.google.com/specimen/Lato |
@@ -53,7 +53,7 @@ the font version is the `vNN` segment of the gstatic URL. sha256 is truncated to
 | Libre Caslon Text | SIL Open Font License 1.1 | librecaslontext | librecaslontext/librecaslontext-400.woff2 `1471d8a9f22ba5c4` 16984B w400 | https://fonts.google.com/specimen/Libre+Caslon+Text |
 | STIX Two Text | SIL Open Font License 1.1 | stixtwotext | stixtwotext/stixtwotext-400.woff2 `889d958dfc639d2b` 28448B w400, stixtwotext/stixtwotext-700.woff2 `889d958dfc639d2b` 28448B w700 | https://fonts.google.com/specimen/STIX+Two+Text |
 | Public Sans | SIL Open Font License 1.1 | publicsans | publicsans/publicsans-var.woff2 `c1b6da516e0062e9` 26636B w100 900 | https://fonts.google.com/specimen/Public+Sans |
-| Roboto | Apache License 2.0 | roboto | roboto/roboto-400.woff2 `0a44e0bb6ba5c853` 37520B w400, roboto/roboto-500.woff2 `0a44e0bb6ba5c853` 37520B w500, roboto/roboto-700.woff2 `0a44e0bb6ba5c853` 37520B w700 | https://fonts.google.com/specimen/Roboto |
+| Roboto | SIL Open Font License 1.1 | roboto | roboto/roboto-400.woff2 `0a44e0bb6ba5c853` 37520B w400, roboto/roboto-500.woff2 `0a44e0bb6ba5c853` 37520B w500, roboto/roboto-700.woff2 `0a44e0bb6ba5c853` 37520B w700 | https://fonts.google.com/specimen/Roboto |
 | Geist | SIL Open Font License 1.1 | geist | geist/geist-var.woff2 `9b6f5ff45b278c74` 29288B w100 900 | https://fonts.google.com/specimen/Geist |
 | Unbounded | SIL Open Font License 1.1 | unbounded | unbounded/unbounded-var.woff2 `d7f07f8a308ce0a7` 50892B w200 900 | https://fonts.google.com/specimen/Unbounded |
 | Space Mono | SIL Open Font License 1.1 | spacemono | spacemono/spacemono-400.woff2 `e0c8e616bda27642` 9464B w400, spacemono/spacemono-700.woff2 `af7cf6d2b897ec45` 9552B w700 | https://fonts.google.com/specimen/Space+Mono |
@@ -70,3 +70,7 @@ Selawik is bundled separately under `assets/fonts/selawik/` (SIL OFL 1.1, Micros
 ### Her screen study — Lato Light
 
 Added the full TTF Lato v25 weight 300 from `https://fonts.gstatic.com/s/lato/v25/S6u9w4BMUTPHh7USew8.ttf`, retrieved 2026-12-08. SHA-256 `28c4399152f47d2699fd28e8f4021cbd897a80b07d5a4b9c74edd96532e212a6`. Licence: SIL Open Font License 1.1, original `google/fonts/ofl/lato/OFL.txt` included alongside the font. Loaded locally only by the Her stylesheet.
+
+### Licence check, 14 December 2026
+
+The 92 WOFF2 files were checked against their embedded name records. Arimo and Roboto identify the Open Font License. Special Elite identifies Apache 2.0. The earlier inventory overrode Arimo and Roboto with an Apache label. The corresponding upstream texts are included in each family directory from [Google Fonts](https://github.com/google/fonts), under `ofl/<family>/OFL.txt` or `apache/specialelite/LICENSE.txt`. The current upstream notices can have a different year from a distributed subset. [Embedded notices](notices.md) retain the copyright strings from those binaries.

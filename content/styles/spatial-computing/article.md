@@ -14,7 +14,7 @@ Distinct work areas and a persistent textual legend assign location to tasks and
 
 ## Interaction grammar {#interaction-grammar-4}
 
-This is a two-dimensional original study, not an AR, VR or immersive-computing implementation. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+This is a two-dimensional original study, not an AR, VR or immersive-computing implementation.
 
 ## Digital translation {#digital-translation-5}
 

@@ -14,7 +14,7 @@ A monochrome stack gives contents and the selected record separate card surfaces
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Use linked headings and explicit return actions instead of hidden hotspots. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Use linked headings and explicit return actions instead of hidden hotspots.
 
 ## Digital translation {#digital-translation-5}
 

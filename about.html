@@ -1,2 +1,66 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>About Interfaces — Interfaces</title><meta name="description" content="An independent exploration of visual languages and digital culture."><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/site.css"></head><body data-prefix="" class="page-index reading"><a class="skip" href="#main">Skip to content</a><!-- publication-header -->
-<div class="shell"><main id="main" class="page"><header class="intro"><h1>About Interfaces</h1><p class="lede">A reference collection of design styles and working software.</p></header><article class="article-copy"><h2>Method</h2><p>Each style is documented and interpreted through three fictional applications. Historical references are distinguished from contemporary and original design studies. Relationships indicate editorial comparisons unless historical influence is documented.</p><h2>Original material</h2><p>All graphic specimens, application content and fixtures are original fictional material created for this edition. Historical references are linked in individual monographs. The publication uses system fonts. Giscardpunk adds the locally bundled VT323 terminal face, with its <a href="assets/fonts/vt323/README.md">licence and provenance</a> recorded. No external runtime assets are needed.</p><h2>Collection contents</h2><p>Eighty-five monographs, 255 application specimens plus 85 design systems, twelve component categories across eighty-five languages, four editorial essays, a timeline, local search and a comparison laboratory.</p><h2>Thematic collections</h2><p><a href="collections.html">Browse collections</a> or use the catalogue’s Visual DNA filters. Scores are subjective editorial assessments of our implementations, not measurements of historical movements.</p><h2>Project documentation</h2><p><a href="docs/goals.md">Goals</a> · <a href="docs/design.md">Design specification</a> · <a href="docs/architecture.md">Architecture</a> · <a href="docs/editorial.md">Editorial guidelines</a> · <a href="AGENTS.md">Agent guidelines</a></p></article></main><footer><span>Interfaces — Independent design publication</span><span><a href="about.html">About &amp; methodology</a> · <a href="collections.html">Collections</a> · <a href="timeline.html">Timeline</a> · <a href="specimens.html">Components</a> · <a href="README.md">Project files</a></span></footer></div></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About Interfaces — Interfaces</title>
+<meta name="description" content="Jérôme Blondon explains why he built the same three applications in different visual languages, how to compare them and where the historical interpretations take liberties.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body data-prefix="" class="page-index reading">
+<a class="skip" href="#main">Skip to content</a>
+<!-- publication-header -->
+<div class="shell">
+<main id="main" class="page">
+<header class="intro">
+<h1>About Interfaces</h1>
+<p class="lede">An independent project by Jérôme Blondon.</p>
+</header>
+<article class="article-copy">
+<h2 id="why"><span class="eyebrow" aria-hidden="true">01</span> Why Interfaces?</h2>
+<p>I started programming by copying BASIC listings from computer magazines into a Thomson TO8. The illustrations on the covers were magnificent. I can’t say the same for what usually appeared on my screen.</p>
+<p>Later, on the Amiga, I tried to teach myself 68000 assembly language from a book. I was fascinated by what the people making demos could get that machine to draw.</p>
+<p>I still like looking at old software. What I miss in a screenshot is the next ten seconds. When I open a document, where does it go? Can I still see the list I picked it from? I built Interfaces so I could try those things again, even with designs that never made it onto a computer.</p>
+
+<h2 id="experiment"><span class="eyebrow" aria-hidden="true">02</span> The experiment</h2>
+<p><a href="laboratory.html?app=archive&amp;left=amiga&amp;right=atari-st">Open Archive on the Amiga and Atari ST desktops</a>. Select <i>A language of grids</i>. In one, the details appear in a separate Information window. In the other, they share a window with the directory. Now choose a second title. How far did your eyes have to travel to read the new summary?</p>
+<p>Each design gets the same six fictional records. The other two applications follow the same rule. <strong>Pulse</strong> has a fixed set of weather, energy and service readings. <strong>The Daily</strong> has four invented stories to read and save. The <a href="showroom.html?app=system">Design System</a> lets you try individual controls, from a search field to a dialogue box.</p>
+<p>In Compare, synchronisation passes subsequent actions between the two sides. If you’ve explored them independently, reset both to start from the same place.</p>
+
+<h2 id="language"><span class="eyebrow" aria-hidden="true">03</span> What is a design language?</h2>
+<p>I use the term for a set of choices you can recognise across different objects. What gets a fixed place? What deserves colour? Which actions should always be within reach?</p>
+<p>The <a href="styles/bauhaus.html">Bauhaus</a> gives me a school to study, the <a href="styles/amiga.html">Amiga</a> a working desktop, the <a href="journal/2026-12-09-giscardpunk.html">Minitel</a> a keyboard with dedicated commands. <a href="journal/2026-12-09-science-fiction-interfaces.html">Science fiction</a> gives me screens designed for an audience. I’m curious what happens when the audience has to use them.</p>
+<p>Classification describes the kind of reference. A period places it in time, a family groups visual affinities and a <a href="collections.html">thematic collection</a> suggests a route through the work. Putting two designs together is an invitation to compare them. Historical influence needs separate evidence.</p>
+
+<h2 id="interpretation"><span class="eyebrow" aria-hidden="true">04</span> From reference to working software</h2>
+<p>Take the <a href="styles/atari-st.html">Atari ST study</a>. The monograph links to the GEM guidelines on menu conventions. The decision to put an energy chart across the width of a GEM window is mine. You can close that window and open it again from the desktop icon.</p>
+<p>A reconstruction would aim to reproduce a particular original screen. An emulator could run the original software. These specimens are contemporary interpretations built for a browser. They take liberties with typefaces, screen sizes and keyboard behaviour. Some references survive that translation better than others.</p>
+
+<h2 id="visual-dna"><span class="eyebrow" aria-hidden="true">05</span> Visual DNA</h2>
+<p>Use the <a href="styles.html">Collection filters</a> to find contrasts across seven dimensions. A screen with columns of records and controls visible at once counts as dense. One that gives a single record most of the space counts as sparse. Neither tells you how easy it is to find the right record.</p>
+<p>The numbers are subjective judgements about the software here. Some provisional values come from shared defaults. A re-scored entry has been reconsidered after changes to the specimen. Treat the low, medium and high bands as browsing aids. A difference of a few points has little meaning, and there is no overall grade. See the <a href="docs/classification.md">assessment rubric</a>.</p>
+
+<h2 id="process"><span class="eyebrow" aria-hidden="true">06</span> How Interfaces is built</h2>
+<p>I use AI to find research leads, draft and edit prose, explore layouts and write code. Coding agents also run tests and help me revise the results. I try the software, decide what to keep and take responsibility for errors and corrections. I wrote about that process in <a href="journal/2026-12-12-built-with-ai.html">Yes, this website was built with AI</a>.</p>
+<p>The articles are static HTML and readable without JavaScript. The working specimens use ordinary JavaScript and CSS. Their fictional data and actions live in shared code, so changing a temperature unit works across designs even when the controls differ. Nothing polls a weather service. There are no accounts or trackers.</p>
+
+<h2 id="sources"><span class="eyebrow" aria-hidden="true">07</span> Sources, licences and limitations</h2>
+<p>The monographs link to sources for further reading. I favour manuals, museum records and contemporary accounts when checking a detail. Coverage is uneven and the selection reflects my interests. The screenshots in the Showroom show the software built for Interfaces.</p>
+<p>Some editorial illustrations, including the cover of the AI essay, were generated with AI. The Minitel photographs have individual Creative Commons credits. See the <a href="assets/journal/README.md">image credits</a>, <a href="assets/fonts/README.md">font inventory</a> and <a href="assets/fonts/vt323/README.md">VT323 licence notes</a> for sources and terms.</p>
+<p>The <a href="https://github.com/jbl2024/interfaces">source repository</a> is public. There is currently no general reuse licence for the project’s code, writing or artwork. Third-party material retains its own terms.</p>
+
+<h2 id="author"><span class="eyebrow" aria-hidden="true">08</span> About the author</h2>
+<p>I’m Jérôme Blondon. I studied computer science and have spent much of my working life writing software. I write about computers, design and the objects I keep coming back to in the <a href="journal.html">Journal</a> and on <a href="https://jeromeblondon.substack.com/">Substack</a>.</p>
+<p>Found an error? <a href="https://github.com/jbl2024/interfaces/issues">Send me a correction on GitHub</a>. Include the page address and, for a historical detail, a source I can check. For a broken control, tell me which browser you used and what you tried.</p>
+
+<details>
+<summary>Project documentation</summary>
+<p><a href="docs/goals.md">Goals</a> · <a href="docs/design.md">Design specification</a> · <a href="docs/architecture.md">Architecture</a> · <a href="docs/editorial.md">Editorial guidelines</a> · <a href="AGENTS.md">Agent guidelines</a></p>
+</details>
+</article>
+</main>
+<footer><span>Interfaces — Independent design publication</span><span><a href="about.html">About &amp; methodology</a> · <a href="collections.html">Collections</a> · <a href="timeline.html">Timeline</a> · <a href="specimens.html">Components</a> · <a href="README.md">Project files</a></span></footer>
+</div>
+</body>
+</html>

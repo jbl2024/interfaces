@@ -14,7 +14,7 @@ Large actionable titles and aligned textual readouts establish hierarchy without
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Links and buttons retain visible focus and recognisable action labels. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Links and buttons retain visible focus and recognisable action labels.
 
 ## Digital translation {#digital-translation-5}
 

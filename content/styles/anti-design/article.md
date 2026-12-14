@@ -14,7 +14,7 @@ Misaligned headline blocks and abrupt type changes interrupt an otherwise operab
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Do not confuse visual rebellion with making tasks impossible. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Do not confuse visual rebellion with making tasks impossible.
 
 ## Digital translation {#digital-translation-5}
 

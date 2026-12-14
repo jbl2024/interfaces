@@ -14,7 +14,7 @@ Asymmetric dark panes, acid rules and compact data fragments privilege the activ
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Density must not conceal labels, focus or the source of a warning. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Density must not conceal labels, focus or the source of a warning.
 
 ## Digital translation {#digital-translation-5}
 

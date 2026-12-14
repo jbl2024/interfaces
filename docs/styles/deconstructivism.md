@@ -1,6 +1,6 @@
 # Deconstructivism
 
-**Classification:** Historical reference · Reference tradition / contemporary interpretation
+**Classification:** Historical reference · 1988 · MoMA architecture exhibition
 **Family:** Modernism · **Collections:** Against the Grid
 **Specimens:** `showroom/pulse-deconstructivism.html` · `showroom/daily-deconstructivism.html` · `showroom/archive-deconstructivism.html` · `showroom/system-deconstructivism.html` (all twelve component categories on one page) · `showroom/component-deconstructivism.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.deconstructivism`; canonical composition profile `register` (`assets/study-profiles.js`).
@@ -145,6 +145,8 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
+- [MoMA — 1988 exhibition announcement (PDF)](https://www.moma.org/momaorg/shared/pdfs/docs/press_archives/6526/releases/MOMA_1988_0029_29.pdf)
+- [Philip Johnson and Mark Wigley — exhibition catalogue (PDF)](https://www.moma.org/documents/moma_catalogue_1813_300062863.pdf)
 - [Wikipedia — New Wave (design) (reference context)](https://en.wikipedia.org/wiki/New_Wave_(design))
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

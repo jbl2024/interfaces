@@ -14,7 +14,7 @@ Ochre window bars, dark teal surroundings and raised controls enclose technical 
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Name every pane and keep dense controls keyboard accessible. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Name every pane and keep dense controls keyboard accessible.
 
 ## Digital translation {#digital-translation-5}
 

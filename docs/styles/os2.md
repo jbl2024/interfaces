@@ -1,6 +1,6 @@
 # OS/2 Warp
 
-**Classification:** Interface paradigm · Reference tradition / contemporary interpretation
+**Classification:** Interface paradigm · 1994 · OS/2 Warp
 **Family:** Digital archaeology · **Collections:** Forgotten Computers
 **Specimens:** `showroom/pulse-os2.html` · `showroom/daily-os2.html` · `showroom/archive-os2.html` · `showroom/system-os2.html` (all twelve component categories on one page) · `showroom/component-os2.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.os2`; canonical composition profile `documents` (`assets/study-profiles.js`).

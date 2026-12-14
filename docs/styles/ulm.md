@@ -9,9 +9,7 @@
 
 Modular systems, pictograms, functional colour coding and rational layouts.
 
-A contemporary software interpretation. Find the route through the system. Numbered routes, aligned values and consistent blue information bands organise tasks.
-
-A systematic interface depends on repeatable relationships rather than repeated boxes. Numbered routes and consistent bands connect categories to their contents. This translation uses the logic of wayfinding without copying historical pictograms.
+An airline timetable and the tail of an aircraft have little in common as surfaces for printing. How can a passenger recognise that they belong together? That question brings us close to the work of the Hochschule für Gestaltung in Ulm.
 
 ## Design tokens
 
@@ -94,33 +92,35 @@ This style defines a **single light colour scheme** (tokens above). No `prefers-
 
 ## Principles
 
-Find the route through the system. Use numbers and words alongside semantic colour coding.
+Consider how far away the reader stands. A mark that has to register across an airfield can occupy most of a tail fin. On a timetable, destinations and departure times need the space. The designer has to decide which relationships will survive that change of scale. This is the aspect of systematic design we chose to explore in software.
 
 ## Visual grammar
 
-Numbered routes, aligned values and consistent blue information bands organise tasks.
+Our Pulse uses a blue vertical line to connect dark heading strips. A disc, a lightning bolt and a stack of stripes distinguish three destinations. Each sign changes colour as it moves from a pale link to a dark strip. Its outline still identifies the destination. These simple shapes were drawn for the application.
+
+Barlow headings and IBM Plex Sans labels give the route a different rhythm from the readings. The large, lightly weighted temperature is easy to pick out between the heavier bands.
 
 ## Interaction
 
-Use numbers and words alongside semantic colour coding. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Follow the orange bolt in the contents. At the electricity section, the same bolt appears in white beside the heading. The repetition confirms arrival. Within the section a filled button indicates the chosen period, a separate decision from where you are on the page.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Keep route numbers, headings and destinations consistent. | Ask colour alone to distinguish a route or operational state. |
-| Use numbers and words alongside semantic colour coding. | Override native reading or focus behaviour for a decorative effect. |
-| Keep supplied fixtures and the complete task contract. | Present this software translation as a historical reconstruction or an emulation. |
+| Repeat the outline of each destination sign at its heading. | Ask colour alone to distinguish a route or state. |
+| Keep destination numbers stable when moving a stop. | Renumber a heading without changing its index link. |
+| Reserve the large light numerals for readings. | Give sign labels the same scale as temperatures. |
 
 ## Application translations
 
-Pulse reads as a route through labelled status, weather and energy stops. Archive keeps query, collection and record on a visible route. The Daily gives selection a separate rail beside a numbered reading sequence.
+Pulse puts systems first in the main column even though its index starts with weather. The numbers identify destinations, so a visitor can jump directly to a reading. In Archive the route follows the work more closely. Query, collection and record take the reader from a filter to a particular document.
 
-The Design System page (`showroom/system-ulm.html`) renders all twelve component categories together in this style; use it as the component-level reference.
+The Daily keeps filters and a story count beside a blue line. Open a story and the article occupies the same side of the line as the numbered list it replaces. The Design System pairs a numbered index with twelve demonstrations, each beginning at a heavy horizontal rule.
 
 ## Limitations
 
-A highly ordered system can imply completeness; the fixture limits must remain explicit.
+A repeat visitor can find electricity by its bolt before reading a word. Stripes are a less obvious sign for systems. Without the adjacent label they could just as easily suggest a menu. The difference is a useful test of how much work a pictogram can actually do.
 
 ## Implementation acceptance
 
@@ -146,6 +146,5 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
-- [Wikipedia — Ulm School of Design (reference context)](https://en.wikipedia.org/wiki/Ulm_School_of_Design)
-
-All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.
+- [HfG-Archiv Ulm, Museum Ulm — History of the school and the Ulm Model](https://hfg-archiv.museumulm.de/en/the-hfg-archive/history/)
+- [HfG-Archiv Ulm — Erscheinungsbild der Lufthansa, 1962, publication index §4.1.4, p. 80 (PDF, German)](https://hfg-archiv.museumulm.de/wp-content/uploads/2022/07/li_03_ulm-und-output-neu-2022.pdf#page=80)

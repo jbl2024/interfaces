@@ -14,7 +14,7 @@ A narrow olive display uses underlined headings, ruled entries and small categor
 
 ## Interaction grammar {#interaction-grammar-4}
 
-The small-device reference must not force small text or stylus-only operation. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+The small-device reference must not force small text or stylus-only operation.
 
 ## Digital translation {#digital-translation-5}
 

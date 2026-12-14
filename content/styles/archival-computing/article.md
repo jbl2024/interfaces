@@ -14,7 +14,7 @@ A fixture identifier column connects a persistent list to an adjacent reading sl
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Represent only supplied metadata, never invented provenance links. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Represent only supplied metadata, never invented provenance links.
 
 ## Digital translation {#digital-translation-5}
 

@@ -14,7 +14,7 @@ Paired highlights and contact shadows model raised keys and inset readouts.
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Strong labels and borders compensate for low-contrast surface relief. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Strong labels and borders compensate for low-contrast surface relief.
 
 ## Digital translation {#digital-translation-5}
 
