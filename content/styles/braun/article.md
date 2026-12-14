@@ -1,28 +1,30 @@
-A contemporary software interpretation. A tool explains its own use. A pale chassis separates large readouts from a compact bank of dark controls.
+On a Braun calculator, the eye goes to the display and the fingers go to the keys. That division of labour is the starting point for our software specimens. Even on a flat screen, the shape and position of a control can tell you what you can change.
 
 ## Origins & context {#origins-context-1}
 
-The control surface of a tool should reveal what can be adjusted and what can only be read. Here the weather reading is separated from a compact key bank and measurement area. Quiet materials leave the operational grouping visible.
+In 1956, [Dieter Rams](https://en.wikipedia.org/wiki/Dieter_Rams) and [Hans Gugelot](https://en.wikipedia.org/wiki/Hans_Gugelot) designed the [SK 4/10 radio-phonograph](https://www.moma.org/collection/works/2649) for Braun. Its white metal case and transparent lid earned it the nickname “Snow White’s Coffin”. The lid let you see the turntable even when the player was closed.
+
+Thirty years later, [Dietrich Lubs’s 1986 calculator](https://www.moma.org/collection/works/3846) posed a different problem. On a surface small enough to hold in one hand, how do you help someone find the right key among dozens of similar ones?
 
 ## Philosophy {#philosophy-2}
 
-A tool explains its own use. Distinguish a read-only instrument from a movable control.
+One of [Rams’s ten principles of good design](https://www.vitsoe.com/us/about/good-design) asks how a product can make its operation understandable. A pair of keys offers a simple answer. Put °C and °F side by side under one label and their relationship is clear before anyone presses either one.
 
 ## Visual grammar {#visual-grammar-3}
 
-A pale chassis separates large readouts from a compact bank of dark controls.
+In our interpretation, a pale housing surrounds a dark, recessed display. Round keys sit in pairs on a separate strip. The small gap between keys groups the alternatives, while the wider space between pairs separates one decision from the next.
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Distinguish a read-only instrument from a movable control. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Try changing the temperature unit in [Pulse](../showroom/pulse-braun.html). The selected key stays pressed and the temperature changes above it. The electricity chart stays put. Now choose Week and watch which part of the display changes.
 
 ## Digital translation {#digital-translation-5}
 
-Pulse separates an instrument readout from a measurement and status bank. Archive places query keys beside a recessed results well. The Daily separates selection controls from its reading display.
+[Archive](../showroom/archive-braun.html) divides the task into three numbered sections. Set the search criteria, scan the collection, then inspect the selected record in a dark panel. [The Daily](../showroom/daily-braun.html) keeps the story count beside the filters, leaving the reading area free for the article. The [Design System](../showroom/system-braun.html) turns the same numbering scheme into an index of twelve working examples.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
-A restrained finish still needs strong focus and selected states; tactile shading is insufficient.
+Fixed groups reward repeated use. Once you know where the period keys sit, you can switch between Day and Week without searching the panel again. The risk is that a shallow shadow can be hard to see. A selected key needs a clear change in contrast, and keyboard focus needs its own visible outline.
 
 ## Do & do not {#practice-guidance}
 
@@ -30,12 +32,14 @@ A restrained finish still needs strong focus and selected states; tactile shadin
 
 ## Related languages {#related-languages-9}
 
-- [Skeuomorphism](skeuo.html) — editorial comparison.
-- [Olivetti Modernism](olivetti.html) — editorial comparison.
+- [Skeuomorphism](skeuo.html) — look at how the dial, cabinet and display suggest a physical instrument.
+- [Olivetti Modernism](olivetti.html) — follow the readings from the amber display to the paper output.
 
 ## References & further reading {#references-amp-further-reading-10}
 
-- [Vitsœ — Dieter Rams: good design](https://www.vitsoe.com/us/about/good-design)
-- [Wikipedia — Dieter Rams (reference context)](https://en.wikipedia.org/wiki/Dieter_Rams)
+- [Museum of Modern Art — Dieter Rams and Hans Gugelot, *Radio-Phonograph (model SK 4/10)*, 1956](https://www.moma.org/collection/works/2649)
+- [Museum of Modern Art — Dietrich Lubs, *Calculator*, 1986](https://www.moma.org/collection/works/3846)
+- [Vitsœ — Dieter Rams’s ten principles for good design](https://www.vitsoe.com/us/about/good-design)
+- [Wikipedia — Dieter Rams](https://en.wikipedia.org/wiki/Dieter_Rams)
 
-<p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>
+<p class="note">These software specimens are contemporary interpretations of Braun’s industrial design. The readings and stories are fictional.</p>

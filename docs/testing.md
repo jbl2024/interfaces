@@ -613,3 +613,11 @@ All 76 unit tests passed, including generated destinations and unique timeline a
 ## Publication paper and Swiss white — 14 December 2026
 
 Chrome at 390 and 1440px confirmed #fafaf8 on Home, Collection, Journal, Search and the Swiss monograph, #ffffff on all five Swiss specimens and no horizontal overflow on those pages. Captured Swiss screens, checked Tab focus and inspected the monochrome DNA meters and uncropped, top-aligned Pulse plate. Refreshed all four Swiss previews. All 76 unit tests and journeys A–E passed. The inline smoke run restricted to Swiss passed application tasks, component checks, sync and 6,561 local references. Other specimen styles and browser engines were not exhaustively checked.
+
+## Braun monograph — 14 December 2026
+
+Chrome at 390px and 1440px with JavaScript disabled showed ten article headings, four specimen links and no horizontal overflow. With JavaScript enabled, the Fahrenheit and Week keys in Braun Pulse each reported their pressed state after activation. All 76 unit tests passed.
+
+## Braun Pulse notice icons — 14 December 2026
+
+Chrome at 390px and 1440px with 2× pixel density confirmed the SVG centre matches the knob centre in both states. Inspected both screenshots at each width and toggled twice with Enter. Refreshed the Pulse preview and passed make test.
