@@ -7,7 +7,7 @@ a{color:inherit;text-underline-offset:3px}
 a:hover{text-decoration-thickness:2px}
 a:focus-visible,button:focus-visible{outline:2px solid #9a3e2e;outline-offset:4px}
 img{display:block;width:100%;height:auto}
-.shell{max-width:1440px;margin:auto;padding:0 48px}
+
 .eyebrow,.section-label,.textlink{font:11px/1.4 var(--mono);letter-spacing:.025em;text-transform:uppercase}
 .skip{position:absolute;left:1rem;top:-5rem;background:var(--ink);color:white;padding:10px;z-index:5}
 .skip:focus{top:1rem}
@@ -67,7 +67,7 @@ img{display:block;width:100%;height:auto}
 }
 
 @media(max-width:850px){
-.shell{padding:0 26px}
+
 .collection-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 .apps{grid-template-columns:repeat(2,minmax(0,1fr))}
 .intro{padding:42px 0 36px}
@@ -75,7 +75,7 @@ img{display:block;width:100%;height:auto}
 }
 
 @media(max-width:560px){
-.shell{padding:0 18px}
+
 .intro{padding:36px 0 32px}
 .intro h1{font-size:42px;margin-bottom:15px}
 .intro p{font-size:16px}

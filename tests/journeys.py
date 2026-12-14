@@ -44,6 +44,18 @@ def main():
         page = browser.new_page(viewport={'width': 1440, 'height': 900})
         page.on('pageerror', lambda e: errors.append(str(e)))
 
+        # Check both edges beyond the desktop cap and at each narrower gutter.
+        for width in (1800, 768, 390):
+            page.set_viewport_size({'width': width, 'height': 900})
+            for route in ('index', 'styles', 'showroom', 'laboratory', 'journal', 'search'):
+                page.goto(f'{base}/{route}.html')
+                nav = page.locator('.publication-header nav').bounding_box()
+                for selector in ('main', '.shell > footer'):
+                    box = page.locator(selector).bounding_box()
+                    assert (box['x'], box['width']) == (nav['x'], nav['width']), (route, width, selector)
+                assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), (route, width)
+        page.set_viewport_size({'width': 1440, 'height': 900})
+
         # Journey A — discover by style: monograph -> specimens -> compare keeps style/app.
         page.goto(base + '/styles/memphis.html')
         plates = page.locator('.specimen-plates .plates-grid a')

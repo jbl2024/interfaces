@@ -1,8 +1,10 @@
-/* Keep the masthead independent of reading and workspace widths. */
-.publication-header {
+/* Align the masthead, main content and footer across the publication. */
+.publication-header, .shell {
   max-width: 1440px;
   margin: auto;
   padding: 0 48px;
+}
+.publication-header {
   color: var(--ink);
   --ink: #191919;
   font: 15px/1.5 var(--sans);
@@ -45,12 +47,12 @@
 }
 
 @media (max-width: 850px) {
-  .publication-header { padding: 0 26px; }
+  .publication-header, .shell { padding: 0 26px; }
   .mast-stats { max-width: 260px; }
 }
 
 @media (max-width: 560px) {
-  .publication-header { padding: 0 18px; }
+  .publication-header, .shell { padding: 0 18px; }
   .mast-top { font-size: 9px; gap: 10px; }
   .masthead { display: block; padding: 13px 0; }
   .wordmark { display: inline-block; font-size: 57px; }

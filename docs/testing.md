@@ -629,3 +629,7 @@ Adapted the supplied pulse-atari-st-gem.html. Chrome checks on all five pages at
 ## Amiga Workbench article — 14 December 2026
 
 Chrome at 390px and 1440px with JavaScript disabled showed ten headings, twenty article links, both guide page fragments and no horizontal overflow. With JavaScript enabled, checked Energy and Weather drawer navigation, the Week control and opening an Archive record in Information. All 76 unit tests passed.
+
+## Publication margins — 14 December 2026
+
+Chrome journeys passed on the local build. Home, Collection, Showroom, Compare, Journal and Search had matching navigation, main and footer edges at 1800, 768 and 390px with no horizontal overflow. Reviewed desktop and phone screenshots. Firefox at 80% zoom was not tested.
