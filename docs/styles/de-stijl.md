@@ -3,7 +3,7 @@
 **Classification:** Historical reference · 1917 · first issue of De Stijl
 **Family:** Modernism · **Collections:** Systems of Order
 **Specimens:** `showroom/pulse-de-stijl.html` · `showroom/daily-de-stijl.html` · `showroom/archive-de-stijl.html` · `showroom/system-de-stijl.html` (all twelve component categories on one page) · `showroom/component-de-stijl.html?component=<category>`
-**Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.de-stijl`; canonical composition profile `planes` (`assets/study-profiles.js`).
+**Styles:** `assets/specimen.css` + `assets/studies.css` + `assets/de-stijl.css`, scoped to `body.de-stijl`; canonical composition profile `planes` (`assets/study-profiles.js`).
 
 ## Overview
 
@@ -15,38 +15,37 @@ Orthogonal planes provide a model of adjacent, unequal territories. Weather, sys
 
 ## Design tokens
 
-Single source of truth: the custom-property block `.de-stijl` in `assets/studies.css`. Components must consume these variables, not hardcoded values.
+The palette combines the shared De Stijl tokens in `assets/studies.css` with the blue and yellow planes in `assets/de-stijl.css`. Components must consume these variables, not hardcoded values.
 
 | Token | Value | Role |
 |---|---|---|
-| `--accent` | `#b82021` | Accent: selection, primary actions, emphasis |
-| `--bg` | `#f3eedc` | Page background |
-| `--edge` | `#141414` | Borders, rules, separators |
-| `--fg` | `#141414` | Primary text and foreground |
+| `--accent` | `#c52324` | Accent: selection, primary actions, emphasis |
+| `--bg` | `#f8f7f2` | Page background |
+| `--edge` | `#151515` | Borders, rules, separators |
+| `--fg` | `#151515` | Primary text and foreground |
 | `--focus` | `#902f20` | Keyboard focus ring colour |
-| `--font` | `'Work Sans', Arial, Helvetica, sans-serif` | Body font stack |
-| `--font-display` | `'Archivo', Arial, Helvetica, sans-serif` | Display / heading font stack |
+| `--font` | `'Helvetica Neue', Arial, Helvetica, sans-serif` | Body font stack |
+| `--font-display` | `'Helvetica Neue', Arial, Helvetica, sans-serif` | Display / heading font stack |
 | `--on-accent` | `#ffffff` | Text/icon colour on accent fills |
-| `--surface` | `#fffaf0` | Panel / raised surface |
+| `--surface` | `#fffefa` | Panel / raised surface |
+| `--blue` | `#174a9e` | Chart, weather symbol and index |
+| `--yellow` | `#f2cc25` | Notice, lead story and record |
 
-**Palette:** `#f3eedc`, `#141414`, `#b82021`, `#fffaf0`
+**Palette:** `#f8f7f2`, `#151515`, `#c52324`, `#fffefa`
 
 ## Typography
 
-- **Body:** `--font` = `'Work Sans', Arial, Helvetica, sans-serif`
-- **Display/headings:** `--font-display` = `'Archivo', Arial, Helvetica, sans-serif`
-- Base sizes: finished specimens `16px/1.55`; individual reading surfaces retain style-specific measures (see `assets/specimen.css` / `assets/studies.css` `body` rules).
-- Faces are self-hosted WOFF2 (latin subset) under `assets/fonts/`, declared in `assets/fonts/fonts.css`; licences and provenance are in each family directory and `docs/fonts.md`. No font is fetched from the network at runtime.
+- **Body:** `--font` = `'Helvetica Neue', Arial, Helvetica, sans-serif`
+- **Display/headings:** `--font-display` = `'Helvetica Neue', Arial, Helvetica, sans-serif`
+The body uses 16px type with a line height of 1.45. Helvetica Neue falls back to Arial or Helvetica on the device.
 
 ## Layout and composition
 
-**Collection finishing pass (8 December 2026):** orthogonal, unequal fields; colour defines distinct task areas. The canonical finishing rules live in `assets/refinements.css`, linked after the existing specimen styles. The reference app has a working twelve-section index, numbered component headings and explicit reset. Shared fixture actions remain in `assets/apps.js`; the publication shell is unaffected.
+The dedicated renderer and stylesheet live in `src/styles/de-stijl/`. A red date block occupies one quarter of the masthead. The frame measures up to 1180px across. Its black divisions narrow from 7px to 5px at 850px, where the main columns stack.
 
-- Composition profile: `planes` (entry `de-stijl` in `assets/study-profiles.js`).
-- Base container: `.study .wrap` — `max-width:1180px;padding:clamp(16px,3vw,40px)` (mobile `padding:16px` under 520px).
-- No style-specific container override; use the base `.wrap`.
-- Composition and reference-module geometry are refined in the style’s named block in `assets/refinements.css`; keep its task hierarchy when extending it.
-- Finishing breakpoints: 1050px, 800px and 650px in `assets/refinements.css`; reference modules reflow to two columns and then one. Original application breakpoints remain in the base stylesheets. Narrow layouts preserve native controls and complete text.
+Pulse gives weather and services five parts of the grid and energy seven. A blue rain symbol sits above the humidity reading. The yellow notice can be collapsed independently of service status. Both chart ranges use the shared twelve intervals. A square marks the peak above its red bar.
+
+The Daily sets its lead story on a yellow plane beside shorter stories. Archive reverses the Pulse proportions to give more space to the list. Selecting a record fills the yellow reading pane. The Design System links to twelve numbered examples from a blue index. Its three columns become two at 950px and one at 680px.
 
 ## Components
 
@@ -65,10 +64,10 @@ All specimens implement the same twelve component categories (shared markup in `
 - **Disclosure** (`accordion`)
 - **Search** (`search`)
 
-- Per-component styling lives in `assets/specimen.css` / `assets/studies.css` under the `.de-stijl` scope.
+- Per-component styling lives in `assets/de-stijl.css` under the `.de-stijl` scope.
 - Verify any component visually on the Design System page: `showroom/system-de-stijl.html`.
 
-Use the same native control contracts as the other specimens: labelled inputs, explicit pressed states, a real dialog, observable progress, sortable rows and resettable notices. The composition class `composition-planes` describes a layout vocabulary, not a required DOM template. Canonical styling is in `assets/studies.css`; application composition is in `assets/apps.js`.
+Use the same native control contracts as the other specimens: labelled inputs, explicit pressed states, a real dialog, observable progress, sortable rows and resettable notices. The composition class `composition-planes` describes a layout vocabulary, not a required DOM template. Canonical styling is in `assets/de-stijl.css`; application composition is in `assets/apps.js`.
 
 ## States and feedback
 

@@ -704,3 +704,7 @@ Chrome loaded local regular and bold Arimo and Cousine on the four applications 
 ### Search metadata, 15 December 2026
 
 `make generate` and `make test` passed (83 tests). Chrome passed journeys A–E at 1440 and 390 px, including blocked storage. With JavaScript disabled, checked canonical URLs, Open Graph descriptions and horizontal fit on the built homepage, Unix Workstation, the Dark Mode essay and Space Age Pulse at both widths. The last check exposed an oversized static preview. Constraining the fallback image to its container resolved it on retest. Search engine indexing and live rich results remain unverified.
+
+### De Stijl, 15 December 2026
+
+Regenerated and reviewed all four previews. Chrome at 320, 390, 768 and 1440 px showed no horizontal overflow in the four specimens or standalone button example. Keyboard checks covered units, period, notice visibility, saving, saved filtering, opening stories and records, Continue and resets. Checked the twelve index targets and temperature synchronisation with Swiss Style. The weekly chart uses the shared twelve samples. Individual interactions in all twelve categories were not exhaustively audited. All 83 tests and journeys A–E passed.

@@ -228,7 +228,7 @@
 /* Canonical material and typography definitions. */
 .bauhaus{--bg:#f0e9d8;--fg:#1c2023;--surface:#f8f2e4;--accent:#b32c20;--on-accent:#ffffff;--edge:#1c2023;--focus:#902f20;--font:'Barlow', Arial, Helvetica, sans-serif;--font-display:'Jost', Arial, Helvetica, sans-serif}
 .constructivism{--bg:#ece0c8;--fg:#171719;--surface:#f7ecd5;--accent:#ae261e;--on-accent:#ffffff;--edge:#171719;--focus:#902f20;--font:'PT Sans', Arial, Helvetica, sans-serif;--font-display:'Oswald', Arial, Helvetica, sans-serif}
-.de-stijl{--bg:#f3eedc;--fg:#141414;--surface:#fffaf0;--accent:#b82021;--on-accent:#ffffff;--edge:#141414;--focus:#902f20;--font:'Work Sans', Arial, Helvetica, sans-serif;--font-display:'Archivo', Arial, Helvetica, sans-serif}
+.de-stijl{--bg:#f8f7f2;--fg:#151515;--surface:#fffefa;--accent:#c52324;--on-accent:#ffffff;--edge:#151515;--focus:#902f20;--font:'Helvetica Neue', Arial, Helvetica, sans-serif;--font-display:'Helvetica Neue', Arial, Helvetica, sans-serif}
 .art-deco{--bg:#182b2b;--fg:#f4e3b2;--surface:#223b39;--accent:#dcc586;--on-accent:#111820;--edge:#a8915d;--focus:#e5c779;--font:'Source Sans 3', Arial, Helvetica, sans-serif;--font-display:'Poiret One', Arial, Helvetica, sans-serif}
 .new-wave{--bg:#e8e4d7;--fg:#182326;--surface:#f6f1e5;--accent:#ac1f3a;--on-accent:#ffffff;--edge:#182326;--focus:#902f20;--font:'IBM Plex Sans Condensed', Arial, Helvetica, sans-serif;--font-display:'Space Grotesk', Arial, Helvetica, sans-serif}
 .memphis{--bg:#f8e6c6;--fg:#232428;--surface:#f7f2e6;--accent:#ad2664;--on-accent:#ffffff;--edge:#232428;--focus:#902f20;--font:'Space Grotesk', Arial, Helvetica, sans-serif;--font-display:'Fredoka', Arial, Helvetica, sans-serif}

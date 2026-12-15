@@ -8,10 +8,10 @@
   "date": 1917,
   "tag": "Orthogonal divisions, rectangular planes and primary-colour accents",
   "colors": [
-    "#f3eedc",
-    "#141414",
-    "#b82021",
-    "#fffaf0"
+    "#f8f7f2",
+    "#151515",
+    "#c52324",
+    "#fffefa"
   ],
   "density": "Medium",
   "dna": {
@@ -47,6 +47,6 @@
     ]
   ],
   "published": "2026-12-08",
-  "revision": "2026-12-14",
+  "revision": "2026-12-15",
   "aliases": "Mondrian van Doesburg neo-plasticism orthogonal planes"
 }
