@@ -708,3 +708,7 @@ Chrome loaded local regular and bold Arimo and Cousine on the four applications 
 ### De Stijl, 15 December 2026
 
 Regenerated and reviewed all four previews. Chrome at 320, 390, 768 and 1440 px showed no horizontal overflow in the four specimens or standalone button example. Keyboard checks covered units, period, notice visibility, saving, saved filtering, opening stories and records, Continue and resets. Checked the twelve index targets and temperature synchronisation with Swiss Style. The weekly chart uses the shared twelve samples. Individual interactions in all twelve categories were not exhaustively audited. All 83 tests and journeys A–E passed.
+
+### De Stijl article, 15 December 2026
+
+All 83 tests passed. With JavaScript disabled, Chrome showed no horizontal overflow at 390 and 1440 px. Checked section headings and keyboard focus between the first two article links. MoMA records were verified through the web reader. Smarthistory appeared in search results but denied direct automated access.

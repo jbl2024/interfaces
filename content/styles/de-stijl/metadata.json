@@ -1,12 +1,12 @@
 {
   "id": "de-stijl",
-  "cardDescription": "Rectangular planes divided by strong orthogonal lines.",
+  "cardDescription": "Black rules divide the page into unequal fields of red, blue, yellow and white.",
   "name": "De Stijl",
   "family": "Modernism",
   "kind": "Historical reference",
   "era": "1917 · first issue of De Stijl",
   "date": 1917,
-  "tag": "Orthogonal divisions, rectangular planes and primary-colour accents",
+  "tag": "From Rietveld’s chair to a newspaper layout, how unequal areas of colour balance one another",
   "colors": [
     "#f8f7f2",
     "#151515",
@@ -28,22 +28,22 @@
     "Systems of Order"
   ],
   "fonts": {
-    "body": "Work Sans",
-    "display": "Archivo",
+    "body": "system",
+    "display": "system",
     "mono": null
   },
   "guidance": [
     [
-      "Let shared edges explain which information belongs together.",
-      "Put an arbitrary coloured rectangle around every control."
+      "Use a heavy rule where the task changes, as it does between the index and the open record.",
+      "Give every row in the index the same heavy border."
     ],
     [
-      "Preserve a logical reading order when planes stack on mobile.",
-      "Override native reading or focus behaviour for a decorative effect."
+      "Mark the peak with a square and print its value below the chart.",
+      "Ask readers to distinguish the peak by colour alone."
     ],
     [
-      "Distinguish documented history from this site’s contemporary interpretation.",
-      "Present this software translation as a historical reconstruction or an emulation."
+      "Keep the unit selector beside the temperature when the columns stack.",
+      "Separate a reading from its controls to preserve a rectangle."
     ]
   ],
   "published": "2026-12-08",
