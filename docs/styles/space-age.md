@@ -9,44 +9,31 @@
 
 Rounded geometric enclosures, light surfaces and space-age instrumentation.
 
-A contemporary software interpretation. Each reading has an orbit. White instrument pods, circular geometry and a precise central axis order the console.
+Model 70 imagines a domestic console with a dial for a single reading and a dark screen for information that needs more room.
 
 Smooth instrument pods and axial composition can suggest a carefully controlled domestic future. Weather occupies the primary pod, with supporting observations beside it. The geometry belongs to the housing, not to the text's reading direction.
 
 ## Design tokens
 
-Single source of truth: the custom-property block `.space-age` in `assets/studies.css`. Components must consume these variables, not hardcoded values.
-
-| Token | Value | Role |
-|---|---|---|
-| `--accent` | `#b82e20` | Accent: selection, primary actions, emphasis |
-| `--bg` | `#f1f0e8` | Page background |
-| `--edge` | `#99adb3` | Borders, rules, separators |
-| `--fg` | `#1c3542` | Primary text and foreground |
-| `--focus` | `#902f20` | Keyboard focus ring colour |
-| `--font` | `'Jost', Arial, Helvetica, sans-serif` | Body font stack |
-| `--font-display` | `'Michroma', Arial, Helvetica, sans-serif` | Display / heading font stack |
-| `--on-accent` | `#ffffff` | Text/icon colour on accent fills |
-| `--surface` | `#ffffff` | Panel / raised surface |
-
-**Palette:** `#f1f0e8`, `#1c3542`, `#b82e20`, `#ffffff`
+The dedicated stylesheet in `src/styles/space-age/style.css` loads after the shared study rules.
 
 ## Typography
 
-- **Body:** `--font` = `'Jost', Arial, Helvetica, sans-serif`
-- **Display/headings:** `--font-display` = `'Michroma', Arial, Helvetica, sans-serif`
-- Base sizes: finished specimens `16px/1.55`; individual reading surfaces retain style-specific measures (see `assets/specimen.css` / `assets/studies.css` `body` rules).
-- Faces are self-hosted WOFF2 (latin subset) under `assets/fonts/`, declared in `assets/fonts/fonts.css`; licences and provenance are in each family directory and `docs/fonts.md`. No font is fetched from the network at runtime.
+The supplied Pulse design uses Century Gothic, Trebuchet MS and Arial fallbacks. Companion apps use Jost for body text and Michroma for display details.
+
+| Token | Value | Role |
+|---|---|---|
+| `--ivory` | `#f6f2e7` | Instrument housing |
+| `--ink` | `#243a35` | Text |
+| `--orange` | `#ec6025` | Dial reference |
+| `--amber` | `#ffb975` | Readings on glass |
+| `--focus` | `#963c19` | Focus on ivory |
 
 ## Layout and composition
 
-**Collection finishing pass (8 December 2026):** white pods, red selectors and generous circular volumes. The canonical finishing rules live in `assets/refinements.css`, linked after the existing specimen styles. The reference app has a working twelve-section index, numbered component headings and explicit reset. Shared fixture actions remain in `assets/apps.js`; the publication shell is unaffected.
+The supplied Pulse HTML is adapted in `src/styles/space-age/renderer.js`. The 1080px housing pairs a circular weather instrument with an SVG plot generated from shared energy samples. Pressed buttons select units and period. The instrument pair stacks at 760px.
 
-- Composition profile: `orbital` (entry `space-age` in `assets/study-profiles.js`).
-- Base container: `.study .wrap` — `max-width:1180px;padding:clamp(16px,3vw,40px)` (mobile `padding:16px` under 520px).
-- No style-specific container override; use the base `.wrap`.
-- Composition and reference-module geometry are refined in the style’s named block in `assets/refinements.css`; keep its task hierarchy when extending it.
-- Finishing breakpoints: 1050px, 800px and 650px in `assets/refinements.css`; reference modules reflow to two columns and then one. Original application breakpoints remain in the base stylesheets. Narrow layouts preserve native controls and complete text.
+The Daily puts the lead story on glass beside the other stories. Archive pairs a register with a record viewer. The component index sits beside twelve numbered control trays. Companion columns stack at 850px.
 
 ## Components
 
@@ -65,10 +52,10 @@ All specimens implement the same twelve component categories (shared markup in `
 - **Disclosure** (`accordion`)
 - **Search** (`search`)
 
-- Per-component styling lives in `assets/specimen.css` / `assets/studies.css` under the `.space-age` scope.
+- Per-component styling lives in `assets/specimen.css` / `assets/space-age.css` under the `.space-age` scope.
 - Verify any component visually on the Design System page: `showroom/system-space-age.html`.
 
-Use the same native control contracts as the other specimens: labelled inputs, explicit pressed states, a real dialog, observable progress, sortable rows and resettable notices. The composition class `composition-orbital` describes a layout vocabulary, not a required DOM template. Canonical styling is in `assets/studies.css`; application composition is in `assets/apps.js`.
+Use the same native control contracts as the other specimens: labelled inputs, explicit pressed states, a real dialog, observable progress, sortable rows and resettable notices. The composition class `composition-orbital` describes a layout vocabulary, not a required DOM template. Canonical styling is in `assets/space-age.css`; application composition is in `assets/apps.js`.
 
 ## States and feedback
 
@@ -82,7 +69,7 @@ This style defines a **single light colour scheme** (tokens above). No `prefers-
 
 ## Motion
 
-- No style-specific transitions or animations. The global `@media (prefers-reduced-motion: reduce)` rule disables animation and smooth scrolling; every state change must also be observable through text or a status region, not motion alone.
+- Switches have a short shadow transition. The global `@media (prefers-reduced-motion: reduce)` rule disables animation and smooth scrolling; every state change must also be observable through text or a status region, not motion alone.
 
 ## Accessibility
 
@@ -93,11 +80,11 @@ This style defines a **single light colour scheme** (tokens above). No `prefers-
 
 ## Principles
 
-Each reading has an orbit. Circular framing cannot crop essential text at narrow widths.
+The housing gives each instrument a shape that fits its task. A temperature fits inside a circle. Twelve consecutive readings need a horizontal scale.
 
 ## Visual grammar
 
-White instrument pods, circular geometry and a precise central axis order the console.
+An orange rim draws the eye to the temperature. A chrome bezel frames the amber electricity display. Below both instruments, three lamps pair each service with a written status.
 
 ## Interaction
 
@@ -106,10 +93,15 @@ Circular framing cannot crop essential text at narrow widths. Native controls, v
 ## Do and do not
 
 | Do | Do not |
-|---|---|
-| Let circular framing organise a rectangular readable interior. | Force paragraphs to follow a curve or crop around a circle. |
-| Circular framing cannot crop essential text at narrow widths. | Override native reading or focus behaviour for a decorative effect. |
-| Keep supplied fixtures and the complete task contract. | Present this software translation as a historical reconstruction or an emulation. |
+| --- | --- |
+| Treat the application as a coherent manufactured object. | Apply large border radii to an otherwise conventional dashboard. |
+| Use circular enclosures for individual readings. | Force paragraphs or structured data into circular shapes. |
+| Integrate controls beside their corresponding instruments. | Scatter unrelated controls across the enclosure. |
+| Use material changes to distinguish displays, controls and structural surfaces. | Add reflections and gradients without a consistent material logic. |
+| Preserve the expressive qualities of coloured plastic. | Reduce the entire aesthetic to white surfaces and orange accents. |
+| Keep status indicators functionally meaningful. | Use the same warning colour for normal and abnormal conditions. |
+| Adapt the enclosure to smaller screens. | Sacrifice readability to preserve a decorative silhouette. |
+| Draw from documented historical objects. | Present a contemporary software interpretation as an original historical interface. |
 
 ## Application translations
 
@@ -119,7 +111,7 @@ The Design System page (`showroom/system-space-age.html`) renders all twelve com
 
 ## Limitations
 
-A pod-shaped enclosure needs a plain stacked fallback on narrow screens.
+On a phone the instruments stack. The labels stay beside their controls, but comparing the two readings can require scrolling.
 
 ## Implementation acceptance
 
@@ -135,17 +127,23 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 | Dimension | Assessment |
 |---|---|
-| Structural rigidity | 85 |
-| Ornamentation | 45 |
-| Information density | 45 |
-| Physical materiality | 70 |
-| Visual expressiveness | 70 |
-| Geometric abstraction | 95 |
-| Chromatic richness | 35 |
+| Structural rigidity | 75 |
+| Ornamentation | 40 |
+| Information density | 40 |
+| Physical materiality | 85 |
+| Visual expressiveness | 85 |
+| Geometric abstraction | 90 |
+| Chromatic richness | 55 |
 
 ## Sources
 
-- [Eero Aarnio Originals — Ball Chair, design and exhibition history](https://www.aarniooriginals.com/products/ball-chair)
-- [Wikipedia — Space Age (reference context)](https://en.wikipedia.org/wiki/Space_Age)
+- [Victoria and Albert Museum — Space-Age Chairs](https://www.vam.ac.uk/articles/space-age-chairs)
+- [Eero Aarnio Originals — The Ball Chair](https://www.aarniooriginals.com/products/ball-chair)
+- [Cooper Hewitt, Smithsonian Design Museum — Algol 11 before Apollo 11: Sapper and Zanuso's TV Set for Brionvega](https://www.cooperhewitt.org/2017/03/06/algol-11-before-apollo-11-sapper-and-zanusos-tv-set-for-brionvega/)
+- [Powerhouse Museum — JVC Videosphere Television, c. 1970](https://collection.powerhouse.com.au/object/11192)
+- [Vitra Design Museum — Joe Colombo: Inventing the Future](https://www.design-museum.de/en/exhibitions/detailpages/joe-colombo.html)
+- [Vitra Design Museum — Visiona](https://www.design-museum.de/en/exhibitions/detailpages/visiona.html)
+- [Vitra Design Museum — Verner Panton: Form, Colour, Space](https://www.design-museum.de/en/exhibitions/detailpages/verner-panton-form-colour-space.html)
+- [Vitra Design Museum — Science Fiction Design: From Space Age to Metaverse](https://www.design-museum.de/en/exhibitions/detailpages/science-fiction-design.html)
 
-All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.
+The historical references document the objects and design traditions discussed here. The software specimens are contemporary interpretations created for Interfaces; they do not reproduce an original Space Age computer interface.

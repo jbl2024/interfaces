@@ -1,6 +1,6 @@
 {
   "id": "space-age",
-  "cardDescription": "Rounded enclosures and space-age instrument forms.",
+  "cardDescription": "An orange weather dial and an amber display share an ivory housing.",
   "name": "Space Age Modernism",
   "family": "Speculative futurism",
   "kind": "Speculative interpretation",
@@ -8,20 +8,20 @@
   "date": 0,
   "tag": "Rounded geometric enclosures, light surfaces and space-age instrumentation",
   "colors": [
-    "#f1f0e8",
-    "#1c3542",
-    "#b82e20",
-    "#ffffff"
+    "#f6f2e7",
+    "#243a35",
+    "#ec6025",
+    "#ffb975"
   ],
   "density": "Medium",
   "dna": {
-    "structure": 85,
-    "ornament": 45,
-    "density": 45,
-    "material": 70,
-    "expression": 70,
-    "geometry": 95,
-    "colour": 35
+    "structure": 75,
+    "ornament": 40,
+    "density": 40,
+    "material": 85,
+    "expression": 85,
+    "geometry": 90,
+    "colour": 55
   },
   "composition": "orbital",
   "collections": [
@@ -34,19 +34,39 @@
   },
   "guidance": [
     [
-      "Let circular framing organise a rectangular readable interior.",
-      "Force paragraphs to follow a curve or crop around a circle."
+      "Treat the application as a coherent manufactured object.",
+      "Apply large border radii to an otherwise conventional dashboard."
     ],
     [
-      "Circular framing cannot crop essential text at narrow widths.",
-      "Override native reading or focus behaviour for a decorative effect."
+      "Use circular enclosures for individual readings.",
+      "Force paragraphs or structured data into circular shapes."
     ],
     [
-      "Distinguish documented history from this site’s contemporary interpretation.",
-      "Present this software translation as a historical reconstruction or an emulation."
+      "Integrate controls beside their corresponding instruments.",
+      "Scatter unrelated controls across the enclosure."
+    ],
+    [
+      "Use material changes to distinguish displays, controls and structural surfaces.",
+      "Add reflections and gradients without a consistent material logic."
+    ],
+    [
+      "Preserve the expressive qualities of coloured plastic.",
+      "Reduce the entire aesthetic to white surfaces and orange accents."
+    ],
+    [
+      "Keep status indicators functionally meaningful.",
+      "Use the same warning colour for normal and abnormal conditions."
+    ],
+    [
+      "Adapt the enclosure to smaller screens.",
+      "Sacrifice readability to preserve a decorative silhouette."
+    ],
+    [
+      "Draw from documented historical objects.",
+      "Present a contemporary software interpretation as an original historical interface."
     ]
   ],
   "published": "2026-12-08",
-  "revision": "2026-12-14",
+  "revision": "2026-12-15",
   "aliases": "Googie Eames lounge atomic space optimism"
 }
