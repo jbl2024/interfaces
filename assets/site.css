@@ -114,7 +114,8 @@ body.workspace .intro .action{margin-left:auto}
 .specimen-plates{margin:0 0 1.6rem}
 .specimen-plates .plates-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:20px}
 .specimen-plates figure{margin:0;min-width:0}
-.specimen-plates img{display:block;width:100%;height:auto;aspect-ratio:16/25;object-fit:contain;object-position:top center;background:var(--paper);border:1px solid var(--rule)}
+.specimen-plates figure>a{display:block;min-height:0;aspect-ratio:4/3;overflow:clip;background:var(--paper);border:1px solid var(--rule)}
+.specimen-plates img{display:block;width:100%;height:auto}
 .specimen-plates figcaption{margin-top:.4rem;font-size:.85rem}
 .specimen-plates figcaption .meta{display:block}
 .specimen-plates .plate-actions{display:flex;gap:1.2rem;flex-wrap:wrap;margin-top:1rem;font-size:.85rem;font-weight:bold}

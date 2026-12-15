@@ -35,7 +35,7 @@ The introduction leads to the two newest Journal essays, six featured styles, a 
 
 ## 4. Catalogue and monographs
 
-Monographs are visual-first: classification/period/family/collections/revision metadata, four working-specimen preview plates (one link per plate) and the live Pulse preview appear before the long article, in document order; the article then uses a narrow contents rail beside a 70ch column. The catalogue keeps primary filters (search, family, collection, sort) visible and places density, presets and Visual DNA filters behind an `Advanced filters` disclosure that shows its active count.
+Monographs are visual-first: classification/period/family/collections/revision metadata, four working-specimen preview plates (one link per plate) and the live Pulse preview appear before the long article, in document order; the article then uses a narrow contents rail beside a 70ch column. Each monograph plate uses a 4:3 frame. Fit the image to the width, align it to the top and clip excess height at the bottom. Keep the shared captures intact. The catalogue keeps primary filters (search, family, collection, sort) visible and places density, presets and Visual DNA filters behind an `Advanced filters` disclosure that shows its active count.
 
 Catalogue entries provide a visual plate, name, family and proposition. Filter by text, family and density. A random style feature encourages discovery. Density is an editorial assessment, not measured evidence. Monographs contain definition, classification, origins, philosophy, visual grammar, interaction grammar, translation, limitations, do/don't guidance, related styles, references, palette and live application. The article itself preserves publication typography. The specimen does not.
 

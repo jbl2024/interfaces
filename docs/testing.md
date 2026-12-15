@@ -688,3 +688,7 @@ Of 222 distinct bibliography URLs, 150 returned HTTP 200 on direct automated req
 ### Space Age Modernism · 15 December 2026
 
 Chrome passed the Space Age application journeys, resets, twelve standalone component checks and local link checks. A targeted copy of the comparison test used Enter on the Space Age Fahrenheit key and verified the paired Skeuomorphism reading. Checked the first Tab stop and captured all four embedded apps at 390, 768 and 1440px with no horizontal page overflow. Reviewed phone and desktop screenshots. Keyboard coverage was selective. Other browser engines and a full accessibility audit remain untested.
+
+### Monograph thumbnail crop · 15 December 2026
+
+With JavaScript disabled in Chrome, checked all four 4:3 links, full image width, top alignment and clipping on all 85 monographs at 390px and 1440px. Opened each Swiss specimen with Enter at both widths. Reviewed Swiss and Space Age screenshots at both sizes. Journeys A–E passed, including the new Memphis plate geometry checks. Other browser engines were not tested.

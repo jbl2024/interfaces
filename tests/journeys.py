@@ -65,6 +65,12 @@ def main():
         page.goto(base + '/styles/memphis.html')
         plates = page.locator('.specimen-plates .plates-grid a')
         assert plates.count() == 4
+        for plate in plates.all():
+            box = plate.bounding_box()
+            assert abs(box['height'] - box['width'] * .75) < 1, box
+            image = plate.locator('img').bounding_box()
+            assert abs(image['width'] - box['width']) <= 3, image
+            assert abs(image['y'] - box['y']) <= 2, image
         plates.nth(2).click()  # Archive specimen
         page.wait_for_url('**/showroom/archive-memphis.html')
         assert page.url.endswith('/showroom/archive-memphis.html'), page.url
