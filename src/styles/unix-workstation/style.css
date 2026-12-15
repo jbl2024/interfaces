@@ -1,4 +1,4 @@
-body.unix-workstation{min-height:100vh;background:repeating-linear-gradient(0deg,#ffffff06 0 1px,transparent 1px 3px),radial-gradient(ellipse at 42% 10%,#a7b5bf 0,#889ca9 60%,#718c99 100%);--accent:#345e6b;--fg:#262522;--surface:#c3b4a8;--edge:#514a44;--desktop:#899ca9;--desktop-dark:#617d8a;--sand:#b8a89b;--panel:#c3b4a8;--rose:#ad8588;--rose-dark:#79585f;--teal:#477f8d;--teal-dark:#345e6b;--ink:#262522;--light:#eee5d9;--shadow:#6d625a;--deep:#514a44;--paper:#e6ded2;--focus:#253c55;--ui:Arimo,Arial,Helvetica,sans-serif;--mono:"IBM Plex Mono","Courier New",monospace}
+body.unix-workstation{min-height:100vh;background:repeating-linear-gradient(0deg,#ffffff06 0 1px,transparent 1px 3px),radial-gradient(ellipse at 42% 10%,#a7b5bf 0,#889ca9 60%,#718c99 100%);--accent:#345e6b;--fg:#262522;--surface:#c3b4a8;--edge:#514a44;--desktop:#899ca9;--desktop-dark:#617d8a;--sand:#b8a89b;--panel:#c3b4a8;--rose:#ad8588;--rose-dark:#79585f;--teal:#477f8d;--teal-dark:#345e6b;--ink:#262522;--light:#eee5d9;--shadow:#6d625a;--deep:#514a44;--paper:#e6ded2;--focus:#253c55;--ui:var(--font);--mono:var(--font-mono)}
 
 body.unix-workstation #app{width:100%;max-width:none;padding:0;color:var(--ink);font:14px/1.35 var(--ui);
 button,summary{font:inherit;color:inherit;background:none;border:0;padding:0;border-radius:0;box-shadow:none}
@@ -11,7 +11,7 @@ button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible,s
 .banner,.systems,.footer-strip{grid-column:1/-1}
 .titlebar{display:flex;align-items:center;min-height:28px;background:#a89c95;color:#242321;border:2px solid;border-color:#e4d9d0 #6b625d #6b625d #e4d9d0;gap:2px;padding:1px}
 .energy .titlebar,.banner .titlebar{background:var(--teal);color:#fff7e8;border-color:#9bbcc1 #345a64 #345a64 #a1c2c9}
-.window-title{flex:1;min-width:0;text-align:center;font-size:13px;font-weight:bold;letter-spacing:.15px}
+.window-title{flex:1;min-width:0;text-align:center;font:700 13px/1.2 var(--ui)}
 .winbutton,.window-menu summary{width:24px;height:22px;display:grid;place-items:center;background:var(--panel);color:var(--ink);border:2px solid;border-color:var(--light) var(--shadow) var(--shadow) var(--light);position:relative;flex:none;list-style:none}
 .window-menu summary::-webkit-details-marker{display:none}
 .window-menu{position:relative;flex:none}
@@ -26,11 +26,11 @@ button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible,s
 .menubar a{text-decoration:none}
 .menubar a:hover{text-decoration:underline}
 .banner-body{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px 8px;background:var(--rose);border:1px solid;border-color:#d6b7b7 #8b6a6b #8b6a6b #d6b7b7}
-.brand{font-size:23px;font-weight:bold;letter-spacing:-.7px}
+.brand{font:700 20px/1.15 var(--ui);letter-spacing:normal}
 .brand-sub{font-size:12px;margin-left:12px}
 .date{font:12px var(--mono);white-space:nowrap}
 .workarea{padding:10px 11px 12px}
-.section-title{color:#211b1b;text-transform:none;background:var(--rose);padding:5px 8px;border:1px solid;border-color:#d5b3b4 #8a6668 #8a6668 #d5b3b4;font-weight:bold;font-size:12px;letter-spacing:.25px;margin:0 0 12px}
+.section-title{color:#211b1b;text-transform:none;background:var(--rose);padding:5px 8px;border:1px solid;border-color:#d5b3b4 #8a6668 #8a6668 #d5b3b4;font:700 12px/1.25 var(--ui);letter-spacing:normal;margin:0 0 12px}
 .systems .workarea{padding-bottom:10px}
 .field-label{font-size:12px;font-weight:bold;margin:0 0 6px}
 .statuses{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin:0 0 10px;padding:0;list-style:none}
@@ -49,7 +49,7 @@ button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible,s
 .weather .workarea,.energy .workarea{min-height:300px}
 .temperature-box{display:grid;grid-template-columns:64px minmax(0,1fr);align-items:center;gap:13px;background:#d9cec1;border:2px solid;border-color:#83766a #eaddce #eaddce #83766a;padding:14px 12px;margin:0 0 12px}
 .temperature-box svg{width:64px;height:64px;image-rendering:pixelated}
-.temp{font:bold clamp(36px,4.6vw,65px)/1 var(--mono);letter-spacing:-4px;white-space:nowrap}
+.temp{font:700 clamp(36px,4.3vw,60px)/1.1 var(--mono);letter-spacing:normal;white-space:nowrap}
 .conditions{font-size:14px;margin:5px 0 0}
 .weather .choice{margin-bottom:13px}
 .weather-table{margin-top:11px;border-top:1px solid #8e8075;font-size:13px}
@@ -57,7 +57,7 @@ button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible,s
 .weather-table dt,.weather-table dd{margin:0}
 .weather-table dd{font-family:var(--mono)}
 .readings-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:7px}
-.reading{font:bold 27px/1.1 var(--mono);letter-spacing:-1px}
+.reading{font:700 26px/1.15 var(--mono);letter-spacing:normal}
 .reading small{font-size:16px;letter-spacing:0}
 .period-name{font-size:12px}
 .energy .choice{margin-bottom:9px}
@@ -74,7 +74,7 @@ button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible,s
 .front-wrap{display:flex;justify-content:center;margin-top:auto;padding:0 18px 15px}
 .front-panel{display:flex;align-items:stretch;gap:4px;background:#b4a19f;border:3px solid;border-color:#e5d6cd #6c625e #6c625e #e5d6cd;box-shadow:0 0 0 1px #765e59,3px 4px #344b564d;padding:5px;max-width:100%;flex-wrap:wrap}
 .dock-group{display:flex;gap:4px;align-items:stretch;padding:3px 5px;border:2px solid;border-color:#7d6b69 #dbcac4 #dbcac4 #7d6b69;background:#b6a29f}
-.dock-tile,.dock-control{width:66px;min-height:61px;display:flex;flex-direction:column;gap:2px;padding:3px 2px;background:#c3b1ab;border:2px solid;border-color:#ead9d0 #776761 #776761 #ead9d0;text-decoration:none;color:#282522;font-size:10px;justify-content:center;align-items:center;box-shadow:none;white-space:nowrap}
+.dock-tile,.dock-control{width:66px;min-height:61px;display:flex;flex-direction:column;gap:2px;padding:3px 2px;background:#c3b1ab;border:2px solid;border-color:#ead9d0 #776761 #776761 #ead9d0;text-decoration:none;color:#282522;font:700 11px/1.2 var(--ui);justify-content:center;align-items:center;box-shadow:none;white-space:nowrap}
 .dock-tile svg,.dock-control svg{width:32px;height:32px}
 .dock-tile.decorative{background:#ab9998}
 .dock-tile:hover:not(.decorative),.dock-control:hover{background:#d0bdb4}
@@ -93,7 +93,7 @@ button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible,s
 .status{font-size:12px}
 .temperature-box{grid-template-columns:42px minmax(0,1fr);gap:7px;padding:10px 8px}
 .temperature-box svg{width:42px;height:42px}
-.temp{font-size:42px;letter-spacing:-3px}
+.temp{font-size:40px}
 .front-wrap{padding:0 12px 12px}
 .front-panel{justify-content:center}
 }
@@ -112,7 +112,7 @@ button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible,s
 .footer-strip .status-text{flex-basis:100%}
 .front-panel{gap:3px;padding:3px}
 .dock-group{padding:2px 3px;gap:2px}
-.dock-tile,.dock-control{width:53px;min-height:54px;font-size:9px}
+.dock-tile,.dock-control{width:58px;min-height:54px;font-size:10px}
 .dock-tile svg,.dock-control svg{width:27px;height:27px}
 .workspaces{grid-template-columns:repeat(2,66px);padding:2px 3px}
 .workspaces button{font-size:11px;min-height:25px}
@@ -125,13 +125,11 @@ button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible,s
 
 .front-wrap{padding-inline:9px}
 .window-menu .menu-pop{width:165px}
-.brand{font-size:20px}
 }
 }
 
 body.unix-workstation #app {
   [hidden]{display:none}
-  .preview-story{line-height:1.55}
   .preview-story h3{font:bold 23px/1.2 var(--ui)}
   .preview-story p{margin:10px 0}
   .folio-illustration{display:grid;place-items:center;margin-bottom:15px;background:var(--paper);color:var(--teal-dark);border:2px inset var(--panel)}
@@ -143,6 +141,11 @@ body.unix-workstation #app {
   .window .data-row>button{flex:none}
   .window .text-button{width:auto;text-align:left;justify-content:start}
   .data-row .row-title{display:block;text-align:left}
+  .menubar,.menu-pop button,.workspaces button{font:13px/1.25 var(--ui)}
+  .workarea button:not(.text-button),.workarea select{font:13px/1.25 var(--ui)}
+  .workarea label{font:700 12px/1.35 var(--ui)}
+  .workarea input:not([type=checkbox],[type=range]),.component-body td:last-child{font:13px/1.35 var(--mono)}
+  .detail,.preview-story{font:15px/1.55 var(--ui)}
   .brand{display:inline;font-family:var(--ui);line-height:1.2}
   .menubar button:hover,.menubar button[aria-pressed=true]{text-decoration:underline}
   .menubar button,.menu-pop button{color:var(--ink);background:none}
@@ -171,7 +174,7 @@ body.unix-workstation #app {
   .data-row+.data-row{border-top:none}
   .data-row h2,.detail h2,.demo-dialog h2{font:bold 17px/1.3 var(--ui);margin:5px 0}
   .text-button{display:block;color:#234e5d;background:none;text-decoration:underline;text-align:left;font:inherit}
-  .detail{max-width:70ch;line-height:1.6}
+  .detail{max-width:70ch}
   .detail p{margin-bottom:12px}
   .cde-index{padding:8px;font-size:13px;border-top:1px solid var(--shadow);gap:8px 14px}
   .component-demo{background:none;border:none;box-shadow:none;padding:0;margin:0;display:block}

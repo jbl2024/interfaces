@@ -1,253 +1,116 @@
-The workstations of the 1990s had a rather particular idea of what a desktop should be. Windows had thick, bevelled borders, buttons looked as though they could be pressed, and a permanent control panel provided access to several workspaces. A palette of sand, dusty rose and muted blue could make an expensive engineering workstation look surprisingly welcoming.
+A palette of sand, dusty rose and muted blue could make an expensive engineering workstation look surprisingly welcoming. On Hewlett-Packard’s Unix desktops, even a small button had a bevel deep enough to catch the light.
 
-This interpretation draws on the Common Desktop Environment, with particular reference to its appearance on HP-UX workstations.
+The model for these specimens is the Common Desktop Environment (CDE) as it appeared on HP-UX workstations in the 1990s.
 
 ## Origins & context {#origins-context-1}
 
 ### The fragmented Unix desktop
 
-By the beginning of the 1990s, Unix workstations had become established tools in engineering, scientific research, industrial design and software development.
+In the early 1990s, moving from a Sun workstation to a Hewlett-Packard machine meant learning a new desktop. Sun supplied OpenWindows. HP had its own Visual User Environment (VUE). Even opening a directory or minimising a window could involve unfamiliar menus and controls.
 
-Their graphical environments, however, varied considerably between manufacturers. Sun Microsystems promoted OpenWindows, Hewlett-Packard developed its Visual User Environment (VUE), and other vendors offered their own combinations of window managers, graphical toolkits and desktop utilities.
-
-A person moving from one workstation to another might encounter different menus, file managers and window controls, despite working on broadly comparable operating systems.
-
-In March 1993, Hewlett-Packard, IBM, Sun Microsystems and Novell announced an initiative to establish a common graphical environment for Unix systems. The Common Desktop Environment, or CDE, emerged from this collaboration, with its first release completed in 1995.
-
-The original objective was practical: provide users with a familiar working environment across different machines and give software developers a common set of interfaces for building graphical applications.
-
-The [Solaris documentation introducing CDE](https://docs.oracle.com/cd/E19504-01/802-5758/6i9gbq8v6/index.html) describes both sides of this ambition.
+In March 1993, Hewlett-Packard, IBM, Sun Microsystems and Novell announced plans for a common Unix desktop. They completed the first release of CDE in 1995. The [Solaris documentation introducing CDE](https://docs.oracle.com/cd/E19504-01/802-5758/6i9gbq8v6/index.html) sets out what each group stood to gain. Users could take familiar tools from one machine to another. Developers could write graphical applications against a common set of interfaces.
 
 ### HP VUE and the origins of the Front Panel
 
-Much of CDE's visual identity can be traced to Hewlett-Packard's earlier Visual User Environment.
+In 1989, the HP VUE team began experimenting with multiple workspaces. Where could they put frequently used applications so that people could always find them, however many windows they had open?
 
-The HP VUE development team began exploring a desktop with multiple workspaces in 1989. One of the questions they faced was how to provide access to frequently used applications without requiring users to search through their open windows.
+They modelled the launcher on the front panel of a piece of electronic equipment. A strip of buttons, switches and indicator lights stayed in place as users moved between workspaces.
 
-The answer was the Front Panel.
+In their 1995 paper, [*Designing a "Front Panel" for Unix: The Evolution of a Metaphor*](https://www.chi1995.chistatic.hosting.acm.org/proceedings/dsgbrief/sra_bdy.htm), the designers recall what happened when people clicked a button to launch an application. They would glance at the disk drive to see if its light had come on. On a networked Unix system, the drive might be in another room. For the busy light on the Front Panel, the designers copied the appearance of HP’s disk indicator.
 
-Rather than treating it as another ordinary window, the designers borrowed a metaphor from physical equipment. The computer would have a permanent control surface, with buttons, indicators and switches providing access to its principal functions.
-
-In their 1995 paper, [*Designing a "Front Panel" for Unix: The Evolution of a Metaphor*](https://www.chi1995.chistatic.hosting.acm.org/proceedings/dsgbrief/sra_bdy.htm), the designers describe several decisions that emerged through prototyping and user testing.
-
-One observation is particularly revealing. After launching an application, users sometimes looked at the physical disk activity light to determine whether the computer was doing anything. This presented a problem on Unix systems, where the storage device might not even be located at the user's desk.
-
-The designers introduced an activity indicator directly into the Front Panel.
-
-A small piece of physical computer hardware had become part of the graphical interface.
-
-The Front Panel subsequently evolved to accommodate more extensive customisation, additional applications and expandable subpanels. These ideas carried over into CDE.
+Later versions let users customise the panel and tuck more applications into expandable subpanels. CDE inherited both features.
 
 ### Motif and the X Window System
 
-CDE was built upon the X Window System and the OSF/Motif graphical toolkit.
+The X Window System handled display and input. The OSF/Motif toolkit supplied the buttons, menus and dialogue boxes that applications used. CDE combined a window manager with desktop services and applications such as the file manager.
 
-These are distinct layers of the environment. X provides the underlying windowing infrastructure. Motif supplies conventions and components for graphical applications. CDE brings together window management, desktop services, applications and integration facilities.
-
-Motif's influence is immediately visible in the appearance of CDE: rectangular buttons, raised and recessed surfaces, compact menus, framed dialogue boxes and prominent window decorations.
-
-The 1996 [CDE Style Guide and Certification Checklist](https://archive.org/details/DigitalUNIX40CommonDesktopEnvironmentStyleGuideandCertificationChecklistCDECKLS) documents these conventions in detail. [Aresluna’s collection of interface style guides](https://aresluna.org/ui-style-guides/#cde) brings together several editions of the CDE and OSF/Motif manuals.
-
-The visual consistency of the environment was therefore not merely the result of applications sharing a colour palette. It came from applications following common rules about how windows, controls, menus and dialogues should behave.
+The 1996 [CDE Style Guide and Certification Checklist](https://archive.org/details/DigitalUNIX40CommonDesktopEnvironmentStyleGuideandCertificationChecklistCDECKLS) specifies how those applications should behave, down to which commands belong in a window menu. [Aresluna’s collection of interface style guides](https://aresluna.org/ui-style-guides/#cde) includes several editions of both the Motif and CDE manuals.
 
 ### The professional workstation
 
-CDE belonged to a period when a workstation was often a specialised and expensive piece of equipment.
-
-An engineer might have a graphical modelling application open alongside a terminal. A developer might move between an editor, documentation and several running processes. A researcher could distribute different tasks across several virtual desktops.
-
-The operating environment was expected to accommodate these activities simultaneously.
-
-This explains some of its visual priorities: persistent controls, compact typography, clearly distinguished windows and mechanisms for moving between different working contexts.
+An engineer could keep a terminal beside a modelling application. A developer might leave an editor and a running program together in one workspace and keep the manuals open in another.
 
 ## Philosophy {#philosophy-2}
 
-A CDE desktop is a working environment rather than a single application occupying the entire screen.
+Start a compilation in a terminal beside your editor. While it runs, switch to another workspace to look up a function in the manual. When you return, the compiler’s messages are waiting beside the source code.
 
-Different windows can have different purposes. A terminal executes commands. A file manager exposes a directory. An inspector displays the properties of an object. Each can remain available while the user works elsewhere.
-
-The Front Panel provides continuity between these activities. Its position and principal controls remain familiar even when the visible workspace changes.
-
-This is an interesting alternative to contemporary applications that replace most of their visible content whenever the user moves from one section to another.
-
-In CDE, changing the immediate task does not necessarily mean abandoning the previous one.
-
-The interface also makes extensive use of physical metaphors. A raised button suggests an available action. A recessed field suggests an area into which something can be entered. A window frame distinguishes a movable working surface from its surroundings.
-
-These metaphors are most useful when they consistently describe behaviour.
+The windows belong to individual workspaces. The Front Panel stays in the same place across all four.
 
 ## Visual grammar {#visual-grammar-3}
 
 ### The desktop and its windows
 
-The desktop backdrop is a relatively quiet surface against which individual windows remain clearly identifiable.
+Where two windows meet, the double bevel makes it easy to trace the edge of each one. The title sits between the window menu on the left and the minimise and maximise buttons on the right.
 
-Window borders are substantial enough to distinguish adjacent applications. Title bars identify their contents and contain the controls associated with window management.
-
-The conventional distinction between active and inactive windows is particularly important. The active window receives a different frame colour, helping the user identify the current working context.
-
-In the Interfaces interpretation, teal highlights the main title bar, selected windows such as the energy display, and any maximised window. A separate outline marks keyboard focus.
+CDE used frame colour to mark the window with keyboard focus. In these specimens, teal marks the main title bar, a prominent window such as Energy, and any window you maximise. An outline shows which control has keyboard focus.
 
 ### Motif relief
 
-Motif uses directional highlights and shadows to create the impression of depth.
+Look at the two temperature buttons in Pulse. The light catches the top and left edges of the raised button. On the selected button the light falls along the bottom and right edges, as if the button had sunk into the panel.
 
-A raised control has lighter edges along its upper and left sides, with darker edges along its lower and right sides. Reversing this relationship produces a recessed appearance.
-
-The effect is usually constructed from relatively simple lines and solid colours.
-
-It can communicate several different states:
-
-- A raised push button invites activation.
-- A depressed selector indicates the current choice.
-- A recessed text field identifies an editable surface.
-- A framed viewport separates information from surrounding controls.
-
-The same technique should not be applied indiscriminately to every rectangle. Its value depends on the distinction between objects with different functions.
+The search field in Archive has the same recessed edges. They stay that way when you type. The focus outline comes and goes.
 
 ### Desert, stone and rose
 
-One of the pleasures of revisiting CDE is discovering how much warmer its colours could be than those of contemporary desktop environments.
+CDE’s Style Manager let users change the colours of window frames, text areas, application backgrounds and the Front Panel. The [CDE User's Guide](https://docs.oracle.com/cd/E19455-01/806-1360/6jalch32a/index.html) explains how the display configuration limited the number of colours available.
 
-The original Style Manager allowed users to select and modify colour palettes. Colours were assigned to particular parts of the desktop, including active and inactive window frames, text areas, application backgrounds, workspace selectors and the Front Panel.
-
-The [CDE User's Guide](https://docs.oracle.com/cd/E19455-01/806-1360/6jalch32a/index.html) explains how these assignments worked and how the number of available colours could depend on display configuration.
-
-Our interpretation uses a muted combination of blue-grey, desert sand, stone, dusty rose and teal.
-
-It is inspired by the configurable palettes associated with HP-UX CDE rather than a reproduction of one particular historical palette.
-
-The colours have distinct responsibilities. Teal establishes window hierarchy, sand provides working surfaces, rose identifies selected controls and secondary headings, and the blue-grey backdrop separates the desktop from its applications.
+For these specimens we chose a blue-grey desktop and sand-coloured window frames. Dusty rose picks out section headings and pressed selectors. The pale stone background of the chart reappears behind the text in the document reader.
 
 ### Typography
 
-CDE's typography belongs to an environment designed to accommodate several simultaneous tools.
+A 13-pixel window title leaves room for the name of the application and the document or tool inside it. The Daily gives the article itself more space, setting the text at 15 pixels with extra leading.
 
-Labels, menu entries and window titles are relatively compact. Large display lettering is unusual outside applications that have a particular reason to use it.
-
-The Interfaces specimens use restrained Helvetica-like lettering for controls and labels, with monospaced figures where numerical alignment is useful.
-
-The intention is to reproduce the economy and rhythm of workstation typography without claiming to reproduce its original X bitmap fonts exactly.
+We use Arimo for titles, labels and prose. Cousine gives each digit the same width in readings, dates and chart scales. Both are scalable substitutes for the bitmap lettering of the period.
 
 ### Iconography
 
-CDE icons often represent recognisable objects: a folder, a printer, a clock, a calendar or a wastebasket.
-
-They are small illustrations with limited palettes and carefully controlled silhouettes. Shading helps distinguish their constituent parts.
-
-The Front Panel gives these objects a permanent place on the desktop.
-
-The icons should remain connected to their corresponding actions or information. A printer icon is not simply an ornament that makes a page look older.
+The Front Panel has room for a clock face, a tear-off calendar and a row of small tools. In Pulse the clock and calendar show the time and date of the fictional sample. The rain cloud beside them doubles as a button. Press it to hide the contents of the Weather window, then press it again to bring them back.
 
 ## Interaction grammar {#interaction-grammar-4}
 
 ### Window management
 
-CDE windows provide controls for operations such as minimising, maximising and restoring their working areas.
+The CDE guide’s [diagram of a primary window](https://aresluna.org/ui-style-guides/OSF%20Motif%20and%20CDE/Common%20Desktop%20Environment%20Style%20Guide%20and%20Certification%20Checklist%20(1996).pdf#page=99) labels the resize handle, window menu and title-bar buttons. The [certification checklist](https://aresluna.org/ui-style-guides/OSF%20Motif%20and%20CDE/Common%20Desktop%20Environment%20Style%20Guide%20and%20Certification%20Checklist%20(1996).pdf#page=225) ties each of these details to an operation the window supports.
 
-The [diagram of a primary window](https://aresluna.org/ui-style-guides/OSF%20Motif%20and%20CDE/Common%20Desktop%20Environment%20Style%20Guide%20and%20Certification%20Checklist%20(1996).pdf#page=99) shows the placement of the window menu, resize handle and title-bar buttons. The [certification checklist](https://aresluna.org/ui-style-guides/OSF%20Motif%20and%20CDE/Common%20Desktop%20Environment%20Style%20Guide%20and%20Certification%20Checklist%20(1996).pdf#page=225) requires windows to request the decorations that correspond to the operations they support.
-
-This is worth preserving in a contemporary interpretation.
-
-A minimise button should minimise something. A maximisation control should change the available working area. Window furniture should not become a collection of decorative symbols.
+In the browser, minimising a window leaves its title bar in place. Maximising it gives it the full width of the desktop. The specimens have no resize handles because the browser sets the available width.
 
 ### Workspaces
 
-The standard CDE desktop offered four workspaces, initially named One, Two, Three and Four.
-
-The switches in the centre of the Front Panel allowed users to move between them. Applications in the other workspaces could continue running while their windows were out of sight.
-
-A user could reserve one workspace for development, another for documentation and another for communication.
-
-The [CDE desktop documentation](https://docs.oracle.com/cd/E19455-01/806-1360/basicskills-17/index.html) describes this organisation.
-
-The Pulse interpretation borrows the idea of moving between working contexts. Its workspace selectors provide different views of the same application rather than managing independent operating-system processes.
+The [CDE desktop guide](https://docs.oracle.com/cd/E19455-01/806-1360/basicskills-17/index.html) calls the four workspaces One, Two, Three and Four. Their switches sit in the centre of the Front Panel. In Pulse, One shows the overview. Two, Three and Four isolate Weather, Energy and Systems respectively. All four views share the same readings.
 
 ### Persistent controls
 
-The Front Panel remains available across workspaces.
-
-This makes it a useful place for actions that should not depend on which information is currently visible.
-
-In a browser-based application, the same principle can provide access to the principal instruments, restore hidden windows or reset the application.
-
-The Front Panel should not simply duplicate an ordinary website navigation bar. It belongs to the working environment.
+Select Week in Energy, then switch to Weather. The Energy tile is still on the Front Panel. Use it to bring the chart back into view. Week is still selected. Reset returns the chart to Today and restores the original window arrangement.
 
 ### Keyboard interaction
 
-CDE and Motif also placed considerable importance on keyboard navigation, focus and access to commands.
+The CDE guide describes how [keyboard focus](https://aresluna.org/ui-style-guides/OSF%20Motif%20and%20CDE/Common%20Desktop%20Environment%20Style%20Guide%20and%20Certification%20Checklist%20(1996).pdf#page=183) determines which component receives input and where menus should display [keyboard shortcuts](https://aresluna.org/ui-style-guides/OSF%20Motif%20and%20CDE/Common%20Desktop%20Environment%20Style%20Guide%20and%20Certification%20Checklist%20(1996).pdf#page=120).
 
-The CDE guide describes how [keyboard focus](https://aresluna.org/ui-style-guides/OSF%20Motif%20and%20CDE/Common%20Desktop%20Environment%20Style%20Guide%20and%20Certification%20Checklist%20(1996).pdf#page=183) determines which component receives input and how menus should display [keyboard shortcuts](https://aresluna.org/ui-style-guides/OSF%20Motif%20and%20CDE/Common%20Desktop%20Environment%20Style%20Guide%20and%20Certification%20Checklist%20(1996).pdf#page=120).
-
-A modern interpretation should preserve visible focus indicators and meaningful control order, while respecting the keyboard conventions of the browser in which it runs.
+In the specimens, press Tab to reach the menu button at the left of a title bar. Press Enter to open it. Escape closes the menu and returns focus to the button.
 
 ## Digital translation {#digital-translation-5}
 
 ### Pulse {#translation-pulse}
 
-[Pulse](../showroom/pulse-unix-workstation.html) is conceived as a small environmental monitoring application running inside a CDE-inspired desktop.
-
-Instead of presenting weather, electricity and household services as three contemporary dashboard cards, the revised design assigns them distinct working windows.
-
-The systems window presents network, heating and transport conditions. The weather window contains the temperature reading and its unit selector. The energy window provides the consumption display, period selector and chart.
-
-Each window has its own title, frame and working surface.
-
-Minimising an instrument hides its contents and leaves the title bar visible. Restoring it brings back the same readings and settings. Maximising a window gives its contents more room.
-
-The Front Panel provides access to the instruments and four workspace views: an overview, weather, energy and systems.
-
-The arrangement makes the distinction between application data and desktop operations explicit. Changing the temperature unit is an operation inside an instrument. Changing the visible workspace is an operation on the surrounding environment.
+[Pulse](../showroom/pulse-unix-workstation.html) puts the Systems window above Weather and Energy. Hide the travel notice and watch the Transit lamp. It stays red because the train is still late. Only the explanation disappears.
 
 ### The Daily {#translation-the-daily}
 
-[The Daily](../showroom/daily-unix-workstation.html) offers an opportunity to apply the conventions of a workstation document reader.
-
-The edition directory, article reader and saved stories can occupy related working areas. A persistent command surface provides access to the main reading operations.
-
-The article itself should remain relatively plain. Motif window decorations are useful for distinguishing the reader from its surrounding tools, but should not interfere with continuous reading.
-
-The objective is closer to an electronic publishing application running on a professional Unix workstation than a newspaper website decorated with retro buttons.
+[The Daily](../showroom/daily-unix-workstation.html) opens with a directory of stories beside a preview of the first match. Choose a headline to read the full article in the same window. The list stays in view, with a Save button beside each story. Show saved narrows the directory to your selection.
 
 ### Archive {#translation-archive}
 
-[Archive](../showroom/archive-unix-workstation.html) is particularly suited to the CDE approach.
-
-Searching, browsing results and inspecting a selected document are distinct activities that benefit from remaining available together.
-
-The file manager and document-oriented utilities of historical workstation environments provide useful references for this organisation.
-
-A search field can occupy a recessed command area, the collection can appear in a scrollable directory, and the selected record can occupy an inspector with its own heading and controls.
-
-Selecting another document should change the inspector without unnecessarily replacing the surrounding working context.
+In [Archive](../showroom/archive-unix-workstation.html), the inspector starts with a count of the matching records in each category. Select a title and the record takes the place of those counts. The query, sort order and results stay where they were. Close the record to see the breakdown again.
 
 ### Design System {#translation-design-system}
 
-The [Design System](../showroom/system-unix-workstation.html) should expose the component vocabulary underlying the desktop.
-
-Push buttons, toggle controls, menu entries, recessed input fields, list selections, scrollbars, progress indicators and dialogue boxes should share the same visual and behavioural principles.
-
-Particular attention should be paid to the differences between raised, pressed, selected, focused and disabled states.
-
-The component reference is an opportunity to explore Motif's visual semantics independently of the complete application.
+The [Design System](../showroom/system-unix-workstation.html) groups twelve examples into three windows. In the Navigation example, use Tab to move from Overview to Details. The outline moves to Details while Overview stays pressed. Press Space to change the selection.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
-CDE offers a particularly useful model for applications containing several related tools.
+On a wide screen you can read a document and scan the neighbouring titles for the next one. On a phone the directory sits above the inspector. Moving between the two takes more scrolling, and every window still needs room for its frame, title and controls.
 
-Persistent work areas reduce the need to reconstruct context after each operation. Explicit window titles help establish the purpose of individual surfaces. Consistent controls make behaviour more predictable across applications.
-
-These characteristics remain relevant to administration tools, scientific applications, document management systems, development environments and other specialised software.
-
-The substantial window furniture has a cost, however.
-
-Borders, title bars, scrollbars and control relief consume space. When every minor element receives its own frame, the resulting composition can become difficult to scan.
-
-The desktop metaphor also assumes a display large enough to accommodate several working areas. On a narrow screen, those areas may need to be stacked rather than displayed simultaneously.
-
-The browser-based specimens therefore adapt their layout to smaller screens while retaining the distinction between desktop controls and application controls.
-
-They do not run X11, Motif or HP-UX. Window movement, independent processes, session management and complete virtual desktops are outside the scope of this interpretation.
+The specimens run in a browser. They reproduce a few window operations, without running X11, Motif or HP-UX. You cannot drag windows between workspaces, run independent processes or save a desktop session.
 
 ## Do & do not {#practice-guidance}
 
@@ -255,12 +118,12 @@ They do not run X11, Motif or HP-UX. Window movement, independent processes, ses
 
 ## Related languages {#related-languages-9}
 
-- [Amiga Workbench](amiga.html) — another desktop environment with distinctive window furniture and a recognisable colour vocabulary. [Compare the two Archive implementations](../laboratory.html?app=archive&left=unix-workstation&right=amiga).
-- [Atari ST / GEM](atari-st.html) — compare the relatively flat geometry of GEM with the raised and recessed controls of Motif. [Compare the window controls](../laboratory.html?app=pulse&left=unix-workstation&right=atari-st).
-- [NeXTSTEP](nextstep.html) — another approach to the professional workstation, with a different relationship between application windows, persistent controls and inspectors. [Compare the record inspectors](../laboratory.html?app=archive&left=unix-workstation&right=nextstep).
-- [Terminal UI](terminal.html) — a complementary way of working with Unix systems, relying on textual commands and character-based information rather than graphical objects. [Compare the search controls](../laboratory.html?app=archive&left=unix-workstation&right=terminal).
-- [Xerox PARC / Star](xerox-star.html) — an earlier document-oriented approach to graphical computing. [Compare the organisation of Archive](../laboratory.html?app=archive&left=unix-workstation&right=xerox-star).
-- [Skeuomorphism](skeuo.html) — compare Motif's abstract relief effects with a more literal simulation of physical controls and materials. [Compare the period selectors](../laboratory.html?app=pulse&left=unix-workstation&right=skeuo).
+- [Amiga Workbench](amiga.html) — [Compare the window frames and title bars in Archive](../laboratory.html?app=archive&left=unix-workstation&right=amiga).
+- [Atari ST / GEM](atari-st.html) — [Compare GEM’s flat window controls with Motif’s bevels](../laboratory.html?app=pulse&left=unix-workstation&right=atari-st).
+- [NeXTSTEP](nextstep.html) — [Open a record and compare the two inspectors](../laboratory.html?app=archive&left=unix-workstation&right=nextstep).
+- [Terminal UI](terminal.html) — [Find the search field and follow the results](../laboratory.html?app=archive&left=unix-workstation&right=terminal).
+- [Xerox PARC / Star](xerox-star.html) — [Compare the placement of the directory and the open record](../laboratory.html?app=archive&left=unix-workstation&right=xerox-star).
+- [Skeuomorphism](skeuo.html) — [Switch from Today to Week and compare the pressed buttons](../laboratory.html?app=pulse&left=unix-workstation&right=skeuo).
 
 ## References & further reading {#references-amp-further-reading-10}
 
@@ -274,4 +137,4 @@ They do not run X11, Motif or HP-UX. Window movement, independent processes, ses
 - [Solaris Common Desktop Environment User's Guide — Customizing Screen Appearance](https://docs.oracle.com/cd/E19455-01/806-1360/6jalch32a/index.html) — colour palettes, fonts and desktop appearance.
 - [GUIdebook — Common Desktop Environment](https://archive.hillow.org/websites/guidebookgallery.org/guis/cde.html) — archived screenshots of the historical computing environment.
 
-<p class="note">The historical sources document the original desktop environment and its interface conventions. The software specimens, icons and colour palette presented here are contemporary interpretations created for Interfaces. They are not emulations or exact historical reconstructions.</p>
+<p class="note">Interfaces created the specimens, icons and palette for this study.</p>

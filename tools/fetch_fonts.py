@@ -56,6 +56,7 @@ FAMILIES = {
     'Figtree': 'wght@300..900',
     'Pixelify Sans': 'wght@400..700',
     'Arimo': 'wght@400;700',
+    'Cousine': 'wght@400;700',
     'Nunito Sans': 'opsz,wght@6..12,200..1000',
     'Nunito': 'wght@200..1000',
     'Lato': 'wght@400;700;900',

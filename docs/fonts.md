@@ -38,7 +38,7 @@ are covered by the unicode-range. Licenses, upstream URLs, font versions and fil
 | Xerox PARC / Star | IBM Plex Sans, IBM Plex Mono | IBM Plex Sans | — | IBM Plex Mono |
 | Classic Macintosh | Pixelify Sans, IBM Plex Sans | IBM Plex Sans | Pixelify Sans | — |
 | NeXTSTEP | Arimo, IBM Plex Mono | Arimo | — | IBM Plex Mono |
-| Unix Workstation Aesthetic | Arimo, IBM Plex Mono | Arimo | — | IBM Plex Mono |
+| Unix Workstation Aesthetic | Arimo, Cousine | Arimo | — | Cousine |
 | Early Web / Hypertext | browser serif, IBM Plex Mono | system | — | IBM Plex Mono |
 | Frutiger Aero | Segoe UI, Selawik | Selawik | Selawik | — |
 | Y2K Futurism | Michroma, Space Grotesk | Space Grotesk | Michroma | — |

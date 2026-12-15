@@ -44,6 +44,10 @@ Copyright 2020 The Bodoni Moda Project Authors (https://github.com/indestructibl
 
 Copyright 2015 The Cormorant Project Authors (github.com/CatharsisFonts/Cormorant)
 
+## cousine
+
+Copyright 2026 The Cousine Project Authors (https://github.com/googlefonts/cousine)
+
 ## dmsans
 
 Copyright 2014 The DM Sans Project Authors (https://github.com/googlefonts/dm-fonts)

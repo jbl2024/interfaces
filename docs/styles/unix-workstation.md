@@ -25,7 +25,7 @@ The supplied HP-UX / CDE study sets the desktop, sand, rose and teal tokens in `
 | `--fg` | `#262522` | Primary text and foreground |
 | `--focus` | `#253c55` | Keyboard focus ring colour |
 | `--font` | `'Arimo', Arial, Helvetica, sans-serif` | Body font stack |
-| `--font-mono` | `'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace` | Monospace stack |
+| `--font-mono` | `'Cousine', ui-monospace, Menlo, Consolas, monospace` | Monospace stack |
 | `--on-accent` | `#ffffff` | Text/icon colour on accent fills |
 | `--surface` | `#c3b4a8` | Panel / raised surface |
 
@@ -33,9 +33,11 @@ The supplied HP-UX / CDE study sets the desktop, sand, rose and teal tokens in `
 
 ## Typography
 
+Arimo sets 13px window titles and commands, 12px labels and 15px reading text. The Front Panel uses bold 11px labels, reduced to 10px on phones. Cousine sets technical fields, dates, chart scales and readings at regular and bold weights. Both are scalable substitutes for the proportions of the historic interface. The specimens do not ship HP or Adobe bitmap fonts.
+
 - **Body:** `--font` = `'Arimo', Arial, Helvetica, sans-serif`
 - **Display/headings:** `--font-display` = `None`
-- **Monospace:** `'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace`
+- **Monospace:** `'Cousine', ui-monospace, Menlo, Consolas, monospace`
 - Base sizes: desktop `14px/1.35`; individual reading surfaces retain style-specific measures (see `assets/specimen.css` / `assets/unix-workstation.css` `body` rules).
 - Faces are self-hosted WOFF2 (latin subset) under `assets/fonts/`, declared in `assets/fonts/fonts.css`; licences and provenance are in each family directory and `docs/fonts.md`. No font is fetched from the network at runtime.
 
@@ -104,16 +106,16 @@ Use the title bar to minimise or maximise a window. Its Front Panel tile restore
 
 | Do | Do not |
 | --- | --- |
-| Treat the desktop as a working environment containing distinct tools. | Arrange conventional dashboard cards on a nostalgic background. |
-| Establish a coherent hierarchy between active and inactive windows. | Give every title bar the same prominent accent colour. |
-| Use raised and recessed surfaces to communicate control states. | Apply identical bevels to interactive controls and passive information. |
-| Give the Front Panel meaningful, persistent functions. | Add a row of decorative workstation icons without corresponding behaviour. |
-| Keep window controls consistent with supported operations. | Display minimise or maximise controls that do nothing. |
-| Preserve compact, legible typography. | Introduce oversized promotional headings into the working area. |
-| Assign colours according to their functional roles. | Treat the historical palette as an arbitrary collection of accent colours. |
-| Keep document lists, commands and inspectors available where appropriate. | Replace an entire working context whenever a record changes. |
-| Adapt window arrangements to narrow screens. | Reproduce fixed historical screen dimensions at the expense of usability. |
-| Distinguish CDE, Motif, HP VUE and the X Window System. | Present several unrelated Unix graphical environments as a single historical style. |
+| Keep the query, results and inspector in separate windows. | Clear the search when the reader closes a record. |
+| Use frame colour to distinguish the active window. | Rely on frame colour alone to show which control has keyboard focus. |
+| Reverse the bevel on a pressed selector. | Make every label look like a button. |
+| Keep the Front Panel available in every workspace. | Make users switch workspaces to restore a window. |
+| Offer the same window operations in the menu and title bar. | Draw resize handles on a window with a fixed size. |
+| Use compact type for commands and more leading for articles. | Set a full article at the size of a menu label. |
+| Reserve a warning colour for the delayed service. | Turn off the warning lamp when someone hides the notice. |
+| Keep a record’s neighbours visible while the inspector is open. | Replace the directory with the selected record. |
+| Stack windows on narrow screens. | Shrink a full desktop until the labels are hard to read. |
+| Distinguish CDE, Motif, HP VUE and the X Window System. | Attribute every Unix desktop convention to CDE. |
 
 ## Application translations
 

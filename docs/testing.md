@@ -696,3 +696,7 @@ With JavaScript disabled in Chrome, checked all four 4:3 links, full image width
 ### Unix Workstation Aesthetic · 15 December 2026
 
 Chrome passed the application journeys and twelve standalone component checks. A targeted laboratory check paired Unix Workstation with Skeuomorphism and synchronised Fahrenheit. At 390, 768 and 1440px the four embedded apps fit the viewport width. Exercised workspace selection, maximise, minimise, restore, menus, Help and reset by keyboard. A Design System input retained its value across window changes and cleared on reset. Checked all four local monograph links, detail focus and modal dismissal at 390 and 1440px. Reviewed screenshots and the four canonical captures. Other browser engines and a full accessibility audit remain untested.
+
+### Unix Workstation typography · 15 December 2026
+
+Chrome loaded local regular and bold Arimo and Cousine on the four applications and the standalone Actions specimen. Checked the computed Pulse fonts on mobile and verified the Front Panel labels fit. Captured layouts at 390, 768 and 1440px, checked page and pane widths, and repeated window keyboard checks and the Unix Workstation smoke suite. The two Cousine WOFF2 name records match the upstream copyright and identify the Open Font License URL. Historical bitmap fidelity and other browser engines were not tested.

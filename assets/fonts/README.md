@@ -4,7 +4,7 @@ All files are latin-subset WOFF2 fetched from Google Fonts by `tools/fetch_fonts
 No font is loaded from the network at runtime; `assets/fonts/fonts.css` is linked only by
 specimen pages (`showroom/*.html`). Publication pages keep system fonts.
 
-Retrieved: 2026-12-08. Licenses verified against the `google/fonts` repository layout;
+Retrieved: 2026-12-08, except Cousine v31 (2026-12-15). Licenses verified against the `google/fonts` repository layout;
 the font version is the `vNN` segment of the gstatic URL. sha256 is truncated to 16 hex chars.
 
 | Family | License | Version | Files (sha256[:16], bytes) | Upstream |
@@ -30,6 +30,7 @@ the font version is the `vNN` segment of the gstatic URL. sha256 is truncated to
 | Figtree | SIL Open Font License 1.1 | figtree | figtree/figtree-var.woff2 `8330490a01c60c19` 20184B w300 900 | https://fonts.google.com/specimen/Figtree |
 | Pixelify Sans | SIL Open Font License 1.1 | pixelifysans | pixelifysans/pixelifysans-var.woff2 `0f2216c1b7bf13b7` 12008B w400 700 | https://fonts.google.com/specimen/Pixelify+Sans |
 | Arimo | SIL Open Font License 1.1 | arimo | arimo/arimo-400.woff2 `f2dd3a54402a0ab9` 20204B w400, arimo/arimo-700.woff2 `f2dd3a54402a0ab9` 20204B w700 | https://fonts.google.com/specimen/Arimo |
+| Cousine | SIL Open Font License 1.1 | v31 | cousine/cousine-400.woff2 `239eb7721bf6ecda` 9420B w400, cousine/cousine-700.woff2 `13cf61f6bd507000` 9428B w700 | https://fonts.google.com/specimen/Cousine |
 | Nunito Sans | SIL Open Font License 1.1 | nunitosans | nunitosans/nunitosans-var.woff2 `ba40dacf915737fd` 49612B w200 1000 | https://fonts.google.com/specimen/Nunito+Sans |
 | Nunito | SIL Open Font License 1.1 | nunito | nunito/nunito-var.woff2 `20fc9b6fc618e7c3` 39152B w200 1000 | https://fonts.google.com/specimen/Nunito |
 | Lato | SIL Open Font License 1.1 | lato | lato/lato-400.woff2 `d4ae5188a65370ec` 13980B w400, lato/lato-700.woff2 `7a7ce1a34f3e9944` 14168B w700, lato/lato-900.woff2 `bd9a6192274f8f2f` 13724B w900 | https://fonts.google.com/specimen/Lato |
