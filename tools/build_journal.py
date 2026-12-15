@@ -123,7 +123,7 @@ def render_page(root, template, slug, props, body):
         category=escape(props['category']),
         published=published,
         date_label=f'{date.day} {MONTHS[date.month-1]} {date.year}',
-        slug=slug, filename=Path(url).name,
+        slug=slug,
         hero=hero, body=body_html)
     # Only the rendered essay body, without template navigation or link targets.
     # Keep punctuation adjacent to linked and emphasised words in excerpts.

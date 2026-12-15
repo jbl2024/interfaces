@@ -54,9 +54,9 @@ The body is Markdown prose (headings, paragraphs, lists, links); figures, compar
 
 After adding or editing an essay, run `make homepage`. It runs `make generate` to rebuild `dist/index.html`, the essay pages, Journal index and search catalogue. The homepage shows the two most recent essays by `published` date, with slugs in alphabetical order for ties. Essays without a hero image get a text link and summary. While `make serve` is running, the preview updates automatically.
 
-Run `uv run --locked python tools/make_sitemap.py` after the build so the sitemap uses dates from `dist/`. Commit the source, `assets/catalog.js` and sitemap changes. Generated pages stay in `dist/`.
+Run `make generate` to rebuild the sitemap with the publication. Commit the source, `assets/catalog.js` and sitemap changes. Generated pages stay in `dist/`.
 
-`legacy` creates a refresh alias with a complete static article fallback, `noindex,follow` and a relative canonical link. Aliases are excluded from the sitemap and catalogue. Keep old route files so bookmarks continue to open the article on the hosted site. Keep image provenance beside the article assets, and record licences. The two newest essays are promoted on the homepage automatically. Keep the editorial shell unchanged.
+`legacy` creates a refresh alias with a complete static article fallback, `noindex,follow` and an absolute canonical link to the dated page. Aliases are excluded from the sitemap and catalogue. Keep old route files so bookmarks continue to open the article on the hosted site. Keep image provenance beside the article assets, and record licences. The two newest essays are promoted on the homepage automatically. Keep the editorial shell unchanged.
 
 ## Export an essay for Substack (dev-only, local files only)
 

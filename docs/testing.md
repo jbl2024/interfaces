@@ -700,3 +700,7 @@ Chrome passed the application journeys and twelve standalone component checks. A
 ### Unix Workstation typography · 15 December 2026
 
 Chrome loaded local regular and bold Arimo and Cousine on the four applications and the standalone Actions specimen. Checked the computed Pulse fonts on mobile and verified the Front Panel labels fit. Captured layouts at 390, 768 and 1440px, checked page and pane widths, and repeated window keyboard checks and the Unix Workstation smoke suite. The two Cousine WOFF2 name records match the upstream copyright and identify the Open Font License URL. Historical bitmap fidelity and other browser engines were not tested.
+
+### Search metadata, 15 December 2026
+
+`make generate` and `make test` passed (83 tests). Chrome passed journeys A–E at 1440 and 390 px, including blocked storage. With JavaScript disabled, checked canonical URLs, Open Graph descriptions and horizontal fit on the built homepage, Unix Workstation, the Dark Mode essay and Space Age Pulse at both widths. The last check exposed an oversized static preview. Constraining the fallback image to its container resolved it on retest. Search engine indexing and live rich results remain unverified.

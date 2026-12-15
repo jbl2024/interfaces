@@ -27,7 +27,7 @@ def all_pages():
 def editorial_pages():
     """Root shells plus generated styles/ and journal/ pages (no showroom)."""
     pages = {p.relative_to(ROOT).as_posix(): p.read_text() for p in ROOT.glob('*.html')}
-    pages.update({k: v for k, v in OUTPUTS.items() if k.endswith('.html')})
+    pages.update({k: v for k, v in OUTPUTS.items() if k.endswith('.html') and not k.startswith('showroom/')})
     return pages
 
 

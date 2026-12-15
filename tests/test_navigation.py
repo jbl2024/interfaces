@@ -183,14 +183,14 @@ class NavigationContractTests(unittest.TestCase):
         home = header(OUTPUTS['index.html'])
         self.assertIn(f'{len(STYLE_IDS)} design languages', home)
         for route, src in OUTPUTS.items():
-            if route.endswith('.html'):
+            if route.endswith('.html') and not route.startswith('showroom/'):
                 self.assertEqual(header(src), home, route)
 
     def test_shared_navigation(self):
         destinations = ['index.html', 'styles.html', 'showroom.html',
                         'laboratory.html', 'journal.html', 'search.html']
         for route, src in OUTPUTS.items():
-            if not route.endswith('.html'):
+            if not route.endswith('.html') or route.startswith('showroom/'):
                 continue
             with self.subTest(route=route):
                 menus = re.findall(r'<nav class="nav" aria-label="Primary navigation">(.*?)</nav>', src, re.S)

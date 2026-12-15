@@ -95,7 +95,8 @@ def make_buildable_root(temp):
                  'assets/site.css', 'assets/favicon.svg', 'assets/site.js', 'assets/routes.js',
                  'assets/study-profiles.js', 'assets/search.js', 'assets/search-index.js',
                  'content/catalog.json', 'assets/navigation.css', 'assets/home.css',
-                 'assets/journal-index.css', 'assets/fonts/fonts.css']:
+                 'assets/journal-index.css', 'assets/fonts/fonts.css', 'assets/swiss.svg',
+                 'assets/fonts/inter/inter-var.woff2', 'assets/fonts/archivo/archivo-var.woff2']:
         dest = root / name
         dest.parent.mkdir(parents=True, exist_ok=True)
         src = style.ROOT / name
@@ -139,6 +140,9 @@ def make_buildable_root(temp):
             (style.ROOT / 'assets/previews' / f'{app}-swiss.png').read_bytes())
         (root / f'showroom/{app}-swiss.html').write_bytes((style.ROOT / f'showroom/{app}-swiss.html').read_bytes())
     (root / 'showroom/component-swiss.html').write_bytes((style.ROOT / 'showroom/component-swiss.html').read_bytes())
+    # The miniature catalogue has only one style, including in fallback navigation.
+    for page in (root / 'showroom').glob('*.html'):
+        page.write_text(re.sub(r'-(editorial|windows31)\.html', '-swiss.html', page.read_text()))
     # committed snapshots consistent with the miniature sources (as make generate would write)
     build_site.build(root, update=True)
     return root

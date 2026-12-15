@@ -235,3 +235,7 @@ Search URLs use `q`, `type` (style, application, design-system, article), `sort`
 ## Monograph metadata navigation
 
 The classification, family and individual collection values link to the catalogue using `kind`, `family` and `collection`. The Classification select in Advanced filters takes its options from catalogue metadata. Catalogue filtering requires JavaScript. Without it, readers can still browse the complete catalogue. Period / inspiration links to the static `timeline.html#style-<id>` row. Revision is informational. The separate back link retains the original browsing context.
+
+## Search metadata
+
+During the static build, `tools/build_metadata.py` sets absolute production canonical URLs and social preview metadata. Navigation remains relative. The homepage identifies the WebSite and editorial pages describe each Article in JSON-LD. The sitemap uses the same canonical URLs and only includes modification dates backed by editorial metadata. Internal search, isolated component demos, legacy aliases and the error page stay out of the index. Full Design System pages remain discoverable.

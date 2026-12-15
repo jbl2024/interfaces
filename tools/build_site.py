@@ -14,10 +14,12 @@ import markdown
 
 try:
     import build_feeds
+    import build_metadata
     import build_journal
     import build_specimens
 except ImportError:
     from tools import build_feeds
+    from tools import build_metadata
     from tools import build_journal
     from tools import build_specimens
 
@@ -27,8 +29,8 @@ PUBLIC_DIRS = ('assets', 'docs', 'showroom')
 # site is served from dist/ by Docker/nginx. The catalogue and the specimen
 # snapshots assembled from src/ (tools/build_specimens.py) are committed at the
 # repo root so a fresh checkout opens standalone specimens without a build.
-COMMITTED_OUTPUTS = ('assets/catalog.js',)
-PUBLIC_FILES = ('README.md', 'AGENTS.md', 'LICENSE.txt', 'robots.txt', 'sitemap.xml')
+COMMITTED_OUTPUTS = ('assets/catalog.js', 'sitemap.xml')
+PUBLIC_FILES = ('README.md', 'AGENTS.md', 'LICENSE.txt', 'robots.txt',)
 # Hand-maintained publication stylesheets (not specimen snapshots).
 PUBLICATION_CSS = frozenset({'site', 'navigation', 'home', 'journal-index', 'search'})
 DIMENSIONS = {
@@ -153,6 +155,7 @@ def render(root, templates, meta, source, apps, number):
     day = date.fromisoformat(meta['revision'])
     return templates['monograph'].substitute(
         fields, number=f'{number:02}',
+        description=escape(f"{meta['name']} — {meta['cardDescription']} Explore the history, design principles and working specimens."),
         family_query=quote_plus(meta['family']), kind_query=quote_plus(meta['kind']),
         collections=', '.join(
             f'<a href="../styles.html?collection={quote_plus(name)}">{escape(name)}</a>'
@@ -246,28 +249,32 @@ def generate(root=ROOT):
             outputs[path.name] = path.read_text()
     if 'index.html' in outputs:
         outputs['index.html'] = outputs['index.html'].replace('{{style_count}}', str(len(order)))
+    articles = {item['url'].removeprefix(build_feeds.BASE): item for item in style_items}
+    articles.update({entry['url']: entry for entry in journal_search})
     for route, page in outputs.items():
         if '<!-- publication-header -->' in page:
             header = render_header(templates['navigation'], route, len(order),
                                    len(order) * (len(data['apps']) - 1))
             page = page.replace('<!-- publication-header -->', header)
-            if route != '404.html' and '<meta name="journal-alias"' not in page:
-                url = 'https://interfaces.apps.jbl2024.com/' + route
-                title = re.search(r'<title>(.*?)</title>', page)
-                tags = [f'<meta property="og:url" content="{url}">',
-                        f'<meta property="og:title" content="{escape(plain(title[1]))}">',
-                        '<meta property="og:type" content="website">']
-                tags.append(build_feeds.discovery(route, feeds))
-                if 'rel="canonical"' not in page:
-                    tags.append(f'<link rel="canonical" href="{url}">')
+            alias = re.search(r'<meta name="journal-alias" content="([^"]+)">', page)
+            if alias:
+                target = build_feeds.BASE + 'journal/' + alias[1]
+                page = page.replace('</head>', f'<link rel="canonical" href="{target}"></head>', 1)
+            elif route != '404.html':
+                entry = articles.get(route)
+                image = entry.get('thumbnail') if entry else None
                 if route.startswith('styles/'):
-                    key = Path(route).stem
-                    tags.append(f'<meta property="og:image" content="https://interfaces.apps.jbl2024.com/assets/previews/pulse-{key}.png">')
-                page = page.replace('</head>', '\n'.join(tags) + '\n</head>', 1)
+                    image = f'assets/previews/pulse-{Path(route).stem}.png'
+                elif route == 'index.html':
+                    image = 'assets/previews/pulse-atompunk.png'
+                page = build_metadata.add_metadata(page, route, article=entry, image=image)
+                page = page.replace('</head>', build_feeds.discovery(route, feeds) + '\n</head>', 1)
             prefix = '../' if '/' in route else ''
             subscriptions = (f' · <a href="{prefix}feeds.html">Feeds</a> · '
                              f'<a href="{prefix}feed.xml">RSS</a> · <a href="{prefix}atom.xml">Atom</a>')
             outputs[route] = page.replace('</span></footer>', subscriptions + '</span></footer>')
+    outputs.update(build_metadata.specimen_pages(root, data['styles'], data['apps']))
+    outputs['sitemap.xml'] = build_metadata.sitemap(outputs)
     outputs.update(feeds)
     data['search'] = search + journal_search + data['search']
     require(len({row['url'] for row in data['search']}) == len(data['search']),
