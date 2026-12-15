@@ -1,200 +1,100 @@
-The future once came in moulded plastic. Televisions resembled astronauts' helmets, chairs became spherical rooms and Italian designers imagined apartments in which furniture and appliances would merge into a single domestic system.
+The future once came in moulded plastic. Televisions resembled astronauts’ helmets, chairs became spherical rooms and Italian designers drew up plans for entire flats furnished with a handful of machines.
 
-Space Age Modernism explores what software might look like if it had emerged from that particular moment in industrial design.
+What might a household computer have looked like in 1970? We imagined a manufacturer building one for the same living room as a Brionvega television.
 
 ## Origins & context {#origins-context-1}
 
-The launch of Sputnik in 1957, [Yuri Gagarin](https://en.wikipedia.org/wiki/Yuri_Gagarin)'s orbital flight in 1961 and the Apollo programme changed the public imagination of technology. Space travel became a subject for fashion designers, architects, furniture manufacturers and advertising agencies.
+The Soviet Union launched Sputnik in 1957. Four years later [Yuri Gagarin](https://en.wikipedia.org/wiki/Yuri_Gagarin) orbited the Earth. By the time the Apollo astronauts reached the Moon, the silhouettes of space travel had found their way into clothes, furniture and electrical goods.
 
-But the objects that entered people's homes owed as much to developments in manufacturing as they did to rockets and satellites.
-
-Moulded plastics, fibreglass, polyurethane foam and synthetic fabrics allowed designers to reconsider the construction of everyday objects. A chair no longer needed to resemble an assembly of wooden legs, a seat and a backrest. A television no longer needed to be a piece of wooden furniture with a screen fitted into it.
-
-The [Victoria and Albert Museum's collection of Space Age chairs](https://www.vam.ac.uk/articles/space-age-chairs) illustrates how these materials opened up new possibilities for furniture and domestic life.
-
-Space Age design was never a unified movement with a single manifesto. It encompassed several overlapping tendencies in industrial design, architecture, popular culture and speculative thinking, particularly during the 1960s and early 1970s.
+New materials gave furniture designers a way to make those curves. A furniture maker could mould a seat, back and arms in a single fibreglass shell, line it with polyurethane foam and cover the foam in synthetic fabric. The [Victoria and Albert Museum's collection of Space Age chairs](https://www.vam.ac.uk/articles/space-age-chairs) shows the range of shapes they produced in the 1960s and early 1970s.
 
 ### Eero Aarnio and the inhabited sphere
 
-[Eero Aarnio](https://en.wikipedia.org/wiki/Eero_Aarnio) designed the [Ball Chair](https://www.aarniooriginals.com/products/ball-chair) in 1963 and presented it at the Cologne Furniture Fair in 1966.
-
-The chair is essentially a sphere with part of its surface removed. Its fibreglass shell surrounds the occupant, creating a small interior within a larger room.
-
-Look at the relationship between its exterior and interior. The outside establishes the identity of the object. The opening explains how to use it. The upholstery introduces another material, often another colour, precisely where the person encounters the chair.
-
-This distinction between enclosure and functional interior is particularly useful when designing an interface.
+[Eero Aarnio](https://en.wikipedia.org/wiki/Eero_Aarnio) designed the [Ball Chair](https://www.aarniooriginals.com/products/ball-chair) in 1963 and presented it at the Cologne Furniture Fair in 1966. Seen from behind, it gives little away. Walk round to the front and a wide opening reveals an upholstered seat. Once you sit down, the shell curves around your head. You have a small room of your own.
 
 ### Marco Zanuso, Richard Sapper and the domestic appliance
 
-The [Brionvega Algol 11](https://www.cooperhewitt.org/2017/03/06/algol-11-before-apollo-11-sapper-and-zanusos-tv-set-for-brionvega/), designed by [Marco Zanuso](https://en.wikipedia.org/wiki/Marco_Zanuso) and [Richard Sapper](https://en.wikipedia.org/wiki/Richard_Sapper) in 1964, is perhaps a more useful reference for software than the Ball Chair.
+The [Brionvega Algol 11](https://www.cooperhewitt.org/2017/03/06/algol-11-before-apollo-11-sapper-and-zanusos-tv-set-for-brionvega/), designed by [Marco Zanuso](https://en.wikipedia.org/wiki/Marco_Zanuso) and [Richard Sapper](https://en.wikipedia.org/wiki/Richard_Sapper) in 1964, stood on short feet that tilted its screen upwards. Its buttons sat in the surface of the coloured plastic case. Pull up the handle and you could carry the whole set to another room.
 
-Its coloured plastic housing, inclined screen and integrated controls gave a portable television a very different identity from the furniture-like receivers of the previous decade.
+Portability extended to the aerials. One folded down and the other came off. Inside, the designers arranged the components so a repairer could reach them easily.
 
-The unusual silhouette was accompanied by practical considerations: portability, accessible internal components and a retractable carrying handle. Advances in electronic miniaturisation made the compact construction possible.
-
-A few years later, the Japanese manufacturer JVC produced the [Videosphere](https://collection.powerhouse.com.au/object/11192), a small television housed in a spherical plastic enclosure. The set could rest on a cradle or hang from a chain.
-
-Both objects suggest that the identity of an electronic device can emerge from its enclosure and the relationship between its display and controls.
+JVC went a step further. Its spherical [Videosphere](https://collection.powerhouse.com.au/object/11192) could sit in a cradle or hang from the ceiling on a chain.
 
 ### Joe Colombo and the integrated home
 
-[Joe Colombo](https://en.wikipedia.org/wiki/Joe_Colombo_(designer)) extended these ideas beyond individual objects.
+[Joe Colombo](https://en.wikipedia.org/wiki/Joe_Colombo_(designer)) spent the last years of his life working out how much of a home he could fit into a single piece of equipment. The [Vitra Design Museum's retrospective on Colombo](https://www.design-museum.de/en/exhibitions/detailpages/joe-colombo.html) traces the experiment through three interiors, from Visiona 1 in 1969 to his own flat in 1970 and the Total Furnishing Unit in 1971.
 
-His Visiona 1 installation of 1969, his own apartment of 1970 and the Total Furnishing Unit of 1971 explored domestic environments in which several functions could be accommodated within integrated structures.
-
-The [Vitra Design Museum's retrospective on Colombo](https://www.design-museum.de/en/exhibitions/detailpages/joe-colombo.html) documents this progression from individual furniture pieces towards comprehensive environments for everyday living.
-
-His work is particularly relevant to the idea of a domestic information console. Weather, electricity and household services need not appear as three unrelated instruments. They can belong to a single object designed around a person's daily activities.
+In Pulse we borrowed that idea on a smaller scale. A thermometer, an electricity meter and a bank of service lights share one moulded case.
 
 ### Verner Panton and the continuous interior
 
-In Visiona 2, presented in 1970, [Verner Panton](https://en.wikipedia.org/wiki/Verner_Panton) explored an interior in which conventional distinctions between furniture, walls and floor became less pronounced.
+For Visiona 2 in 1970, [Verner Panton](https://en.wikipedia.org/wiki/Verner_Panton) built a windowless room on the main deck of the *Loreley*. In photographs of his *Phantasy Landscape*, it is hard to say where the floor ends and a seat begins. The upholstery seems to run up the walls and across the ceiling.
 
-Curved upholstered forms and intense colours created an environment that could be inhabited in several ways, without the usual arrangement of individual chairs and tables.
-
-The [Visiona exhibitions](https://www.design-museum.de/en/exhibitions/detailpages/visiona.html) offer an interesting contrast with contemporary interface design, which often divides information into interchangeable rectangular containers.
-
-Panton's work suggests another possibility: an environment whose individual functions remain recognisable without losing their relationship to the whole.
+The Vitra Design Museum’s account of the [Visiona exhibitions](https://www.design-museum.de/en/exhibitions/detailpages/visiona.html) records a detail the photographs leave out. Panton gave the spaces their own sounds, among them owls, bees and breaking waves.
 
 ### Space Age design and science fiction
 
-The exchange between industrial design and cinema worked in both directions.
-
-Designers borrowed imagery from imagined spacecraft and future societies. Filmmakers, in turn, furnished their imagined worlds with existing contemporary objects.
-
-[Olivier Mourgue](https://en.wikipedia.org/wiki/Olivier_Mourgue)'s Djinn seating appeared in [Stanley Kubrick](https://en.wikipedia.org/wiki/Stanley_Kubrick)'s *2001: A Space Odyssey* in 1968. A viewer could encounter an apparently futuristic interior on screen and then discover that some of its furniture already existed.
-
-The [Vitra Design Museum's Science Fiction Design exhibition](https://www.design-museum.de/en/exhibitions/detailpages/science-fiction-design.html) explores this relationship between speculative fiction and manufactured objects.
-
-It is this domestic version of the future, rather than the visual language of aerospace control rooms, that informs the Interfaces interpretation.
+The Djinn seats that [Olivier Mourgue](https://en.wikipedia.org/wiki/Olivier_Mourgue) designed were already in production when they appeared in [Stanley Kubrick](https://en.wikipedia.org/wiki/Stanley_Kubrick)’s *2001: A Space Odyssey* in 1968. The [Vitra Design Museum's Science Fiction Design exhibition](https://www.design-museum.de/en/exhibitions/detailpages/science-fiction-design.html) follows this traffic between film sets and showrooms.
 
 ## Philosophy {#philosophy-2}
 
-What would happen if a personal computer application were designed as a domestic appliance in 1970?
+Start with the electricity meter. If you had to cut a hole in the case for its display, how wide would you make it? Where would you put the switch that changes the period?
 
-The distinction matters because an appliance generally has a more deliberate relationship between its form and its purpose than a general-purpose computer screen.
-
-A display sits within a housing. A control belongs beside the function it operates. Different materials help distinguish surfaces that are touched from surfaces that are read.
-
-Space Age Modernism applies these relationships to software.
-
-The enclosure establishes the identity of the application. Individual functions occupy sculptural recesses within that enclosure. Colour, curvature and material changes help distinguish instruments without requiring every part of the interface to become a separate card.
-
-The application should retain some of the playfulness of the historical objects. A domestic instrument need not resemble laboratory equipment to be taken seriously.
+A manufacturer has to settle those questions before making the mould. We kept the same constraint in the software. Switch from Today to Week and the figures change inside the glass. Your finger can stay on the switch while you compare the two readings.
 
 ## Visual grammar {#visual-grammar-3}
 
 ### Continuous enclosures
 
-The outer surface should suggest a single moulded object.
-
-Large radii, continuous curves and carefully placed seams establish the silhouette. Smaller functional elements are recessed into this surface rather than appearing as independent floating panels.
-
-The enclosure may be visually expressive, but its interior must still accommodate ordinary rectangular information.
+Follow the fine seam just inside the rim of the ivory case. It runs past both instruments and under the service lights. The three openings differ in shape, but you can trace the seam all the way round without lifting a finger.
 
 ### Synthetic materials
 
-The material vocabulary draws on the consumer electronics and furniture of the period:
-
-- Glossy moulded plastic.
-- Fibreglass-like shells.
-- Smoked display glass.
-- Polished metal trim.
-- Recessed switches and indicator lamps.
-
-Gradients, reflections and shadows can help explain the construction of an object. They should suggest the same lighting conditions across the entire interface.
+On the weather dial, a narrow band of chrome catches a sharp highlight. The orange plastic beside it carries a much broader patch of light. On the electricity meter, a faint reflection crosses the top of the smoked glass, clear of the figures below.
 
 ### Colour
 
-Ivory provides a continuous structural surface. Tangerine gives the temperature capsule a distinct identity. Dark smoked glass separates the electricity display from the surrounding enclosure.
-
-Amber readings and illuminated indicators introduce colour within the instruments themselves.
-
-Colour is also functional. An amber warning lamp remains distinguishable from a green operational indicator.
+Tangerine makes the weather dial easy to pick out from across the room. Up close, the small differences matter more. Two green lamps mark the services operating normally. An amber lamp picks out the delay, and the label beside it tells you how long you can expect to wait.
 
 ### Geometry
 
-Circles and spheres are particularly effective at drawing attention to individual readings.
-
-A temperature can occupy a circular instrument face. An electricity chart, a newspaper article or a list of documents needs a more practical shape.
-
-The interest lies in the relationship between the sculptural exterior and the readable interior.
+The circle fits a temperature and a small drawing of a rain cloud. Try fitting twelve bars inside the same circle. The first and last would have less room than the ones in the middle. The meter’s rectangular opening gives every interval the same height to work with.
 
 ### Typography
 
-Extended geometric lettering is suitable for the product identity, model designation and prominent readings.
-
-Smaller labels should use restrained, legible typography resembling the markings found on manufactured appliances.
-
-Typography need not announce the futuristic character of the interface at every opportunity. The object itself should do much of that work.
+The largest letters on the case spell out the product name. Inside the instruments the numbers take over. The units sit beside them in smaller type, like the markings on a meter face.
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Controls should appear to belong to the instrument they operate.
+The temperature selector sits just below the orange rim. Press °F and the dark half of the switch moves to the right as 12°C becomes 54°F. Both choices stay in view.
 
-Temperature units are selected directly below the weather capsule. The energy period selector sits beside the energy display. The transit notice is controlled from the service indicator strip.
-
-Recessed switches and visibly selected controls help communicate state. Their depth, colour and position should make the difference between an available action and a selected option immediately apparent.
-
-The physical metaphor has limits. A browser does not need to reproduce the resistance of a mechanical switch or require a visitor to turn a simulated dial simply because an original appliance had one.
-
-Similarly, extinguishing a warning lamp must not imply that an incident has been resolved when the visitor has merely dismissed its explanatory notice.
-
-The application should preserve the useful distinction between the condition of an instrument and the operation of its controls.
+The orange key beside Transit controls the notice. Press it and the line of text below the lamps disappears. The amber lamp stays on and the delay still reads 15 minutes.
 
 ## Digital translation {#digital-translation-5}
 
 ### Pulse {#translation-pulse}
 
-[Pulse](../showroom/pulse-space-age.html) is conceived as a domestic information console that might have been designed around 1970.
-
-Its continuous ivory enclosure accommodates two instruments with different geometries.
-
-The weather reading occupies a circular tangerine capsule, with the current temperature and weather conditions inside its recessed face and the unit selector just below.
-
-The electricity meter occupies a dark, rounded rectangular display. The chart retains a conventional quantitative scale, while the surrounding material and luminous readings give it the identity of an electronic appliance.
-
-A strip of service indicators connects the lower part of the enclosure. Network, heating and transport conditions remain visible without competing with the two principal readings.
-
-The result is closer to an integrated household product than a collection of instruments arranged on a dashboard.
+In [Pulse](../showroom/pulse-space-age.html), select Week beneath the electricity display. The horizontal labels change from clock times to the start and end of the sample. The highest reading, picked out in orange, moves from the tenth interval to the sixth.
 
 ### The Daily {#translation-the-daily}
 
-[The Daily](../showroom/daily-space-age.html) presents a different problem. A newspaper requires space for continuous text, illustrations and navigation between stories.
-
-The sculptural enclosure can establish the identity of a domestic reading terminal, while the reading surface itself remains rectangular and comparatively quiet.
-
-Story selectors and saved-article controls can inherit the material vocabulary of the console without imposing circular geometry on paragraphs.
+[The Daily](../showroom/daily-space-age.html) puts the lead headline in amber behind smoked glass. The other headlines sit on the ivory surface beside it. Open one of them and the reading screen takes up the width of the cabinet. *Back to edition* brings back the two columns.
 
 ### Archive {#translation-archive}
 
-[Archive](../showroom/archive-space-age.html) lends itself to the idea of a domestic information terminal.
-
-The search controls, directory and record inspector can occupy distinct recesses within a common housing. Their relationship should remain stable as the visitor selects different records.
-
-Here the enclosure provides continuity, while the internal organisation follows the requirements of searching and reading.
+The first thing the screen in [Archive](../showroom/archive-space-age.html) shows is a two-digit record count. Type *domestic* into Search and watch it fall from 06 to 01. Select the remaining title to see the catalogue entry in place of the count. Close the record and your query is still there.
 
 ### Design System {#translation-design-system}
 
-The [Design System](../showroom/system-space-age.html) should demonstrate how the same vocabulary extends to smaller objects: recessed selectors, illuminated indicators, input fields, dialogues and display surfaces.
-
-The components should appear as parts of the same family of manufactured products, even when their functions require different shapes.
+In the [Design System](../showroom/system-space-age.html), the glass serves as a numbered index. Choose Progress to find a straight slider set into a rounded recess. Move the slider and compare the length of the bar with the percentage printed below it.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
-Space Age Modernism gives software a distinctive identity without depending entirely on illustration or decorative ornament.
+The large orange ring makes the thermometer the easiest instrument to find and the hardest one to fit on a phone. In the narrow layout the meter moves below it. To compare the two readings you may have to scroll.
 
-The relationship between enclosure, display and control makes it particularly suitable for dashboards, domestic appliances, information terminals and other applications with a relatively stable set of functions.
+A long article poses a different problem. Every curve in the housing costs a few characters at the ends of lines. The Daily keeps the text well inside the corners and lets the case grow taller as the story runs on.
 
-Its principal limitation is spatial efficiency.
-
-A circular enclosure consumes considerable space around a rectangular reading area. Deep recesses, material transitions and large curved surfaces can reduce the amount of information visible at once.
-
-Long documents and complex tables require restraint. On smaller screens, the enclosure may need to become simpler while preserving the relationships between information and controls.
-
-There is also a historical limitation. The optimism associated with synthetic materials and mass-produced domestic objects reflected particular economic and cultural circumstances. Contemporary concerns about plastic consumption and sustainability complicate that optimism.
-
-These specimens explore the visual and functional ideas of the period rather than endorsing its entire vision of progress.
+The Algol 11’s designers made sure a repairer could get at the parts inside. That detail deserves as much attention today as the shape of the case. Keeping a television in use also keeps its moulded shell out of the waste stream.
 
 ## Do & do not {#practice-guidance}
 
@@ -202,11 +102,11 @@ These specimens explore the visual and functional ideas of the period rather tha
 
 ## Related languages {#related-languages-9}
 
-- [Atompunk](atompunk.html) — industrial instrumentation and the technological imagination of the atomic age. [Compare its mechanical assemblies with the moulded consumer objects of Space Age Modernism](../laboratory.html?app=pulse&left=space-age&right=atompunk).
-- [Giscardpunk](retro.html) — a more institutional vision of technological progress, expressed through French telematics, transport and infrastructure. [Compare the temperature displays](../laboratory.html?app=pulse&left=space-age&right=retro).
-- [Skeuomorphism](skeuo.html) — the simulation of familiar physical objects and materials. Space Age Modernism draws instead on a particular historical vocabulary of industrial design. [Compare the period switches](../laboratory.html?app=pulse&left=space-age&right=skeuo).
-- [Cassette Futurism](cassette.html) — electronic equipment organised around modular assemblies, mechanical controls and rectangular displays. [Compare the arrangement of the instruments](../laboratory.html?app=pulse&left=space-age&right=cassette).
-- [Clinical Futurism](clinical-futurism.html) — a quieter vision of technological advancement, with less emphasis on colourful consumer objects and expressive materials. [Compare the electricity charts](../laboratory.html?app=pulse&left=space-age&right=clinical-futurism).
+- [Atompunk](atompunk.html) — [Compare the fittings around the weather instruments](../laboratory.html?app=pulse&left=space-age&right=atompunk).
+- [Giscardpunk](retro.html) — [Compare the temperature displays](../laboratory.html?app=pulse&left=space-age&right=retro).
+- [Skeuomorphism](skeuo.html) — [Switch from Today to Week and watch the selectors](../laboratory.html?app=pulse&left=space-age&right=skeuo).
+- [Cassette Futurism](cassette.html) — [Compare the spacing between the instruments](../laboratory.html?app=pulse&left=space-age&right=cassette).
+- [Clinical Futurism](clinical-futurism.html) — [Find the peak on each electricity chart](../laboratory.html?app=pulse&left=space-age&right=clinical-futurism).
 
 ## References & further reading {#references-amp-further-reading-10}
 
@@ -221,4 +121,4 @@ These specimens explore the visual and functional ideas of the period rather tha
 
 **Wikipedia biographies** — [Eero Aarnio](https://en.wikipedia.org/wiki/Eero_Aarnio), [Joe Colombo](https://en.wikipedia.org/wiki/Joe_Colombo_(designer)), [Yuri Gagarin](https://en.wikipedia.org/wiki/Yuri_Gagarin), [Stanley Kubrick](https://en.wikipedia.org/wiki/Stanley_Kubrick), [Olivier Mourgue](https://en.wikipedia.org/wiki/Olivier_Mourgue), [Verner Panton](https://en.wikipedia.org/wiki/Verner_Panton), [Richard Sapper](https://en.wikipedia.org/wiki/Richard_Sapper), [Marco Zanuso](https://en.wikipedia.org/wiki/Marco_Zanuso).
 
-The historical references document the objects and design traditions discussed here. The software specimens are contemporary interpretations created for Interfaces; they do not reproduce an original Space Age computer interface.
+<p class="note">Model 70 is a fictional appliance designed for Interfaces.</p>

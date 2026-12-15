@@ -94,14 +94,14 @@ Circular framing cannot crop essential text at narrow widths. Native controls, v
 
 | Do | Do not |
 | --- | --- |
-| Treat the application as a coherent manufactured object. | Apply large border radii to an otherwise conventional dashboard. |
-| Use circular enclosures for individual readings. | Force paragraphs or structured data into circular shapes. |
-| Integrate controls beside their corresponding instruments. | Scatter unrelated controls across the enclosure. |
-| Use material changes to distinguish displays, controls and structural surfaces. | Add reflections and gradients without a consistent material logic. |
-| Preserve the expressive qualities of coloured plastic. | Reduce the entire aesthetic to white surfaces and orange accents. |
-| Keep status indicators functionally meaningful. | Use the same warning colour for normal and abnormal conditions. |
-| Adapt the enclosure to smaller screens. | Sacrifice readability to preserve a decorative silhouette. |
-| Draw from documented historical objects. | Present a contemporary software interpretation as an original historical interface. |
+| Carry the outer seam around the whole console. | Put a separate housing around every reading. |
+| Give a single figure the centre of a dial. | Fit the bars of a chart against a curved edge. |
+| Put the unit selector directly below the temperature. | Group unrelated switches together to fill a gap. |
+| Give polished metal a sharper highlight than plastic. | Let a reflection obscure a reading. |
+| Use the orange rim to draw attention to the thermometer. | Give every instrument the same bright surround. |
+| Keep the delay visible when the notice is hidden. | Use colour alone to distinguish a delay from normal service. |
+| Stack the instruments on small screens. | Shrink the type to keep the instruments side by side. |
+| Identify the historical objects that informed the design. | Describe Model 70 as a product sold in 1970. |
 
 ## Application translations
 

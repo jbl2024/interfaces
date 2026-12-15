@@ -34,36 +34,36 @@
   },
   "guidance": [
     [
-      "Treat the application as a coherent manufactured object.",
-      "Apply large border radii to an otherwise conventional dashboard."
+      "Carry the outer seam around the whole console.",
+      "Put a separate housing around every reading."
     ],
     [
-      "Use circular enclosures for individual readings.",
-      "Force paragraphs or structured data into circular shapes."
+      "Give a single figure the centre of a dial.",
+      "Fit the bars of a chart against a curved edge."
     ],
     [
-      "Integrate controls beside their corresponding instruments.",
-      "Scatter unrelated controls across the enclosure."
+      "Put the unit selector directly below the temperature.",
+      "Group unrelated switches together to fill a gap."
     ],
     [
-      "Use material changes to distinguish displays, controls and structural surfaces.",
-      "Add reflections and gradients without a consistent material logic."
+      "Give polished metal a sharper highlight than plastic.",
+      "Let a reflection obscure a reading."
     ],
     [
-      "Preserve the expressive qualities of coloured plastic.",
-      "Reduce the entire aesthetic to white surfaces and orange accents."
+      "Use the orange rim to draw attention to the thermometer.",
+      "Give every instrument the same bright surround."
     ],
     [
-      "Keep status indicators functionally meaningful.",
-      "Use the same warning colour for normal and abnormal conditions."
+      "Keep the delay visible when the notice is hidden.",
+      "Use colour alone to distinguish a delay from normal service."
     ],
     [
-      "Adapt the enclosure to smaller screens.",
-      "Sacrifice readability to preserve a decorative silhouette."
+      "Stack the instruments on small screens.",
+      "Shrink the type to keep the instruments side by side."
     ],
     [
-      "Draw from documented historical objects.",
-      "Present a contemporary software interpretation as an original historical interface."
+      "Identify the historical objects that informed the design.",
+      "Describe Model 70 as a product sold in 1970."
     ]
   ],
   "published": "2026-12-08",
