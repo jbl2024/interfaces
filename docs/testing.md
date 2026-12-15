@@ -692,3 +692,7 @@ Chrome passed the Space Age application journeys, resets, twelve standalone comp
 ### Monograph thumbnail crop · 15 December 2026
 
 With JavaScript disabled in Chrome, checked all four 4:3 links, full image width, top alignment and clipping on all 85 monographs at 390px and 1440px. Opened each Swiss specimen with Enter at both widths. Reviewed Swiss and Space Age screenshots at both sizes. Journeys A–E passed, including the new Memphis plate geometry checks. Other browser engines were not tested.
+
+### Unix Workstation Aesthetic · 15 December 2026
+
+Chrome passed the application journeys and twelve standalone component checks. A targeted laboratory check paired Unix Workstation with Skeuomorphism and synchronised Fahrenheit. At 390, 768 and 1440px the four embedded apps fit the viewport width. Exercised workspace selection, maximise, minimise, restore, menus, Help and reset by keyboard. A Design System input retained its value across window changes and cleared on reset. Checked all four local monograph links, detail focus and modal dismissal at 390 and 1440px. Reviewed screenshots and the four canonical captures. Other browser engines and a full accessibility audit remain untested.

@@ -4,7 +4,7 @@ Space Age Modernism explores what software might look like if it had emerged fro
 
 ## Origins & context {#origins-context-1}
 
-The launch of Sputnik in 1957, Yuri Gagarin's orbital flight in 1961 and the Apollo programme changed the public imagination of technology. Space travel became a subject for fashion designers, architects, furniture manufacturers and advertising agencies.
+The launch of Sputnik in 1957, [Yuri Gagarin](https://en.wikipedia.org/wiki/Yuri_Gagarin)'s orbital flight in 1961 and the Apollo programme changed the public imagination of technology. Space travel became a subject for fashion designers, architects, furniture manufacturers and advertising agencies.
 
 But the objects that entered people's homes owed as much to developments in manufacturing as they did to rockets and satellites.
 
@@ -16,7 +16,7 @@ Space Age design was never a unified movement with a single manifesto. It encomp
 
 ### Eero Aarnio and the inhabited sphere
 
-Eero Aarnio designed the [Ball Chair](https://www.aarniooriginals.com/products/ball-chair) in 1963 and presented it at the Cologne Furniture Fair in 1966.
+[Eero Aarnio](https://en.wikipedia.org/wiki/Eero_Aarnio) designed the [Ball Chair](https://www.aarniooriginals.com/products/ball-chair) in 1963 and presented it at the Cologne Furniture Fair in 1966.
 
 The chair is essentially a sphere with part of its surface removed. Its fibreglass shell surrounds the occupant, creating a small interior within a larger room.
 
@@ -26,7 +26,7 @@ This distinction between enclosure and functional interior is particularly usefu
 
 ### Marco Zanuso, Richard Sapper and the domestic appliance
 
-The [Brionvega Algol 11](https://www.cooperhewitt.org/2017/03/06/algol-11-before-apollo-11-sapper-and-zanusos-tv-set-for-brionvega/), designed by Marco Zanuso and Richard Sapper in 1964, is perhaps a more useful reference for software than the Ball Chair.
+The [Brionvega Algol 11](https://www.cooperhewitt.org/2017/03/06/algol-11-before-apollo-11-sapper-and-zanusos-tv-set-for-brionvega/), designed by [Marco Zanuso](https://en.wikipedia.org/wiki/Marco_Zanuso) and [Richard Sapper](https://en.wikipedia.org/wiki/Richard_Sapper) in 1964, is perhaps a more useful reference for software than the Ball Chair.
 
 Its coloured plastic housing, inclined screen and integrated controls gave a portable television a very different identity from the furniture-like receivers of the previous decade.
 
@@ -38,7 +38,7 @@ Both objects suggest that the identity of an electronic device can emerge from i
 
 ### Joe Colombo and the integrated home
 
-Joe Colombo extended these ideas beyond individual objects.
+[Joe Colombo](https://en.wikipedia.org/wiki/Joe_Colombo_(designer)) extended these ideas beyond individual objects.
 
 His Visiona 1 installation of 1969, his own apartment of 1970 and the Total Furnishing Unit of 1971 explored domestic environments in which several functions could be accommodated within integrated structures.
 
@@ -48,7 +48,7 @@ His work is particularly relevant to the idea of a domestic information console.
 
 ### Verner Panton and the continuous interior
 
-In Visiona 2, presented in 1970, Verner Panton explored an interior in which conventional distinctions between furniture, walls and floor became less pronounced.
+In Visiona 2, presented in 1970, [Verner Panton](https://en.wikipedia.org/wiki/Verner_Panton) explored an interior in which conventional distinctions between furniture, walls and floor became less pronounced.
 
 Curved upholstered forms and intense colours created an environment that could be inhabited in several ways, without the usual arrangement of individual chairs and tables.
 
@@ -62,7 +62,7 @@ The exchange between industrial design and cinema worked in both directions.
 
 Designers borrowed imagery from imagined spacecraft and future societies. Filmmakers, in turn, furnished their imagined worlds with existing contemporary objects.
 
-Olivier Mourgue's Djinn seating appeared in Stanley Kubrick's *2001: A Space Odyssey* in 1968. A viewer could encounter an apparently futuristic interior on screen and then discover that some of its furniture already existed.
+[Olivier Mourgue](https://en.wikipedia.org/wiki/Olivier_Mourgue)'s Djinn seating appeared in [Stanley Kubrick](https://en.wikipedia.org/wiki/Stanley_Kubrick)'s *2001: A Space Odyssey* in 1968. A viewer could encounter an apparently futuristic interior on screen and then discover that some of its furniture already existed.
 
 The [Vitra Design Museum's Science Fiction Design exhibition](https://www.design-museum.de/en/exhibitions/detailpages/science-fiction-design.html) explores this relationship between speculative fiction and manufactured objects.
 
@@ -218,5 +218,7 @@ These specimens explore the visual and functional ideas of the period rather tha
 - [Vitra Design Museum — Visiona](https://www.design-museum.de/en/exhibitions/detailpages/visiona.html)
 - [Vitra Design Museum — Verner Panton: Form, Colour, Space](https://www.design-museum.de/en/exhibitions/detailpages/verner-panton-form-colour-space.html)
 - [Vitra Design Museum — Science Fiction Design: From Space Age to Metaverse](https://www.design-museum.de/en/exhibitions/detailpages/science-fiction-design.html)
+
+**Wikipedia biographies** — [Eero Aarnio](https://en.wikipedia.org/wiki/Eero_Aarnio), [Joe Colombo](https://en.wikipedia.org/wiki/Joe_Colombo_(designer)), [Yuri Gagarin](https://en.wikipedia.org/wiki/Yuri_Gagarin), [Stanley Kubrick](https://en.wikipedia.org/wiki/Stanley_Kubrick), [Olivier Mourgue](https://en.wikipedia.org/wiki/Olivier_Mourgue), [Verner Panton](https://en.wikipedia.org/wiki/Verner_Panton), [Richard Sapper](https://en.wikipedia.org/wiki/Richard_Sapper), [Marco Zanuso](https://en.wikipedia.org/wiki/Marco_Zanuso).
 
 The historical references document the objects and design traditions discussed here. The software specimens are contemporary interpretations created for Interfaces; they do not reproduce an original Space Age computer interface.

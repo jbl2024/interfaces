@@ -3,51 +3,47 @@
 **Classification:** Interface paradigm · Reference tradition / contemporary interpretation
 **Family:** Digital archaeology · **Collections:** Forgotten Computers
 **Specimens:** `showroom/pulse-unix-workstation.html` · `showroom/daily-unix-workstation.html` · `showroom/archive-unix-workstation.html` · `showroom/system-unix-workstation.html` (all twelve component categories on one page) · `showroom/component-unix-workstation.html?component=<category>`
-**Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.unix-workstation`; canonical composition profile `workstation` (`assets/study-profiles.js`).
+**Styles:** `assets/specimen.css` + `assets/studies.css` + `assets/unix-workstation.css`, scoped to `body.unix-workstation`; canonical composition profile `workstation` (`assets/study-profiles.js`).
 
 ## Overview
 
 Dense technical workspaces inspired by historical Unix graphical environments.
 
-A contemporary software interpretation. Dense tools inhabit a workspace. Ochre window bars, dark teal surroundings and raised controls enclose technical panes.
+This interpretation of HP-UX and the Common Desktop Environment puts specialised tools in separate windows. The Front Panel keeps them within reach.
 
-A workstation organises several specialised tools in a shared environment. This interpretation uses a status strip and two technical panes, with a warmer title treatment separating them from the desktop. It is not a reproduction of one particular IRIX, Motif or CDE release.
+A workstation organises several specialised tools in a shared environment. This interpretation uses a status strip and two technical panes, with teal title bars separating them from the desktop. It is not a reproduction of one particular IRIX, Motif or CDE release.
 
 ## Design tokens
 
-Single source of truth: the custom-property block `.unix-workstation` in `assets/studies.css`. Components must consume these variables, not hardcoded values.
+The supplied HP-UX / CDE study sets the desktop, sand, rose and teal tokens in `src/styles/unix-workstation/style.css`. The dedicated sheet loads after the shared styles.
 
 | Token | Value | Role |
 |---|---|---|
-| `--accent` | `#74581d` | Accent: selection, primary actions, emphasis |
-| `--bg` | `#496a73` | Page background |
-| `--edge` | `#252d40` | Borders, rules, separators |
-| `--fg` | `#141b25` | Primary text and foreground |
-| `--focus` | `#e5c779` | Keyboard focus ring colour |
+| `--accent` | `#345e6b` | Accent: selection, primary actions, emphasis |
+| `--bg` | `#899ca9` | Page background |
+| `--edge` | `#514a44` | Borders, rules, separators |
+| `--fg` | `#262522` | Primary text and foreground |
+| `--focus` | `#253c55` | Keyboard focus ring colour |
 | `--font` | `'Arimo', Arial, Helvetica, sans-serif` | Body font stack |
 | `--font-mono` | `'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace` | Monospace stack |
 | `--on-accent` | `#ffffff` | Text/icon colour on accent fills |
-| `--surface` | `#b8b4ae` | Panel / raised surface |
+| `--surface` | `#c3b4a8` | Panel / raised surface |
 
-**Palette:** `#496a73`, `#141b25`, `#74581d`, `#b8b4ae`
+**Palette:** `#899ca9`, `#262522`, `#345e6b`, `#c3b4a8`
 
 ## Typography
 
 - **Body:** `--font` = `'Arimo', Arial, Helvetica, sans-serif`
 - **Display/headings:** `--font-display` = `None`
 - **Monospace:** `'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace`
-- Base sizes: finished specimens `16px/1.55`; individual reading surfaces retain style-specific measures (see `assets/specimen.css` / `assets/studies.css` `body` rules).
+- Base sizes: desktop `14px/1.35`; individual reading surfaces retain style-specific measures (see `assets/specimen.css` / `assets/unix-workstation.css` `body` rules).
 - Faces are self-hosted WOFF2 (latin subset) under `assets/fonts/`, declared in `assets/fonts/fonts.css`; licences and provenance are in each family directory and `docs/fonts.md`. No font is fetched from the network at runtime.
 
 ## Layout and composition
 
-**Collection finishing pass (8 December 2026):** Motif-like relief and warm window titles. The canonical finishing rules live in `assets/refinements.css`, linked after the existing specimen styles. The reference app has a working twelve-section index, numbered component headings and explicit reset. Shared fixture actions remain in `assets/apps.js`; the publication shell is unaffected.
+The dedicated renderer in `src/styles/unix-workstation/renderer.js` adapts the supplied Pulse windows and inline SVG artwork. The 1120px desktop places Systems above Weather and Energy. The two columns stack at 620px. The Design System groups twelve examples into three windows and stacks them at 940px.
 
-- Composition profile: `workstation` (entry `unix-workstation` in `assets/study-profiles.js`).
-- Base container: `.study .wrap` — `max-width:1180px;padding:clamp(16px,3vw,40px)` (mobile `padding:16px` under 520px).
-- No style-specific container override; use the base `.wrap`.
-- Composition and reference-module geometry are refined in the style’s named block in `assets/refinements.css`; keep its task hierarchy when extending it.
-- Finishing breakpoints: 1050px, 800px and 650px in `assets/refinements.css`; reference modules reflow to two columns and then one. Original application breakpoints remain in the base stylesheets. Narrow layouts preserve native controls and complete text.
+The Front Panel uses One for the overview and Two through Four for individual windows. Window menus expose the same actions as the title bars. Escape dismisses menus and help. The view and minimised windows stay local to the specimen. Shared actions synchronise readings, searches and selections. Reset also restores the initial window arrangement.
 
 ## Components
 
@@ -66,10 +62,10 @@ All specimens implement the same twelve component categories (shared markup in `
 - **Disclosure** (`accordion`)
 - **Search** (`search`)
 
-- Per-component styling lives in `assets/specimen.css` / `assets/studies.css` under the `.unix-workstation` scope.
+- Per-component styling lives in `assets/specimen.css` / `assets/unix-workstation.css` under the `.unix-workstation` scope.
 - Verify any component visually on the Design System page: `showroom/system-unix-workstation.html`.
 
-Use the same native control contracts as the other specimens: labelled inputs, explicit pressed states, a real dialog, observable progress, sortable rows and resettable notices. The composition class `composition-workstation` describes a layout vocabulary, not a required DOM template. Canonical styling is in `assets/studies.css`; application composition is in `assets/apps.js`.
+Use the same native control contracts as the other specimens: labelled inputs, explicit pressed states, a real dialog, observable progress, sortable rows and resettable notices. The composition class `composition-workstation` describes a layout vocabulary, not a required DOM template. Canonical styling is in `assets/unix-workstation.css`; application composition is in `assets/apps.js`.
 
 ## States and feedback
 
@@ -94,23 +90,30 @@ This style defines a **single dark colour scheme** (tokens above). No `prefers-c
 
 ## Principles
 
-Dense tools inhabit a workspace. Name every pane and keep dense controls keyboard accessible.
+Dense tools inhabit a workspace. Use the title bar to minimise or maximise a window. Its Front Panel tile restores it without changing the data.
 
 ## Visual grammar
 
-Ochre window bars, dark teal surroundings and raised controls enclose technical panes.
+Sand-coloured window frames stand out against a blue-grey desktop. Teal title bars and rose section labels separate the windows from the controls inside them.
 
 ## Interaction
 
-Name every pane and keep dense controls keyboard accessible. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Use the title bar to minimise or maximise a window. Its Front Panel tile restores it without changing the data. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
 
 ## Do and do not
 
 | Do | Do not |
-|---|---|
-| Name panes by the information or operation they contain. | Blend several workstation references into unexplained decorative chrome. |
-| Name every pane and keep dense controls keyboard accessible. | Override native reading or focus behaviour for a decorative effect. |
-| Keep supplied fixtures and the complete task contract. | Present this software translation as a historical reconstruction or an emulation. |
+| --- | --- |
+| Treat the desktop as a working environment containing distinct tools. | Arrange conventional dashboard cards on a nostalgic background. |
+| Establish a coherent hierarchy between active and inactive windows. | Give every title bar the same prominent accent colour. |
+| Use raised and recessed surfaces to communicate control states. | Apply identical bevels to interactive controls and passive information. |
+| Give the Front Panel meaningful, persistent functions. | Add a row of decorative workstation icons without corresponding behaviour. |
+| Keep window controls consistent with supported operations. | Display minimise or maximise controls that do nothing. |
+| Preserve compact, legible typography. | Introduce oversized promotional headings into the working area. |
+| Assign colours according to their functional roles. | Treat the historical palette as an arbitrary collection of accent colours. |
+| Keep document lists, commands and inspectors available where appropriate. | Replace an entire working context whenever a record changes. |
+| Adapt window arrangements to narrow screens. | Reproduce fixed historical screen dimensions at the expense of usability. |
+| Distinguish CDE, Motif, HP VUE and the X Window System. | Present several unrelated Unix graphical environments as a single historical style. |
 
 ## Application translations
 
@@ -136,17 +139,22 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 | Dimension | Assessment |
 |---|---|
-| Structural rigidity | 90 |
-| Ornamentation | 30 |
-| Information density | 95 |
-| Physical materiality | 45 |
-| Visual expressiveness | 40 |
-| Geometric abstraction | 75 |
-| Chromatic richness | 40 |
+| Structural rigidity | 85 |
+| Ornamentation | 35 |
+| Information density | 75 |
+| Physical materiality | 60 |
+| Visual expressiveness | 55 |
+| Geometric abstraction | 70 |
+| Chromatic richness | 50 |
 
 ## Sources
 
-- [Common Desktop Environment — Product Glossary, Front Panel (Oracle archive, PDF, p. 51)](https://docs.oracle.com/cd/E19504-01/802-6496/802-6496.pdf#page=51)
-- [Wikipedia — Common Desktop Environment (reference context)](https://en.wikipedia.org/wiki/Common_Desktop_Environment)
-
-All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.
+- [*Designing a "Front Panel" for Unix: The Evolution of a Metaphor*, CHI 1995](https://www.chi1995.chistatic.hosting.acm.org/proceedings/dsgbrief/sra_bdy.htm) — the original designers' account of the development of the HP VUE and CDE Front Panel.
+- [Hewlett-Packard Journal, April 1996 — Common Desktop Environment issue](https://vtda.org/pubs/HP_Journal/hpjindex.html) — contemporary engineering accounts of CDE's development and architecture.
+- [Solaris documentation — What Is the Common Desktop Environment?](https://docs.oracle.com/cd/E19504-01/802-5758/6i9gbq8v6/index.html) — historical context, objectives and underlying technologies.
+- [Aresluna — UI Style Guides, CDE section](https://aresluna.org/ui-style-guides/#cde) — OSF/Motif and CDE manuals.
+- [Common Desktop Environment — Style Guide and Certification Checklist, 1996](https://archive.org/details/DigitalUNIX40CommonDesktopEnvironmentStyleGuideandCertificationChecklistCDECKLS) — Internet Archive reader.
+- [CDE Style Guide and Certification Checklist, 1996 (PDF)](https://aresluna.org/ui-style-guides/OSF%20Motif%20and%20CDE/Common%20Desktop%20Environment%20Style%20Guide%20and%20Certification%20Checklist%20(1996).pdf) — primary window diagram (p. 71), keyboard accelerators (p. 92), keyboard focus (p. 155) and window decorations (p. 197).
+- [Solaris Common Desktop Environment User's Guide — CDE Desktop](https://docs.oracle.com/cd/E19455-01/806-1360/basicskills-17/index.html) — Front Panel, workspace organisation and application windows.
+- [Solaris Common Desktop Environment User's Guide — Customizing Screen Appearance](https://docs.oracle.com/cd/E19455-01/806-1360/6jalch32a/index.html) — colour palettes, fonts and desktop appearance.
+- [GUIdebook — Common Desktop Environment](https://archive.hillow.org/websites/guidebookgallery.org/guis/cde.html) — archived screenshots of the historical computing environment.

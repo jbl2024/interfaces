@@ -1,6 +1,6 @@
 {
   "id": "unix-workstation",
-  "cardDescription": "Compact technical panels and dense workstation layouts.",
+  "cardDescription": "Bevelled windows and a Front Panel inspired by HP-UX and CDE.",
   "name": "Unix Workstation Aesthetic",
   "family": "Digital archaeology",
   "kind": "Interface paradigm",
@@ -8,20 +8,20 @@
   "date": 0,
   "tag": "Dense technical workspaces inspired by historical Unix graphical environments",
   "colors": [
-    "#496a73",
-    "#141b25",
-    "#74581d",
-    "#b8b4ae"
+    "#899ca9",
+    "#262522",
+    "#345e6b",
+    "#c3b4a8"
   ],
   "density": "High",
   "dna": {
-    "structure": 90,
-    "ornament": 30,
-    "density": 95,
-    "material": 45,
-    "expression": 40,
-    "geometry": 75,
-    "colour": 40
+    "structure": 85,
+    "ornament": 35,
+    "density": 75,
+    "material": 60,
+    "expression": 55,
+    "geometry": 70,
+    "colour": 50
   },
   "composition": "workstation",
   "collections": [
@@ -34,19 +34,47 @@
   },
   "guidance": [
     [
-      "Name panes by the information or operation they contain.",
-      "Blend several workstation references into unexplained decorative chrome."
+      "Treat the desktop as a working environment containing distinct tools.",
+      "Arrange conventional dashboard cards on a nostalgic background."
     ],
     [
-      "Name every pane and keep dense controls keyboard accessible.",
-      "Override native reading or focus behaviour for a decorative effect."
+      "Establish a coherent hierarchy between active and inactive windows.",
+      "Give every title bar the same prominent accent colour."
     ],
     [
-      "Distinguish documented history from this site’s contemporary interpretation.",
-      "Present this software translation as a historical reconstruction or an emulation."
+      "Use raised and recessed surfaces to communicate control states.",
+      "Apply identical bevels to interactive controls and passive information."
+    ],
+    [
+      "Give the Front Panel meaningful, persistent functions.",
+      "Add a row of decorative workstation icons without corresponding behaviour."
+    ],
+    [
+      "Keep window controls consistent with supported operations.",
+      "Display minimise or maximise controls that do nothing."
+    ],
+    [
+      "Preserve compact, legible typography.",
+      "Introduce oversized promotional headings into the working area."
+    ],
+    [
+      "Assign colours according to their functional roles.",
+      "Treat the historical palette as an arbitrary collection of accent colours."
+    ],
+    [
+      "Keep document lists, commands and inspectors available where appropriate.",
+      "Replace an entire working context whenever a record changes."
+    ],
+    [
+      "Adapt window arrangements to narrow screens.",
+      "Reproduce fixed historical screen dimensions at the expense of usability."
+    ],
+    [
+      "Distinguish CDE, Motif, HP VUE and the X Window System.",
+      "Present several unrelated Unix graphical environments as a single historical style."
     ]
   ],
   "published": "2026-12-08",
-  "revision": "2026-12-14",
-  "aliases": "Motif CDE IRIX X11 workstation panes"
+  "revision": "2026-12-15",
+  "aliases": "HP-UX Motif CDE IRIX X11 workstation panes"
 }

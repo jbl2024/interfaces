@@ -228,6 +228,19 @@ with sync_playwright() as p:
     requested = sys.argv[1:] or STYLES
     assert set(requested) <= set(STYLES), 'unknown style id'
     for s in requested:
+        if s == 'unix-workstation':
+            page.goto(base + '/showroom/pulse-unix-workstation.html')
+            page.locator('.workspace[data-view="2"]').press('Enter')
+            assert page.locator('[data-pane]:visible').count() == 1
+            page.locator('[data-value=week]').press('Enter')
+            assert page.locator('.energy.maximised').is_visible()
+            page.locator('.energy .mini').press('Enter')
+            assert page.locator('.energy .workarea').is_hidden()
+            page.locator('.dock-control[data-mini="2"]').press('Enter')
+            assert page.locator('[data-value=week][aria-pressed=true]').is_visible()
+            page.locator('.footer-strip button').press('Enter')
+            assert page.locator('[data-value=today][aria-pressed=true]').is_visible()
+            assert page.locator('.workarea:visible').count() == 3
         if s == 'atari-st':
             page.goto(base + '/showroom/component-atari-st.html?component=input')
             field = page.locator('.demo-form input')
