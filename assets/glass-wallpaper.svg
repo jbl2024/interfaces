@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+<defs>
+ <linearGradient id="base" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e5effb"/><stop offset=".40" stop-color="#b5dce7"/><stop offset="1" stop-color="#d5caed"/></linearGradient>
+ <linearGradient id="ribbon" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#7abfda"/><stop offset=".50" stop-color="#5285c6"/><stop offset="1" stop-color="#7669be"/></linearGradient>
+ <linearGradient id="mint" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b9ecdd"/><stop offset="1" stop-color="#5ab9ba"/></linearGradient>
+ <linearGradient id="peach" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fae0b8"/><stop offset="1" stop-color="#df8f9c"/></linearGradient>
+ <linearGradient id="fold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f9fcff" stop-opacity=".87"/><stop offset="1" stop-color="#a5b4e8" stop-opacity=".3"/></linearGradient>
+</defs>
+<rect width="1440" height="900" fill="url(#base)"/>
+<!-- Two broad paper-like bands and a sphere create identifiable edges for the backdrop filter. -->
+<path d="M-210 576 C118 650 166 75 472 75 C687 75 826 454 1091 377 C1244 333 1349 124 1570 50 L1622 275 C1350 411 1334 615 1085 635 C746 658 621 317 476 320 C266 322 288 811 -150 865Z" fill="url(#ribbon)"/>
+<path d="M-150 730 C130 784 261 390 527 430 C711 458 857 813 1156 739 C1304 703 1396 585 1535 521 L1560 900 L-160 1030Z" fill="url(#mint)" opacity=".88"/>
+<circle cx="1118" cy="195" r="210" fill="url(#peach)"/>
+<path d="M793 -70 C708 132 816 265 978 392 C1129 512 1352 546 1527 377 L1572 477 C1355 686 1109 614 923 466 C697 286 610 102 704 -70Z" fill="url(#fold)" opacity=".8"/>
+<path d="M-210 576 C118 650 166 75 472 75 C687 75 826 454 1091 377 C1244 333 1349 124 1570 50" fill="none" stroke="#e9f8ff" stroke-opacity=".55" stroke-width="2"/>
+<path d="M-150 730 C130 784 261 390 527 430 C711 458 857 813 1156 739 C1304 703 1396 585 1535 521" fill="none" stroke="#effff6" stroke-opacity=".65" stroke-width="2"/>
+</svg>

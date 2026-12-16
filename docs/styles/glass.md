@@ -3,15 +3,13 @@
 **Classification:** Contemporary aesthetic · Reference tradition / contemporary interpretation
 **Family:** Digital-native · **Collections:** Contemporary Digital
 **Specimens:** `showroom/pulse-glass.html` · `showroom/daily-glass.html` · `showroom/archive-glass.html` · `showroom/system-glass.html` (all twelve component categories on one page) · `showroom/component-glass.html?component=<category>`
-**Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.glass`; canonical composition profile `orbital` (`assets/study-profiles.js`).
+**Styles:** `assets/specimen.css` + `assets/studies.css` + `assets/glass.css`, scoped to `body.glass`; canonical composition profile `orbital` (`assets/study-profiles.js`).
 
 ## Overview
 
 Translucent panels, blurred backgrounds and visually separated layers.
 
-A contemporary software interpretation. Layers remain visible through their framing. Translucent outer panels surround opaque text surfaces with crisp boundaries.
-
-Translucent framing can reveal that work areas occupy different layers. Essential text stays on an opaque surface, so understanding does not depend on blur support. The effect belongs to the surrounding frame rather than the data itself.
+The wallpaper comes from the supplied Pulse implementation. Its ribbons and circle remain sharp in the gaps. A translucent tint and backdrop blur soften their edges behind text. Browsers without backdrop filtering use a solid surface.
 
 ## Design tokens
 
@@ -19,34 +17,32 @@ Single source of truth: the custom-property block `.glass` in `assets/studies.cs
 
 | Token | Value | Role |
 |---|---|---|
-| `--accent` | `#176074` | Accent: selection, primary actions, emphasis |
-| `--bg` | `#809aa6` | Page background |
-| `--edge` | `#5c7f8e` | Borders, rules, separators |
-| `--fg` | `#17343d` | Primary text and foreground |
-| `--focus` | `#902f20` | Keyboard focus ring colour |
-| `--font` | `'Manrope', Arial, Helvetica, sans-serif` | Body font stack |
+| `--accent` | `#17566c` | Accent: selection, primary actions, emphasis |
+| `--bg` | `#bbcfeb` | Page background |
+| `--edge` | `#536e84` | Borders, rules, separators |
+| `--fg` | `#132f43` | Primary text and foreground |
+| `--focus` | `#163f5b` | Keyboard focus ring colour |
+| `--font` | `'Inter', Arial, Helvetica, sans-serif` | Body font stack |
 | `--font-display` | `'Inter', Arial, Helvetica, sans-serif` | Display / heading font stack |
 | `--on-accent` | `#ffffff` | Text/icon colour on accent fills |
-| `--surface` | `#f2fbff` | Panel / raised surface |
+| `--surface` | `#eef5fa` | Panel / raised surface |
 
-**Palette:** `#809aa6`, `#17343d`, `#176074`, `#f2fbff`
+**Palette:** `#bbcfeb`, `#132f43`, `#17566c`, `#eef5fa`
 
 ## Typography
 
-- **Body:** `--font` = `'Manrope', Arial, Helvetica, sans-serif`
+- **Body:** `--font` = `'Inter', Arial, Helvetica, sans-serif`
 - **Display/headings:** `--font-display` = `'Inter', Arial, Helvetica, sans-serif`
-- Base sizes: finished specimens `16px/1.55`; individual reading surfaces retain style-specific measures (see `assets/specimen.css` / `assets/studies.css` `body` rules).
+- Base sizes: finished specimens `16px/1.3`; individual reading surfaces retain style-specific measures (see `assets/specimen.css` / `assets/studies.css` `body` rules).
 - Faces are self-hosted WOFF2 (latin subset) under `assets/fonts/`, declared in `assets/fonts/fonts.css`; licences and provenance are in each family directory and `docs/fonts.md`. No font is fetched from the network at runtime.
 
 ## Layout and composition
 
-**Collection finishing pass (8 December 2026):** transparent framing with opaque reading wells, no floating bare text. The canonical finishing rules live in `assets/refinements.css`, linked after the existing specimen styles. The reference app has a working twelve-section index, numbered component headings and explicit reset. Shared fixture actions remain in `assets/apps.js`; the publication shell is unaffected.
+The dedicated renderer and CSS live in `src/styles/glass/`. The supplied SVG is stored in `assets/glass-wallpaper.svg`. The masthead uses 14px blur. The reading panels use 24px blur and a stronger tint. The shell is at most 1120px wide.
 
-- Composition profile: `orbital` (entry `glass` in `assets/study-profiles.js`).
-- Base container: `.study .wrap` — `max-width:1180px;padding:clamp(16px,3vw,40px)` (mobile `padding:16px` under 520px).
-- No style-specific container override; use the base `.wrap`.
-- Composition and reference-module geometry are refined in the style’s named block in `assets/refinements.css`; keep its task hierarchy when extending it.
-- Finishing breakpoints: 1050px, 800px and 650px in `assets/refinements.css`; reference modules reflow to two columns and then one. Original application breakpoints remain in the base stylesheets. Narrow layouts preserve native controls and complete text.
+Pulse pairs the weather and energy readings above a service strip. The Daily places the illustrated lead beside a digest. Archive retains the result list beside an inspector. These columns stack at 820px. The twelve component examples move from three columns to two at 1000px and one at 680px.
+
+Opaque surfaces affects only the current specimen and survives changes to the readings, filters and selections. Reset restores the default. Reduced transparency and forced colours override the setting and remove the redundant switch.
 
 ## Components
 
@@ -65,10 +61,10 @@ All specimens implement the same twelve component categories (shared markup in `
 - **Disclosure** (`accordion`)
 - **Search** (`search`)
 
-- Per-component styling lives in `assets/specimen.css` / `assets/studies.css` under the `.glass` scope.
+- Per-component styling lives in `assets/glass.css` under the `.glass` scope.
 - Verify any component visually on the Design System page: `showroom/system-glass.html`.
 
-Use the same native control contracts as the other specimens: labelled inputs, explicit pressed states, a real dialog, observable progress, sortable rows and resettable notices. The composition class `composition-sheets` describes a layout vocabulary, not a required DOM template. Canonical styling is in `assets/studies.css`; application composition is in `assets/apps.js`.
+Use the same native control contracts as the other specimens: labelled inputs, explicit pressed states, a real dialog, observable progress, sortable rows and resettable notices. The composition class `composition-orbital` describes a layout vocabulary, not a required DOM template. Canonical styling is in `assets/glass.css`; application composition is in `assets/apps.js`.
 
 ## States and feedback
 
@@ -97,7 +93,7 @@ Layers remain visible through their framing. Always provide an opaque fallback a
 
 ## Visual grammar
 
-Translucent outer panels surround opaque text surfaces with crisp boundaries.
+The wallpaper is visible through the gaps. A stronger tint beneath text keeps small captions distinct from the ribbon.
 
 ## Interaction
 
@@ -107,13 +103,13 @@ Always provide an opaque fallback and preserve contrast without blur support. Na
 
 | Do | Do not |
 |---|---|
-| Keep essential reading areas opaque and well bounded. | Depend on blur or transparency for text contrast. |
+| Check captions against the lightest and darkest parts of the wallpaper. | Depend on blur or transparency for text contrast. |
 | Always provide an opaque fallback and preserve contrast without blur support. | Override native reading or focus behaviour for a decorative effect. |
 | Keep supplied fixtures and the complete task contract. | Present this software translation as a historical reconstruction or an emulation. |
 
 ## Application translations
 
-Pulse separates navigation, readings and status across layered work surfaces. Archive gives query, results and inspection distinct panes. The Daily puts controls beside its reading sheet.
+Pulse separates navigation, readings and status across layered work surfaces. Archive gives query, results and inspection distinct panes. The Daily places its filters above the illustrated edition.
 
 The Design System page (`showroom/system-glass.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 

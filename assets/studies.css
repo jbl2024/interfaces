@@ -276,7 +276,7 @@
 .web-brutalism{--bg:#ffffff;--fg:#151515;--surface:#ffffff;--accent:#0000aa;--on-accent:#ffffff;--edge:#151515;--focus:#902f20;--font:var(--font)}
 .flat{--bg:#ecf1ed;--fg:#203d46;--surface:#ffffff;--accent:#006573;--on-accent:#ffffff;--edge:#a3b8bd;--focus:#902f20;--font:'Lato', Arial, Helvetica, sans-serif;}
 .material{--bg:#faf8ff;--fg:#1c1b22;--surface:#ffffff;--accent:#4c5daa;--on-accent:#ffffff;--edge:#e1e3f8;--focus:#4c5daa;--tonal:#e1e3f8;--font:'Roboto', Arial, Helvetica, sans-serif;--font-display:'Roboto', Arial, Helvetica, sans-serif;}
-.glass{--bg:#809aa6;--fg:#17343d;--surface:#f2fbff;--accent:#176074;--on-accent:#ffffff;--edge:#5c7f8e;--focus:#902f20;--font:'Manrope', Arial, Helvetica, sans-serif;--font-display:'Inter', Arial, Helvetica, sans-serif}
+.glass{--bg:#bbcfeb;--fg:#132f43;--surface:#eef5fa;--accent:#17566c;--on-accent:#ffffff;--edge:#536e84;--focus:#163f5b;--font:'Inter', Arial, Helvetica, sans-serif;--font-display:'Inter', Arial, Helvetica, sans-serif}
 .neumorphism{--bg:#d9dedb;--fg:#263c37;--surface:#e2e7e4;--accent:#235f53;--on-accent:#ffffff;--edge:#839b91;--focus:#902f20;--font:'Manrope', Arial, Helvetica, sans-serif;--font-display:'DM Sans', Arial, Helvetica, sans-serif}
 .clay{--bg:#e3d1ba;--fg:#403328;--surface:#f7e3c9;--accent:#955131;--on-accent:#ffffff;--edge:#b59072;--focus:#902f20;--font:'Nunito', Arial, Helvetica, sans-serif;--font-display:'Fredoka', Arial, Helvetica, sans-serif}
 .anti-design{--bg:#fff69a;--fg:#151515;--surface:#fffcec;--accent:#ab1043;--on-accent:#ffffff;--edge:#151515;--focus:#902f20;--font:'Space Mono', ui-monospace, Menlo, Consolas, monospace;--font-display:'Archivo Black', Arial, Helvetica, sans-serif}

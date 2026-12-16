@@ -9,10 +9,10 @@
   "date": 0,
   "tag": "Translucent panels, blurred backgrounds and visually separated layers",
   "colors": [
-    "#809aa6",
-    "#17343d",
-    "#176074",
-    "#f2fbff"
+    "#bbcfeb",
+    "#132f43",
+    "#17566c",
+    "#eef5fa"
   ],
   "density": "Medium",
   "dna": {
@@ -29,7 +29,7 @@
     "Contemporary Digital"
   ],
   "fonts": {
-    "body": "Manrope",
+    "body": "Inter",
     "display": "Inter",
     "mono": null
   },

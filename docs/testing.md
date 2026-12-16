@@ -720,3 +720,7 @@ All 84 tests passed. Checked unique titles, social metadata, the collection coun
 ### Ten revised style articles, 16 December 2026
 
 Checked Bauhaus, Art Deco, Classic Macintosh, Windows 95, NeXTSTEP, Material Design, Glassmorphism, Neumorphism, Y2K Futurism and Constructivism. In Chrome with JavaScript off, all ten articles retained their section headings, keyboard link navigation and horizontal fit at 390 and 1440 px. Captured both widths. Exercised unit, period and notice controls, saving and opening stories and records, and the action example across the forty specimens. These spot checks do not constitute an accessibility audit. External sources were checked using public responses and web research, including a second reader for rate-limited links.
+
+### Glassmorphism, 16 December 2026
+
+Regenerated the four screenshots from the supplied Pulse design. Chrome checks at 320, 390, 768 and 1440 px covered page width, keyboard activation, units, range, travel notice, saving and opening items, opacity across changes and reset. Checked temperature sync with Swiss Style, all twelve component routes and index destinations, plus form, selection, sort, notice, dialog, progress, disclosure and search interactions. Chrome emulation confirmed that reduced transparency and forced colours remove blur and hide the redundant switch. Browsers without backdrop filtering were not independently tested.

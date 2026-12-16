@@ -14,7 +14,7 @@ Try the same pane over black type, a photograph and a blank sheet. A background 
 
 The browser makes a useful distinction between the thing you are reading and the view through it. The CSS property [backdrop-filter](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/backdrop-filter) acts on the pixels behind an element. Part of the surface must let light through for the result to show. The lettering on the surface can stay sharp.
 
-In [Pulse](../showroom/pulse-glass.html), compare the narrow masthead with the broad area behind the weather reading. Follow the colour down the outside edge of the page, then follow it through the middle of the numerals. We have allowed much less variation where the figures sit.
+In [Pulse](../showroom/pulse-glass.html), follow the edge of the blue ribbon from the gap between the panels into the weather display. Its outline dissolves beneath the temperature. Select **Opaque surfaces** at the foot of the page and follow the same edge again. This time it stops at the panel. The numerals stay sharp in both views.
 
 ## Interaction grammar {#interaction-grammar-4}
 
