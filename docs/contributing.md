@@ -2,6 +2,8 @@
 
 ## Edit a monograph
 
+Set `pageTitle` in the style’s `metadata.json` for the HTML title and social previews. Lead with the style name and describe something readers can explore on the page. Keep `name` short for the visible heading and catalogue.
+
 Use `make serve` for a live preview. The Swiss layout in `templates/monograph.html.tmpl` applies to every style. The four plates use the canonical images and their actual dimensions. The embedded Pulse frame precedes the article. Its full-screen link retains the standalone navigation.
 
 - Edit prose in `content/styles/<id>/article.md`. Start with an introduction. Keep the ten core level-two headings in Swiss order and preserve their explicit `{#anchor}` suffixes for existing links. Extra sections may have their own anchors. Anchored level-three headings appear in Contents. The Markdown renderer permits trusted inline HTML.

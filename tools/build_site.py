@@ -155,6 +155,7 @@ def render(root, templates, meta, source, apps, number):
     day = date.fromisoformat(meta['revision'])
     return templates['monograph'].substitute(
         fields, number=f'{number:02}',
+        page_title=escape(meta.pop('pageTitle', meta['name'] + ' — Interfaces')),
         description=escape(f"{meta['name']} — {meta['cardDescription']} Explore the history, design principles and working specimens."),
         family_query=quote_plus(meta['family']), kind_query=quote_plus(meta['kind']),
         collections=', '.join(
@@ -247,8 +248,9 @@ def generate(root=ROOT):
     for path in root.glob('*.html'):
         if path.name not in outputs:
             outputs[path.name] = path.read_text()
-    if 'index.html' in outputs:
-        outputs['index.html'] = outputs['index.html'].replace('{{style_count}}', str(len(order)))
+    for route in ('index.html', 'styles.html'):
+        if route in outputs:
+            outputs[route] = outputs[route].replace('{{style_count}}', str(len(order)))
     articles = {item['url'].removeprefix(build_feeds.BASE): item for item in style_items}
     articles.update({entry['url']: entry for entry in journal_search})
     for route, page in outputs.items():

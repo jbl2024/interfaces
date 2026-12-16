@@ -2,6 +2,7 @@
   "id": "msdos",
   "cardDescription": "Character-cell panels and explicit keyboard commands.",
   "name": "MS-DOS TUI",
+  "pageTitle": "MS-DOS Text Interfaces — Commands and Keyboard Navigation",
   "family": "Digital archaeology",
   "kind": "Interface paradigm",
   "era": "Reference tradition / contemporary interpretation",

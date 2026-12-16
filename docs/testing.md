@@ -712,3 +712,7 @@ Regenerated and reviewed all four previews. Chrome at 320, 390, 768 and 1440 px 
 ### De Stijl article, 15 December 2026
 
 All 83 tests passed. With JavaScript disabled, Chrome showed no horizontal overflow at 390 and 1440 px. Checked section headings and keyboard focus between the first two article links. MoMA records were verified through the web reader. Smarthistory appeared in search results but denied direct automated access.
+
+### Style page titles, 16 December 2026
+
+All 84 tests passed. Checked unique titles, social metadata, the collection count and unchanged style headings. Chrome at 390 and 1440 px confirmed matching tab and Open Graph titles and no horizontal overflow on the collection, De Stijl, Swiss Style and Unix Workstation pages.

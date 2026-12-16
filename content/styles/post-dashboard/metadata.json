@@ -2,6 +2,7 @@
   "id": "post-dashboard",
   "cardDescription": "Active notices take priority over routine readings.",
   "name": "Post-Dashboard",
+  "pageTitle": "Post-Dashboard UI — Putting Alerts Ahead of Metrics",
   "family": "Original Studies",
   "kind": "Original study",
   "era": "Original Interfaces study",

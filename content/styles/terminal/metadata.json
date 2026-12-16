@@ -2,6 +2,7 @@
   "id": "terminal",
   "cardDescription": "Monospaced commands and compact status readouts.",
   "name": "Terminal UI",
+  "pageTitle": "Terminal UI Design — Command Lines and Monospaced Text",
   "family": "Digital archaeology",
   "kind": "Interface paradigm",
   "era": "1960s–present",

@@ -56,6 +56,20 @@ class MetadataTests(unittest.TestCase):
         self.assertCountEqual(expected, urls)
         self.assertEqual(len(descriptions), len(set(descriptions)))
 
+    def test_style_titles(self):
+        titles = set()
+        for path in (build_site.ROOT / 'content/styles').glob('*/metadata.json'):
+            meta = json.loads(path.read_text())
+            route = f"styles/{meta['id']}.html"
+            title = meta.get('pageTitle', meta['name'] + ' — Interfaces')
+            self.assertTrue(title.strip())
+            self.assertNotIn(title, titles)
+            titles.add(title)
+            self.assertEqual(self.pages[route]['og:title'], [title])
+            self.assertIn(f"<h1>{meta['name']}</h1>", self.outputs[route])
+        self.assertEqual(self.pages['styles.html']['og:title'],
+                         [f'{len(titles)} UI Design Styles and Movements — Interfaces'])
+
     def test_structured_data(self):
         self.assertEqual(len(self.pages['index.html']['google-site-verification']), 1)
         for route, tags in self.pages.items():
