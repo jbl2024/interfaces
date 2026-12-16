@@ -1,32 +1,34 @@
-A contemporary software interpretation. Layers remain visible through their framing. Translucent outer panels surround opaque text surfaces with crisp boundaries.
+Put a sheet of tracing paper over a newspaper. The headline survives longer than the small print. For an interface designer the interesting question is how much of yesterday’s page should still be legible through the one you have just opened.
 
 ## Origins & context {#origins-context-1}
 
-[HYPE4](https://hype4.academy/tools/glassmorphism-generator) uses the term glassmorphism to group interface treatments that resemble frosted glass. The name covers effects that platform designers describe more precisely. [Microsoft’s Acrylic documentation](https://learn.microsoft.com/en-us/windows/apps/design/style/acrylic) describes both the attraction of a translucent material and the circumstances in which it disappears. In Windows High Contrast mode the user’s chosen background colour takes its place. The example is especially useful because it forces the designer to account for a missing visual effect.
+The [account published with the original glassmorphism generator](https://hype4.academy/tools/glassmorphism-generator) dates the article introducing the name to November 2020. A useful way to investigate the effect is to look at a particular material with its own rules. Microsoft calls its version [Acrylic](https://learn.microsoft.com/en-us/windows/apps/design/style/acrylic).
 
-Our glass study gives translucency to the outer frame. Reading surfaces stay opaque. When the colour behind the inspector changes, the words on the selected record should still have a predictable background.
+Microsoft distinguishes a surface that reveals other parts of the same application from one that reveals what lies behind the window. The distinction matters if you are designing a reading pane. You can choose the colours of your own application. You have very little say over the photograph somebody keeps on their desktop.
 
 ## Philosophy {#philosophy-2}
 
-Layers remain visible through their framing. Always provide an opaque fallback and preserve contrast without blur support.
+Try the same pane over black type, a photograph and a blank sheet. A background blur will soften the strokes of the letters. A large dark area in the photograph can still come through as a large dark area. That is the reason to test a pale caption against several backdrops.
 
 ## Visual grammar {#visual-grammar-3}
 
-Translucent outer panels surround opaque text surfaces with crisp boundaries.
+The browser makes a useful distinction between the thing you are reading and the view through it. The CSS property [backdrop-filter](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/backdrop-filter) acts on the pixels behind an element. Part of the surface must let light through for the result to show. The lettering on the surface can stay sharp.
+
+In [Pulse](../showroom/pulse-glass.html), compare the narrow masthead with the broad area behind the weather reading. Follow the colour down the outside edge of the page, then follow it through the middle of the numerals. We have allowed much less variation where the figures sit.
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Always provide an opaque fallback and preserve contrast without blur support.
+Switch from **Today** to **Week**. The dark fill moves from one label to the other. Imagine trying to communicate that selection by increasing the blur behind the chosen label. Over an even background the two settings could look identical.
 
 ## Digital translation {#digital-translation-5}
 
-[Pulse](../showroom/pulse-glass.html) separates navigation, readings and status across layered work surfaces. [Archive](../showroom/archive-glass.html) gives query, results and inspection distinct panes. [The Daily](../showroom/daily-glass.html) puts controls beside its reading sheet.
+[Archive](../showroom/archive-glass.html) gives you a particularly demanding piece of text to read, the small line of information attached to each title. Open a record and compare that line with the text in the inspector. In [The Daily](../showroom/daily-glass.html), make the same comparison between a byline and its headline.
 
-Open the [Design System](../showroom/system-glass.html) dialog and check which layer now accepts keyboard input.
+Open the dialogue in the [Design System](../showroom/system-glass.html). Which edge tells you where the foreground ends? Could you still find the close control if you replaced the entire background with a flat colour?
 
 ## Strengths & limitations {#strengths-limitations-6}
 
-Layering becomes ambiguous when too many translucent surfaces overlap.
+That last question has a practical answer in Windows. [Microsoft documents an opaque substitute for Acrylic](https://learn.microsoft.com/en-us/windows/apps/design/style/acrylic) in High Contrast mode and disables the effect in Battery Saver. The [W3C’s minimum contrast guidance](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum) calls for at least 4.5:1 for ordinary body text at WCAG level AA. The background that counts is the one behind the letters. A colour sampled from an empty corner of the window can give a misleading answer.
 
 ## Do & do not {#practice-guidance}
 
@@ -39,8 +41,9 @@ Layering becomes ambiguous when too many translucent surfaces overlap.
 
 ## References & further reading {#references-amp-further-reading-10}
 
-- [HYPE4 — Glassmorphism generator and account of the term](https://hype4.academy/tools/glassmorphism-generator)
-- [Microsoft — Acrylic material, transparency and fallbacks](https://learn.microsoft.com/en-us/windows/apps/design/style/acrylic)
-- [Wikipedia — Glassmorphism (reference context)](https://en.wikipedia.org/wiki/Glassmorphism)
+- [HYPE4 — Glassmorphism generator and account of the name](https://hype4.academy/tools/glassmorphism-generator)
+- [Microsoft — Acrylic material](https://learn.microsoft.com/en-us/windows/apps/design/style/acrylic)
+- [MDN — CSS backdrop-filter](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/backdrop-filter)
+- [W3C — Understanding minimum text contrast](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum)
 
-<p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>
+<p class="note">The four interactive specimens are original interpretations by Interfaces.</p>

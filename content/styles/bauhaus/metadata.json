@@ -35,19 +35,15 @@
   },
   "guidance": [
     [
-      "Assign a distinct geometric role to each task.",
-      "Turn every element into a decorative primary-colour shape."
+      "Give each bar the same baseline and headroom.",
+      "Crop the ends of the chart to fit a circle."
     ],
     [
-      "Geometry separates tasks; it must not replace labels.",
-      "Override native reading or focus behaviour for a decorative effect."
-    ],
-    [
-      "Distinguish documented history from this site’s contemporary interpretation.",
-      "Present this software translation as a historical reconstruction or an emulation."
+      "Keep the unit beside the figure when it changes.",
+      "Rely on the size of a circle to identify a button."
     ]
   ],
   "published": "2026-12-08",
-  "revision": "2026-12-14",
+  "revision": "2026-12-16",
   "aliases": "Dessau Weimar Kandinsky Klee elementary forms"
 }

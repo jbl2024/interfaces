@@ -35,19 +35,15 @@
   },
   "guidance": [
     [
-      "Use elevation only where it explains ownership or separation.",
-      "Apply a floating card and shadow to every piece of text."
+      "Name the action and show the current selection within each group.",
+      "Refer to a command only by its colour."
     ],
     [
-      "This is an interpretation, not a complete implementation of Google's system.",
-      "Override native reading or focus behaviour for a decorative effect."
-    ],
-    [
-      "Distinguish documented history from this site’s contemporary interpretation.",
-      "Present this software translation as a historical reconstruction or an emulation."
+      "Reserve a change of elevation for a change in the relationship between surfaces.",
+      "Add a deeper shadow to every important sentence."
     ]
   ],
   "published": "2026-12-08",
-  "revision": "2026-12-14",
+  "revision": "2026-12-16",
   "aliases": "Material Design Google M3 elevation state layers"
 }

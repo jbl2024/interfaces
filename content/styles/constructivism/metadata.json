@@ -35,20 +35,16 @@
   },
   "guidance": [
     [
-      "Make the reading direction and lead item unmistakable.",
-      "Rotate body text or force readers to decode diagonals."
+      "Print the length of the delay in the headline.",
+      "Expect an image of a train to convey urgency on its own."
     ],
     [
-      "Angle the framing, never paragraphs or form fields.",
-      "Override native reading or focus behaviour for a decorative effect."
-    ],
-    [
-      "Distinguish documented history from this site’s contemporary interpretation.",
-      "Present this software translation as a historical reconstruction or an emulation."
+      "Repeat the index number beside the destination heading.",
+      "Rotate the text of a long record to match a diagonal edge."
     ]
   ],
   "published": "2026-12-08",
-  "revision": "2026-12-14",
+  "revision": "2026-12-16",
   "aliases": "Rodchenko avant-garde poster diagonals",
   "searchDescriptions": {
     "pulse": "Pulse leads with system conditions rather than the largest number. Archive places the inspection brief beside the query and list. The Daily favours a lead story with secondary dispatches.",

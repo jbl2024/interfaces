@@ -1,32 +1,34 @@
-A contemporary software interpretation. Selection and inspection coexist. A dark command rail, grey bevels and a separate inspector give records stable locations.
+Move a slider and a number changes. In a [1997 demonstration](https://computerhistory.org/blog/the-deep-history-of-your-apps-steve-jobs-nextstep-and-early-object-oriented-programming/), [Steve Jobs](https://en.wikipedia.org/wiki/Steve_Jobs) showed the audience the part you seldom see. He dragged a line from the slider to a text field and chose the message one should send the other. He had just built the little application.
 
 ## Origins & context {#origins-context-1}
 
-Steve Jobs [introduced the NeXT computer](https://www.computerhistory.org/tdih/October/12/) in October 1988. The machine’s unveiling and the release of NeXTSTEP 1.0 were separate events. The [version chronology compiled by GUIdebook](https://guidebookgallery.org/timelines/nextstep/) dates the latter to September 1989. The [Computer History Museum’s account of object-oriented programming](https://computerhistory.org/blog/the-deep-history-of-your-apps-steve-jobs-nextstep-and-early-object-oriented-programming/) offers another way into this history, through the tools used to build applications.
+The software behind the demonstration was [Interface Builder](https://en.wikipedia.org/wiki/Interface_Builder), a tool with roots in [NeXTSTEP](https://en.wikipedia.org/wiki/NeXTSTEP). The [first commercial release of NeXTSTEP](https://guidebookgallery.org/timelines/nextstep/) dates to 1989. The [Computer History Museum’s account](https://computerhistory.org/blog/the-deep-history-of-your-apps-steve-jobs-nextstep-and-early-object-oriented-programming/) follows the programming ideas from NeXT into the tools used to build applications at Apple.
 
-We concentrate on one relationship a reader can test without running the original software. Open a record in Archive, then choose its neighbour. The contents of the inspector change while the list stays in place. The grey bevel around a pane is useful to the extent that it helps the reader recognise which part will change next.
+It is easy to miss the most interesting part of the demonstration. The slider already knew how to follow a pointer. The field already knew how to display a number. The decision left to the person assembling the window was what these two objects had to say to each other.
 
 ## Philosophy {#philosophy-2}
 
-Selection and inspection coexist. Keep an inspector visible beside results when width permits.
+That is one way into [object-oriented programming](https://en.wikipedia.org/wiki/Object-oriented_programming). Give an object a job and a set of messages it understands. A designer can then experiment with a different arrangement of objects while keeping the behaviour of each intact.
+
+There is a nice echo of the demonstration in the [progress example](../showroom/system-nextstep.html). Move the slider with an arrow key. Watch the percentage and the bar as you do it. Here the connection is made in JavaScript.
 
 ## Visual grammar {#visual-grammar-3}
 
-A dark command rail, grey bevels and a separate inspector give records stable locations.
+One of the most recognisable parts of the desktop sat on the right, below the NeXT logo. The [instructions for using the Dock](https://www.blackholeinc.com/docs/NeXT%20Service%20Manual%202%20Sections%204%205%206%20good%20Newby%20Stuff%21_OCR.pdf) explain how to drag an application icon there from the Browser. A double-click on the parked icon launched the application. The owner of a machine could decide which programs deserved a permanent address.
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Keep an inspector visible beside results when width permits.
+The dark strip at the left of [Pulse](../showroom/pulse-nextstep.html) has a narrower purpose. **Weather**, **Energy** and **Systems** name places in one document. Choose Weather and then Energy. On a large screen both may already be visible. The links earn their keep when the readings stack.
 
 ## Digital translation {#digital-translation-5}
 
-[Pulse](../showroom/pulse-nextstep.html) separates the main readings from a persistent status inspector. [Archive](../showroom/archive-nextstep.html) gives results and the selected record adjacent panes. [The Daily](../showroom/daily-nextstep.html) places commands beside a dedicated reading window.
+In [Archive](../showroom/archive-nextstep.html), keep an eye on the boundary between the results and the inspector. Select two titles in succession. One pane gives you a stable list to work through, the other supplies the details of whichever item you last chose.
 
-Sort the table in the [Design System](../showroom/system-nextstep.html). Notice which parts of the display change and which stay in place as reference points.
+[The Daily](../showroom/daily-nextstep.html) reverses the balance of attention. After the choice of a story, the reading window may hold your attention for several minutes. The commands can afford to occupy a narrow strip at its side.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
-Adjacent panes need to stack in a clear reading order when space is limited.
+An inspector takes up space even before you choose a record. That is a fair exchange for someone comparing a dozen entries. For someone opening one long document it can mean giving up a useful part of the line.
 
 ## Do & do not {#practice-guidance}
 
@@ -39,9 +41,12 @@ Adjacent panes need to stack in a clear reading order when space is limited.
 
 ## References & further reading {#references-amp-further-reading-10}
 
-- [Computer History Museum — The deep history of your apps](https://computerhistory.org/blog/the-deep-history-of-your-apps-steve-jobs-nextstep-and-early-object-oriented-programming/)
-- [Computer History Museum — NeXT computer introduction](https://www.computerhistory.org/tdih/October/12/)
+- [Computer History Museum — The Deep History of Your Apps](https://computerhistory.org/blog/the-deep-history-of-your-apps-steve-jobs-nextstep-and-early-object-oriented-programming/)
+- [Wikipedia — Steve Jobs](https://en.wikipedia.org/wiki/Steve_Jobs)
+- [Wikipedia — Interface Builder](https://en.wikipedia.org/wiki/Interface_Builder)
+- [Wikipedia — NeXTSTEP](https://en.wikipedia.org/wiki/NeXTSTEP)
 - [GUIdebook — NeXTSTEP version timeline](https://guidebookgallery.org/timelines/nextstep/)
-- [Wikipedia — NeXTSTEP (reference context)](https://en.wikipedia.org/wiki/NeXTSTEP)
+- [Wikipedia — object-oriented programming](https://en.wikipedia.org/wiki/Object-oriented_programming)
+- [NeXT service manual — Docking an application, p. 50 of the scan (PDF)](https://www.blackholeinc.com/docs/NeXT%20Service%20Manual%202%20Sections%204%205%206%20good%20Newby%20Stuff%21_OCR.pdf)
 
-<p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>
+<p class="note">The four interactive specimens are original interpretations by Interfaces.</p>

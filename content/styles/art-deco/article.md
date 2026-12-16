@@ -1,30 +1,32 @@
-A contemporary software interpretation. A measured sequence of entrances. A stepped jade surround frames ivory reading bays, copper rules and architectural lettering.
+A skyscraper just over two metres tall could fit in a living room. [Paul Frankl](https://en.wikipedia.org/wiki/Paul_T._Frankl) built his [Skyscraper bookcase](https://www.metmuseum.org/art/collection/search/482533) around 1927 out of maple and Bakelite. The shelves rise in steps, leaving a little roof terrace at the end of each run of books.
 
 ## Origins & context {#origins-context-1}
 
-An exhibition planned for Paris in 1915 finally opened a decade later, after the First World War. The 1925 exhibition of decorative and industrial arts gave visitors a chance to see contemporary design at the scale of a furnished room. Among the exhibitors was Émile-Jacques Ruhlmann. The [V&A’s account of domestic furnishings](https://www.vam.ac.uk/articles/art-deco-in-the-home) and the [Met’s survey of Parisian design](https://www.metmuseum.org/exhibitions/listings/2004/art-deco-paris) place his furniture in the company of textiles, lighting and other objects.
+The [1925 Paris exhibition](https://www.metmuseum.org/exhibitions/listings/2004/art-deco-paris) brought furniture, fabrics and lighting together in furnished interiors. [Art Deco](https://en.wikipedia.org/wiki/Art_Deco) looks rather different when you cross the Atlantic and take a walk down a New York street.
 
-Consider the difference between looking at a cabinet in isolation and seeing it from across a room. From the doorway it is the silhouette that counts. Up close, a fine line along a drawer can direct the hand. Our Pulse case uses a stepped outline to hold the whole display together and narrow double rules to mark the transition from one reading to another.
+There was a practical reason for some of the steps in that skyline. The [Skyscraper Museum’s diagrams of the 1916 zoning rules](https://www.skyscraper.org/housing-density/Individual-cases/) show how the permitted bulk of a building changed with height. A furniture maker was free to keep the silhouette and put a shelf wherever the tower narrowed.
 
 ## Philosophy {#philosophy-2}
 
-A measured sequence of entrances. Ornament marks thresholds; controls remain plainly labelled.
+A radio presented a more awkward problem. Its case had to look at home among the furniture and let sound out. The [V&A’s collection of domestic radios](https://www.vam.ac.uk/articles/art-deco-in-the-home) shows how much variety designers could get out of the openings for a loudspeaker. Mouldable plastics such as [Bakelite](https://en.wikipedia.org/wiki/Bakelite) brought a polished finish within reach of mass production.
 
 ## Visual grammar {#visual-grammar-3}
 
-A stepped jade surround frames ivory reading bays, copper rules and architectural lettering.
+Trace the top edge of [Pulse](../showroom/pulse-art-deco.html) from the left corner. The green frame climbs in shallow steps to the centre, directly above the name. Inside, the middle bay opens out to accommodate the electricity chart. The outer bays are narrower and carry quite different loads, a weather report on one side and a list of services on the other.
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Ornament marks thresholds; controls remain plainly labelled.
+The fine lines either side of the masthead end in ornaments. The line around **Week** closes on itself. Press the button and its interior changes colour. Both details use the same small vocabulary of strokes, but only one encloses a choice.
 
 ## Digital translation {#digital-translation-5}
 
-[Pulse](../showroom/pulse-art-deco.html) balances weather, electricity and services in three ruled bays. [Archive](../showroom/archive-art-deco.html) pairs a record register with an inspection slip. [The Daily](../showroom/daily-art-deco.html) places a centred lead above a three-column digest. [Design System](../showroom/system-art-deco.html) presents twelve numbered studies with a working section index.
+[The Daily](../showroom/daily-art-deco.html) centres the lead above a digest in columns. Try reading the headlines down one side and notice where your eye has to return for each new line. In [Archive](../showroom/archive-art-deco.html), the register gives the titles a common left edge. Select one to bring up its inspection slip.
+
+The [Design System](../showroom/system-art-deco.html) is a useful scale drawing of the ornament. Compare the room available for the title at the top with the space around the label of a single form field.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
-Wide tracking and formal spacing are expensive on narrow screens; allow headings to wrap.
+A pair of rules can make a short name look quite grand. Around a long book title those same rules take away the space needed for the last word. That is where I would start removing ornament on a smaller screen.
 
 ## Do & do not {#practice-guidance}
 
@@ -37,8 +39,12 @@ Wide tracking and formal spacing are expensive on narrow screens; allow headings
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [Wikipedia — Paul Frankl](https://en.wikipedia.org/wiki/Paul_T._Frankl)
+- [The Metropolitan Museum of Art — Paul T. Frankl, Skyscraper bookcase, ca. 1927](https://www.metmuseum.org/art/collection/search/482533)
+- [The Metropolitan Museum of Art — Art Deco Paris](https://www.metmuseum.org/exhibitions/listings/2004/art-deco-paris)
+- [Wikipedia — Art Deco](https://en.wikipedia.org/wiki/Art_Deco)
+- [The Skyscraper Museum — Diagrams of the 1916 zoning resolution](https://www.skyscraper.org/housing-density/Individual-cases/)
 - [V&A — Art Deco in the home](https://www.vam.ac.uk/articles/art-deco-in-the-home)
-- [Metropolitan Museum of Art — Art Deco Paris](https://www.metmuseum.org/exhibitions/listings/2004/art-deco-paris)
-- [Wikipedia — Art Deco (reference context)](https://en.wikipedia.org/wiki/Art_Deco)
+- [Wikipedia — Bakelite](https://en.wikipedia.org/wiki/Bakelite)
 
-<p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>
+<p class="note">The four interactive specimens are original interpretations by Interfaces.</p>

@@ -1,32 +1,30 @@
-A contemporary software interpretation. Controls emerge from a common surface. Paired highlights and contact shadows model raised keys and inset readouts.
+A button and the panel around it are painted exactly the same colour. Two shadows separate them. Take the shadows away and the word on the button is still there. Would you know where to press?
 
 ## Origins & context {#origins-context-1}
 
-In his [account of neumorphism](https://hype4.academy/articles/design/neumorphism-in-user-interfaces), designer Michał Malewicz describes a surface whose raised elements share its colour. Shadows around the edge have to do much of the work of defining a shape. The W3C’s [guidance on non-text contrast](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast) offers a useful test of that choice. Which visible information is necessary to recognise a control or its state?
-
-Look at a unit key in Pulse beside the recessed reading. The key must suggest an action while the reading must remain legible as a result. A change in the direction of a faint shadow is a fragile way to communicate which unit is selected.
+In [an illustrated account of neumorphism](https://hype4.academy/articles/design/neumorphism-in-user-interfaces), Michał Malewicz shows how to make a control appear to rise out of the material surrounding it. Offset a dark shadow in one direction and a light one in the other. The background needs room to get both lighter and darker. Start with pure white and you have already spent the highlight.
 
 ## Philosophy {#philosophy-2}
 
-Controls emerge from a common surface. Strong labels and borders compensate for low-contrast surface relief.
+[Don Norman](https://en.wikipedia.org/wiki/Don_Norman) draws a useful [distinction between an affordance and a signifier](https://jnd.org/opportunities-and-challenges-for-touch-and-gesture-based-systems/). A finger can touch almost anywhere on a glass screen. What tells you that this particular patch will respond? A raised edge is one clue. A short verb, a familiar symbol or the position of a key beside its partner can supply others.
 
 ## Visual grammar {#visual-grammar-3}
 
-Paired highlights and contact shadows model raised keys and inset readouts.
+In [Pulse](../showroom/pulse-neumorphism.html), the largest hollow contains the temperature. Beneath the digits sit two much smaller squares. One appears sunk into the panel, the other sits proud. The hollow and the selected key share a lighting trick even though only one of them belongs to a switch.
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Strong labels and borders compensate for low-contrast surface relief.
+Press **°F** and look away from the keys. The degree symbol and letter beside the new reading give you a second way to check which unit you chose. Now move through the controls with Tab. A focus mark answers a different question from the depressed key. It tells you where the next keystroke will land.
 
 ## Digital translation {#digital-translation-5}
 
-[Pulse](../showroom/pulse-neumorphism.html) separates an instrument readout from a measurement and status bank. [Archive](../showroom/archive-neumorphism.html) places query keys beside a recessed results well. [The Daily](../showroom/daily-neumorphism.html) separates selection controls from its reading display.
+In [Archive](../showroom/archive-neumorphism.html), compare the hollow that holds the results with the field where you type a query. To someone arriving at the page, either recess might look ready to accept text. The search label settles the matter.
 
-In the [Design System](../showroom/system-neumorphism.html), switch notifications on and off. Check whether the edge of the switch or the status line makes the change clearer.
+Find a story you want to keep in [The Daily](../showroom/daily-neumorphism.html). After saving it, check what the wording of the button tells you. Then visit the [Design System](../showroom/system-neumorphism.html) and compare **Continue** with **Unavailable**. Can you tell which one will respond before moving the pointer?
 
 ## Strengths & limitations {#strengths-limitations-6}
 
-The illusion can disappear with different displays, contrast settings or lighting.
+The [W3C’s explanation of non-text contrast](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast) is unusually helpful here. The 3:1 threshold applies to the visual information needed to identify an active control or its state against adjacent colours. A labelled button does not automatically need a contrasting perimeter. If a faint inset edge is the only evidence that a choice is selected, that edge has a much harder job.
 
 ## Do & do not {#practice-guidance}
 
@@ -40,7 +38,8 @@ The illusion can disappear with different displays, contrast settings or lightin
 ## References & further reading {#references-amp-further-reading-10}
 
 - [Michał Malewicz — Neumorphism in user interfaces](https://hype4.academy/articles/design/neumorphism-in-user-interfaces)
-- [W3C Web Accessibility Initiative — Understanding Non-text Contrast](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast)
-- [Wikipedia — Neumorphism (reference context)](https://en.wikipedia.org/wiki/Neumorphism)
+- [Wikipedia — Don Norman](https://en.wikipedia.org/wiki/Don_Norman)
+- [Don Norman — Opportunities and Challenges for Touch and Gesture-Based Systems](https://jnd.org/opportunities-and-challenges-for-touch-and-gesture-based-systems/)
+- [W3C — Understanding non-text contrast](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast)
 
-<p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>
+<p class="note">The four interactive specimens are original interpretations by Interfaces.</p>

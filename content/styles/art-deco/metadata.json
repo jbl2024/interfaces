@@ -35,19 +35,15 @@
   },
   "guidance": [
     [
-      "Use stepped rules to mark a change in hierarchy.",
-      "Use gold decoration as a substitute for readable contrast."
+      "Centre a short masthead over the widest bay.",
+      "Centre every entry in a list of unequal titles."
     ],
     [
-      "Ornament marks thresholds; controls remain plainly labelled.",
-      "Override native reading or focus behaviour for a decorative effect."
-    ],
-    [
-      "Distinguish documented history from this site’s contemporary interpretation.",
-      "Present this software translation as a historical reconstruction or an emulation."
+      "Leave a clear break between the frame and the controls.",
+      "Give a decorative corner the outline of a button."
     ]
   ],
   "published": "2026-12-08",
-  "revision": "2026-12-14",
+  "revision": "2026-12-16",
   "aliases": "stepped geometry gold 1920s Gatsby"
 }

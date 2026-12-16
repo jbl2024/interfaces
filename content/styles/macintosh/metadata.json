@@ -33,19 +33,15 @@
   },
   "guidance": [
     [
-      "Use window headings and borders to establish task ownership.",
-      "Add a close box or menu item without a working action."
+      "Let the checkbox label name the message it controls.",
+      "Make hiding a message appear to restore a service."
     ],
     [
-      "Use compact system type and reserve striped title bars for the primary window.",
-      "Override native reading or focus behaviour for a decorative effect."
-    ],
-    [
-      "Distinguish documented history from this site’s contemporary interpretation.",
-      "Present this software translation as a historical reconstruction or an emulation."
+      "Print the peak interval alongside its chart key.",
+      "Require a reader to distinguish close shades of grey by eye."
     ]
   ],
   "published": "2026-12-08",
-  "revision": "2026-12-14",
+  "revision": "2026-12-16",
   "aliases": "Apple System 1 Finder Chicago bitmap black white"
 }

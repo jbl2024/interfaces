@@ -35,20 +35,16 @@
   },
   "guidance": [
     [
-      "Use title bars to name real work areas.",
-      "Create a pretend Start menu or inactive window decorations."
+      "Keep the current period visible after the pointer moves away.",
+      "Use a fleeting click animation as the only sign of selection."
     ],
     [
-      "Window titles are headings; do not draw nonfunctional close buttons.",
-      "Override native reading or focus behaviour for a decorative effect."
-    ],
-    [
-      "Distinguish documented history from this site’s contemporary interpretation.",
-      "Present this software translation as a historical reconstruction or an emulation."
+      "Give a changed command a new label such as Show notice.",
+      "Use a greyed-out label for a command that still works."
     ]
   ],
   "published": "2026-12-08",
-  "revision": "2026-12-14",
+  "revision": "2026-12-16",
   "aliases": "Win95 Start menu taskbar teal system tray",
   "searchDescriptions": {
     "pulse": "Pulse uses a pinstriped household window with a weather group, tabbed energy pane and service register on a blue desktop. Archive separates document objects from inspection. The Daily places selection in a command area beside a reading window.",

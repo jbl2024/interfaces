@@ -1,32 +1,34 @@
-A contemporary software interpretation of a printed domestic bulletin: a halftone rail montage, angled red transit notice, heavy condensed headings and a dark consumption register.
+Suppose you have to find a poem while an audience waits. In 1923 [El Lissitzky](https://en.wikipedia.org/wiki/El_Lissitzky) gave a book of verse a device familiar from an address book. He [cut a thumb index into the pages](https://www.moma.org/collection/works/14473). You could open the book at the poem you wanted without first looking up a page number.
 
 ## Origins & context {#origins-context-1}
 
-What work should an artist do after a revolution? Around the October Revolution of 1917, members of the [Russian avant-garde](https://www.moma.org/collection/terms/constructivism) began to question the purpose of painting as a form of individual expression. Aleksandr Rodchenko was among the figures who sought a visual language suited to a different social order.
+In the years after the [Russian Revolution](https://en.wikipedia.org/wiki/Russian_Revolution), artists associated with [Constructivism](https://www.moma.org/collection/terms/constructivism) argued over what an artist could usefully make for a new society. Two books published in 1923 offer unusually close comparisons. Both contain work by [Vladimir Mayakovsky](https://en.wikipedia.org/wiki/Vladimir_Mayakovsky). Their designers gave the reader quite different jobs.
 
-There was more than one answer. [Tate’s archive](https://archive.tate.org.uk/Record.aspx?id=TGA+9313&src=CalmView.Catalog) records how Naum Gabo and his brother issued the Realistic Manifesto in Moscow. The breadth of the debate is easy to miss when the movement is represented by a diagonal strip of red.
-
-Our interpretation takes a narrower path through printed communication. A rail image and an angled interruption compete for the reader’s first glance. Turn off the travel notice and look at the dark register of readings. The numbers still need to line up, even when the announcement across the page runs at an angle.
+Lissitzky’s [For the Voice](https://www.moma.org/collection/works/14473) collected thirteen poems for reading aloud. For each opening he made a small composition out of printing material. A performer could recognise a poem by its arrangement on the page as well as by its title.
 
 ## Philosophy {#philosophy-2}
 
-Direction establishes priority. Angle the framing, never paragraphs or form fields.
+For the love poem [About This](https://www.moma.org/collection/works/16012), [Aleksandr Rodchenko](https://en.wikipedia.org/wiki/Alexander_Rodchenko) put a portrait of [Lilya Brik](https://en.wikipedia.org/wiki/Lilya_Brik) on the cover. Inside, he assembled illustrations from fragments of photographs. [MoMA identifies these as his first photomontages for a book](https://www.moma.org/collection/works/16012).
+
+Think of the different speeds of reading the two books invite. In one, a thumb can pass over a dozen poems in a second. In the other you might linger over a single page, trying to work out how two pieces of a picture came to be neighbours.
 
 ## Visual grammar {#visual-grammar-3}
 
-Oversized upright display type, diagonal red framing, converging tracks, coarse paper grain and square controls establish a directional hierarchy. Pale hatched bars sit inside a dark energy field.
+The train in [Pulse](../showroom/pulse-constructivism.html) comes towards you from the left. The converging rails run into a red field carrying the length of the delay in condensed capitals. Cover the train for a moment. The words still give you the news. Cover the words instead and you are left with an emphatic picture of a train that might be perfectly punctual.
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Angle the framing, never paragraphs or form fields.
+Choose **Hide travel notice**. The train stays in place. The large headline gives way to a short explanation, while the service register below continues to report a delay. Restoring the notice brings the headline back. The two accounts of the same event have different lifetimes on screen.
 
 ## Digital translation {#digital-translation-5}
 
-[Pulse](../showroom/pulse-constructivism.html) leads with the rail disruption montage above weather, a service list and the dark energy register. [Archive](../showroom/archive-constructivism.html) pairs a red search brief with a collection register and dark inspection column. [The Daily](../showroom/daily-constructivism.html) gives its lead story a slanted red field beside dark secondary dispatches. [Design System](../showroom/system-constructivism.html) uses a red numbered index and twelve ruled component studies.
+In [The Daily](../showroom/daily-constructivism.html), a slanting red field picks out the lead story. The shorter dispatches sit against dark grounds. Try changing the category and watch which headline inherits the red.
+
+The closest parallel to Lissitzky’s thumb index is in the [Design System](../showroom/system-constructivism.html). Find **06 Data table** in the red index and follow it to the matching number. In [Archive](../showroom/archive-constructivism.html), the red area takes you to the search controls instead. The title you choose in the register supplies the text in the dark inspection column.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
-Directional emphasis becomes noise when several elements compete to be the entry point.
+The loudest item on this page is a fifteen-minute delay. If the weather, electricity total and every service announcement received the same treatment, a commuter would have to read the entire bulletin to find out whether to hurry.
 
 ## Do & do not {#practice-guidance}
 
@@ -39,8 +41,13 @@ Directional emphasis becomes noise when several elements compete to be the entry
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [Wikipedia — El Lissitzky](https://en.wikipedia.org/wiki/El_Lissitzky)
+- [MoMA — El Lissitzky, For the Voice, 1923](https://www.moma.org/collection/works/14473)
+- [Wikipedia — Russian Revolution](https://en.wikipedia.org/wiki/Russian_Revolution)
 - [MoMA — Constructivism](https://www.moma.org/collection/terms/constructivism)
-- [Tate Archive — Naum Gabo papers, biographical history](https://archive.tate.org.uk/Record.aspx?id=TGA+9313&src=CalmView.Catalog)
-- [Wikipedia — Constructivism (art) (reference context)](https://en.wikipedia.org/wiki/Constructivism_(art))
+- [Wikipedia — Vladimir Mayakovsky](https://en.wikipedia.org/wiki/Vladimir_Mayakovsky)
+- [MoMA — Aleksandr Rodchenko, About This. To Her and to Me, 1923](https://www.moma.org/collection/works/16012)
+- [Wikipedia — Aleksandr Rodchenko](https://en.wikipedia.org/wiki/Alexander_Rodchenko)
+- [Wikipedia — Lilya Brik](https://en.wikipedia.org/wiki/Lilya_Brik)
 
-<p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>
+<p class="note">The four interactive specimens are original interpretations by Interfaces.</p>

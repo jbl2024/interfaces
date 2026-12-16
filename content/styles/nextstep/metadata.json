@@ -35,19 +35,15 @@
   },
   "guidance": [
     [
-      "Keep selected records and their inspector visible together.",
-      "Hide metadata behind a window that only looks interactive."
+      "Keep the list still while the reader inspects neighbouring records.",
+      "Replace the list with a new page after every selection."
     ],
     [
-      "Keep an inspector visible beside results when width permits.",
-      "Override native reading or focus behaviour for a decorative effect."
-    ],
-    [
-      "Distinguish documented history from this site’s contemporary interpretation.",
-      "Present this software translation as a historical reconstruction or an emulation."
+      "Identify the item described by the inspector.",
+      "Leave the previous record visible after clearing a selection."
     ]
   ],
   "published": "2026-12-08",
-  "revision": "2026-12-14",
+  "revision": "2026-12-16",
   "aliases": "NeXT NeXTSTEP dock inspector shelf"
 }

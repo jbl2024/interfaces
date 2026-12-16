@@ -35,19 +35,15 @@
   },
   "guidance": [
     [
-      "Reinforce relief with clear edges and selected-state labels.",
-      "Use two soft shadows as the only evidence of interactivity."
+      "Repeat the active unit beside the temperature.",
+      "Expect a shallow shadow to carry the entire selection state."
     ],
     [
-      "Strong labels and borders compensate for low-contrast surface relief.",
-      "Override native reading or focus behaviour for a decorative effect."
-    ],
-    [
-      "Distinguish documented history from this site’s contemporary interpretation.",
-      "Present this software translation as a historical reconstruction or an emulation."
+      "Check that keyboard focus is visible on the selected key.",
+      "Give focus and selection identical inset edges."
     ]
   ],
   "published": "2026-12-08",
-  "revision": "2026-12-14",
+  "revision": "2026-12-16",
   "aliases": "soft embossed shadows same-surface controls"
 }

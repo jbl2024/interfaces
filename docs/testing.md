@@ -716,3 +716,7 @@ All 83 tests passed. With JavaScript disabled, Chrome showed no horizontal overf
 ### Style page titles, 16 December 2026
 
 All 84 tests passed. Checked unique titles, social metadata, the collection count and unchanged style headings. Chrome at 390 and 1440 px confirmed matching tab and Open Graph titles and no horizontal overflow on the collection, De Stijl, Swiss Style and Unix Workstation pages.
+
+### Ten revised style articles, 16 December 2026
+
+Checked Bauhaus, Art Deco, Classic Macintosh, Windows 95, NeXTSTEP, Material Design, Glassmorphism, Neumorphism, Y2K Futurism and Constructivism. In Chrome with JavaScript off, all ten articles retained their section headings, keyboard link navigation and horizontal fit at 390 and 1440 px. Captured both widths. Exercised unit, period and notice controls, saving and opening stories and records, and the action example across the forty specimens. These spot checks do not constitute an accessibility audit. External sources were checked using public responses and web research, including a second reader for rate-limited links.
