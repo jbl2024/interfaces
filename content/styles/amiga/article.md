@@ -43,6 +43,7 @@ The address of each window is stable. A link to Energy works even when a visitor
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [Greg Donner, Workbench Nostalgia — 1988 · Workbench 1.3](https://www.gregdonner.org/workbench/wb_13.html)
 - [Greg Donner — *Workbench Nostalgia*, Release 1.3, 1988 screens and disk labels](https://gregdonner.org/workbench/wb_13.html)
 - [AmigaOS manual — Additional Amiga Directories, including the FONTS directory](https://wiki.amigaos.net/wiki/AmigaOS_Manual%3A_AmigaDOS_Additional_Amiga_Directories)
 - [Aresluna — User interface style guides archive](https://aresluna.org/ui-style-guides/)

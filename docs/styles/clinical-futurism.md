@@ -1,6 +1,6 @@
 # Clinical Futurism
 
-**Classification:** Speculative interpretation · Fictional and speculative reference
+**Classification:** Speculative interpretation · 2013 · Oblivion light table
 **Family:** Speculative futurism · **Collections:** Futures That Never Happened
 **Specimens:** `showroom/pulse-clinical-futurism.html` · `showroom/daily-clinical-futurism.html` · `showroom/archive-clinical-futurism.html` · `showroom/system-clinical-futurism.html` (all twelve component categories on one page) · `showroom/component-clinical-futurism.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.clinical-futurism`; canonical composition profile `laboratory` (`assets/study-profiles.js`).

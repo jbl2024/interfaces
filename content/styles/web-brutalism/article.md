@@ -37,6 +37,7 @@ Directness can become hostility when hierarchy or feedback is withheld.
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [The Washington Post — 2016 · coverage of Brutalist Websites](https://www.washingtonpost.com/news/the-intersect/wp/2016/05/09/the-hottest-trend-in-web-design-is-intentionally-ugly-unusable-sites/?postshare=5631462817778728&tid=ss_fb-bottom)
 - [Nielsen Norman Group — Brutalism and Antidesign](https://www.nngroup.com/articles/brutalism-antidesign/)
 
 <p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>

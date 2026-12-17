@@ -86,7 +86,7 @@ if ($('style-grid')) {
     const mode = sel.value, grid = $('style-grid'), rows = cards;
     let sorted = rows;
     if (mode === 'name') sorted = [...rows].sort((a, b) => byId.get(a.dataset.style).name.localeCompare(byId.get(b.dataset.style).name));
-    else if (mode === 'recent') sorted = [...rows].sort((a, b) => (byId.get(b.dataset.style).date || 0) - (byId.get(a.dataset.style).date || 0));
+    else if (mode === 'recent') sorted = [...rows].sort((a, b) => byId.get(b.dataset.style).published.localeCompare(byId.get(a.dataset.style).published));
     else if (mode === 'similar') { const ref = byId.get(P().get('style') || 'swiss'); const dist = st => Math.sqrt(dnaKeys.reduce((t, k) => t + (st.dna[k] - ref.dna[k]) ** 2, 0)); sorted = [...rows].sort((a, b) => dist(byId.get(a.dataset.style)) - dist(byId.get(b.dataset.style))); }
     const grouped = mode === 'curated' && ids.every(id => !$(id) || $(id).value === defaults[id]);
     groupHeadings.forEach(h => { h.hidden = !grouped; });

@@ -1,6 +1,6 @@
 # Japanese Functional Minimalism
 
-**Classification:** Design tradition · Reference tradition / contemporary interpretation
+**Classification:** Design tradition · 1980 · MUJI launches
 **Family:** Physical & industrial · **Collections:** Systems of Order
 **Specimens:** `showroom/pulse-japanese-minimalism.html` · `showroom/daily-japanese-minimalism.html` · `showroom/archive-japanese-minimalism.html` · `showroom/system-japanese-minimalism.html` (all twelve component categories on one page) · `showroom/component-japanese-minimalism.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/japanese-minimalism.css`, scoped to `body.japanese-minimalism`; canonical composition profile `quiet` (`assets/study-profiles.js`).

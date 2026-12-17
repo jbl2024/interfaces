@@ -39,6 +39,7 @@ Our examples use a fixed palette. They illustrate a problem that becomes more ap
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [Google Design — 2014 · Google introduces Material Design](https://design.google/library/material-design-eras)
 - [Google Design — When Material Made Its Global Debut](https://design.google/library/material-design-launch-2014)
 - [Wikipedia — Material Design](https://en.wikipedia.org/wiki/Material_Design)
 - [Google — Material Design 1, Buttons](https://m1.material.io/components/buttons.html)

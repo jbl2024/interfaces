@@ -39,6 +39,7 @@ A measured page must still adapt to larger text and narrow screens.
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [Letterform Archive — 1928 · Tschichold’s The New Typography](https://exhibitions.letterformarchive.org/bauhaus/artworks/the-new-typography)
 - [MoMA — The New Typography](https://www.moma.org/calendar/exhibitions/1013)
 - [Wikipedia — Book design (reference context)](https://en.wikipedia.org/wiki/Book_design)
 

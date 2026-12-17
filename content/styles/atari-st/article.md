@@ -43,6 +43,7 @@ A directory beside a record makes it easy to check several entries in succession
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [HomeComputerMuseum — 1985 · Atari ST and GEM](https://www.homecomputermuseum.nl/en/collectie/atari/atari-520st/)
 - [Jack Powell — *Meet GEM Desktop*, Antic, August 1985, Classic Computer Magazine Archive](https://www.atarimagazines.com/v4n4/gem.php)
 - [*COMPUTE!* — The Editor’s Notes, issue 70, comparing ST and Amiga display modes](https://www.atarimagazines.com/compute/issue70/049_1_Editors_Notes.php)
 - [Aresluna — UI style guides archive](https://aresluna.org/ui-style-guides/)

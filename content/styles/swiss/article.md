@@ -35,6 +35,7 @@ Consistent alignment helps readers compare values or find a familiar control. Th
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [SWI swissinfo.ch — 1950s–1960s · Swiss graphic design](https://www.swissinfo.ch/eng/culture/flicker-form-future-how-swiss-design-learned-to-move/91568360)
 - [Wikipedia — International Typographic Style](https://en.wikipedia.org/wiki/International_Typographic_Style)
 - [Poster House — The Swiss Grid](https://swissgrid.posterhouse.org/)
 - [Lars Müller Publishers — *Neue Grafik*, facsimile edition, 1958–1965](https://www.lars-mueller-publishers.com/neue-grafiknew-graphic-designgraphisme-actuel-1958-1965)

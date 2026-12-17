@@ -94,6 +94,7 @@ The strongest constraint is the grid. The mark, weather symbol and chart use sim
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [MUJI — 1980 · MUJI launches](https://www.muji.com/my/compactlife/about.html)
 ### Industrial and graphic design
 
 - [MUJI — About MUJI](https://www.muji.eu/pages/about-muji.html)

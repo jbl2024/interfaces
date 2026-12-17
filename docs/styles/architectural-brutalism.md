@@ -1,6 +1,6 @@
 # Architectural Brutalism
 
-**Classification:** Design tradition · Reference tradition / contemporary interpretation
+**Classification:** Design tradition · 1950s–1970s · postwar architecture
 **Family:** Physical & industrial · **Collections:** Systems of Order
 **Specimens:** `showroom/pulse-architectural-brutalism.html` · `showroom/daily-architectural-brutalism.html` · `showroom/archive-architectural-brutalism.html` · `showroom/system-architectural-brutalism.html` (all twelve component categories on one page) · `showroom/component-architectural-brutalism.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.architectural-brutalism`; canonical composition profile `mass` (`assets/study-profiles.js`).

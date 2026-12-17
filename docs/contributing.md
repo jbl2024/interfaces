@@ -96,3 +96,7 @@ The site build creates matching RSS and Atom feeds for the Journal, the Collecti
 - For a new monograph, check `published` in `metadata.json` before registration. The draft starts with the creation date. Set it to the first publication date in YYYY-MM-DD format and keep it stable. The original 85 entries use 8 December 2026, the day their HTML pages first appeared in Git.
 - Set `revision` when publishing a substantial change. The historical `date` and `era` describe the design. Feed ordering uses the later of publication and revision. The canonical page URL identifies the entry across revisions, so readers can update it in place. Some RSS readers only surface new items.
 - Journal entries use the essay’s `published` date and canonical URL. Keep the date and slug stable. The feed includes the introduction, hero and full body. Check illustrations and inline links in the rendered essay before publishing.
+
+## Timeline
+
+Set `era` to the visible reference period and name the work, release or tradition it describes. Cite the reference in the monograph. Set `date` to the first year shown (use 1950 for the 1950s), or JSON `null` for an undated interpretation. Original studies with a null date have their own final section. The build groups entries and sorts ties by name. Collection’s “Recently added” uses `published` independently.

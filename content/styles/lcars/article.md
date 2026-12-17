@@ -37,6 +37,7 @@ Wide bands compete with content on small screens and must become shorter horizon
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [Mike and Denise Okuda, TrekToday — 1987 · The Next Generation display panels](https://trektoday.com/interviews/okuda_qa.shtml)
 - [Ars Technica — Chris Foresman interviews Michael Okuda and the Star Trek production team](https://arstechnica.com/gadgets/2016/09/how-star-trek-artists-imagined-the-ipad-23-years-ago/)
 - [Wikipedia — LCARS (reference context)](https://en.wikipedia.org/wiki/LCARS)
 

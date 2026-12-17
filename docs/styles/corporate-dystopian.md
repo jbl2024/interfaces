@@ -1,6 +1,6 @@
 # Corporate Dystopian
 
-**Classification:** Speculative interpretation · Contemporary fictional office reference
+**Classification:** Speculative interpretation · 2022 · Severance production design
 **Family:** Speculative futurism · **Collections:** Futures That Never Happened
 **Specimens:** `showroom/pulse-corporate-dystopian.html` · `showroom/daily-corporate-dystopian.html` · `showroom/archive-corporate-dystopian.html` · `showroom/system-corporate-dystopian.html` (all twelve component categories on one page) · `showroom/component-corporate-dystopian.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css` + `assets/refinements.css` + `assets/corporate-dystopian.css`, scoped to `body.corporate-dystopian`; canonical composition profile `bureau` (`assets/study-profiles.js`).

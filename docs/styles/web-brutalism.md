@@ -1,6 +1,6 @@
 # Web Brutalism
 
-**Classification:** Contemporary aesthetic · Reference tradition / contemporary interpretation
+**Classification:** Contemporary aesthetic · 2016 · coverage of Brutalist Websites
 **Family:** Digital-native · **Collections:** Contemporary Digital
 **Specimens:** `showroom/pulse-web-brutalism.html` · `showroom/daily-web-brutalism.html` · `showroom/archive-web-brutalism.html` · `showroom/system-web-brutalism.html` (all twelve component categories on one page) · `showroom/component-web-brutalism.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.web-brutalism`; canonical composition profile `hypertext` (`assets/study-profiles.js`).

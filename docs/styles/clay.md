@@ -1,6 +1,6 @@
 # Claymorphism
 
-**Classification:** Contemporary aesthetic · Reference tradition / contemporary interpretation
+**Classification:** Contemporary aesthetic · 2021 · Claymorphism in user interfaces
 **Family:** Digital-native · **Collections:** Contemporary Digital
 **Specimens:** `showroom/pulse-clay.html` · `showroom/daily-clay.html` · `showroom/archive-clay.html` · `showroom/system-clay.html` (all twelve component categories on one page) · `showroom/component-clay.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.clay`; canonical composition profile `ceremony` (`assets/study-profiles.js`).

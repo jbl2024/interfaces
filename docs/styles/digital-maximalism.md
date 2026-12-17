@@ -1,6 +1,6 @@
 # Digital Maximalism
 
-**Classification:** Contemporary aesthetic · Reference tradition / contemporary interpretation
+**Classification:** Contemporary aesthetic · Dense digital compositions
 **Family:** Digital-native · **Collections:** Contemporary Digital
 **Specimens:** `showroom/pulse-digital-maximalism.html` · `showroom/daily-digital-maximalism.html` · `showroom/archive-digital-maximalism.html` · `showroom/system-digital-maximalism.html` (all twelve component categories on one page) · `showroom/component-digital-maximalism.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.digital-maximalism`; canonical composition profile `typewall` (`assets/study-profiles.js`).

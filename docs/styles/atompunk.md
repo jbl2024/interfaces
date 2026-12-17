@@ -1,6 +1,6 @@
 # Atompunk
 
-**Classification:** Speculative interpretation · Fictional and speculative reference
+**Classification:** Speculative interpretation · 1951 · Festival of Britain crystal patterns
 **Family:** Speculative futurism · **Collections:** Futures That Never Happened
 **Specimens:** `showroom/pulse-atompunk.html` · `showroom/daily-atompunk.html` · `showroom/archive-atompunk.html` · `showroom/system-atompunk.html` (all twelve component categories on one page) · `showroom/component-atompunk.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.atompunk`; canonical composition profile `orbital` (`assets/study-profiles.js`).

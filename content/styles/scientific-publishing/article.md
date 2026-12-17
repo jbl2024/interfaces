@@ -39,6 +39,7 @@ Precision of presentation must not imply precision or validity of the underlying
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [Royal Society — 1665 · Philosophical Transactions](https://www.royalsociety.org/journals/publishing-activities/publishing350/history-philosophical-transactions/)
 - [Royal Society — 350 Years of Publishing at the Royal Society, 1665–2015 (PDF)](https://royalsociety.org/-/media/journals/publishing/publishing-350-exhibition-catalogue.pdf)
 - [Wikipedia — Scientific literature (reference context)](https://en.wikipedia.org/wiki/Scientific_literature)
 

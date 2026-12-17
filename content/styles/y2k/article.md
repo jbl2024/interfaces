@@ -41,6 +41,7 @@ The awkward shape to fit into a curved case is a table. Its first and last cells
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [Apple — 1999 · iMac colour range](https://support.apple.com/en-la/112286)
 - [Apple — iMac 333 MHz specifications, April 1999](https://support.apple.com/en-us/112286)
 - [Wikipedia — Y2K](https://en.wikipedia.org/wiki/Year_2000_problem)
 - [Consumer Aesthetics Research Institute — Attribution guidelines, Y2K](https://cari.institute/attribution-guidelines)

@@ -80,6 +80,17 @@ class CollectionTests(unittest.TestCase):
                     targets.extend(params['right'])
                 self.assertCountEqual(targets, style['related'])
 
+    def test_timeline_order(self):
+        page = OUTPUTS['timeline.html']
+        rows = re.findall(r'<article class="timeline-row" id="style-([^"]+)">', page)
+        styles = CATALOG['styles']
+        dated = sorted((s for s in styles if s['date'] is not None),
+                       key=lambda s: (s['date'], s['name'].casefold()))
+        self.assertEqual(rows[:len(dated)], [s['id'] for s in dated])
+        self.assertCountEqual(rows, [s['id'] for s in styles])
+        self.assertNotIn('Reference tradition / contemporary interpretation', page)
+        self.assertLess(page.index('Beyond chronology'), page.index('Original Interfaces studies'))
+
     def test_metadata_destinations(self):
         for style in CATALOG['styles']:
             key = style['id']

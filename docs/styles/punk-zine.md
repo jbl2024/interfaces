@@ -1,6 +1,6 @@
 # Punk Zine
 
-**Classification:** Design tradition · Reference tradition / contemporary interpretation
+**Classification:** Design tradition · 1976–1977 · Sniffin’ Glue
 **Family:** Publishing · **Collections:** Against the Grid
 **Specimens:** `showroom/pulse-punk-zine.html` · `showroom/daily-punk-zine.html` · `showroom/archive-punk-zine.html` · `showroom/system-punk-zine.html` (all twelve component categories on one page) · `showroom/component-punk-zine.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css` + `assets/refinements.css` + `assets/punk-zine.css`, scoped to `body.punk-zine`; canonical composition profile `typewall` (`assets/study-profiles.js`).

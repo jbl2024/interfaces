@@ -1,6 +1,6 @@
 # Scientific Publishing
 
-**Classification:** Design tradition · Reference tradition / contemporary interpretation
+**Classification:** Design tradition · 1665 · Philosophical Transactions
 **Family:** Publishing · **Collections:** The Printed Interface
 **Specimens:** `showroom/pulse-scientific-publishing.html` · `showroom/daily-scientific-publishing.html` · `showroom/archive-scientific-publishing.html` · `showroom/system-scientific-publishing.html` (all twelve component categories on one page) · `showroom/component-scientific-publishing.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.scientific-publishing`; canonical composition profile `laboratory` (`assets/study-profiles.js`).

@@ -120,7 +120,7 @@ def make_buildable_root(temp):
                         '<table id="dna-matrix"><tbody></tbody></table>'),
         'collections.html': ('<h2>Foundations</h2><section><ul class="collection-index">'
                              '<li><a href="styles/swiss.html">Swiss</a><span>x</span></li></ul></section>'),
-        'timeline.html': '<main class="page"></main>',
+        'timeline.html': '<main class="page"><!-- timeline --></main>',
     }
     for html in style.ROOT.glob('*.html'):
         (root / html.name).write_text(shells.get(html.name, ''))
@@ -158,7 +158,7 @@ def complete_draft(root, key, name):
                 kind='Study', era='2026', tag='Sample design',
                 colors=['#ffffff', '#171717', '#777777', '#17468c', '#eeeeee', '#333333'],
                 density=swiss['density'], collections=swiss['collections'],
-                guidance=[['Do', 'Do not']], aliases=['sample'], date=1,
+                guidance=[['Do', 'Do not']], aliases=['sample'], date=1995,
                 dna={k: 50 for k in build_site.DIMENSIONS}, composition='manual',
                 revision='2026-12-13')
     style.save(draft / 'metadata.json', meta)

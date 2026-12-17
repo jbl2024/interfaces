@@ -39,6 +39,7 @@ Flat surfaces need deliberate hierarchy to avoid making labels and controls look
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [Apple — 2013 · iOS 7 redesign](https://www.apple.com/newsroom/2013/06/10Apple-Unveils-iOS-7/)
 - [Nielsen Norman Group — Flat UI Elements Attract Less Attention and Cause Uncertainty](https://www.nngroup.com/articles/flat-ui-less-attention-cause-uncertainty/)
 - [Wikipedia — Flat design (reference context)](https://en.wikipedia.org/wiki/Flat_design)
 

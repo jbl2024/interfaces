@@ -39,6 +39,7 @@ A long document still needs visible headings and a route back from detail.
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [CERN — 1990 · first web browser at CERN](https://home.cern/science/computing/the-birth-of-the-web/where-web-was-born)
 - [CERN — The birth of the Web](https://home.cern/science/computing/the-birth-of-the-web/)
 - [Wikipedia — Hypertext (reference context)](https://en.wikipedia.org/wiki/Hypertext)
 

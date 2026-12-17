@@ -41,6 +41,7 @@ A disc is an expensive place to put text. The longer the translation of “light
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [Bauhaus-Archiv — 1919–1933 · Bauhaus school](https://www.bauhaus.de/entdecken/artikel/14-jahre-bauhaus-eine-chronologie-von-der-grundung-1919-bis-zur-schliessung-1933/)
 - [MoMA — Herbert Bayer and the Universal alphabet](https://www.moma.org/artists/399-herbert-bayer)
 - [Wikipedia — Herbert Bayer](https://en.wikipedia.org/wiki/Herbert_Bayer)
 - [Wikipedia — Walter Gropius](https://en.wikipedia.org/wiki/Walter_Gropius)

@@ -1,6 +1,6 @@
 # Instrumentation Design
 
-**Classification:** Design tradition · Reference tradition / contemporary interpretation
+**Classification:** Design tradition · 1969 · Apollo 11 display and keyboard
 **Family:** Physical & industrial · **Collections:** Systems of Order
 **Specimens:** `showroom/pulse-instrumentation.html` · `showroom/daily-instrumentation.html` · `showroom/archive-instrumentation.html` · `showroom/system-instrumentation.html` (all twelve component categories on one page) · `showroom/component-instrumentation.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.instrumentation`; canonical composition profile `instrument` (`assets/study-profiles.js`).

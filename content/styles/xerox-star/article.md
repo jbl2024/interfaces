@@ -39,6 +39,7 @@ The object metaphor must remain usable without dragging or spatial memory.
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [Computer History Museum — 1981 · Xerox Star workstation](https://archive.computerhistory.org/resources/access/text/2024/02/102805397-05-01-acc.pdf)
 - [Computer History Museum — The Final Demonstration of the Xerox ‘Star’ Computer, recorded in 1998 (PDF, p. 14)](https://archive.computerhistory.org/resources/access/text/2015/09/102737965-05-01-acc.pdf#page=14)
 - [Wikipedia — Xerox Star (reference context)](https://en.wikipedia.org/wiki/Xerox_Star)
 

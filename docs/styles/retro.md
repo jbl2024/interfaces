@@ -1,6 +1,6 @@
 # Giscardpunk
 
-**Classification:** Speculative interpretation · 1970s optimism / 1980s telematics reference
+**Classification:** Speculative interpretation · 1980s · French Minitel services
 **Family:** Speculative futurism · **Collections:** Futures That Never Happened, Foundations
 **Specimens:** `showroom/pulse-retro.html` · `showroom/daily-retro.html` · `showroom/archive-retro.html` · `showroom/system-retro.html` (all twelve component categories on one page) · `showroom/component-retro.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css` + `assets/retro.css`, scoped to `body.retro`; canonical composition profile `base specimen layout` (`assets/study-profiles.js`).

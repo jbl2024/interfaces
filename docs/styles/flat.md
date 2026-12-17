@@ -1,6 +1,6 @@
 # Flat Design
 
-**Classification:** Contemporary aesthetic · Reference tradition / contemporary interpretation
+**Classification:** Contemporary aesthetic · 2013 · iOS 7 redesign
 **Family:** Digital-native · **Collections:** Contemporary Digital
 **Specimens:** `showroom/pulse-flat.html` · `showroom/daily-flat.html` · `showroom/archive-flat.html` · `showroom/system-flat.html` (all twelve component categories on one page) · `showroom/component-flat.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.flat`; canonical composition profile `modules` (`assets/study-profiles.js`).

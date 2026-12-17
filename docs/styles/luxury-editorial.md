@@ -1,6 +1,6 @@
 # Luxury Editorial
 
-**Classification:** Design tradition · Reference tradition / contemporary interpretation
+**Classification:** Design tradition · 1934–1958 · Brodovitch at Harper’s Bazaar
 **Family:** Publishing · **Collections:** The Printed Interface
 **Specimens:** `showroom/pulse-luxury-editorial.html` · `showroom/daily-luxury-editorial.html` · `showroom/archive-luxury-editorial.html` · `showroom/system-luxury-editorial.html` (all twelve component categories on one page) · `showroom/component-luxury-editorial.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.luxury-editorial`; canonical composition profile `ceremony` (`assets/study-profiles.js`).

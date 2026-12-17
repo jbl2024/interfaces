@@ -1,6 +1,6 @@
 # Apple Aqua
 
-**Classification:** Interface paradigm · 2000–01 · Mac OS X
+**Classification:** Interface paradigm · 2001 · Mac OS X release with Aqua
 **Family:** Digital archaeology · **Collections:** Forgotten Computers
 **Specimens:** `showroom/pulse-aqua.html` · `showroom/daily-aqua.html` · `showroom/archive-aqua.html` · `showroom/system-aqua.html` (all twelve component categories on one page) · `showroom/component-aqua.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.aqua`; canonical composition profile `inspector` (`assets/study-profiles.js`).

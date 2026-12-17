@@ -1,6 +1,6 @@
 # Frutiger Aero
 
-**Classification:** Interface paradigm · Reference tradition / contemporary interpretation
+**Classification:** Interface paradigm · 2005–2013 · approximate period of popularity
 **Family:** Digital archaeology · **Collections:** Forgotten Computers
 **Specimens:** `showroom/pulse-frutiger-aero.html` · `showroom/daily-frutiger-aero.html` · `showroom/archive-frutiger-aero.html` · `showroom/system-frutiger-aero.html` (all twelve component categories on one page) · `showroom/component-frutiger-aero.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.frutiger-aero`; canonical composition profile `environment` (`assets/study-profiles.js`).

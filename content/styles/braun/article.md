@@ -37,6 +37,7 @@ Fixed groups reward repeated use. Once you know where the period keys sit, you c
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [Design Museum — 1956 · SK 4 radio and record player](https://designmuseum.org/designers/dieter-rams)
 - [Museum of Modern Art — Dieter Rams and Hans Gugelot, *Radio-Phonograph (model SK 4/10)*, 1956](https://www.moma.org/collection/works/2649)
 - [Museum of Modern Art — Dietrich Lubs, *Calculator*, 1986](https://www.moma.org/collection/works/3846)
 - [Vitsœ — Dieter Rams’s ten principles for good design](https://www.vitsoe.com/us/about/good-design)

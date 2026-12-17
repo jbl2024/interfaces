@@ -41,6 +41,7 @@ An inspector takes up space even before you choose a record. That is a fair exch
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [Computer History Museum — 1988 · NeXT computer unveiling](https://www.computerhistory.org/tdih/October/12/)
 - [Computer History Museum — The Deep History of Your Apps](https://computerhistory.org/blog/the-deep-history-of-your-apps-steve-jobs-nextstep-and-early-object-oriented-programming/)
 - [Wikipedia — Steve Jobs](https://en.wikipedia.org/wiki/Steve_Jobs)
 - [Wikipedia — Interface Builder](https://en.wikipedia.org/wiki/Interface_Builder)

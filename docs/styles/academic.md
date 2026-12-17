@@ -1,6 +1,6 @@
 # Academic Publishing
 
-**Classification:** Design tradition · Reference tradition / contemporary interpretation
+**Classification:** Design tradition · Scholarly books and journals
 **Family:** Publishing · **Collections:** The Printed Interface
 **Specimens:** `showroom/pulse-academic.html` · `showroom/daily-academic.html` · `showroom/archive-academic.html` · `showroom/system-academic.html` (all twelve component categories on one page) · `showroom/component-academic.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.academic`; canonical composition profile `marginalia` (`assets/study-profiles.js`).

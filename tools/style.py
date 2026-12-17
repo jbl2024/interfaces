@@ -53,7 +53,7 @@ def new_style(root, key, name, catalog):
     draft = root / 'drafts' / key
     require(not draft.exists(), f'Draft already exists at {draft}')
     meta = dict(id=key, name=name, cardDescription='TODO', family='TODO', kind='TODO',
-                era='TODO', date=0, tag='TODO', colors=[], density='TODO',
+                era='TODO', date=None, tag='TODO', colors=[], density='TODO',
                 dna=dict.fromkeys(build_site.DIMENSIONS), composition='manual',
                 collections=[], fonts=dict(body='system', display='system', mono=None),
                 guidance=[['TODO', 'TODO']], published=date.today().isoformat(), revision=date.today().isoformat(), aliases='TODO')
@@ -172,10 +172,6 @@ def indexes(stage, meta, catalog):
                 size = updated.split('class="collection-index"', 1)[1].count('<li>')
                 updated = re.sub(r'Full index \(\d+ styles\)', f'Full index ({size} styles)', updated)
                 text = text.replace(block, updated)
-        elif path.name == 'timeline.html':
-            row = (f'<article class="timeline-row" id="style-{key}"><span class="meta">{escape(meta["era"])}</span>'
-                   f'<div><p class="meta">{escape(meta["kind"])}</p><h2>{link}</h2><p>{tag}</p></div></article>')
-            text = insert(text, '<main ', '</main>', row)
         elif path.name == 'specimens.html':
             url = f'showroom/component-{key}.html?component=button'
             text = insert(text, 'id="component-grid"', '</div>',

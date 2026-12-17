@@ -1,6 +1,6 @@
 # Newspaper Editorial
 
-**Classification:** Design tradition · Print tradition · digital adaptation
+**Classification:** Design tradition · Newspaper layout and typesetting
 **Family:** Publishing · **Collections:** Foundations
 **Specimens:** `showroom/pulse-editorial.html` · `showroom/daily-editorial.html` · `showroom/archive-editorial.html` · `showroom/system-editorial.html` (all twelve component categories on one page) · `showroom/component-editorial.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css` + `assets/refinements.css` + `assets/editorial.css`, scoped to `body.editorial`; canonical composition profile `base specimen layout` (`assets/study-profiles.js`).

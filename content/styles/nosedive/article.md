@@ -41,6 +41,7 @@ Pastels need dark reading text and visible boundaries. Large circles must yield 
 
 ## References & further reading {#references-amp-further-reading-11}
 
+- [Netflix — 2016 · Black Mirror, Nosedive](https://about.netflix.com/en/news/netflix-announces-premiere-dates-for-nine-series-including-black-mirror-chefs-table-france-gilmore-girls-a-year-in-the-life-and-more?uuid=BSJ4nf8UnOna2oXm0178)
 - [WePresent — Plot Devices: interviews with the Black Mirror designers](https://wepresent.wetransfer.com/stories/designing-fictional-ui-for-tv-and-film)
 - [Pushing Pixels — production design interview with Joel Collins](https://www.pushing-pixels.org/2017/02/22/production-design-of-black-mirror-interview-with-joel-collins.html)
 

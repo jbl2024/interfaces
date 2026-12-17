@@ -1,6 +1,6 @@
 # Swiss Style
 
-**Classification:** Historical movement · 1950s–1960s
+**Classification:** Historical movement · 1950s–1960s · Swiss graphic design
 **Family:** Modernism · **Collections:** Foundations
 **Specimens:** `showroom/pulse-swiss.html` · `showroom/daily-swiss.html` · `showroom/archive-swiss.html` · `showroom/system-swiss.html` (all twelve component categories on one page) · `showroom/component-swiss.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.swiss`; canonical composition profile `base specimen layout` (`assets/study-profiles.js`).

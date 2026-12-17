@@ -1,6 +1,6 @@
 # Constructivism
 
-**Classification:** Historical reference · 1917 onward · Russian avant-garde
+**Classification:** Historical reference · 1923 · El Lissitzky’s For the Voice
 **Family:** Modernism · **Collections:** Against the Grid
 **Specimens:** `showroom/pulse-constructivism.html` · `showroom/daily-constructivism.html` · `showroom/archive-constructivism.html` · `showroom/system-constructivism.html` (all twelve component categories on one page) · `showroom/component-constructivism.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.constructivism`; canonical composition profile `dispatch` (`assets/study-profiles.js`).

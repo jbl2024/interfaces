@@ -39,6 +39,7 @@ Instrument density is useful only while labels remain large enough to scan.
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [Smithsonian National Air and Space Museum — 1969 · Apollo 11 display and keyboard](https://www.si.edu/object/glare-shield-display-and-keyboard-assembly-apollo-11%3Anasm_A19791641000)
 - [NASA — Computers in Spaceflight, the Apollo display and keyboard](https://www.nasa.gov/wp-content/uploads/static/history/computers/Ch2-7.html)
 - [Wikipedia — Control panel (engineering) (reference context)](https://en.wikipedia.org/wiki/Control_panel_(engineering))
 

@@ -1,6 +1,6 @@
 # Skeuomorphism
 
-**Classification:** Interface paradigm · Graphical interfaces · 2000s–2010s revival
+**Classification:** Interface paradigm · 2012 · debate over skeuomorphism at Apple
 **Family:** Physical & industrial · **Collections:** Foundations
 **Specimens:** `showroom/pulse-skeuo.html` · `showroom/daily-skeuo.html` · `showroom/archive-skeuo.html` · `showroom/system-skeuo.html` (all twelve component categories on one page) · `showroom/component-skeuo.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.skeuo`; canonical composition profile `base specimen layout` (`assets/study-profiles.js`).

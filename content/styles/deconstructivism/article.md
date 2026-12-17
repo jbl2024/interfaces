@@ -39,6 +39,7 @@ Displacement needs enough underlying structure for the reader to recover the int
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [MoMA — 1988 · MoMA architecture exhibition](https://www.moma.org/calendar/exhibitions/1813?locale=en)
 - [MoMA — 1988 exhibition announcement (PDF)](https://www.moma.org/momaorg/shared/pdfs/docs/press_archives/6526/releases/MOMA_1988_0029_29.pdf)
 - [Philip Johnson and Mark Wigley — exhibition catalogue (PDF)](https://www.moma.org/documents/moma_catalogue_1813_300062863.pdf)
 - [Wikipedia — New Wave (design) (reference context)](https://en.wikipedia.org/wiki/New_Wave_(design))

@@ -1,6 +1,6 @@
 # HyperCard
 
-**Classification:** Interface paradigm · Reference tradition / contemporary interpretation
+**Classification:** Interface paradigm · 1987 · Apple HyperCard
 **Family:** Digital archaeology · **Collections:** Forgotten Computers
 **Specimens:** `showroom/pulse-hypercard.html` · `showroom/daily-hypercard.html` · `showroom/archive-hypercard.html` · `showroom/system-hypercard.html` (all twelve component categories on one page) · `showroom/component-hypercard.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.hypercard`; canonical composition profile `cards` (`assets/study-profiles.js`).

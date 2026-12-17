@@ -1,6 +1,6 @@
 # LCARS-inspired Interfaces
 
-**Classification:** Speculative interpretation · Fictional and speculative reference
+**Classification:** Speculative interpretation · 1987 · The Next Generation display panels
 **Family:** Speculative futurism · **Collections:** Futures That Never Happened
 **Specimens:** `showroom/pulse-lcars.html` · `showroom/daily-lcars.html` · `showroom/archive-lcars.html` · `showroom/system-lcars.html` (all twelve component categories on one page) · `showroom/component-lcars.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css` + `assets/refinements.css` + `assets/lcars.css`, scoped to `body.lcars`; canonical composition profile `ribbon` (`assets/study-profiles.js`).

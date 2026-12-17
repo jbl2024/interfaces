@@ -1,6 +1,6 @@
 # Memphis Design
 
-**Classification:** Historical movement · 1980–81 · formation and first exhibition, Milan
+**Classification:** Historical movement · 1980–1981 · formation and first Milan exhibition
 **Family:** Physical & industrial · **Collections:** Against the Grid
 **Specimens:** `showroom/pulse-memphis.html` · `showroom/daily-memphis.html` · `showroom/archive-memphis.html` · `showroom/system-memphis.html` (all twelve component categories on one page) · `showroom/component-memphis.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css` + `assets/memphis.css`, scoped to `body.memphis`; canonical composition profile `objects` (`assets/study-profiles.js`).

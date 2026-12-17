@@ -1,6 +1,6 @@
 # Borland / Turbo Vision
 
-**Classification:** Interface paradigm · 1990s character-interface reference
+**Classification:** Interface paradigm · 1992 · Turbo Vision 2.0 Programming Guide
 **Family:** Digital archaeology · **Collections:** Forgotten Computers
 **Specimens:** `showroom/pulse-borland.html` · `showroom/daily-borland.html` · `showroom/archive-borland.html` · `showroom/system-borland.html` (all twelve component categories on one page) · `showroom/component-borland.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/borland.css`, scoped to `body.borland`; canonical composition profile `borland` (`assets/study-profiles.js`).

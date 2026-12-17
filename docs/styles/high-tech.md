@@ -1,6 +1,6 @@
 # High-Tech Architecture
 
-**Classification:** Design tradition · Reference tradition / contemporary interpretation
+**Classification:** Design tradition · 1977 · Centre Pompidou opens
 **Family:** Physical & industrial · **Collections:** Systems of Order
 **Specimens:** `showroom/pulse-high-tech.html` · `showroom/daily-high-tech.html` · `showroom/archive-high-tech.html` · `showroom/system-high-tech.html` (all twelve component categories on one page) · `showroom/component-high-tech.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.high-tech`; canonical composition profile `services` (`assets/study-profiles.js`).

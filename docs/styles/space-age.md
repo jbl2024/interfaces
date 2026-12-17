@@ -1,6 +1,6 @@
 # Space Age Modernism
 
-**Classification:** Speculative interpretation · Fictional and speculative reference
+**Classification:** Speculative interpretation · 1960s · Space Age product design
 **Family:** Speculative futurism · **Collections:** Futures That Never Happened
 **Specimens:** `showroom/pulse-space-age.html` · `showroom/daily-space-age.html` · `showroom/archive-space-age.html` · `showroom/system-space-age.html` (all twelve component categories on one page) · `showroom/component-space-age.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.space-age`; canonical composition profile `orbital` (`assets/study-profiles.js`).

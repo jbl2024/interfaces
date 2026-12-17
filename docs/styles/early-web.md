@@ -1,6 +1,6 @@
 # Early Web / Hypertext
 
-**Classification:** Interface paradigm · Reference tradition / contemporary interpretation
+**Classification:** Interface paradigm · 1990 · first web browser at CERN
 **Family:** Digital archaeology · **Collections:** Forgotten Computers
 **Specimens:** `showroom/pulse-early-web.html` · `showroom/daily-early-web.html` · `showroom/archive-early-web.html` · `showroom/system-early-web.html` (all twelve component categories on one page) · `showroom/component-early-web.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.early-web`; canonical composition profile `hypertext` (`assets/study-profiles.js`).

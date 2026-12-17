@@ -1,6 +1,6 @@
 # Soft UI
 
-**Classification:** Contemporary aesthetic · Reference tradition / contemporary interpretation
+**Classification:** Contemporary aesthetic · Low-contrast digital surfaces
 **Family:** Digital-native · **Collections:** Contemporary Digital
 **Specimens:** `showroom/pulse-soft-ui.html` · `showroom/daily-soft-ui.html` · `showroom/archive-soft-ui.html` · `showroom/system-soft-ui.html` (all twelve component categories on one page) · `showroom/component-soft-ui.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.soft-ui`; canonical composition profile `capsule` (`assets/study-profiles.js`).

@@ -39,6 +39,7 @@ Spatial organisation cannot be the only way to find an item in a changing collec
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [Library Technology Guides — 1994 · OS/2 Warp](https://librarytechnology.org/document/5363)
 - [IBM — networking reference, Workplace Shell glossary entry](https://public.dhe.ibm.com/software/network/workspace/publications/sg24511700.pdf#page=378)
 - [OS/2 Museum — version timeline](https://www.os2museum.com/wp/os2-history/os2-timeline/)
 - [Wikipedia — OS/2 (reference context)](https://en.wikipedia.org/wiki/OS/2)

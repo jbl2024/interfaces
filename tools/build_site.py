@@ -65,7 +65,8 @@ def validate(meta, key):
     require(isinstance(meta['collections'], list) and all(isinstance(c, str) and c.strip()
             for c in meta['collections']), 'invalid collections')
     require(isinstance(meta['aliases'], (str, list)), 'missing search aliases')
-    require(type(meta['date']) is int, 'expected a numeric sort date')
+    require(meta['date'] is None or (type(meta['date']) is int and 1000 <= meta['date'] <= 9999),
+            'expected a four-digit reference year or null')
     require(set(meta['dna']) == set(DIMENSIONS) and
             all(type(n) is int and 0 <= n <= 100 for n in meta['dna'].values()),
             'expected seven integer DNA scores in 0–100')
@@ -197,6 +198,36 @@ def render_header(template, route, count, applications):
     return header.replace(href, f'{href} aria-current="page"')
 
 
+def timeline(styles):
+    bands = [
+        (1900, 'Before 1900 · Print and craft'),
+        (1950, '1900–1949 · Modernism and the avant-garde'),
+        (1970, '1950–1969 · Systems, industry and information'),
+        (1990, '1970–1989 · Personal computing and graphical interfaces'),
+        (2000, '1990–1999 · Desktop computing and the web'),
+        (2010, '2000–2009 · Digital materiality'),
+        (2020, '2010–2019 · Mobile interfaces and design systems'),
+        (10000, '2020–present · Contemporary interfaces'),
+    ]
+    groups = {title: [] for _, title in bands}
+    groups['Beyond chronology'] = []
+    groups['Original Interfaces studies'] = []
+    for item in sorted(styles, key=lambda row: (row['date'] or 10000, row['name'].casefold())):
+        if item['date'] is None:
+            title = 'Original Interfaces studies' if item['kind'] == 'Original study' else 'Beyond chronology'
+        else:
+            title = next(title for end, title in bands if item['date'] < end)
+        key = item['id']
+        label = item['family'] if item['kind'] == 'Original study' else item['era']
+        groups[title].append(
+            f'<article class="timeline-row" id="style-{key}"><span class="meta">{escape(label)}</span>'
+            f'<div><p class="meta">{escape(item["kind"])}</p>'
+            f'<h3><a href="styles/{key}.html">{escape(item["name"])}</a></h3>'
+            f'<p>{escape(item["tag"])}</p></div></article>')
+    return '\n'.join(f'<section class="timeline-band"><h2>{title}</h2>{"".join(rows)}</section>'
+                     for title, rows in groups.items() if rows)
+
+
 def generate(root=ROOT):
     templates = {p.name.split('.')[0]: Template(p.read_text())
                  for p in (root / 'templates').glob('*.html.tmpl')}
@@ -226,7 +257,6 @@ def generate(root=ROOT):
             require(set(re.findall('href="#([^"]+)"', page)) <= set(ids), 'broken fragment')
             outputs[f'styles/{key}.html'] = page
             style_items.append(build_feeds.style_entry(meta, data['apps']))
-            meta.pop('published')
             meta.pop('_review')
             search.extend(search_entries(meta, data['apps']))
             if isinstance(meta['aliases'], str):
@@ -251,6 +281,9 @@ def generate(root=ROOT):
     for route in ('index.html', 'styles.html'):
         if route in outputs:
             outputs[route] = outputs[route].replace('{{style_count}}', str(len(order)))
+    if 'timeline.html' in outputs:
+        outputs['timeline.html'] = outputs['timeline.html'].replace(
+            '<!-- timeline -->', timeline(data['styles']))
     articles = {item['url'].removeprefix(build_feeds.BASE): item for item in style_items}
     articles.update({entry['url']: entry for entry in journal_search})
     for route, page in outputs.items():

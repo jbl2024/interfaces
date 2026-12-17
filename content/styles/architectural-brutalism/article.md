@@ -39,6 +39,7 @@ Heavy rules can crowd controls and need to become simpler when the layout stacks
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [Historic England — 1950s–1970s · postwar architecture](https://historicengland.org.uk/research/inclusive-heritage/womens-history/glossary/a-z/brutalist-architecture/?gt=&showdetails=y)
 - [Barbican Centre — Renewal consultation, foyer materials and construction](https://www.barbican.org.uk/exhibition-guides/barbican-renewal-jan-feb-2025-public-consultation)
 - [Wikipedia — Brutalist architecture (reference context)](https://en.wikipedia.org/wiki/Brutalist_architecture)
 

@@ -35,6 +35,7 @@ Can make unfamiliar controls approachable and create tactile character. Realisti
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [John Gruber, Daring Fireball — 2012 · debate over skeuomorphism at Apple](https://daringfireball.net/linked/2012/09/11/skeuomorphism-apple)
 - [LogRocket — Skeuomorphism in UX design: examples and practices](https://blog.logrocket.com/ux-design/skeuomorphism-ux-design-examples/)
 - [Aesthetics Wiki — Skeuomorphism (community visual overview)](https://aesthetics.fandom.com/wiki/Skeuomorphism)
 - [Wikipedia — Skeuomorph](https://en.wikipedia.org/wiki/Skeuomorph)

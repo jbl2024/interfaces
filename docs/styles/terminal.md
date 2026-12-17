@@ -1,6 +1,6 @@
 # Terminal UI
 
-**Classification:** Interface paradigm · 1960s–present
+**Classification:** Interface paradigm · 1964 · IBM 2260 display station
 **Family:** Digital archaeology · **Collections:** Forgotten Computers, Foundations
 **Specimens:** `showroom/pulse-terminal.html` · `showroom/daily-terminal.html` · `showroom/archive-terminal.html` · `showroom/system-terminal.html` (all twelve component categories on one page) · `showroom/component-terminal.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.terminal`; canonical composition profile `base specimen layout` (`assets/study-profiles.js`).

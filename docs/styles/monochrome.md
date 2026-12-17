@@ -1,6 +1,6 @@
 # Monochrome UI
 
-**Classification:** Contemporary aesthetic · Reference tradition / contemporary interpretation
+**Classification:** Contemporary aesthetic · Single-colour display systems
 **Family:** Digital-native · **Collections:** Contemporary Digital
 **Specimens:** `showroom/pulse-monochrome.html` · `showroom/daily-monochrome.html` · `showroom/archive-monochrome.html` · `showroom/system-monochrome.html` (all twelve component categories on one page) · `showroom/component-monochrome.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.monochrome`; canonical composition profile `register` (`assets/study-profiles.js`).

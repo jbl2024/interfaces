@@ -1,6 +1,6 @@
 # Modernist Book Design
 
-**Classification:** Design tradition · Reference tradition / contemporary interpretation
+**Classification:** Design tradition · 1928 · Tschichold’s The New Typography
 **Family:** Publishing · **Collections:** The Printed Interface
 **Specimens:** `showroom/pulse-modernist-book.html` · `showroom/daily-modernist-book.html` · `showroom/archive-modernist-book.html` · `showroom/system-modernist-book.html` (all twelve component categories on one page) · `showroom/component-modernist-book.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.modernist-book`; canonical composition profile `book` (`assets/study-profiles.js`).

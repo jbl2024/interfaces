@@ -1,6 +1,6 @@
 # Neo-Brutalism
 
-**Classification:** Contemporary aesthetic · 2020s · contemporary web
+**Classification:** Contemporary aesthetic · 2023 · Neubrutalism in web design
 **Family:** Digital-native · **Collections:** Foundations
 **Specimens:** `showroom/pulse-brutal.html` · `showroom/daily-brutal.html` · `showroom/archive-brutal.html` · `showroom/system-brutal.html` (all twelve component categories on one page) · `showroom/component-brutal.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.brutal`; canonical composition profile `base specimen layout` (`assets/study-profiles.js`).

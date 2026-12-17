@@ -39,6 +39,7 @@ Too many exposed boundaries can obscure the reading hierarchy they were meant to
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [Centre Pompidou — 1977 · Centre Pompidou opens](https://www.centrepompidou.fr/en/sponsorship-and-partnership/support-us)
 - [Centre Pompidou — An iconic architecture, the building’s colour code](https://www.centrepompidou.fr/en/centre-pompidou-is-transforming-itself/an-iconic-architecture)
 - [Wikipedia — High-tech architecture (reference context)](https://en.wikipedia.org/wiki/High-tech_architecture)
 

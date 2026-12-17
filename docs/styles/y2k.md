@@ -1,6 +1,6 @@
 # Y2K Futurism
 
-**Classification:** Interface paradigm · Reference tradition / contemporary interpretation
+**Classification:** Interface paradigm · 1999 · iMac colour range
 **Family:** Digital archaeology · **Collections:** Forgotten Computers
 **Specimens:** `showroom/pulse-y2k.html` · `showroom/daily-y2k.html` · `showroom/archive-y2k.html` · `showroom/system-y2k.html` (all twelve component categories on one page) · `showroom/component-y2k.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.y2k`; canonical composition profile `capsule` (`assets/study-profiles.js`).

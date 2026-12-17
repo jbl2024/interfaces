@@ -43,6 +43,7 @@ Monochrome gives a designer few ways to distinguish a faint mark from an inactiv
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [Apple — 1984 · original Macintosh](https://support.apple.com/en-ke/112190)
 - [Wikipedia — Susan Kare](https://en.wikipedia.org/wiki/Susan_Kare)
 - [Susan Kare — World Class Cities, Folklore.org](https://folklore.org/World_Class_Cities.html)
 - [Wikipedia — Andy Hertzfeld](https://en.wikipedia.org/wiki/Andy_Hertzfeld)

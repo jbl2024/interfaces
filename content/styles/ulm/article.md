@@ -51,6 +51,7 @@ A repeat visitor can find Energy by its bolt before reading a word. Stripes are 
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [HfG-Archiv Ulm — 1953–1968 · Ulm School of Design](https://hfg-archiv.museumulm.de/vermittlung/fuehrungen/)
 - [HfG Ulm — History of the school](https://www.hfg-ulm.de/en/hfg-ulm/history/)
 - [Weiße Rose Stiftung — The White Rose Resistance Group](https://www.weisse-rose-stiftung.de/white-rose-resistance-group/)
 - [HfG Ulm — Architecture of Max Bill’s campus](https://www.hfg-ulm.de/en/hfg-ulm/architecture/)

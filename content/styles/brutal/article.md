@@ -39,6 +39,7 @@ Useful for expressive creative products and memorable tools. It can exhaust atte
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [LogRocket — 2023 · Neubrutalism in web design](https://blog.logrocket.com/ux-design/neubrutalism-web-design)
 - [Wikipedia — Brutalist architecture (architectural background; not the web aesthetic)](https://en.wikipedia.org/wiki/Brutalist_architecture)
 - [Nielsen Norman Group — Neobrutalism](https://www.nngroup.com/articles/neobrutalism/)
 - [Nielsen Norman Group — Brutalism and Antidesign](https://www.nngroup.com/articles/brutalism-antidesign/)

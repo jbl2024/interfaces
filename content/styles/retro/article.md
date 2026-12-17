@@ -43,6 +43,7 @@ The screen uses [VT323 by Peter Hull](https://github.com/google/fonts/tree/main/
 
 ## References & further reading {#references-amp-further-reading-11}
 
+- [Computer History Museum — 1980s · French Minitel services](https://www.computerhistory.org/timeline/networking-the-web/)
 - [Wikipedia — Minitel](https://en.wikipedia.org/wiki/Minitel)
 - [Wikipedia — Videotex character set](https://en.wikipedia.org/wiki/Videotex_character_set)
 - [Forum des images — How to use a Minitel? (1985 documentary excerpt)](https://www.youtube.com/watch?v=7u-Q0kJqEVg)

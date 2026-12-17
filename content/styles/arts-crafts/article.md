@@ -39,6 +39,7 @@ Detailed borders become visual noise if they compete with small labels.
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [Victoria and Albert Museum — 1891 · Kelmscott Press](https://www.vam.ac.uk/articles/william-morris-text)
 - [Victoria and Albert Museum — Introducing William Morris](https://www.vam.ac.uk/articles/introducing-william-morris)
 - [Metropolitan Museum of Art — William Morris, The Well at the World’s End](https://www.metmuseum.org/art/collection/search/354288)
 - [Wikipedia — Arts and Crafts movement (reference context)](https://en.wikipedia.org/wiki/Arts_and_Crafts_movement)

@@ -1,6 +1,6 @@
 # Bento UI
 
-**Classification:** Contemporary aesthetic · Reference tradition / contemporary interpretation
+**Classification:** Contemporary aesthetic · Modular interface layouts
 **Family:** Digital-native · **Collections:** Contemporary Digital
 **Specimens:** `showroom/pulse-bento.html` · `showroom/daily-bento.html` · `showroom/archive-bento.html` · `showroom/system-bento.html` (all twelve component categories on one page) · `showroom/component-bento.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.bento`; canonical composition profile `modules` (`assets/study-profiles.js`).

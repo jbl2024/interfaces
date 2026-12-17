@@ -1,6 +1,6 @@
 # Ulm School / Systematic Design
 
-**Classification:** Historical reference · 1953–1968 school reference
+**Classification:** Historical reference · 1953–1968 · Ulm School of Design
 **Family:** Modernism · **Collections:** Systems of Order
 **Specimens:** `showroom/pulse-ulm.html` · `showroom/daily-ulm.html` · `showroom/archive-ulm.html` · `showroom/system-ulm.html` (all twelve component categories on one page) · `showroom/component-ulm.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.ulm`; canonical composition profile `wayfinding` (`assets/study-profiles.js`).

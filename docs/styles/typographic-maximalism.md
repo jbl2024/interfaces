@@ -1,6 +1,6 @@
 # Typographic Maximalism
 
-**Classification:** Design tradition · Reference tradition / contemporary interpretation
+**Classification:** Design tradition · Expressive display typography
 **Family:** Publishing · **Collections:** The Printed Interface
 **Specimens:** `showroom/pulse-typographic-maximalism.html` · `showroom/daily-typographic-maximalism.html` · `showroom/archive-typographic-maximalism.html` · `showroom/system-typographic-maximalism.html` (all twelve component categories on one page) · `showroom/component-typographic-maximalism.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.typographic-maximalism`; canonical composition profile `typewall` (`assets/study-profiles.js`).

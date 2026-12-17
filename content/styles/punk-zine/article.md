@@ -37,6 +37,7 @@ Collage can interrupt scanning unless one readable order survives underneath it.
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [Liverpool John Moores University — 1976–1977 · Sniffin’ Glue](https://archives.ljmu.ac.uk/Record.aspx?id=ED%2F3%2F44&src=CalmView.Catalog)
 - [Museum of Youth Culture — Punk and Anarchy in the UK](https://www.museumofyouthculture.com/punk/)
 - [Duke University Libraries — Zine Collections, Dwayne Dixon collection](https://guides.library.duke.edu/zines/collections)
 - [Wikipedia — Zine (reference context)](https://en.wikipedia.org/wiki/Zine)

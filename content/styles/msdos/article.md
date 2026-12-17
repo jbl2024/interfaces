@@ -39,6 +39,7 @@ Text density must reflow instead of preserving an obsolete fixed character width
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [Computer History Museum — 1983 · MS-DOS 2.0](https://computerhistory.org/press-releases/ms-source-code/)
 - [Microsoft — MS-DOS source archive, versions 1.25, 2.0 and 4.0](https://github.com/microsoft/MS-DOS/blob/main/README.md)
 - [The MS-DOS Encyclopedia — User Commands, archived by PCjs](https://msarchive.pcjs.org/mspl13/msdos/encyclopedia/section3/)
 - [Wikipedia — MS-DOS (reference context)](https://en.wikipedia.org/wiki/MS-DOS)

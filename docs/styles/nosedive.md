@@ -1,6 +1,6 @@
 # Nosedive-inspired Pastel
 
-**Classification:** Fiction-inspired interpretation · 2016 screen-fiction reference
+**Classification:** Fiction-inspired interpretation · 2016 · Black Mirror, Nosedive
 **Family:** Speculative futurism · **Collection:** Futures That Never Happened
 **Specimens:** `showroom/pulse-nosedive.html` · `showroom/daily-nosedive.html` · `showroom/archive-nosedive.html` · `showroom/system-nosedive.html` · `showroom/component-nosedive.html?component=<category>`
 **Styles:** `assets/nosedive.css`, isolated to `body.nosedive`, after the base specimen styles. No publication styles are themed.

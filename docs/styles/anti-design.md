@@ -1,6 +1,6 @@
 # Anti-Design
 
-**Classification:** Contemporary aesthetic · Reference tradition / contemporary interpretation
+**Classification:** Contemporary aesthetic · Deliberate breaks with design conventions
 **Family:** Digital-native · **Collections:** Against the Grid
 **Specimens:** `showroom/pulse-anti-design.html` · `showroom/daily-anti-design.html` · `showroom/archive-anti-design.html` · `showroom/system-anti-design.html` (all twelve component categories on one page) · `showroom/component-anti-design.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.anti-design`; canonical composition profile `dispatch` (`assets/study-profiles.js`).

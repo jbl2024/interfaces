@@ -1,6 +1,6 @@
 # Material Design
 
-**Classification:** Contemporary aesthetic · Reference tradition / contemporary interpretation
+**Classification:** Contemporary aesthetic · 2014 · Google introduces Material Design
 **Family:** Digital-native · **Collections:** Contemporary Digital
 **Specimens:** `showroom/pulse-material.html` · `showroom/daily-material.html` · `showroom/archive-material.html` · `showroom/system-material.html` (all twelve component categories on one page) · `showroom/component-material.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.material`; canonical composition profile `sheets` (`assets/study-profiles.js`).

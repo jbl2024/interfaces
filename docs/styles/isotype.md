@@ -1,6 +1,6 @@
 # Infographic Modernism / ISOTYPE
 
-**Classification:** Design tradition · 1920s · Vienna and pictorial statistics
+**Classification:** Design tradition · 1925 · Marie Reidemeister joins the Vienna museum
 **Family:** Publishing · **Collections:** The Printed Interface, Systems of Order
 **Specimens:** `showroom/pulse-isotype.html` · `showroom/daily-isotype.html` · `showroom/archive-isotype.html` · `showroom/system-isotype.html` (all twelve component categories on one page) · `showroom/component-isotype.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css` + `assets/refinements.css` + `assets/isotype.css`, scoped to `body.isotype`; canonical composition profile `modules` (`assets/study-profiles.js`).

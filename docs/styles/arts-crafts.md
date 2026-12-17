@@ -1,6 +1,6 @@
 # Arts and Crafts
 
-**Classification:** Design tradition · Reference tradition / contemporary interpretation
+**Classification:** Design tradition · 1891 · Kelmscott Press
 **Family:** Publishing · **Collections:** The Printed Interface
 **Specimens:** `showroom/pulse-arts-crafts.html` · `showroom/daily-arts-crafts.html` · `showroom/archive-arts-crafts.html` · `showroom/system-arts-crafts.html` (all twelve component categories on one page) · `showroom/component-arts-crafts.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.arts-crafts`; canonical composition profile `writing` (`assets/study-profiles.js`).

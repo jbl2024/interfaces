@@ -1,6 +1,6 @@
 # Cassette Futurism
 
-**Classification:** Speculative interpretation · 1970s–1980s imagined hardware reference
+**Classification:** Speculative interpretation · 1970s–1980s · cassette-era hardware references
 **Family:** Speculative futurism · **Collections:** Futures That Never Happened
 **Specimens:** `showroom/pulse-cassette.html` · `showroom/daily-cassette.html` · `showroom/archive-cassette.html` · `showroom/system-cassette.html` (all twelve component categories on one page) · `showroom/component-cassette.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.cassette`; canonical composition profile `workbench` (`assets/study-profiles.js`).

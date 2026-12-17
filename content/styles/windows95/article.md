@@ -47,6 +47,7 @@ There is no Start menu or working desktop shell here. The specimens let you judg
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [Microsoft — 1995 · Windows 95](https://news.microsoft.com/microsoft-50/)
 - [Kent Sullivan — The Windows 95 User Interface, a case study in usability engineering, CHI 1996](https://chi1996.acm.org/proceedings/desbrief/Sullivan/kds_txt.html)
 - [Wikipedia — Start menu](https://en.wikipedia.org/wiki/Start_menu)
 - [Wikipedia — taskbar](https://en.wikipedia.org/wiki/Taskbar)

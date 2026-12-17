@@ -1,6 +1,6 @@
 # Neumorphism
 
-**Classification:** Contemporary aesthetic · Reference tradition / contemporary interpretation
+**Classification:** Contemporary aesthetic · 2019 · revival of soft relief in UI design
 **Family:** Digital-native · **Collections:** Contemporary Digital
 **Specimens:** `showroom/pulse-neumorphism.html` · `showroom/daily-neumorphism.html` · `showroom/archive-neumorphism.html` · `showroom/system-neumorphism.html` (all twelve component categories on one page) · `showroom/component-neumorphism.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.neumorphism`; canonical composition profile `capsule` (`assets/study-profiles.js`).

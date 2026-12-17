@@ -1,6 +1,6 @@
 # Letterpress
 
-**Classification:** Design tradition · Reference tradition / contemporary interpretation
+**Classification:** Design tradition · 1450s · Gutenberg’s movable type in Europe
 **Family:** Publishing · **Collections:** The Printed Interface
 **Specimens:** `showroom/pulse-letterpress.html` · `showroom/daily-letterpress.html` · `showroom/archive-letterpress.html` · `showroom/system-letterpress.html` (all twelve component categories on one page) · `showroom/component-letterpress.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.letterpress`; canonical composition profile `manual` (`assets/study-profiles.js`).

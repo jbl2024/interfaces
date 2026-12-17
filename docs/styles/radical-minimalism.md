@@ -1,6 +1,6 @@
 # Radical Minimalism
 
-**Classification:** Contemporary aesthetic · Reference tradition / contemporary interpretation
+**Classification:** Contemporary aesthetic · Reduced interface controls
 **Family:** Digital-native · **Collections:** Contemporary Digital
 **Specimens:** `showroom/pulse-radical-minimalism.html` · `showroom/daily-radical-minimalism.html` · `showroom/archive-radical-minimalism.html` · `showroom/system-radical-minimalism.html` (all twelve component categories on one page) · `showroom/component-radical-minimalism.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.radical-minimalism`; canonical composition profile `mass` (`assets/study-profiles.js`).

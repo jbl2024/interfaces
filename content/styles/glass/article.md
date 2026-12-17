@@ -41,6 +41,7 @@ That last question has a practical answer in Windows. [Microsoft documents an op
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [Michał Malewicz — 2020 · Glassmorphism video](https://www.youtube.com/watch?v=GLHut0BM9nc)
 - [HYPE4 — Glassmorphism generator and account of the name](https://hype4.academy/tools/glassmorphism-generator)
 - [Microsoft — Acrylic material](https://learn.microsoft.com/en-us/windows/apps/design/style/acrylic)
 - [MDN — CSS backdrop-filter](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/backdrop-filter)

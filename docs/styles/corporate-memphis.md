@@ -1,6 +1,6 @@
 # Corporate Memphis
 
-**Classification:** Contemporary aesthetic · Reference tradition / contemporary interpretation
+**Classification:** Contemporary aesthetic · 2017 · Facebook commissions Alegria
 **Family:** Digital-native · **Collections:** Contemporary Digital
 **Specimens:** `showroom/pulse-corporate-memphis.html` · `showroom/daily-corporate-memphis.html` · `showroom/archive-corporate-memphis.html` · `showroom/system-corporate-memphis.html` (all twelve component categories on one page) · `showroom/component-corporate-memphis.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.corporate-memphis`; canonical composition profile `planes` (`assets/study-profiles.js`).

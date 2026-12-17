@@ -37,6 +37,7 @@ Effective for monitoring, developer tools and dense reference interfaces. Unexpl
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [Columbia University — 1964 · IBM 2260 display station](https://www1.columbia.edu/cu/computinghistory/2260.html)
 - [Wikipedia — Text-based user interface](https://en.wikipedia.org/wiki/Text-based_user_interface)
 - [Computer History Museum — Video displays](https://www.computerhistory.org/revolution/input-output/14/349)
 - [Columbia University — Computing history](https://www.cc.columbia.edu/cu/computinghistory/index.html)

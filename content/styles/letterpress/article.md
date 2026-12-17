@@ -39,6 +39,7 @@ Tactile effects lose their purpose when they reduce legibility.
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [Library of Congress — 1450s · Gutenberg’s movable type in Europe](https://www.loc.gov/item/2021666734/)
 - [Letterpress Commons — Impression](https://letterpresscommons.com/impression/)
 - [Wikipedia — Letterpress printing (reference context)](https://en.wikipedia.org/wiki/Letterpress_printing)
 

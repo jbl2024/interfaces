@@ -41,6 +41,7 @@ The red field is reserved for a dominant reading or story. Cream text needs suff
 
 ## References & further reading {#references-amp-further-reading-11}
 
+- [American Film Institute — 2013 · Her, directed by Spike Jonze](https://catalog.afi.com/Catalog/moviedetails/69900)
 - [Pushing Pixels — Screen graphics of Her: interview with Geoff McFetridge](https://www.pushing-pixels.org/2018/04/05/screen-graphics-of-her-interview-with-geoff-mcfetridge.html)
 
 <p class="note">Adapted from a screen study of the film, with original CSS and SVG motifs. No programme screenshots, audio or production assets are bundled; no affiliation is implied.</p>

@@ -1,6 +1,6 @@
 # Braun Functionalism
 
-**Classification:** Design tradition · Postwar industrial-design reference
+**Classification:** Design tradition · 1956 · SK 4 radio and record player
 **Family:** Physical & industrial · **Collections:** Systems of Order
 **Specimens:** `showroom/pulse-braun.html` · `showroom/daily-braun.html` · `showroom/archive-braun.html` · `showroom/system-braun.html` (all twelve component categories on one page) · `showroom/component-braun.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css` + `assets/refinements.css` + `assets/braun.css`, scoped to `body.braun`; canonical composition profile `instrument` (`assets/study-profiles.js`).

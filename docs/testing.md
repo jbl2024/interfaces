@@ -724,3 +724,11 @@ Checked Bauhaus, Art Deco, Classic Macintosh, Windows 95, NeXTSTEP, Material Des
 ### Glassmorphism, 16 December 2026
 
 Regenerated the four screenshots from the supplied Pulse design. Chrome checks at 320, 390, 768 and 1440 px covered page width, keyboard activation, units, range, travel notice, saving and opening items, opacity across changes and reset. Checked temperature sync with Swiss Style, all twelve component routes and index destinations, plus form, selection, sort, notice, dialog, progress, disclosure and search interactions. Chrome emulation confirmed that reduced transparency and forced colours remove blur and hide the redundant switch. Browsers without backdrop filtering were not independently tested.
+
+## Timeline review — 17 December 2026
+
+`make generate` and `make test` passed (85 tests). Headless Chrome on localhost with JavaScript disabled at 320, 390 and 1440px showed ten sections, 85 links and no horizontal overflow. Captured each viewport and reviewed narrow and wide screenshots. Tab and Enter opened Scientific Publishing and its timeline link returned to the matching fragment. With JavaScript enabled, Collection’s Recently added sort retained all 85 entries at 390 and 1440px. All publication dates currently tie, so mixed-date ordering was not exercised. Specimen tasks and comparison synchronisation were outside this editorial check.
+
+## Historical source audit — 17 December 2026
+
+After regeneration, all 85 tests passed. Checked every dated entry against the [audit](timeline-audit.md) and its generated references. Headless Chrome loaded all 61 dated monographs with JavaScript disabled at 390 and 1440px. All contained the expected external link. Early width measurements during page load showed overflow on some pages. After load and font readiness none exceeded the viewport. Repeated the timeline keyboard return and screenshot checks at 320, 390 and 1440px. External retrieval restrictions and the disputed Solarpunk date are recorded in the audit.

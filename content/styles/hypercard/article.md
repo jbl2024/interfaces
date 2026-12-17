@@ -39,6 +39,7 @@ Card boundaries should not split a continuous text merely to imitate a physical 
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [Science Museum Group — 1987 · Apple HyperCard](https://collection.sciencemuseumgroup.org.uk/objects/co8399490/apple-hypercard-software-1987)
 - [Computer History Museum — 1987 timeline, Apple HyperCard](https://www.computerhistory.org/timeline/1987/)
 - [Wikipedia — HyperCard (reference context)](https://en.wikipedia.org/wiki/HyperCard)
 

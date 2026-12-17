@@ -1,6 +1,6 @@
 # Cyberpunk
 
-**Classification:** Speculative interpretation · Fictional and speculative reference
+**Classification:** Speculative interpretation · 1984 · Neuromancer
 **Family:** Speculative futurism · **Collections:** Futures That Never Happened
 **Specimens:** `showroom/pulse-cyberpunk.html` · `showroom/daily-cyberpunk.html` · `showroom/archive-cyberpunk.html` · `showroom/system-cyberpunk.html` (all twelve component categories on one page) · `showroom/component-cyberpunk.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.cyberpunk`; canonical composition profile `dispatch` (`assets/study-profiles.js`).

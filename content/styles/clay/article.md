@@ -39,6 +39,7 @@ Too much apparent softness can weaken boundaries between controls and content.
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [Michał Malewicz, UX Collective — 2021 · Claymorphism in user interfaces](https://uxdesign.cc/claymorphism-in-user-interfaces-1757fabaa377)
 - [Michał Malewicz — Claymorphism in user interfaces](https://hype4.academy/articles/design/claymorphism-in-user-interfaces)
 - [Wikipedia — Skeuomorph (reference context)](https://en.wikipedia.org/wiki/Skeuomorph)
 

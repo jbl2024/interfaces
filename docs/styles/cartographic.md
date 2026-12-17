@@ -1,6 +1,6 @@
 # Cartographic Design
 
-**Classification:** Design tradition · 1874–present · selected US atlases and maps
+**Classification:** Design tradition · 1874 · Walker’s Statistical Atlas of the United States
 **Family:** Publishing · **Collections:** The Printed Interface
 **Specimens:** `showroom/pulse-cartographic.html` · `showroom/daily-cartographic.html` · `showroom/archive-cartographic.html` · `showroom/system-cartographic.html` (all twelve component categories on one page) · `showroom/component-cartographic.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.cartographic`; canonical composition profile `map` (`assets/study-profiles.js`).

@@ -37,6 +37,7 @@ The [W3C’s explanation of non-text contrast](https://www.w3.org/WAI/WCAG22/Und
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [Michał Malewicz, UX Collective — 2019 · revival of soft relief in UI design](https://uxdesign.cc/mighty-morphin-power-morphism-93e1f2160022)
 - [Michał Malewicz — Neumorphism in user interfaces](https://hype4.academy/articles/design/neumorphism-in-user-interfaces)
 - [Wikipedia — Don Norman](https://en.wikipedia.org/wiki/Don_Norman)
 - [Don Norman — Opportunities and Challenges for Touch and Gesture-Based Systems](https://jnd.org/opportunities-and-challenges-for-touch-and-gesture-based-systems/)

@@ -39,6 +39,7 @@ The composition becomes empty marketing if typographic drama exceeds the value o
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [Harper’s Bazaar — 1934–1958 · Brodovitch at Harper’s Bazaar](https://www.harpersbazaar.com/fashion/a71180357/lillian-bassman-exhibit-the-metropolitan-museum-of-art-2026/)
 - [Metropolitan Museum of Art — Alexey Brodovitch](https://www.metmuseum.org/es/research-centers/leonard-a-lauder-research-center/research-resources/modern-art-index-project/brodovitch)
 - [Wikipedia — Book design (reference context)](https://en.wikipedia.org/wiki/Book_design)
 

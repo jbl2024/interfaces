@@ -1,6 +1,6 @@
 # New Wave Typography
 
-**Classification:** Historical reference · 1968 · Basel teaching reference
+**Classification:** Historical reference · 1968 · Basel postgraduate design programme
 **Family:** Modernism · **Collections:** Against the Grid
 **Specimens:** `showroom/pulse-new-wave.html` · `showroom/daily-new-wave.html` · `showroom/archive-new-wave.html` · `showroom/system-new-wave.html` (all twelve component categories on one page) · `showroom/component-new-wave.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.new-wave`; canonical composition profile `montage` (`assets/study-profiles.js`).

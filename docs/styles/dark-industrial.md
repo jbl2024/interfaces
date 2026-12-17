@@ -1,6 +1,6 @@
 # Dark Industrial
 
-**Classification:** Contemporary aesthetic · Reference tradition / contemporary interpretation
+**Classification:** Contemporary aesthetic · Industrial control panels
 **Family:** Digital-native · **Collections:** Contemporary Digital
 **Specimens:** `showroom/pulse-dark-industrial.html` · `showroom/daily-dark-industrial.html` · `showroom/archive-dark-industrial.html` · `showroom/system-dark-industrial.html` (all twelve component categories on one page) · `showroom/component-dark-industrial.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.dark-industrial`; canonical composition profile `services` (`assets/study-profiles.js`).

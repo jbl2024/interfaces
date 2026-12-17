@@ -6,7 +6,7 @@
   "family": "Publishing",
   "kind": "Design tradition",
   "era": "Technical publishing tradition",
-  "date": 0,
+  "date": null,
   "tag": "Numbered procedures, functional diagrams, labels and structured reference information",
   "colors": [
     "#f8f7ed",

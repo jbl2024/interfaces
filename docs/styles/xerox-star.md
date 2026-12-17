@@ -1,6 +1,6 @@
 # Xerox PARC / Star
 
-**Classification:** Interface paradigm · Reference tradition / contemporary interpretation
+**Classification:** Interface paradigm · 1981 · Xerox Star workstation
 **Family:** Digital archaeology · **Collections:** Forgotten Computers
 **Specimens:** `showroom/pulse-xerox-star.html` · `showroom/daily-xerox-star.html` · `showroom/archive-xerox-star.html` · `showroom/system-xerox-star.html` (all twelve component categories on one page) · `showroom/component-xerox-star.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.xerox-star`; canonical composition profile `documents` (`assets/study-profiles.js`).

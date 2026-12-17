@@ -41,6 +41,7 @@ A pictorial system is misleading when the reader cannot recover the exact value 
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [University of Reading — 1925 · Marie Reidemeister joins the Vienna museum](https://archive.reading.ac.uk/news-events/2019/July/pr803382.html)
 - [University of Reading — Marie Neurath Collection](https://collections.reading.ac.uk/special-collections/collections/marie-neurath-collection/)
 - [University of Reading — Gerd Arntz](https://collections.reading.ac.uk/art-collections/collections/arntz-gerd/)
 - [Wikipedia — Isotype (picture language) (reference context)](https://en.wikipedia.org/wiki/Isotype_(picture_language))

@@ -39,6 +39,7 @@ High visual pressure can fatigue reading unless secondary information stays subo
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [The Encyclopedia of Science Fiction — 1984 · Neuromancer](https://sf-encyclopedia.com/entry/philip_k_dick_award)
 - [The Encyclopedia of Science Fiction — William Gibson](https://sf-encyclopedia.com/entry/gibson_william)
 - [Penguin Random House — William Gibson, Neuromancer](https://www.penguinrandomhouse.com/books/538861/neuromancer-by-william-gibson/)
 - [Wikipedia — Cyberpunk (reference context)](https://en.wikipedia.org/wiki/Cyberpunk)

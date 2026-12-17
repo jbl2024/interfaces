@@ -39,6 +39,7 @@ Groups are responsive regions rather than movable child windows. The design uses
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [Microsoft — 1992 · Windows 3.1](https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1992)
 - [Computer History Museum — Windows 3.1 release](https://www.computerhistory.org/tdih/April/6/)
 - [GUIdebook — Windows for Workgroups 3.11 tutorial](https://guidebookgallery.org/tutorials/windows311forworkgroups/windowsbasicslessons/)
 - [Wikipedia — Windows 3.1](https://en.wikipedia.org/wiki/Windows_3.1)

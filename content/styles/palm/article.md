@@ -39,6 +39,7 @@ A narrow container must expand naturally for long titles and larger text setting
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [Computer History Museum — 1996 · Pilot handhelds from Palm](https://www.computerhistory.org/timeline/computers/)
 - [Computer History Museum — 1996 timeline, Palm Pilot is introduced](https://www.computerhistory.org/timeline/1996/)
 - [Wikipedia — Palm OS (reference context)](https://en.wikipedia.org/wiki/Palm_OS)
 

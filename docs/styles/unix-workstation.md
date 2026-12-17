@@ -1,6 +1,6 @@
 # Unix Workstation Aesthetic
 
-**Classification:** Interface paradigm · Reference tradition / contemporary interpretation
+**Classification:** Interface paradigm · 1995 · Unix Front Panel design paper
 **Family:** Digital archaeology · **Collections:** Forgotten Computers
 **Specimens:** `showroom/pulse-unix-workstation.html` · `showroom/daily-unix-workstation.html` · `showroom/archive-unix-workstation.html` · `showroom/system-unix-workstation.html` (all twelve component categories on one page) · `showroom/component-unix-workstation.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css` + `assets/unix-workstation.css`, scoped to `body.unix-workstation`; canonical composition profile `workstation` (`assets/study-profiles.js`).

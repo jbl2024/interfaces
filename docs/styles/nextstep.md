@@ -1,6 +1,6 @@
 # NeXTSTEP
 
-**Classification:** Interface paradigm · 1988–89 · NeXT computer and NeXTSTEP 1.0
+**Classification:** Interface paradigm · 1988 · NeXT computer unveiling
 **Family:** Digital archaeology · **Collections:** Forgotten Computers
 **Specimens:** `showroom/pulse-nextstep.html` · `showroom/daily-nextstep.html` · `showroom/archive-nextstep.html` · `showroom/system-nextstep.html` (all twelve component categories on one page) · `showroom/component-nextstep.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.nextstep`; canonical composition profile `inspector` (`assets/study-profiles.js`).

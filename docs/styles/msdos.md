@@ -1,6 +1,6 @@
 # MS-DOS TUI
 
-**Classification:** Interface paradigm · Reference tradition / contemporary interpretation
+**Classification:** Interface paradigm · 1983 · MS-DOS 2.0
 **Family:** Digital archaeology · **Collections:** Forgotten Computers
 **Specimens:** `showroom/pulse-msdos.html` · `showroom/daily-msdos.html` · `showroom/archive-msdos.html` · `showroom/system-msdos.html` (all twelve component categories on one page) · `showroom/component-msdos.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.msdos`; canonical composition profile `console` (`assets/study-profiles.js`).

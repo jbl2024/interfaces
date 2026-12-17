@@ -1,6 +1,6 @@
 # Her-inspired Warm Computing
 
-**Classification:** Fiction-inspired interpretation · 2013 screen-fiction reference
+**Classification:** Fiction-inspired interpretation · 2013 · Her, directed by Spike Jonze
 **Family:** Speculative futurism · **Collection:** Futures That Never Happened
 **CSS:** `assets/her.css`, isolated to `body.her`.
 

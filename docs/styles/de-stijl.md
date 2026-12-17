@@ -1,6 +1,6 @@
 # De Stijl
 
-**Classification:** Historical reference · 1917 · first issue of De Stijl
+**Classification:** Historical reference · 1917 · De Stijl journal founded
 **Family:** Modernism · **Collections:** Systems of Order
 **Specimens:** `showroom/pulse-de-stijl.html` · `showroom/daily-de-stijl.html` · `showroom/archive-de-stijl.html` · `showroom/system-de-stijl.html` (all twelve component categories on one page) · `showroom/component-de-stijl.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css` + `assets/de-stijl.css`, scoped to `body.de-stijl`; canonical composition profile `planes` (`assets/study-profiles.js`).

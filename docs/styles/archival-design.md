@@ -1,6 +1,6 @@
 # Archival Design
 
-**Classification:** Design tradition · Reference tradition / contemporary interpretation
+**Classification:** Design tradition · Finding aids and catalogue records
 **Family:** Publishing · **Collections:** The Printed Interface
 **Specimens:** `showroom/pulse-archival-design.html` · `showroom/daily-archival-design.html` · `showroom/archive-archival-design.html` · `showroom/system-archival-design.html` (all twelve component categories on one page) · `showroom/component-archival-design.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.archival-design`; canonical composition profile `register` (`assets/study-profiles.js`).

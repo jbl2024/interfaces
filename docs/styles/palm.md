@@ -1,6 +1,6 @@
 # Palm OS
 
-**Classification:** Interface paradigm · Reference tradition / contemporary interpretation
+**Classification:** Interface paradigm · 1996 · Pilot handhelds from Palm
 **Family:** Digital archaeology · **Collections:** Forgotten Computers
 **Specimens:** `showroom/pulse-palm.html` · `showroom/daily-palm.html` · `showroom/archive-palm.html` · `showroom/system-palm.html` (all twelve component categories on one page) · `showroom/component-palm.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.palm`; canonical composition profile `handheld` (`assets/study-profiles.js`).

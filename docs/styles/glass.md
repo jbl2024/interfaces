@@ -1,6 +1,6 @@
 # Glassmorphism
 
-**Classification:** Contemporary aesthetic · Reference tradition / contemporary interpretation
+**Classification:** Contemporary aesthetic · 2020 · Glassmorphism video
 **Family:** Digital-native · **Collections:** Contemporary Digital
 **Specimens:** `showroom/pulse-glass.html` · `showroom/daily-glass.html` · `showroom/archive-glass.html` · `showroom/system-glass.html` (all twelve component categories on one page) · `showroom/component-glass.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css` + `assets/glass.css`, scoped to `body.glass`; canonical composition profile `orbital` (`assets/study-profiles.js`).
