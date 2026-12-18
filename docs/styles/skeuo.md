@@ -240,7 +240,9 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 
 | App | Control | Resolved pressed state |
 |---|---|---|
-| Pulse | `button` “°C” | bg `transparent`, text `#322b20`, shadow rgba(70, 60, 43, 0.533) 0px 2px 4px 0px inset, #f2e7cb 0px 1px 0px 0px, image linear-gradient(rgb(248, 240, 221), rgb(233, 223, 196) 12%, rgb(216…, `::before` marker `#5b713b` 5px×5px |
+| Pulse | `button` “°C” | bg `transparent`, text `#322b20`, shadow rgba(70, 60, 43, 0.533) 0px 2px 4px 0px inset, #f2e7cb 0px 1px 0px 0px, image linear-gradient(rgb(248, 240, 221), rgb(233, 223, 196) 12%, rgb(216…, `::before` text marker "" |
+| Pulse | `button` “Today” | bg `transparent`, text `#322b20`, shadow rgba(70, 60, 43, 0.533) 0px 2px 4px 0px inset, #f2e7cb 0px 1px 0px 0px, image linear-gradient(rgb(126, 112, 85), rgb(169, 155, 124) 25%, rgb(162,…, `::before` text marker "" |
+| Pulse | `button` “Hide travel notice” | bg `transparent`, text `#322b20`, shadow rgba(70, 60, 43, 0.533) 0px 2px 4px 0px inset, #f2e7cb 0px 1px 0px 0px, image linear-gradient(rgb(126, 112, 85), rgb(169, 155, 124) 25%, rgb(162,…, `::before` text marker "" |
 | Design System | `button` “Overview” | bg `transparent`, text `#322b20`, shadow rgba(70, 60, 43, 0.533) 0px 2px 4px 0px inset, #f2e7cb 0px 1px 0px 0px, image linear-gradient(rgb(126, 112, 85), rgb(169, 155, 124) 25%, rgb(162,…, marker none |
 
 ### Disabled controls
@@ -254,7 +256,7 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 
 ## Colour variants (dark/light)
 
-Computed on `body` at 1440px: `light` colour scheme, background `#36352f` — Pulse · The Daily · Archive · Design System.
+Computed on `body` at 1440px: `color-scheme: normal`, background `#36352f` (dark background) — Pulse · The Daily · Archive · Design System.
 
 This style defines a **single colour scheme** (tokens above). No `prefers-color-scheme` switching is implemented in the specimens; do not add a dark/light variant without an explicit project decision. The publication shell around specimens stays monochrome and is not themed per style.
 

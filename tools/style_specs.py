@@ -231,19 +231,20 @@ HOVER_JS = r"""
 
 PRESSED_JS = r"""
 (rootSel) => {
-  const el = document.querySelector(rootSel + ' [aria-pressed=true]');
-  if (!el) return null;
-  const s = getComputedStyle(el);
-  const marker = (pseudo) => {
+  const marker = (el, pseudo) => {
     const b = getComputedStyle(el, pseudo);
     return (b.content && b.content !== 'none' && b.content !== 'normal')
-      ? {pseudo, bg: b.backgroundColor, w: b.width, h: b.height} : null;
+      ? {pseudo, content: b.content, bg: b.backgroundColor, w: b.width, h: b.height}
+      : null;
   };
-  return {tag: el.tagName, cls: (el.className || '').toString().slice(0, 40),
-          text: (el.textContent || '').trim().slice(0, 30),
-          bg: s.backgroundColor, color: s.color, border: s.borderTopColor,
-          image: s.backgroundImage, shadow: s.boxShadow,
-          marker: marker('::before') || marker('::after')};
+  return [...document.querySelectorAll(rootSel + ' [aria-pressed=true]')].slice(0, 6).map(el => {
+    const s = getComputedStyle(el);
+    return {tag: el.tagName, cls: (el.className || '').toString().slice(0, 40),
+            text: (el.textContent || '').trim().slice(0, 30),
+            bg: s.backgroundColor, color: s.color, border: s.borderTopColor,
+            image: s.backgroundImage, shadow: s.boxShadow,
+            marker: marker(el, '::before') || marker(el, '::after')};
+  });
 }
 """
 

@@ -242,9 +242,19 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 | App | Control | Resolved pressed state |
 |---|---|---|
 | Pulse | `button` “Overview” | bg `transparent`, text `#262522`, marker none |
+| Pulse | `button` “Restore workspace” (×3 identical controls) | bg `transparent`, text `#262522`, marker none |
+| Pulse | `button` “°C” | bg `#ad8588`, text `#262522`, marker none |
+| Pulse | `button` “Today” | bg `#ad8588`, text `#262522`, marker none |
 | The Daily | `button` “Overview” | bg `transparent`, text `#262522`, marker none |
+| The Daily | `button` “Restore workspace” (×3 identical controls) | bg `transparent`, text `#262522`, marker none |
+| The Daily | `button.workspace` “One” | bg `#345e6b`, text `#ffffff`, marker none |
 | Archive | `button` “Overview” | bg `transparent`, text `#262522`, marker none |
+| Archive | `button` “Restore workspace” (×3 identical controls) | bg `transparent`, text `#262522`, marker none |
+| Archive | `button.workspace` “One” | bg `#345e6b`, text `#ffffff`, marker none |
 | Design System | `button` “Overview” | bg `transparent`, text `#262522`, marker none |
+| Design System | `button` “Restore workspace” (×3 identical controls) | bg `transparent`, text `#262522`, marker none |
+| Design System | `button` “Overview” | bg `#ad8588`, text `#262522`, marker none |
+| Design System | `button.workspace` “One” | bg `#345e6b`, text `#ffffff`, marker none |
 
 ### Disabled controls
 
@@ -257,7 +267,7 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 
 ## Colour variants (dark/light)
 
-Computed on `body` at 1440px: `light` colour scheme, background `transparent` — Pulse · The Daily · Archive · Design System.
+Computed on `body` at 1440px: `color-scheme: normal`, background `transparent` — Pulse · The Daily · Archive · Design System.
 
 This style defines a **single colour scheme** (tokens above). No `prefers-color-scheme` switching is implemented in the specimens; do not add a dark/light variant without an explicit project decision. The publication shell around specimens stays monochrome and is not themed per style.
 

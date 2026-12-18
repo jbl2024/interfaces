@@ -260,6 +260,7 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 | App | Control | Resolved pressed state |
 |---|---|---|
 | Pulse | `button` “°C” | bg `#51614c`, text `#ffffff`, marker none |
+| Pulse | `button` “Today” | bg `#51614c`, text `#ffffff`, marker none |
 | Design System | `button` “Overview” | bg `#51614c`, text `#ffffff`, marker none |
 
 ### Disabled controls
@@ -273,7 +274,7 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 
 ## Colour variants (dark/light)
 
-Computed on `body` at 1440px: `light` colour scheme, background `#f4f3e9` — Pulse · The Daily · Archive · Design System.
+Computed on `body` at 1440px: `color-scheme: normal`, background `#f4f3e9` (light background) — Pulse · The Daily · Archive · Design System.
 
 This style defines a **single colour scheme** (tokens above). No `prefers-color-scheme` switching is implemented in the specimens; do not add a dark/light variant without an explicit project decision. The publication shell around specimens stays monochrome and is not themed per style.
 

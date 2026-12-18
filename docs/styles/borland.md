@@ -284,6 +284,7 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 | App | Control | Resolved pressed state |
 |---|---|---|
 | Pulse | `button` “°C” | bg `#00aa00`, text `#000000`, shadow rgba(0, 0, 0, 0.6) 4.9416px 4.1184px 0px 0px, marker none |
+| Pulse | `button` “Today” | bg `transparent`, text `#0000aa`, `::before` text marker "(•) " |
 | Design System | `button` “Overview” | bg `#00aa00`, text `#000000`, shadow rgba(0, 0, 0, 0.6) 4.9416px 4.1184px 0px 0px, marker none |
 
 ### Disabled controls
@@ -297,7 +298,7 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 
 ## Colour variants (dark/light)
 
-Computed on `body` at 1440px: `light` colour scheme, background `#0000aa` — Pulse · The Daily · Archive · Design System.
+Computed on `body` at 1440px: `color-scheme: normal`, background `#0000aa` (dark background) — Pulse · The Daily · Archive · Design System.
 
 This style defines a **single colour scheme** (tokens above). No `prefers-color-scheme` switching is implemented in the specimens; do not add a dark/light variant without an explicit project decision. The publication shell around specimens stays monochrome and is not themed per style.
 
@@ -353,7 +354,7 @@ Historical character grids and exact keyboard bindings are not emulated. Long ti
 ## Implementation acceptance
 
 - All four application pages (`pulse-`, `daily-`, `archive-`, `system-borland.html`) render and reset without errors.
-- Every control is keyboard-operable with a visible focus ring .
+- Every control is keyboard-operable with a visible focus ring (see States and feedback).
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.

@@ -270,6 +270,7 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 | App | Control | Resolved pressed state |
 |---|---|---|
 | Pulse | `button` “°C” | bg `transparent`, text `#073d59`, shadow #ffffff 0px 1px 1px 0px inset, rgba(20, 106, 158, 0.267) 0px 1px 2p…, image linear-gradient(rgb(247, 255, 255) 0%, rgb(181, 237, 255) 19%, rgb(…, marker none |
+| Pulse | `button` “Today” | bg `transparent`, text `#073d59`, shadow #ffffff 0px 1px 1px 0px inset, rgba(20, 106, 158, 0.267) 0px 1px 2p…, image linear-gradient(rgb(247, 255, 255) 0%, rgb(181, 237, 255) 19%, rgb(…, marker none |
 | Design System | `button` “Overview” | bg `transparent`, text `#073d59`, shadow #ffffff 0px 1px 1px 0px inset, rgba(71, 127, 153, 0.15) 0px 1px 3px…, image linear-gradient(rgb(247, 255, 255), rgb(181, 237, 255) 19%, rgb(85,…, marker none |
 
 ### Disabled controls
@@ -283,7 +284,7 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 
 ## Colour variants (dark/light)
 
-Computed on `body` at 1440px: `light` colour scheme, background `transparent` — Pulse · The Daily · Archive · Design System.
+Computed on `body` at 1440px: `color-scheme: normal`, background `transparent` — Pulse · The Daily · Archive · Design System.
 
 This style defines a **single colour scheme** (tokens above). No `prefers-color-scheme` switching is implemented in the specimens; do not add a dark/light variant without an explicit project decision. The publication shell around specimens stays monochrome and is not themed per style.
 

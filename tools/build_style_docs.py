@@ -511,20 +511,36 @@ def spec_states(specs, apps):
     any_pressed = False
     for app in apps:
         states = specs.get('states', {}).get(app)
-        pressed = (states or {}).get('pressed')
-        if not pressed:
-            continue
-        any_pressed = True
-        desc = f'`{pressed["tag"].lower()}' + (f'.{pressed["cls"]}`' if pressed['cls'] else '`') \
-            + f' “{pressed["text"]}”'
-        cell = _hover_cell(pressed)
-        marker = pressed.get('marker')
-        if marker:
-            cell += (f', `{marker["pseudo"]}` marker `{_hex(marker["bg"])}` '
-                     f'{marker["w"]}×{marker["h"]}')
-        else:
-            cell += ', marker none'
-        lines.append(f'| {_app_label(apps, app)} | {desc} | {cell} |')
+        pressed_list = (states or {}).get('pressed') or []
+        if isinstance(pressed_list, dict):
+            pressed_list = [pressed_list]
+        rows = {}
+        order = []
+        for pressed in pressed_list[:6]:
+            desc = f'`{pressed["tag"].lower()}' + (f'.{pressed["cls"]}`' if pressed['cls'] else '`') \
+                + f' “{pressed["text"]}”'
+            cell = _hover_cell(pressed)
+            marker = pressed.get('marker')
+            if marker:
+                content = marker.get('content') or ''
+                if content.startswith('"'):
+                    cell += f', `{marker["pseudo"]}` text marker {content}'
+                else:
+                    cell += (f', `{marker["pseudo"]}` marker `{_hex(marker["bg"])}` '
+                             f'{marker["w"]}×{marker["h"]}')
+            else:
+                cell += ', marker none'
+            key = (desc, cell)
+            if key not in rows:
+                rows[key] = [desc, cell, 1]
+                order.append(key)
+            else:
+                rows[key][2] += 1
+        for key in order:
+            desc, cell, count = rows[key]
+            any_pressed = True
+            suffix = f' (×{count} identical controls)' if count > 1 else ''
+            lines.append(f'| {_app_label(apps, app)} | {desc}{suffix} | {cell} |')
     if not any_pressed:
         lines.append('| — | — | No pressed control in the default fixture state. |')
     lines += ['', '### Disabled controls', '',
@@ -582,18 +598,21 @@ def spec_colour(specs, style, apps):
         data = _app_data(specs, app, width)
         if data:
             raw = data['meta']['colorScheme']
-            # 'normal' is the CSS default and renders as a light scheme.
-            schemes.setdefault(('light' if raw == 'normal' else raw,
-                                _hex(data['meta']['bodyBg'])), []).append((app, raw))
+            bg = _hex(data['meta']['bodyBg'])
+            schemes.setdefault((raw, bg), []).append((app, raw))
     lines = []
     for (scheme, bg), group in schemes.items():
         label = ' · '.join(_app_label(apps, a) for a, _ in group)
-        declared = [a for a, raw in group if raw != 'normal']
-        note = (f' ({", ".join(_app_label(apps, a) for a in declared)} declares it explicitly; '
-                f'the rest use the `normal` default, which renders light)' if declared
-                and len(declared) < len(group) else '')
-        lines.append(f'Computed on `body` at {width}px: `{scheme}` colour scheme, background `{bg}` '
-                     f'— {label}{note}.')
+        tone = ''
+        if re.fullmatch(r'#[0-9a-fA-F]{6}', bg):
+            tone = ' (dark background)' if luminance(bg) < 0.5 else ' (light background)'
+        declared = [_app_label(apps, a) for a, raw in group if raw != 'normal']
+        note = ''
+        if declared and len(declared) < len(group):
+            note = (' (' + ', '.join(declared) + ' declares `color-scheme` explicitly; '
+                    'the rest use the `normal` default)')
+        lines.append(f'Computed on `body` at {width}px: `color-scheme: {scheme}`, '
+                     f'background `{bg}`{tone} — {label}{note}.')
     lines.append('')
     lines.append('This style defines a **single colour scheme** (tokens above). No `prefers-color-scheme` '
                  'switching is implemented in the specimens; do not add a dark/light variant without an '
