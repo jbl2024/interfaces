@@ -63,6 +63,19 @@ def reload_script(current):
 
 
 class Handler(SimpleHTTPRequestHandler):
+    def guess_type(self, path):
+        # SimpleHTTPRequestHandler sends no charset for text/* (markdown
+        # included), so browsers decode UTF-8 files as Latin-1 and show
+        # mojibake. Declare UTF-8 for every text-ish type we serve.
+        content_type = super().guess_type(path)
+        base = content_type.split(";")[0].strip().lower()
+        textual = (base.startswith("text/") or base in (
+            "application/javascript", "application/json", "application/xml",
+            "image/svg+xml"))
+        if textual and "charset" not in content_type.lower():
+            return f"{content_type}; charset=utf-8"
+        return content_type
+
     def current_revision(self):
         if hasattr(self.server, "published"):
             return self.server.published

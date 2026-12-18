@@ -80,6 +80,22 @@ class DevServerTests(unittest.TestCase):
         headers, _ = self.request("/missing.html")
         self.assertIn("404", headers)
 
+    def test_text_assets_declare_utf8(self):
+        # Markdown guides are UTF-8; without a declared charset browsers
+        # decode them as Latin-1 and show mojibake.
+        (self.root / "docs").mkdir()
+        (self.root / "docs/guide.md").write_text("# Titre — étude·", encoding="utf-8")
+        (self.root / "assets/pixel.png").write_bytes(b"\x89PNG\r\n\x1a\n")
+        headers, body = self.request("/docs/guide.md")
+        self.assertIn("200 OK", headers)
+        self.assertIn("text/markdown; charset=utf-8", headers)
+        self.assertEqual(body, "# Titre — étude·".encode("utf-8"))
+        headers, _ = self.request("/assets/site.css")
+        self.assertIn("text/css; charset=utf-8", headers)
+        headers, _ = self.request("/assets/pixel.png")
+        self.assertIn("image/png", headers)
+        self.assertNotIn("charset", headers.lower())
+
 
 if __name__ == "__main__":
     unittest.main()
