@@ -263,14 +263,17 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 
 | App | Control | Rest | Hover |
 |---|---|---|---|
-| — | — | No computed change on the probed control in any application. | — |
+| Pulse | `button.key reset` “04Reset” | bg `#ffab83`, text `#080808` | bg `#ffab83`, text `#080808`, filter brightness(1.16) |
+| The Daily | `button.key reset` “00Reset” | bg `#ffab83`, text `#080808` | bg `#ffab83`, text `#080808`, filter brightness(1.16) |
+| Archive | `button.key reset` “00Reset” | bg `#ffab83`, text `#080808` | bg `#ffab83`, text `#080808`, filter brightness(1.16) |
+| Design System | `button.key reset` “00Reset components” | bg `#ffab83`, text `#080808` | bg `#ffab83`, text `#080808`, filter brightness(1.16) |
 
 ### Pressed (`[aria-pressed=true]`)
 
-| App | Control | Background | Text | Marker |
-|---|---|---|---|---|
-| Pulse | `button.key` “Celsius” | `#ffe4b2` | `#080808` | `::before` transparent 5.4375px×9.4375px |
-| Design System | `button` “Overview” | `#ffe4b2` | `#080808` | `::before` transparent auto×auto |
+| App | Control | Resolved pressed state |
+|---|---|---|
+| Pulse | `button.key` “Celsius” | bg `#ffe4b2`, text `#080808`, shadow #c88d48 0px -4px 0px 0px inset, `::before` marker `transparent` 5.4375px×9.4375px |
+| Design System | `button` “Overview” | bg `#ffe4b2`, text `#080808`, shadow #c88d48 0px -4px 0px 0px inset, `::before` marker `transparent` auto×auto |
 
 ### Disabled controls
 

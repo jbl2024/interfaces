@@ -267,14 +267,17 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 
 | App | Control | Rest | Hover |
 |---|---|---|---|
-| — | — | No computed change on the probed control in any application. | — |
+| Pulse | `button.key` “°C” | bg `transparent`, text `#fff3d1`, shadow rgba(94, 41, 30, 0.533) 0px 2px 4px 0px inset, #704333 0px 1px 0px 0px, image linear-gradient(rgb(214, 122, 86), rgb(182, 76, 51) 57%, rgb(149, 5…, transform matrix(1, 0, 0, 1, 0, 2) | bg `transparent`, text `#fff3d1`, shadow rgba(94, 41, 30, 0.533) 0px 2px 4px 0px inset, #704333 0px 1px 0px 0px, image linear-gradient(rgb(214, 122, 86), rgb(182, 76, 51) 57%, rgb(149, 5…, transform matrix(1, 0, 0, 1, 0, 2), filter brightness(1.045) |
+| The Daily | `button` “Show saved” | bg `transparent`, text `#233d3a`, shadow #fffcea 0px 1px 1px 0px inset, #807d69 0px 3px 0px 0px, rgba(48, 69…, image linear-gradient(rgb(255, 243, 213), rgb(232, 217, 178) 53%, rgb(196… | bg `transparent`, text `#233d3a`, shadow #fffcea 0px 1px 1px 0px inset, #807d69 0px 3px 0px 0px, rgba(48, 69…, image linear-gradient(rgb(255, 243, 213), rgb(232, 217, 178) 53%, rgb(196…, filter brightness(1.05) |
+| Archive | `button` “Show saved” | bg `transparent`, text `#233d3a`, shadow #fffcea 0px 1px 1px 0px inset, #807d69 0px 3px 0px 0px, rgba(48, 69…, image linear-gradient(rgb(255, 243, 213), rgb(232, 217, 178) 53%, rgb(196… | bg `transparent`, text `#233d3a`, shadow #fffcea 0px 1px 1px 0px inset, #807d69 0px 3px 0px 0px, rgba(48, 69…, image linear-gradient(rgb(255, 243, 213), rgb(232, 217, 178) 53%, rgb(196…, filter brightness(1.05) |
+| Design System | `button` “Continue” | bg `transparent`, text `#233d3a`, shadow #fffcea 0px 1px 1px 0px inset, #807d69 0px 3px 0px 0px, rgba(48, 69…, image linear-gradient(rgb(255, 243, 213), rgb(232, 217, 178) 53%, rgb(196… | bg `transparent`, text `#233d3a`, shadow #fffcea 0px 1px 1px 0px inset, #807d69 0px 3px 0px 0px, rgba(48, 69…, image linear-gradient(rgb(255, 243, 213), rgb(232, 217, 178) 53%, rgb(196…, filter brightness(1.05) |
 
 ### Pressed (`[aria-pressed=true]`)
 
-| App | Control | Background | Text | Marker |
-|---|---|---|---|---|
-| Pulse | `button.key` “°C” | `transparent` | `#fff3d1` | none |
-| Design System | `button` “Overview” | `transparent` | `#fff4d4` | none |
+| App | Control | Resolved pressed state |
+|---|---|---|
+| Pulse | `button.key` “°C” | bg `transparent`, text `#fff3d1`, shadow rgba(94, 41, 30, 0.533) 0px 2px 4px 0px inset, #704333 0px 1px 0px 0px, image linear-gradient(rgb(214, 122, 86), rgb(182, 76, 51) 57%, rgb(149, 5…, marker none |
+| Design System | `button` “Overview” | bg `transparent`, text `#fff4d4`, shadow rgba(94, 41, 30, 0.533) 0px 2px 4px 0px inset, #704333 0px 1px 0px 0px, image linear-gradient(rgb(187, 88, 59), rgb(148, 55, 36)), marker none |
 
 ### Disabled controls
 

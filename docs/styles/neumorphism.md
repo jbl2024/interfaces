@@ -249,14 +249,17 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 
 | App | Control | Rest | Hover |
 |---|---|---|---|
-| — | — | No computed change on the probed control in any application. | — |
+| Pulse | `button` “°C” | bg `#c3d4ca`, text `#263c37`, shadow #8eaa9b 2px 2px 5px 0px inset | bg `#c3d4ca`, text `#263c37`, shadow #8eaa9b 2px 2px 5px 0px inset, filter brightness(0.93) |
+| The Daily | `button` “Show saved” | bg `#d9dedb`, text `#263c37`, shadow #a6b6ad 3px 3px 6px 0px, #ffffff -3px -3px 6px 0px | bg `#d9dedb`, text `#263c37`, shadow #a6b6ad 3px 3px 6px 0px, #ffffff -3px -3px 6px 0px, filter brightness(0.93) |
+| Archive | `button` “Show saved” | bg `#d9dedb`, text `#263c37`, shadow #a6b6ad 3px 3px 6px 0px, #ffffff -3px -3px 6px 0px | bg `#d9dedb`, text `#263c37`, shadow #a6b6ad 3px 3px 6px 0px, #ffffff -3px -3px 6px 0px, filter brightness(0.93) |
+| Design System | `button` “Continue” | bg `#d9dedb`, text `#263c37`, shadow #a6b6ad 3px 3px 6px 0px, #ffffff -3px -3px 6px 0px | bg `#d9dedb`, text `#263c37`, shadow #a6b6ad 3px 3px 6px 0px, #ffffff -3px -3px 6px 0px, filter brightness(0.93) |
 
 ### Pressed (`[aria-pressed=true]`)
 
-| App | Control | Background | Text | Marker |
-|---|---|---|---|---|
-| Pulse | `button` “°C” | `#c3d4ca` | `#263c37` | none |
-| Design System | `button` “Overview” | `#c3d4ca` | `#263c37` | none |
+| App | Control | Resolved pressed state |
+|---|---|---|
+| Pulse | `button` “°C” | bg `#c3d4ca`, text `#263c37`, shadow #8eaa9b 2px 2px 5px 0px inset, marker none |
+| Design System | `button` “Overview” | bg `#c3d4ca`, text `#263c37`, shadow #8eaa9b 2px 2px 5px 0px inset, marker none |
 
 ### Disabled controls
 

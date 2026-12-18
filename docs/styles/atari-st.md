@@ -231,17 +231,17 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 
 | App | Control | Rest | Hover |
 |---|---|---|---|
-| Pulse | `button.desktop-icon` “PULSE.PRG” | bg `transparent`, text `#111111` | bg `#111111`, text `#ffffff` |
-| The Daily | `button.desktop-icon` “DAILY.PRG” | bg `transparent`, text `#111111` | bg `#111111`, text `#ffffff` |
-| Archive | `button.desktop-icon` “ARCHIVE.PRG” | bg `transparent`, text `#111111` | bg `#111111`, text `#ffffff` |
-| Design System | `button.desktop-icon` “SYSTEM.PRG” | bg `transparent`, text `#111111` | bg `#111111`, text `#ffffff` |
+| Pulse | `button.desktop-icon` “PULSE.PRG” | bg `transparent`, text `#111111` | bg `#111111`, text `#ffffff`, filter brightness(0.93) |
+| The Daily | `button.desktop-icon` “DAILY.PRG” | bg `transparent`, text `#111111` | bg `#111111`, text `#ffffff`, filter brightness(0.93) |
+| Archive | `button.desktop-icon` “ARCHIVE.PRG” | bg `transparent`, text `#111111` | bg `#111111`, text `#ffffff`, filter brightness(0.93) |
+| Design System | `button.desktop-icon` “SYSTEM.PRG” | bg `transparent`, text `#111111` | bg `#111111`, text `#ffffff`, filter brightness(0.93) |
 
 ### Pressed (`[aria-pressed=true]`)
 
-| App | Control | Background | Text | Marker |
-|---|---|---|---|---|
-| Pulse | `button` “°C” | `#111111` | `#ffffff` | none |
-| Design System | `button` “Overview” | `#111111` | `#ffffff` | none |
+| App | Control | Resolved pressed state |
+|---|---|---|
+| Pulse | `button` “°C” | bg `#111111`, text `#ffffff`, marker none |
+| Design System | `button` “Overview” | bg `#111111`, text `#ffffff`, marker none |
 
 ### Disabled controls
 

@@ -267,14 +267,17 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 
 | App | Control | Rest | Hover |
 |---|---|---|---|
-| — | — | No computed change on the probed control in any application. | — |
+| Pulse | `button.unit` “°C” | bg `#222526`, text `#fff2d6`, shadow rgba(0, 0, 0, 0.067) 0px -3px 0px 0px inset | bg `#222526`, text `#fff2d6`, shadow rgba(0, 0, 0, 0.067) 0px -3px 0px 0px inset, filter brightness(0.95) |
+| The Daily | `button` “Show saved” | bg `#fff2d6`, text `#222526`, shadow rgba(0, 0, 0, 0.067) 0px -2px 0px 0px inset | bg `#fff2d6`, text `#222526`, shadow rgba(0, 0, 0, 0.067) 0px -2px 0px 0px inset, filter brightness(0.93) |
+| Archive | `button` “Show saved” | bg `#fff2d6`, text `#222526`, shadow rgba(0, 0, 0, 0.067) 0px -2px 0px 0px inset | bg `#fff2d6`, text `#222526`, shadow rgba(0, 0, 0, 0.067) 0px -2px 0px 0px inset, filter brightness(0.93) |
+| Design System | `button` “Continue” | bg `#f3c64f`, text `#222526`, shadow #ad8b70 3px 4px 0px 0px | bg `#f3c64f`, text `#222526`, shadow #ad8b70 3px 4px 0px 0px, filter brightness(0.93) |
 
 ### Pressed (`[aria-pressed=true]`)
 
-| App | Control | Background | Text | Marker |
-|---|---|---|---|---|
-| Pulse | `button.unit` “°C” | `#222526` | `#fff2d6` | none |
-| Design System | `button` “Overview” | `#f3c64f` | `#222526` | none |
+| App | Control | Resolved pressed state |
+|---|---|---|
+| Pulse | `button.unit` “°C” | bg `#222526`, text `#fff2d6`, shadow rgba(0, 0, 0, 0.067) 0px -3px 0px 0px inset, marker none |
+| Design System | `button` “Overview” | bg `#f3c64f`, text `#222526`, shadow #222526 0px -4px 0px 0px inset, marker none |
 
 ### Disabled controls
 

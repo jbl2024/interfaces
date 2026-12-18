@@ -249,14 +249,17 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 
 | App | Control | Rest | Hover |
 |---|---|---|---|
-| — | — | No computed change on the probed control in any application. | — |
+| Pulse | `button` “Today” | bg `#999999`, text `#111111`, shadow #222222 1px 1px 0px 0px | bg `#999999`, text `#111111`, shadow #222222 1px 1px 0px 0px, filter brightness(0.93) |
+| The Daily | `button` “Show saved” | bg `#c8c8c8`, text `#111111`, shadow #222222 1px 1px 0px 0px | bg `#c8c8c8`, text `#111111`, shadow #222222 1px 1px 0px 0px, filter brightness(0.93) |
+| Archive | `button` “Show saved” | bg `#c8c8c8`, text `#111111`, shadow #222222 1px 1px 0px 0px | bg `#c8c8c8`, text `#111111`, shadow #222222 1px 1px 0px 0px, filter brightness(0.93) |
+| Design System | `button` “Continue” | bg `#c8c8c8`, text `#111111`, shadow #222222 1px 1px 0px 0px | bg `#c8c8c8`, text `#111111`, shadow #222222 1px 1px 0px 0px, filter brightness(0.93) |
 
 ### Pressed (`[aria-pressed=true]`)
 
-| App | Control | Background | Text | Marker |
-|---|---|---|---|---|
-| Pulse | `button` “Today” | `#999999` | `#111111` | none |
-| Design System | `button` “Overview” | `#999999` | `#111111` | none |
+| App | Control | Resolved pressed state |
+|---|---|---|
+| Pulse | `button` “Today” | bg `#999999`, text `#111111`, shadow #222222 1px 1px 0px 0px, marker none |
+| Design System | `button` “Overview” | bg `#999999`, text `#111111`, shadow #222222 1px 1px 0px 0px, marker none |
 
 ### Disabled controls
 

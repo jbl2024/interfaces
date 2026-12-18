@@ -252,14 +252,17 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 
 | App | Control | Rest | Hover |
 |---|---|---|---|
-| — | — | No computed change on the probed control in any application. | — |
+| Pulse | `button` “°C” | bg `transparent`, text `#fffdf1`, shadow rgba(20, 40, 30, 0.44) 0px 2px 4px 0px inset, rgba(255, 255, 255, 0…, image linear-gradient(rgb(40, 63, 54), rgb(67, 89, 77)) | bg `transparent`, text `#fffdf1`, shadow rgba(20, 40, 30, 0.44) 0px 2px 4px 0px inset, rgba(255, 255, 255, 0…, image linear-gradient(rgb(40, 63, 54), rgb(67, 89, 77)), filter brightness(0.97) |
+| The Daily | `button` “Show saved” | bg `transparent`, text `#243a35`, shadow #918d7e 0px 2px 1px 0px, image linear-gradient(rgb(255, 253, 243), rgb(231, 225, 211)) | bg `transparent`, text `#243a35`, shadow #918d7e 0px 2px 1px 0px, image linear-gradient(rgb(255, 253, 243), rgb(231, 225, 211)), filter brightness(0.93) |
+| Archive | `button` “Show saved” | bg `transparent`, text `#243a35`, shadow #918d7e 0px 2px 1px 0px, image linear-gradient(rgb(255, 253, 243), rgb(231, 225, 211)) | bg `transparent`, text `#243a35`, shadow #918d7e 0px 2px 1px 0px, image linear-gradient(rgb(255, 253, 243), rgb(231, 225, 211)), filter brightness(0.93) |
+| Design System | `button` “Continue” | bg `transparent`, text `#243a35`, shadow #918d7e 0px 2px 1px 0px, image linear-gradient(rgb(255, 253, 243), rgb(231, 225, 211)) | bg `transparent`, text `#243a35`, shadow #918d7e 0px 2px 1px 0px, image linear-gradient(rgb(255, 253, 243), rgb(231, 225, 211)), filter brightness(0.93) |
 
 ### Pressed (`[aria-pressed=true]`)
 
-| App | Control | Background | Text | Marker |
-|---|---|---|---|---|
-| Pulse | `button` “°C” | `transparent` | `#fffdf1` | none |
-| Design System | `button` “Overview” | `transparent` | `#ffffff` | none |
+| App | Control | Resolved pressed state |
+|---|---|---|
+| Pulse | `button` “°C” | bg `transparent`, text `#fffdf1`, shadow rgba(20, 40, 30, 0.44) 0px 2px 4px 0px inset, rgba(255, 255, 255, 0…, image linear-gradient(rgb(40, 63, 54), rgb(67, 89, 77)), marker none |
+| Design System | `button` “Overview” | bg `transparent`, text `#ffffff`, shadow #702806 0px 2px 3px 0px inset, image linear-gradient(rgb(197, 74, 24), rgb(172, 55, 19)), marker none |
 
 ### Disabled controls
 

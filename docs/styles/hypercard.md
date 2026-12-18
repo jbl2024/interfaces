@@ -247,16 +247,19 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 
 | App | Control | Rest | Hover |
 |---|---|---|---|
-| — | — | No computed change on the probed control in any application. | — |
+| Pulse | `button.card-index-btn` “01 · Weather” | bg `#181818`, text `#ffffff` | bg `#181818`, text `#ffffff`, filter brightness(0.93) |
+| The Daily | `button` “Show saved” | bg `#ffffff`, text `#181818`, shadow #181818 2px 2px 0px 0px | bg `#ffffff`, text `#181818`, shadow #181818 2px 2px 0px 0px, filter brightness(0.93) |
+| Archive | `button` “Show saved” | bg `#ffffff`, text `#181818`, shadow #181818 2px 2px 0px 0px | bg `#ffffff`, text `#181818`, shadow #181818 2px 2px 0px 0px, filter brightness(0.93) |
+| Design System | `button` “Continue” | bg `#ffffff`, text `#181818`, shadow #181818 2px 2px 0px 0px | bg `#ffffff`, text `#181818`, shadow #181818 2px 2px 0px 0px, filter brightness(0.93) |
 
 ### Pressed (`[aria-pressed=true]`)
 
-| App | Control | Background | Text | Marker |
-|---|---|---|---|---|
-| Pulse | `button.card-index-btn` “01 · Weather” | `#181818` | `#ffffff` | none |
-| The Daily | `button.card-index-btn` “01 · A new life for the public” | `#181818` | `#ffffff` | none |
-| Archive | `button.card-index-btn` “A · A language of grids” | `#181818` | `#ffffff` | none |
-| Design System | `button` “Overview” | `#181818` | `#ffffff` | none |
+| App | Control | Resolved pressed state |
+|---|---|---|
+| Pulse | `button.card-index-btn` “01 · Weather” | bg `#181818`, text `#ffffff`, marker none |
+| The Daily | `button.card-index-btn` “01 · A new life for the public” | bg `#181818`, text `#ffffff`, marker none |
+| Archive | `button.card-index-btn` “A · A language of grids” | bg `#181818`, text `#ffffff`, marker none |
+| Design System | `button` “Overview” | bg `#181818`, text `#ffffff`, marker none |
 
 ### Disabled controls
 

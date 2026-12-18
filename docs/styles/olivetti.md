@@ -201,8 +201,8 @@ All twelve categories were probed on `showroom/system-olivetti.html` at 1440px (
 
 | Category | Control | Resolved specification |
 |---|---|---|
-| Actions | `Action button` | Avenir Next 12px · #30291f · image url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='170' height='1… · border 1px solid #a57134 · radius 25px · padding 10px 15px · shadow rgba(153, 96, 43, 0.5) 0px 2px 1px 0px, rgba(255, 226, 173, 0.62) 0px 1px 2px 0px inset |
-| Actions | `Disabled button` | Avenir Next 12px · #30291f · image url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='170' height='1… · border 1px solid #a57134 · radius 25px · padding 10px 15px · shadow rgba(153, 96, 43, 0.5) 0px 2px 1px 0px, rgba(255, 226, 173, 0.62) 0px 1px 2px 0px inset · opacity 0.55 |
+| Actions | `Action button` | Avenir Next 12px · #30291f · image data:image/svg+xml texture (inline) · border 1px solid #a57134 · radius 25px · padding 10px 15px · shadow rgba(153, 96, 43, 0.5) 0px 2px 1px 0px, rgba(255, 226, 173, 0.62) 0px 1px 2px 0px inset |
+| Actions | `Disabled button` | Avenir Next 12px · #30291f · image data:image/svg+xml texture (inline) · border 1px solid #a57134 · radius 25px · padding 10px 15px · shadow rgba(153, 96, 43, 0.5) 0px 2px 1px 0px, rgba(255, 226, 173, 0.62) 0px 1px 2px 0px inset · opacity 0.55 |
 | Form validation | `Text input` | Avenir Next 13px · #30291f on #f8e6c6 · border 1px solid #a57134 · radius 6px · padding 9px 10px · shadow rgba(131, 87, 37, 0.133) 0px 2px 3px 0px inset |
 | Selection | `Select` | Avenir Next 13px · #30291f on #f8e6c6 · border 1px solid #a57134 · radius 6px · padding 9px 10px · shadow rgba(131, 87, 37, 0.133) 0px 2px 3px 0px inset |
 | Binary state | `Checkbox` | Avenir Next 13px · #30291f on #f8f2e4 · accent-color #a63828 |
@@ -242,14 +242,17 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 
 | App | Control | Rest | Hover |
 |---|---|---|---|
-| — | — | No computed change on the probed control in any application. | — |
+| Pulse | `button.key` “°C” | bg `transparent`, text `#fff8e9`, shadow rgba(129, 83, 33, 0.565) 0px 2px 1px 0px, rgba(192, 205, 179, 0.37)…, image data:image/svg+xml texture (inline) | bg `transparent`, text `#fff8e9`, shadow rgba(129, 83, 33, 0.565) 0px 2px 1px 0px, rgba(192, 205, 179, 0.37)…, image data:image/svg+xml texture (inline), filter brightness(1.05) |
+| The Daily | `button` “Show saved” | bg `transparent`, text `#30291f`, shadow rgba(153, 96, 43, 0.5) 0px 2px 1px 0px, rgba(255, 226, 173, 0.62) 0…, image data:image/svg+xml texture (inline) | bg `transparent`, text `#30291f`, shadow rgba(153, 96, 43, 0.5) 0px 2px 1px 0px, rgba(255, 226, 173, 0.62) 0…, image data:image/svg+xml texture (inline), filter brightness(0.93) |
+| Archive | `button` “Show saved” | bg `transparent`, text `#30291f`, shadow rgba(153, 96, 43, 0.5) 0px 2px 1px 0px, rgba(255, 226, 173, 0.62) 0…, image data:image/svg+xml texture (inline) | bg `transparent`, text `#30291f`, shadow rgba(153, 96, 43, 0.5) 0px 2px 1px 0px, rgba(255, 226, 173, 0.62) 0…, image data:image/svg+xml texture (inline), filter brightness(0.93) |
+| Design System | `button.action` “Reset components” | bg `transparent`, text `#30291f`, shadow rgba(153, 96, 43, 0.5) 0px 2px 1px 0px, rgba(255, 226, 173, 0.62) 0…, image data:image/svg+xml texture (inline) | bg `transparent`, text `#30291f`, shadow rgba(153, 96, 43, 0.5) 0px 2px 1px 0px, rgba(255, 226, 173, 0.62) 0…, image data:image/svg+xml texture (inline), filter brightness(0.93) |
 
 ### Pressed (`[aria-pressed=true]`)
 
-| App | Control | Background | Text | Marker |
-|---|---|---|---|---|
-| Pulse | `button.key` “°C” | `transparent` | `#fff8e9` | none |
-| Design System | `button` “Overview” | `transparent` | `#fff8e9` | none |
+| App | Control | Resolved pressed state |
+|---|---|---|
+| Pulse | `button.key` “°C” | bg `transparent`, text `#fff8e9`, shadow rgba(129, 83, 33, 0.565) 0px 2px 1px 0px, rgba(192, 205, 179, 0.37)…, image data:image/svg+xml texture (inline), marker none |
+| Design System | `button` “Overview” | bg `transparent`, text `#fff8e9`, shadow rgba(153, 96, 43, 0.5) 0px 2px 1px 0px, rgba(255, 226, 173, 0.62) 0…, image linear-gradient(145deg, rgb(84, 119, 106), rgb(65, 98, 84)), marker none |
 
 ### Disabled controls
 

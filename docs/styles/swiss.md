@@ -307,14 +307,17 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 
 | App | Control | Rest | Hover |
 |---|---|---|---|
-| Pulse | `button.reset` “Reset view” | bg `transparent`, text `#171717` | bg `transparent`, text `#c52b22` |
+| Pulse | `button.reset` “Reset view” | bg `transparent`, text `#171717` | bg `transparent`, text `#c52b22`, filter brightness(0.93) |
+| The Daily | `button` “Show saved” | bg `#ffffff`, text `#171717` | bg `#ffffff`, text `#171717`, filter brightness(0.93) |
+| Archive | `button` “Show saved” | bg `#ffffff`, text `#171717` | bg `#ffffff`, text `#171717`, filter brightness(0.93) |
+| Design System | `button` “Continue” | bg `#ffffff`, text `#171717` | bg `#ffffff`, text `#171717`, filter brightness(0.93) |
 
 ### Pressed (`[aria-pressed=true]`)
 
-| App | Control | Background | Text | Marker |
-|---|---|---|---|---|
-| Pulse | `button` “°C” | `#171717` | `#ffffff` | none |
-| Design System | `button` “Overview” | `#ffffff` | `#171717` | none |
+| App | Control | Resolved pressed state |
+|---|---|---|
+| Pulse | `button` “°C” | bg `#171717`, text `#ffffff`, marker none |
+| Design System | `button` “Overview” | bg `#ffffff`, text `#171717`, marker none |
 
 ### Disabled controls
 

@@ -236,17 +236,17 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 
 | App | Control | Rest | Hover |
 |---|---|---|---|
-| Pulse | `button.notice-toggle` “[ HIDE NOTICE ]” | bg `#f3f2e9`, text `#131313`, transform matrix(0.999848, 0.0174524, -0.0174524, 0.999848, 0, 0) | bg `#f3f2e9`, text `#131313`, outline #131313 dashed 1px 2px, transform matrix(0.999848, 0.0174524, -0.0174524, 0.999848, 0, 0) |
-| The Daily | `button` “Show saved” | bg `#f3f2e9`, text `#131313` | bg `#f3f2e9`, text `#131313`, outline #131313 dashed 1px 2px |
-| Archive | `button` “Show saved” | bg `#f3f2e9`, text `#131313` | bg `#f3f2e9`, text `#131313`, outline #131313 dashed 1px 2px |
-| Design System | `button` “Continue” | bg `#f3f2e9`, text `#131313` | bg `#f3f2e9`, text `#131313`, outline #131313 dashed 1px 2px |
+| Pulse | `button.notice-toggle` “[ HIDE NOTICE ]” | bg `#f3f2e9`, text `#131313`, transform matrix(0.999848, 0.0174524, -0.0174524, 0.999848, 0, 0) | bg `#f3f2e9`, text `#131313`, outline #131313 dashed 1px 2px, transform matrix(0.999848, 0.0174524, -0.0174524, 0.999848, 0, 0), filter brightness(0.93) |
+| The Daily | `button` “Show saved” | bg `#f3f2e9`, text `#131313` | bg `#f3f2e9`, text `#131313`, outline #131313 dashed 1px 2px, filter brightness(0.93) |
+| Archive | `button` “Show saved” | bg `#f3f2e9`, text `#131313` | bg `#f3f2e9`, text `#131313`, outline #131313 dashed 1px 2px, filter brightness(0.93) |
+| Design System | `button` “Continue” | bg `#f3f2e9`, text `#131313` | bg `#f3f2e9`, text `#131313`, outline #131313 dashed 1px 2px, filter brightness(0.93) |
 
 ### Pressed (`[aria-pressed=true]`)
 
-| App | Control | Background | Text | Marker |
-|---|---|---|---|---|
-| Pulse | `button` “°C” | `#131313` | `#f3f2e9` | none |
-| Design System | `button` “Overview” | `#131313` | `#f3f2e9` | none |
+| App | Control | Resolved pressed state |
+|---|---|---|
+| Pulse | `button` “°C” | bg `#131313`, text `#f3f2e9`, image url("/assets/punk-zine/wear.png"), marker none |
+| Design System | `button` “Overview” | bg `#131313`, text `#f3f2e9`, image url("/assets/punk-zine/wear.png"), marker none |
 
 ### Disabled controls
 

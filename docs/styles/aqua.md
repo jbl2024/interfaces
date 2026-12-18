@@ -238,14 +238,17 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 
 | App | Control | Rest | Hover |
 |---|---|---|---|
-| — | — | No computed change on the probed control in any application. | — |
+| Pulse | `button.light close` “×” | bg `transparent`, text `#6b1511`, shadow rgba(255, 255, 255, 0.6) 0px 1px 2px 0px inset, rgba(0, 0, 0, 0.133…, image radial-gradient(at 50% 80%, rgb(255, 193, 183) 0%, rgba(0, 0, 0, 0)… | bg `transparent`, text `#6b1511`, shadow rgba(255, 255, 255, 0.6) 0px 1px 2px 0px inset, rgba(0, 0, 0, 0.133…, image radial-gradient(at 50% 80%, rgb(255, 193, 183) 0%, rgba(0, 0, 0, 0)…, filter brightness(0.93) |
+| The Daily | `button.light close` “×” | bg `transparent`, text `#6b1511`, shadow rgba(255, 255, 255, 0.6) 0px 1px 2px 0px inset, rgba(0, 0, 0, 0.133…, image radial-gradient(at 50% 80%, rgb(255, 193, 183) 0%, rgba(0, 0, 0, 0)… | bg `transparent`, text `#6b1511`, shadow rgba(255, 255, 255, 0.6) 0px 1px 2px 0px inset, rgba(0, 0, 0, 0.133…, image radial-gradient(at 50% 80%, rgb(255, 193, 183) 0%, rgba(0, 0, 0, 0)…, filter brightness(0.93) |
+| Archive | `button.light close` “×” | bg `transparent`, text `#6b1511`, shadow rgba(255, 255, 255, 0.6) 0px 1px 2px 0px inset, rgba(0, 0, 0, 0.133…, image radial-gradient(at 50% 80%, rgb(255, 193, 183) 0%, rgba(0, 0, 0, 0)… | bg `transparent`, text `#6b1511`, shadow rgba(255, 255, 255, 0.6) 0px 1px 2px 0px inset, rgba(0, 0, 0, 0.133…, image radial-gradient(at 50% 80%, rgb(255, 193, 183) 0%, rgba(0, 0, 0, 0)…, filter brightness(0.93) |
+| Design System | `button.light close` “×” | bg `transparent`, text `#6b1511`, shadow rgba(255, 255, 255, 0.6) 0px 1px 2px 0px inset, rgba(0, 0, 0, 0.133…, image radial-gradient(at 50% 80%, rgb(255, 193, 183) 0%, rgba(0, 0, 0, 0)… | bg `transparent`, text `#6b1511`, shadow rgba(255, 255, 255, 0.6) 0px 1px 2px 0px inset, rgba(0, 0, 0, 0.133…, image radial-gradient(at 50% 80%, rgb(255, 193, 183) 0%, rgba(0, 0, 0, 0)…, filter brightness(0.93) |
 
 ### Pressed (`[aria-pressed=true]`)
 
-| App | Control | Background | Text | Marker |
-|---|---|---|---|---|
-| Pulse | `button.tab` “Today” | `transparent` | `#102b46` | none |
-| Design System | `button` “Overview” | `#146ad3` | `#ffffff` | none |
+| App | Control | Resolved pressed state |
+|---|---|---|
+| Pulse | `button.tab` “Today” | bg `transparent`, text `#102b46`, shadow #ffffff 0px 1px 2px 0px inset, rgba(255, 255, 255, 0.467) 0px -1px …, image linear-gradient(rgb(244, 252, 255) 0%, rgb(194, 230, 255) 20%, rgb(…, marker none |
+| Design System | `button` “Overview” | bg `#146ad3`, text `#ffffff`, shadow #ffffff 0px 1px 0px 0px inset, marker none |
 
 ### Disabled controls
 

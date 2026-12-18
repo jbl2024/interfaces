@@ -249,14 +249,17 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 
 | App | Control | Rest | Hover |
 |---|---|---|---|
-| — | — | No computed change on the probed control in any application. | — |
+| Pulse | `button` “Hide travel notice” | bg `#f7f2df`, text `#21292b` | bg `#f7f2df`, text `#21292b`, filter brightness(0.93) |
+| The Daily | `button` “Show saved” | bg `#f7f2df`, text `#21292b` | bg `#f7f2df`, text `#21292b`, filter brightness(0.93) |
+| Archive | `button` “Show saved” | bg `#f7f2df`, text `#21292b` | bg `#f7f2df`, text `#21292b`, filter brightness(0.93) |
+| Design System | `button` “Continue” | bg `#f7f2df`, text `#21292b` | bg `#f7f2df`, text `#21292b`, filter brightness(0.93) |
 
 ### Pressed (`[aria-pressed=true]`)
 
-| App | Control | Background | Text | Marker |
-|---|---|---|---|---|
-| Pulse | `button` “°C” | `#a82420` | `#ffffff` | none |
-| Design System | `button` “Overview” | `#a82420` | `#ffffff` | none |
+| App | Control | Resolved pressed state |
+|---|---|---|
+| Pulse | `button` “°C” | bg `#a82420`, text `#ffffff`, marker none |
+| Design System | `button` “Overview” | bg `#a82420`, text `#ffffff`, marker none |
 
 ### Disabled controls
 

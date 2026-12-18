@@ -260,17 +260,17 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 
 | App | Control | Rest | Hover |
 |---|---|---|---|
-| Pulse | `button` “Hide travel notice” | bg `#f8efd9`, text `#201e1a` | bg `#f8efd9`, text `#201e1a`, outline #f8efd9 solid 2px 2px |
-| The Daily | `button` “Show saved” | bg `transparent`, text `#201e1a` | bg `transparent`, text `#201e1a`, outline #201e1a solid 2px 2px |
-| Archive | `button` “Show saved” | bg `transparent`, text `#201e1a` | bg `transparent`, text `#201e1a`, outline #201e1a solid 2px 2px |
-| Design System | `button` “Continue” | bg `transparent`, text `#201e1a` | bg `transparent`, text `#201e1a`, outline #201e1a solid 2px 2px |
+| Pulse | `button` “Hide travel notice” | bg `#f8efd9`, text `#201e1a` | bg `#f8efd9`, text `#201e1a`, outline #f8efd9 solid 2px 2px, filter brightness(0.93) |
+| The Daily | `button` “Show saved” | bg `transparent`, text `#201e1a` | bg `transparent`, text `#201e1a`, outline #201e1a solid 2px 2px, filter brightness(0.93) |
+| Archive | `button` “Show saved” | bg `transparent`, text `#201e1a` | bg `transparent`, text `#201e1a`, outline #201e1a solid 2px 2px, filter brightness(0.93) |
+| Design System | `button` “Continue” | bg `transparent`, text `#201e1a` | bg `transparent`, text `#201e1a`, outline #201e1a solid 2px 2px, filter brightness(0.93) |
 
 ### Pressed (`[aria-pressed=true]`)
 
-| App | Control | Background | Text | Marker |
-|---|---|---|---|---|
-| Pulse | `button` “°C” | `#201e1a` | `#f8efd9` | none |
-| Design System | `button` “Overview” | `#201e1a` | `#f8efd9` | none |
+| App | Control | Resolved pressed state |
+|---|---|---|
+| Pulse | `button` “°C” | bg `#201e1a`, text `#f8efd9`, marker none |
+| Design System | `button` “Overview” | bg `#201e1a`, text `#f8efd9`, marker none |
 
 ### Disabled controls
 

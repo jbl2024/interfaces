@@ -212,7 +212,7 @@ All twelve categories were probed on `showroom/system-nosedive.html` at 1440px (
 
 | Category | Control | Resolved specification |
 |---|---|---|
-| Actions | `Action button` | Helvetica Neue 12px · #744c60 on rgba(255, 248, 243, 0.004) · border bottom 1px solid rgba(177, 138, 154, 0.396) · padding 8px 12px |
+| Actions | `Action button` | Helvetica Neue 12px · #734b5f on rgba(255, 248, 243, 0.016) · border bottom 1px solid rgba(177, 138, 154, 0.396) · padding 8px 12px |
 | Actions | `Disabled button` | Helvetica Neue 12px · #754d61 · border bottom 1px solid rgba(177, 138, 154, 0.396) · padding 8px 12px · opacity 0.6 |
 | Form validation | `Text input` | Helvetica Neue 12.75px/500 · #57424e on rgba(255, 248, 243, 0.3) · border 1px solid rgba(173, 135, 155, 0.5) · radius 2px · padding 11px 13px |
 | Selection | `Select` | Helvetica Neue 12.75px/500 · #57424e on rgba(255, 248, 243, 0.3) · border 1px solid rgba(173, 135, 155, 0.5) · radius 2px · padding 11px 13px |
@@ -260,10 +260,10 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 
 ### Pressed (`[aria-pressed=true]`)
 
-| App | Control | Background | Text | Marker |
-|---|---|---|---|---|
-| Pulse | `button` “°C” | `#804657` | `#fffaf7` | none |
-| Design System | `button` “Overview” | `transparent` | `#72465c` | none |
+| App | Control | Resolved pressed state |
+|---|---|---|
+| Pulse | `button` “°C” | bg `#804657`, text `#fffaf7`, `::after` marker `#a16680` 37.7031px×2px |
+| Design System | `button` “Overview” | bg `transparent`, text `#72465c`, marker none |
 
 ### Disabled controls
 

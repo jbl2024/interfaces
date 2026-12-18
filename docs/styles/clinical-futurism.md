@@ -274,14 +274,17 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 
 | App | Control | Rest | Hover |
 |---|---|---|---|
-| — | — | No computed change on the probed control in any application. | — |
+| Pulse | `button` “°C” | bg `#a6e6f0`, text `#102b34` | bg `#a6e6f0`, text `#102b34`, filter brightness(1.17) |
+| The Daily | `button` “Show saved” | bg `#0d222a`, text `#a6d8e6` | bg `#0d222a`, text `#a6d8e6`, filter brightness(1.17) |
+| Archive | `button` “Show saved” | bg `#0d222a`, text `#a6d8e6` | bg `#0d222a`, text `#a6d8e6`, filter brightness(1.17) |
+| Design System | `button` “Continue” | bg `#0d222a`, text `#a6d8e6` | bg `#0d222a`, text `#a6d8e6`, filter brightness(1.17) |
 
 ### Pressed (`[aria-pressed=true]`)
 
-| App | Control | Background | Text | Marker |
-|---|---|---|---|---|
-| Pulse | `button` “°C” | `#a6e6f0` | `#102b34` | `::before` #447e91 2px×28px |
-| Design System | `button` “Overview” | `#a6e6f0` | `#102b34` | none |
+| App | Control | Resolved pressed state |
+|---|---|---|
+| Pulse | `button` “°C” | bg `#a6e6f0`, text `#102b34`, `::before` marker `#447e91` 2px×28px |
+| Design System | `button` “Overview” | bg `#a6e6f0`, text `#102b34`, marker none |
 
 ### Disabled controls
 

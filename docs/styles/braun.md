@@ -218,8 +218,8 @@ All twelve categories were probed on `showroom/system-braun.html` at 1440px (com
 
 | Category | Control | Resolved specification |
 |---|---|---|
-| Actions | `Action button` | Helvetica Neue 12px · #252722 · image url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='1… · border 1px solid #9a9f95 · radius 22px · padding 10px 17px · shadow rgba(68, 68, 68, 0.267) 0px 2px 2px 0px, #ffffff 0px 1px 0px 0px inset |
-| Actions | `Disabled button` | Helvetica Neue 12px · #252722 · image url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='1… · border 1px solid #9a9f95 · radius 22px · padding 10px 17px · shadow rgba(68, 68, 68, 0.267) 0px 2px 2px 0px, #ffffff 0px 1px 0px 0px inset · opacity 0.55 |
+| Actions | `Action button` | Helvetica Neue 12px · #252722 · image data:image/svg+xml texture (inline) · border 1px solid #9a9f95 · radius 22px · padding 10px 17px · shadow rgba(68, 68, 68, 0.267) 0px 2px 2px 0px, #ffffff 0px 1px 0px 0px inset |
+| Actions | `Disabled button` | Helvetica Neue 12px · #252722 · image data:image/svg+xml texture (inline) · border 1px solid #9a9f95 · radius 22px · padding 10px 17px · shadow rgba(68, 68, 68, 0.267) 0px 2px 2px 0px, #ffffff 0px 1px 0px 0px inset · opacity 0.55 |
 | Form validation | `Text input` | Helvetica Neue 12px · #252722 on #f5f5ee · border 1px solid #969c90 · radius 3px · padding 9px 10px · shadow rgba(52, 58, 49, 0.133) 0px 1px 3px 0px inset |
 | Selection | `Select` | Helvetica Neue 12px · #252722 on #f5f5ee · border 1px solid #969c90 · radius 3px · padding 9px 10px · shadow rgba(52, 58, 49, 0.133) 0px 1px 3px 0px inset |
 | Binary state | `Checkbox` | Helvetica Neue 12px · #252722 on #f1f1eb · accent-color #ce4d20 |
@@ -259,14 +259,17 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 
 | App | Control | Rest | Hover |
 |---|---|---|---|
-| — | — | No computed change on the probed control in any application. | — |
+| Pulse | `button.round` “°C” | bg `transparent`, text `#ffffff`, shadow rgba(17, 17, 17, 0.467) 0px 1px 2px 0px inset, rgba(255, 255, 255, …, image data:image/svg+xml texture (inline) | bg `transparent`, text `#ffffff`, shadow rgba(17, 17, 17, 0.467) 0px 1px 2px 0px inset, rgba(255, 255, 255, …, image data:image/svg+xml texture (inline), filter brightness(0.96) |
+| The Daily | `button` “Show saved” | bg `transparent`, text `#252722`, shadow rgba(68, 68, 68, 0.267) 0px 2px 2px 0px, #ffffff 0px 1px 0px 0px inset, image data:image/svg+xml texture (inline) | bg `transparent`, text `#252722`, shadow rgba(68, 68, 68, 0.267) 0px 2px 2px 0px, #ffffff 0px 1px 0px 0px inset, image data:image/svg+xml texture (inline), filter brightness(0.96) |
+| Archive | `button` “Show saved” | bg `transparent`, text `#252722`, shadow rgba(68, 68, 68, 0.267) 0px 2px 2px 0px, #ffffff 0px 1px 0px 0px inset, image data:image/svg+xml texture (inline) | bg `transparent`, text `#252722`, shadow rgba(68, 68, 68, 0.267) 0px 2px 2px 0px, #ffffff 0px 1px 0px 0px inset, image data:image/svg+xml texture (inline), filter brightness(0.96) |
+| Design System | `button` “Continue” | bg `transparent`, text `#252722`, shadow rgba(68, 68, 68, 0.267) 0px 2px 2px 0px, #ffffff 0px 1px 0px 0px inset, image data:image/svg+xml texture (inline) | bg `transparent`, text `#252722`, shadow rgba(68, 68, 68, 0.267) 0px 2px 2px 0px, #ffffff 0px 1px 0px 0px inset, image data:image/svg+xml texture (inline), filter brightness(0.96) |
 
 ### Pressed (`[aria-pressed=true]`)
 
-| App | Control | Background | Text | Marker |
-|---|---|---|---|---|
-| Pulse | `button.round` “°C” | `transparent` | `#ffffff` | none |
-| Design System | `button` “Overview” | `transparent` | `#ffffff` | none |
+| App | Control | Resolved pressed state |
+|---|---|---|
+| Pulse | `button.round` “°C” | bg `transparent`, text `#ffffff`, shadow rgba(17, 17, 17, 0.467) 0px 1px 2px 0px inset, rgba(255, 255, 255, …, image data:image/svg+xml texture (inline), `::after` marker `#e1e7d8` 5px×5px |
+| Design System | `button` “Overview” | bg `transparent`, text `#ffffff`, shadow rgba(17, 17, 17, 0.467) 0px 1px 2px 0px inset, image linear-gradient(155deg, rgb(81, 86, 78), rgb(48, 53, 47)), marker none |
 
 ### Disabled controls
 

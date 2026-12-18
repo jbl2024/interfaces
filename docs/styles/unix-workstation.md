@@ -232,19 +232,19 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 
 | App | Control | Rest | Hover |
 |---|---|---|---|
-| Pulse | `button` “Weather” | bg `transparent`, text `#262522` | bg `transparent`, text `#262522`, decoration underline |
-| The Daily | `button` “Query” | bg `transparent`, text `#262522` | bg `transparent`, text `#262522`, decoration underline |
-| Archive | `button` “Query” | bg `transparent`, text `#262522` | bg `transparent`, text `#262522`, decoration underline |
-| Design System | `button` “Controls” | bg `transparent`, text `#262522` | bg `transparent`, text `#262522`, decoration underline |
+| Pulse | `button` “Weather” | bg `transparent`, text `#262522` | bg `transparent`, text `#262522`, decoration underline, filter brightness(0.93) |
+| The Daily | `button` “Query” | bg `transparent`, text `#262522` | bg `transparent`, text `#262522`, decoration underline, filter brightness(0.93) |
+| Archive | `button` “Query” | bg `transparent`, text `#262522` | bg `transparent`, text `#262522`, decoration underline, filter brightness(0.93) |
+| Design System | `button` “Controls” | bg `transparent`, text `#262522` | bg `transparent`, text `#262522`, decoration underline, filter brightness(0.93) |
 
 ### Pressed (`[aria-pressed=true]`)
 
-| App | Control | Background | Text | Marker |
-|---|---|---|---|---|
-| Pulse | `button` “Overview” | `transparent` | `#262522` | none |
-| The Daily | `button` “Overview” | `transparent` | `#262522` | none |
-| Archive | `button` “Overview” | `transparent` | `#262522` | none |
-| Design System | `button` “Overview” | `transparent` | `#262522` | none |
+| App | Control | Resolved pressed state |
+|---|---|---|
+| Pulse | `button` “Overview” | bg `transparent`, text `#262522`, marker none |
+| The Daily | `button` “Overview” | bg `transparent`, text `#262522`, marker none |
+| Archive | `button` “Overview” | bg `transparent`, text `#262522`, marker none |
+| Design System | `button` “Overview” | bg `transparent`, text `#262522`, marker none |
 
 ### Disabled controls
 

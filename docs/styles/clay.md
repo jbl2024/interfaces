@@ -249,14 +249,17 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 
 | App | Control | Rest | Hover |
 |---|---|---|---|
-| — | — | No computed change on the probed control in any application. | — |
+| Pulse | `button` “°C” | bg `#955131`, text `#ffffff`, shadow rgba(255, 255, 255, 0.6) 0px 3px 3px 0px inset, #aa7e5d 0px 3px 0px… | bg `#955131`, text `#ffffff`, shadow rgba(255, 255, 255, 0.6) 0px 3px 3px 0px inset, #aa7e5d 0px 3px 0px…, filter brightness(0.93) |
+| The Daily | `button` “Show saved” | bg `#eac4a3`, text `#403328`, shadow rgba(255, 255, 255, 0.6) 0px 3px 3px 0px inset, #aa7e5d 0px 3px 0px… | bg `#eac4a3`, text `#403328`, shadow rgba(255, 255, 255, 0.6) 0px 3px 3px 0px inset, #aa7e5d 0px 3px 0px…, filter brightness(0.93) |
+| Archive | `button` “Show saved” | bg `#eac4a3`, text `#403328`, shadow rgba(255, 255, 255, 0.6) 0px 3px 3px 0px inset, #aa7e5d 0px 3px 0px… | bg `#eac4a3`, text `#403328`, shadow rgba(255, 255, 255, 0.6) 0px 3px 3px 0px inset, #aa7e5d 0px 3px 0px…, filter brightness(0.93) |
+| Design System | `button` “Continue” | bg `#eac4a3`, text `#403328`, shadow rgba(255, 255, 255, 0.6) 0px 3px 3px 0px inset, #aa7e5d 0px 3px 0px… | bg `#eac4a3`, text `#403328`, shadow rgba(255, 255, 255, 0.6) 0px 3px 3px 0px inset, #aa7e5d 0px 3px 0px…, filter brightness(0.93) |
 
 ### Pressed (`[aria-pressed=true]`)
 
-| App | Control | Background | Text | Marker |
-|---|---|---|---|---|
-| Pulse | `button` “°C” | `#955131` | `#ffffff` | none |
-| Design System | `button` “Overview” | `#955131` | `#ffffff` | none |
+| App | Control | Resolved pressed state |
+|---|---|---|
+| Pulse | `button` “°C” | bg `#955131`, text `#ffffff`, shadow rgba(255, 255, 255, 0.6) 0px 3px 3px 0px inset, #aa7e5d 0px 3px 0px…, marker none |
+| Design System | `button` “Overview” | bg `#955131`, text `#ffffff`, shadow rgba(255, 255, 255, 0.6) 0px 3px 3px 0px inset, #aa7e5d 0px 3px 0px…, marker none |
 
 ### Disabled controls
 

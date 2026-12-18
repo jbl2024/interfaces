@@ -296,17 +296,17 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 
 | App | Control | Rest | Hover |
 |---|---|---|---|
-| Pulse | `button` “°C” | bg `#202321`, text `#eee8d9` | bg `#202321`, text `#eee8d9`, decoration underline |
-| The Daily | `button` “Show saved” | bg `transparent`, text `#202321` | bg `transparent`, text `#202321`, decoration underline |
-| Archive | `button` “Show saved” | bg `transparent`, text `#202321` | bg `transparent`, text `#202321`, decoration underline |
-| Design System | `button` “Continue” | bg `transparent`, text `#202321` | bg `transparent`, text `#202321`, decoration underline |
+| Pulse | `button` “°C” | bg `#202321`, text `#eee8d9` | bg `#202321`, text `#eee8d9`, decoration underline, filter brightness(0.93) |
+| The Daily | `button` “Show saved” | bg `transparent`, text `#202321` | bg `transparent`, text `#202321`, decoration underline, filter brightness(0.93) |
+| Archive | `button` “Show saved” | bg `transparent`, text `#202321` | bg `transparent`, text `#202321`, decoration underline, filter brightness(0.93) |
+| Design System | `button` “Continue” | bg `transparent`, text `#202321` | bg `transparent`, text `#202321`, decoration underline, filter brightness(0.93) |
 
 ### Pressed (`[aria-pressed=true]`)
 
-| App | Control | Background | Text | Marker |
-|---|---|---|---|---|
-| Pulse | `button` “°C” | `#202321` | `#eee8d9` | none |
-| Design System | `button` “Overview” | `#202321` | `#eee8d9` | none |
+| App | Control | Resolved pressed state |
+|---|---|---|
+| Pulse | `button` “°C” | bg `#202321`, text `#eee8d9`, marker none |
+| Design System | `button` “Overview” | bg `#202321`, text `#eee8d9`, marker none |
 
 ### Disabled controls
 

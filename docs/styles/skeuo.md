@@ -231,17 +231,17 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 
 | App | Control | Rest | Hover |
 |---|---|---|---|
-| Pulse | `button` “°C” | bg `transparent`, text `#322b20`, shadow rgba(70, 60, 43, 0.533) 0px 2px 4px 0px inset, #f2e7cb 0px 1px 0px 0px, image linear-gradient(rgb(126, 112, 85), rgb(169, 155, 124) 25%, rgb(162,…, transform matrix(1, 0, 0, 1, 0, 2) | bg `transparent`, text `#322b20`, shadow rgba(70, 60, 43, 0.533) 0px 2px 4px 0px inset, #f2e7cb 0px 1px 0px 0px, image linear-gradient(rgb(248, 240, 221), rgb(233, 223, 196) 12%, rgb(216…, transform matrix(1, 0, 0, 1, 0, 2) |
-| The Daily | `button` “Show saved” | bg `transparent`, text `#40382a`, shadow #817154 0px 3px 0px 0px, rgba(69, 56, 32, 0.4) 0px 4px 3px 0px, rgb…, image linear-gradient(rgb(245, 237, 218) 0px, rgb(229, 219, 192) 12%, rgb… | bg `transparent`, text `#40382a`, shadow #817154 0px 3px 0px 0px, rgba(69, 56, 32, 0.4) 0px 4px 3px 0px, rgb…, image linear-gradient(rgb(248, 240, 221), rgb(233, 223, 196) 12%, rgb(216… |
-| Archive | `button` “Show saved” | bg `transparent`, text `#40382a`, shadow #817154 0px 3px 0px 0px, rgba(69, 56, 32, 0.4) 0px 4px 3px 0px, rgb…, image linear-gradient(rgb(245, 237, 218) 0px, rgb(229, 219, 192) 12%, rgb… | bg `transparent`, text `#40382a`, shadow #817154 0px 3px 0px 0px, rgba(69, 56, 32, 0.4) 0px 4px 3px 0px, rgb…, image linear-gradient(rgb(248, 240, 221), rgb(233, 223, 196) 12%, rgb(216… |
-| Design System | `button` “Continue” | bg `transparent`, text `#40382a`, shadow #817154 0px 3px 0px 0px, rgba(69, 56, 32, 0.4) 0px 4px 3px 0px, rgb…, image linear-gradient(rgb(245, 237, 218) 0px, rgb(229, 219, 192) 12%, rgb… | bg `transparent`, text `#40382a`, shadow #817154 0px 3px 0px 0px, rgba(69, 56, 32, 0.4) 0px 4px 3px 0px, rgb…, image linear-gradient(rgb(248, 240, 221), rgb(233, 223, 196) 12%, rgb(216… |
+| Pulse | `button` “°C” | bg `transparent`, text `#322b20`, shadow rgba(70, 60, 43, 0.533) 0px 2px 4px 0px inset, #f2e7cb 0px 1px 0px 0px, image linear-gradient(rgb(126, 112, 85), rgb(169, 155, 124) 25%, rgb(162,…, transform matrix(1, 0, 0, 1, 0, 2) | bg `transparent`, text `#322b20`, shadow rgba(70, 60, 43, 0.533) 0px 2px 4px 0px inset, #f2e7cb 0px 1px 0px 0px, image linear-gradient(rgb(248, 240, 221), rgb(233, 223, 196) 12%, rgb(216…, transform matrix(1, 0, 0, 1, 0, 2), filter brightness(1.035) |
+| The Daily | `button` “Show saved” | bg `transparent`, text `#40382a`, shadow #817154 0px 3px 0px 0px, rgba(69, 56, 32, 0.4) 0px 4px 3px 0px, rgb…, image linear-gradient(rgb(245, 237, 218) 0px, rgb(229, 219, 192) 12%, rgb… | bg `transparent`, text `#40382a`, shadow #817154 0px 3px 0px 0px, rgba(69, 56, 32, 0.4) 0px 4px 3px 0px, rgb…, image linear-gradient(rgb(248, 240, 221), rgb(233, 223, 196) 12%, rgb(216…, filter brightness(1.035) |
+| Archive | `button` “Show saved” | bg `transparent`, text `#40382a`, shadow #817154 0px 3px 0px 0px, rgba(69, 56, 32, 0.4) 0px 4px 3px 0px, rgb…, image linear-gradient(rgb(245, 237, 218) 0px, rgb(229, 219, 192) 12%, rgb… | bg `transparent`, text `#40382a`, shadow #817154 0px 3px 0px 0px, rgba(69, 56, 32, 0.4) 0px 4px 3px 0px, rgb…, image linear-gradient(rgb(248, 240, 221), rgb(233, 223, 196) 12%, rgb(216…, filter brightness(1.035) |
+| Design System | `button` “Continue” | bg `transparent`, text `#40382a`, shadow #817154 0px 3px 0px 0px, rgba(69, 56, 32, 0.4) 0px 4px 3px 0px, rgb…, image linear-gradient(rgb(245, 237, 218) 0px, rgb(229, 219, 192) 12%, rgb… | bg `transparent`, text `#40382a`, shadow #817154 0px 3px 0px 0px, rgba(69, 56, 32, 0.4) 0px 4px 3px 0px, rgb…, image linear-gradient(rgb(248, 240, 221), rgb(233, 223, 196) 12%, rgb(216…, filter brightness(1.035) |
 
 ### Pressed (`[aria-pressed=true]`)
 
-| App | Control | Background | Text | Marker |
-|---|---|---|---|---|
-| Pulse | `button` “°C” | `transparent` | `#322b20` | `::before` #5b713b 5px×5px |
-| Design System | `button` “Overview” | `transparent` | `#322b20` | none |
+| App | Control | Resolved pressed state |
+|---|---|---|
+| Pulse | `button` “°C” | bg `transparent`, text `#322b20`, shadow rgba(70, 60, 43, 0.533) 0px 2px 4px 0px inset, #f2e7cb 0px 1px 0px 0px, image linear-gradient(rgb(248, 240, 221), rgb(233, 223, 196) 12%, rgb(216…, `::before` marker `#5b713b` 5px×5px |
+| Design System | `button` “Overview” | bg `transparent`, text `#322b20`, shadow rgba(70, 60, 43, 0.533) 0px 2px 4px 0px inset, #f2e7cb 0px 1px 0px 0px, image linear-gradient(rgb(126, 112, 85), rgb(169, 155, 124) 25%, rgb(162,…, marker none |
 
 ### Disabled controls
 

@@ -256,10 +256,10 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 
 ### Pressed (`[aria-pressed=true]`)
 
-| App | Control | Background | Text | Marker |
-|---|---|---|---|---|
-| Pulse | `button` “°C” | `#4c5daa` | `#ffffff` | none |
-| Design System | `button` “Overview” | `#4c5daa` | `#ffffff` | none |
+| App | Control | Resolved pressed state |
+|---|---|---|
+| Pulse | `button` “°C” | bg `#4c5daa`, text `#ffffff`, marker none |
+| Design System | `button` “Overview” | bg `#4c5daa`, text `#ffffff`, marker none |
 
 ### Disabled controls
 
