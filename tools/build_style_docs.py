@@ -376,7 +376,8 @@ def _spec_cell(props):
         parts.append(colour)
     image = props.get('background-image', '')
     if image and image != 'none':
-        parts.append('image ' + (image if len(image) <= 90 else image[:87] + '…'))
+        parts.append('image ' + _image_label(image) if 'data:image' in image
+                     else 'image ' + (image if len(image) <= 90 else image[:87] + '…'))
     sides = {s: props.get(f'border-{s}', '') for s in ('top', 'bottom', 'left', 'right')}
     if len(set(sides.values())) == 1 and re.search(r'(solid|dashed|dotted|double)', next(iter(sides.values()))):
         parts.append(f'border {_hex_all(next(iter(sides.values())))}')
@@ -431,6 +432,14 @@ def spec_components(specs, style, apps):
     return '\n'.join(lines).rstrip()
 
 
+def _image_label(image):
+    """Compact an image value: inline data textures get a short label."""
+    if 'data:image' in image:
+        m = re.search(r'data:image/([\w+.-]+)', image)
+        return f'data:image/{m.group(1)} texture (inline)' if m else 'inline data texture'
+    return image if len(image) <= 70 else image[:67] + '…'
+
+
 def _hover_cell(h):
     parts = [f'bg `{_hex(h.get("bg", ""))}`', f'text `{_hex(h.get("color", ""))}`']
     shadow = _hex_all(h.get('shadow') or '')
@@ -438,7 +447,7 @@ def _hover_cell(h):
         parts.append('shadow ' + (shadow if len(shadow) <= 70 else shadow[:67] + '…'))
     image = h.get('image') or ''
     if image and image != 'none':
-        parts.append('image ' + (image if len(image) <= 70 else image[:67] + '…'))
+        parts.append('image ' + _image_label(image))
     outline = h.get('outline') or ''
     if h.get('outlineStyle') not in (None, '', 'none'):
         parts.append(f'outline {_hex_all(outline)}')
@@ -448,6 +457,9 @@ def _hover_cell(h):
     transform = h.get('transform') or ''
     if transform and transform != 'none':
         parts.append(f'transform {transform}')
+    filter_ = h.get('filter') or ''
+    if filter_ and filter_ != 'none':
+        parts.append(f'filter {filter_}')
     return ', '.join(parts)
 
 
@@ -483,7 +495,7 @@ def spec_states(specs, apps):
         def sig(h):
             return (h.get('bg'), h.get('color'), h.get('border'),
                     h.get('shadow'), h.get('image'), h.get('outline'),
-                    h.get('decoration'), h.get('transform'))
+                    h.get('decoration'), h.get('transform'), h.get('filter'))
         if sig(before) == sig(after):
             continue
         any_hover = True
@@ -495,7 +507,7 @@ def spec_states(specs, apps):
                else 'No visible button was found to probe in any application.')
         lines.append(f'| — | — | {msg} | — |')
     lines += ['', '### Pressed (`[aria-pressed=true]`)', '',
-              '| App | Control | Background | Text | Marker |', '|---|---|---|---|---|']
+              '| App | Control | Resolved pressed state |', '|---|---|---|']
     any_pressed = False
     for app in apps:
         states = specs.get('states', {}).get(app)
@@ -505,13 +517,16 @@ def spec_states(specs, apps):
         any_pressed = True
         desc = f'`{pressed["tag"].lower()}' + (f'.{pressed["cls"]}`' if pressed['cls'] else '`') \
             + f' “{pressed["text"]}”'
+        cell = _hover_cell(pressed)
         marker = pressed.get('marker')
-        mark = (f'`::before` {_hex(marker["bg"])} {marker["w"]}×{marker["h"]}' if marker
-                else 'none')
-        lines.append(f'| {_app_label(apps, app)} | {desc} | `{_hex(pressed["bg"])}` '
-                     f'| `{_hex(pressed["color"])}` | {mark} |')
+        if marker:
+            cell += (f', `{marker["pseudo"]}` marker `{_hex(marker["bg"])}` '
+                     f'{marker["w"]}×{marker["h"]}')
+        else:
+            cell += ', marker none'
+        lines.append(f'| {_app_label(apps, app)} | {desc} | {cell} |')
     if not any_pressed:
-        lines.append('| — | — | No pressed control in the default fixture state. | — | — |')
+        lines.append('| — | — | No pressed control in the default fixture state. |')
     lines += ['', '### Disabled controls', '',
               '| App | Control | Opacity | Text | Cursor |', '|---|---|---|---|---|']
     any_disabled = False

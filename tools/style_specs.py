@@ -224,7 +224,8 @@ HOVER_JS = r"""
           shadow: s.boxShadow, image: s.backgroundImage,
           outline: [s.outlineColor, s.outlineStyle, s.outlineWidth, s.outlineOffset].join(' '),
           outlineStyle: s.outlineStyle,
-          decoration: s.textDecorationLine, transform: s.transform};
+          decoration: s.textDecorationLine, transform: s.transform,
+          filter: s.filter};
 }
 """
 
@@ -233,13 +234,16 @@ PRESSED_JS = r"""
   const el = document.querySelector(rootSel + ' [aria-pressed=true]');
   if (!el) return null;
   const s = getComputedStyle(el);
-  const b = getComputedStyle(el, '::before');
-  const marker = (b.content && b.content !== 'none' && b.content !== 'normal')
-    ? {content: b.content, bg: b.backgroundColor, w: b.width, h: b.height} : null;
+  const marker = (pseudo) => {
+    const b = getComputedStyle(el, pseudo);
+    return (b.content && b.content !== 'none' && b.content !== 'normal')
+      ? {pseudo, bg: b.backgroundColor, w: b.width, h: b.height} : null;
+  };
   return {tag: el.tagName, cls: (el.className || '').toString().slice(0, 40),
           text: (el.textContent || '').trim().slice(0, 30),
           bg: s.backgroundColor, color: s.color, border: s.borderTopColor,
-          marker: marker};
+          image: s.backgroundImage, shadow: s.boxShadow,
+          marker: marker('::before') || marker('::after')};
 }
 """
 
