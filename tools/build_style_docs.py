@@ -257,9 +257,9 @@ def spec_tokens(specs, style, apps):
 def spec_typography(specs, apps, prose=''):
     width = _widest(specs)
     widths = sorted((int(w) for w in specs['widths']), reverse=True)
-    lines = ['Element rows describe the first matching element inside `#app` at the widest '
-             'captured viewport; the scale table lists every element whose size changes '
-             'across viewports.', '']
+    lines = ['Element rows describe the first matching element inside the specimen root '
+             '(`#app`, or the main element of bespoke pages) at the widest captured viewport; '
+             'the scale table lists every element whose size changes across viewports.', '']
     for app in apps:
         data = _app_data(specs, app, width)
         if not data:
@@ -337,8 +337,12 @@ def spec_layout(specs, style, apps, profile_note):
     for app in apps:
         if not _app_data(specs, app, width):
             continue
-        lines += [f'### {_app_label(apps, app)}', '',
-                  '| Container | ' + ' | '.join(f'{w}px' for w in widths) + ' |',
+        lines += [f'### {_app_label(apps, app)}', '']
+        root_info = specs.get('roots', {}).get(app)
+        if root_info and root_info.get('sel') != '#app':
+            lines += [f'Probe root: `{root_info.get("desc") or root_info.get("sel")}` — this page does not use '
+                      '`#app`; every probe for this application is scoped to that root.', '']
+        lines += ['| Container | ' + ' | '.join(f'{w}px' for w in widths) + ' |',
                   '|---|' + '---|' * len(widths)]
         sels = [s for s in LAYOUT_ROWS
                 if any(_app_data(specs, app, str(w)) and s in _app_data(specs, app, str(w))['layout'] for w in widths)]
@@ -370,6 +374,9 @@ def _spec_cell(props):
         parts.append(f'{colour} on {bg}' if colour else f'on {bg}')
     elif colour:
         parts.append(colour)
+    image = props.get('background-image', '')
+    if image and image != 'none':
+        parts.append('image ' + (image if len(image) <= 90 else image[:87] + '…'))
     sides = {s: props.get(f'border-{s}', '') for s in ('top', 'bottom', 'left', 'right')}
     if len(set(sides.values())) == 1 and re.search(r'(solid|dashed|dotted|double)', next(iter(sides.values()))):
         parts.append(f'border {_hex_all(next(iter(sides.values())))}')
@@ -424,6 +431,17 @@ def spec_components(specs, style, apps):
     return '\n'.join(lines).rstrip()
 
 
+def _hover_cell(h):
+    parts = [f'bg `{_hex(h.get("bg", ""))}`', f'text `{_hex(h.get("color", ""))}`']
+    shadow = _hex_all(h.get('shadow') or '')
+    if shadow and shadow != 'none':
+        parts.append('shadow ' + (shadow if len(shadow) <= 70 else shadow[:67] + '…'))
+    image = h.get('image') or ''
+    if image and image != 'none':
+        parts.append('image ' + (image if len(image) <= 70 else image[:67] + '…'))
+    return ', '.join(parts)
+
+
 def spec_states(specs, apps):
     width = _widest(specs)
     lines = [f'Interaction states below were probed with a real keyboard and pointer at {width}px '
@@ -452,12 +470,16 @@ def spec_states(specs, apps):
             continue
         probed_hover = True
         before, after = states['hover'], states.get('hoverAfter') or states['hover']
-        if (before['bg'], before['color'], before['border']) == (after['bg'], after['color'], after['border']):
+
+        def sig(h):
+            return (h.get('bg'), h.get('color'), h.get('border'),
+                    h.get('shadow'), h.get('image'))
+        if sig(before) == sig(after):
             continue
         any_hover = True
         desc = f'`button' + (f'.{before["cls"]}`' if before['cls'] else '`') + f' “{before["text"]}”'
-        lines.append(f'| {_app_label(apps, app)} | {desc} | bg `{_hex(before["bg"])}`, text `{_hex(before["color"])}` '
-                     f'| bg `{_hex(after["bg"])}`, text `{_hex(after["color"])}` |')
+        lines.append(f'| {_app_label(apps, app)} | {desc} | {_hover_cell(before)} '
+                     f'| {_hover_cell(after)} |')
     if not any_hover:
         msg = ('No computed change on the probed control in any application.' if probed_hover
                else 'No visible button was found to probe in any application.')
@@ -513,7 +535,7 @@ def spec_states(specs, apps):
 
 def spec_motion(specs, apps):
     width = _widest(specs)
-    lines = [f'Computed motion census at {width}px (elements inside `#app`):', '']
+    lines = [f'Computed motion census at {width}px (elements inside the specimen root):', '']
     for app in apps:
         data = _app_data(specs, app, width)
         if not data:
