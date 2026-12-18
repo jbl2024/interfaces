@@ -1,0 +1,9 @@
+/* NeXTSTEP: outset grey windows, dark contents links and compact headings. Refiled from the misfiled macintosh refinements.0220 fragment. */
+.nextstep .study-heading h1{font-size:clamp(2.6rem,5vw,4rem);font-weight:600;letter-spacing:-.04em}
+.nextstep .study-contents a{background:#303033;color:#fff;border:3px outset #8c8c8d;padding:12px;text-decoration:none}
+.nextstep .main-window,.nextstep .inspector-window,.nextstep .record-browser,.nextstep .record-inspector,.nextstep .command-window,.nextstep .desktop-window{background:#c5c5c5;color:#111;border:3px outset #ddd;padding:24px;box-shadow:4px 4px #29292b}
+.nextstep .system-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:25px}
+.nextstep .component-demo{background:#c5c5c5;color:#111;border:3px outset #ddd;box-shadow:4px 4px #29292b;padding:22px}
+.nextstep .component-demo>h2{background:#222;color:white;margin:-19px -19px 0;padding:10px 12px;font-size:.95rem;font-weight:600}
+.nextstep .reference-mast{color:white;border-color:#aaa}
+.nextstep .reference-index{background:#333;color:white;padding:18px;border:2px outset #999}
