@@ -41,7 +41,7 @@ Stylesheet order: `fonts.css` → `specimen.css` → `studies.css` → `refineme
 
 ## Typography
 
-Element rows describe the first matching element inside `#app` at the widest captured viewport; the scale table lists every element whose size changes across viewports.
+Element rows describe the first matching element inside the specimen root (`#app`, or the main element of bespoke pages) at the widest captured viewport; the scale table lists every element whose size changes across viewports.
 
 ### Pulse
 
@@ -147,7 +147,6 @@ Container geometry below is computed from live renders at 1440, 768, 390px. Grid
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | block flow | block flow | block flow |
 | `.bar` | max 31px · top 1px solid #4388c9 | max 31px · top 1px solid #4388c9 | max 31px · top 1px solid #4388c9 |
 | `.date` | block flow | block flow | block flow |
 | `.energy` | block flow | block flow | block flow |
@@ -160,7 +159,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | block flow | block flow | block flow |
 | `.bar` | flex · padding 14px · top 1px solid #8d9bac · bottom 1px solid #8d9bac | flex · padding 14px · top 1px solid #8d9bac · bottom 1px solid #8d9bac | flex · padding 14px · top 1px solid #8d9bac · bottom 1px solid #8d9bac |
 | `.article-list` | block flow | block flow | block flow |
 | `.footer` | flex · padding 11px 22px · top 1px solid #b4b4b4 | flex · padding 11px 22px · top 1px solid #b4b4b4 | flex · padding 12px 15px · top 1px solid #b4b4b4 |
@@ -173,7 +171,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | block flow | block flow | block flow |
 | `.bar` | flex · padding 14px · top 1px solid #8d9bac · bottom 1px solid #8d9bac | flex · padding 14px · top 1px solid #8d9bac · bottom 1px solid #8d9bac | flex · padding 14px · top 1px solid #8d9bac · bottom 1px solid #8d9bac |
 | `.data-row` | grid · 2 tracks · gap 16px · padding 16px 0px · bottom 1px solid #aaaaaa | grid · 2 tracks · gap 16px · padding 16px 0px · bottom 1px solid #aaaaaa | grid · 1 × 334px · gap 16px · padding 22px 0px · bottom 1px solid #aaaaaa |
 | `.footer` | flex · padding 11px 22px · top 1px solid #b4b4b4 | flex · padding 11px 22px · top 1px solid #b4b4b4 | flex · padding 12px 15px · top 1px solid #b4b4b4 |
@@ -186,7 +183,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | block flow | block flow | block flow |
 | `.panel` | padding 15px · top 1px solid #aaaaaa · bottom 1px solid #aaaaaa | padding 15px · top 1px solid #aaaaaa · bottom 1px solid #aaaaaa | padding 15px · top 1px solid #aaaaaa · bottom 1px solid #aaaaaa |
 | `.system-grid` | grid · 3 tracks · gap 14px | grid · 2 × 340px · gap 14px | grid · 1 × 352px · gap 14px |
 | `.component-demo` | padding 24px · top 1px solid #8d9bac · bottom 1px solid #8d9bac | padding 24px 22px · top 1px solid #8d9bac · bottom 1px solid #8d9bac | padding 22px · top 1px solid #8d9bac · bottom 1px solid #8d9bac |
@@ -201,8 +197,8 @@ All twelve categories were probed on `showroom/system-aqua.html` at 1440px (comp
 
 | Category | Control | Resolved specification |
 |---|---|---|
-| Actions | `Action button` | Lucida Grande 13px · #122c46 · border 1px solid #527da8 · radius 20px · padding 7.5px 10.5px · shadow #ffffff 0px 1px 0px 0px inset |
-| Actions | `Disabled button` | Lucida Grande 13px · #122c46 · border 1px solid #527da8 · radius 20px · padding 7.5px 10.5px · shadow #ffffff 0px 1px 0px 0px inset · opacity 0.55 |
+| Actions | `Action button` | Lucida Grande 13px · #122c46 · image linear-gradient(rgb(248, 255, 255), rgb(146, 190, 231) 48%, rgb(86, 151, 209) 50%, rgb(… · border 1px solid #527da8 · radius 20px · padding 7.5px 10.5px · shadow #ffffff 0px 1px 0px 0px inset |
+| Actions | `Disabled button` | Lucida Grande 13px · #122c46 · image linear-gradient(rgb(248, 255, 255), rgb(146, 190, 231) 48%, rgb(86, 151, 209) 50%, rgb(… · border 1px solid #527da8 · radius 20px · padding 7.5px 10.5px · shadow #ffffff 0px 1px 0px 0px inset · opacity 0.55 |
 | Form validation | `Text input` | Lucida Grande 13px · #202020 on #f9f9f9 · border 1px solid #aaaaaa · padding 7.5px 10.5px |
 | Selection | `Select` | Lucida Grande 13px · #202020 on #f9f9f9 · border 1px solid #aaaaaa · padding 7.5px 10.5px |
 | Binary state | `Checkbox` | Lucida Grande 13px · #202020 on #f9f9f9 · accent-color #146ad3 |
@@ -268,7 +264,7 @@ This style defines a **single colour scheme** (tokens above). No `prefers-color-
 
 ## Motion
 
-Computed motion census at 1440px (elements inside `#app`):
+Computed motion census at 1440px (elements inside the specimen root):
 
 - **Pulse:** 0 of 263 elements transition, 0 animate.
 - **The Daily:** 0 of 88 elements transition, 0 animate.

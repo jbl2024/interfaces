@@ -37,7 +37,7 @@ Stylesheet order: `fonts.css` → `specimen.css` → `japanese-minimalism.css`.
 
 ## Typography
 
-Element rows describe the first matching element inside `#app` at the widest captured viewport; the scale table lists every element whose size changes across viewports.
+Element rows describe the first matching element inside the specimen root (`#app`, or the main element of bespoke pages) at the widest captured viewport; the scale table lists every element whose size changes across viewports.
 
 ### Pulse
 
@@ -163,7 +163,6 @@ Container geometry below is computed from live renders at 1440, 768, 390px. Grid
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | block flow | block flow | block flow |
 | `.date` | flex | flex | flex |
 | `.weather` | grid · 2 tracks · gap 42px · padding 27px 0px 34px · bottom 1px solid #d0d1c9 | grid · 2 tracks · gap 42px · padding 27px 0px 34px · bottom 1px solid #d0d1c9 | grid · 1 × 344px · gap 18px · padding 22px 0px · bottom 1px solid #d0d1c9 |
 | `.energy` | block flow | block flow | block flow |
@@ -175,7 +174,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | block flow | block flow | block flow |
 | `.date` | flex | flex | flex |
 | `.article-list` | block flow | block flow | block flow |
 | `.footer` | flex · padding 18px 0px 28px · top 1px solid #252722 | flex · padding 18px 0px 28px · top 1px solid #252722 | flex · padding 18px 0px 28px · top 1px solid #252722 |
@@ -188,7 +186,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | block flow | block flow | block flow |
 | `.date` | flex | flex | flex |
 | `.data-row` | grid · 2 tracks · gap 7.5px · padding 15px 0px · bottom 1px solid #d0d1c9 | grid · 2 tracks · gap 7.5px · padding 15px 0px · bottom 1px solid #d0d1c9 | grid · 1 × 344px · gap 7.5px · padding 15px 0px · bottom 1px solid #d0d1c9 |
 | `.footer` | flex · padding 18px 0px 28px · top 1px solid #252722 | flex · padding 18px 0px 28px · top 1px solid #252722 | flex · padding 18px 0px 28px · top 1px solid #252722 |
@@ -201,7 +198,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | block flow | block flow | block flow |
 | `.date` | flex | flex | flex |
 | `.panel` | padding 15px · top 1px solid #d0d1c9 · bottom 1px solid #d0d1c9 | padding 15px · top 1px solid #d0d1c9 · bottom 1px solid #d0d1c9 | padding 15px · top 1px solid #d0d1c9 · bottom 1px solid #d0d1c9 |
 | `.footer` | flex · padding 18px 0px 28px · top 1px solid #252722 | flex · padding 18px 0px 28px · top 1px solid #252722 | flex · padding 18px 0px 28px · top 1px solid #252722 |
@@ -216,7 +212,7 @@ All twelve categories were probed on `showroom/system-japanese-minimalism.html` 
 
 | Category | Control | Resolved specification |
 |---|---|---|
-| Actions | `Action button` | M PLUS 1p 12px/500 · #252722 on #f8f7f3 · border 1px solid #c5c7bf · padding 7.5px 10.5px |
+| Actions | `Action button` | M PLUS 1p 12px/500 · #252722 on #f8f7f3 · border 1px solid #d0d1c9 · padding 7.5px 10.5px |
 | Actions | `Disabled button` | M PLUS 1p 12px/500 · #252722 on #f8f7f3 · border 1px solid #d0d1c9 · padding 7.5px 10.5px · opacity 0.5 |
 | Form validation | `Text input` | M PLUS 1p 14px · #252722 on #f8f7f3 · border 1px solid #d0d1c9 · padding 7.5px 10.5px · accent-color #596d5c |
 | Selection | `Select` | M PLUS 1p 14px · #252722 on #f8f7f3 · border 1px solid #d0d1c9 · padding 7.5px 10.5px |
@@ -286,7 +282,7 @@ This style defines a **single colour scheme** (tokens above). No `prefers-color-
 
 ## Motion
 
-Computed motion census at 1440px (elements inside `#app`):
+Computed motion census at 1440px (elements inside the specimen root):
 
 - **Pulse:** 8 of 128 elements transition, 0 animate.
 - **The Daily:** 13 of 79 elements transition, 0 animate.

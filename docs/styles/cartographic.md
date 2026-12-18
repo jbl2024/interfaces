@@ -38,7 +38,7 @@ Stylesheet order: `fonts.css` → `specimen.css` → `studies.css` → `refineme
 
 ## Typography
 
-Element rows describe the first matching element inside `#app` at the widest captured viewport; the scale table lists every element whose size changes across viewports.
+Element rows describe the first matching element inside the specimen root (`#app`, or the main element of bespoke pages) at the widest captured viewport; the scale table lists every element whose size changes across viewports.
 
 ### Pulse
 
@@ -156,7 +156,6 @@ Container geometry below is computed from live renders at 1440, 768, 390px. Grid
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | max 1260px · padding 32px | max 1260px · padding 32px | max 100% · padding 20px 16px |
 | `.bar` | flex · padding 12px 0px · top 6px double #303e42 · bottom 1px solid #b9b29a | flex · padding 12px 0px · top 6px double #303e42 · bottom 1px solid #b9b29a | flex · padding 12px 0px · top 6px double #303e42 · bottom 1px solid #b9b29a |
 | `.energy` | block flow | block flow | block flow |
 | `.panel` | block flow | block flow | block flow |
@@ -172,7 +171,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | max 1260px · padding 32px | max 1260px · padding 32px | max 100% · padding 20px 16px |
 | `.bar` | flex · padding 12px 0px · top 6px double #303e42 · bottom 1px solid #b9b29a | flex · padding 12px 0px · top 6px double #303e42 · bottom 1px solid #b9b29a | flex · padding 12px 0px · top 6px double #303e42 · bottom 1px solid #b9b29a |
 | `.article-list` | grid · 2 tracks · gap 28px | grid · 2 tracks · gap 28px | block flow |
 | `.footer` | flex · padding 9px 0px 0px · top 1px solid #b9b29a | flex · padding 9px 0px 0px · top 1px solid #b9b29a | flex · padding 9px 0px 0px · top 1px solid #b9b29a |
@@ -185,7 +183,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | max 1260px · padding 32px | max 1260px · padding 32px | max 100% · padding 20px 16px |
 | `.bar` | flex · padding 12px 0px · top 6px double #303e42 · bottom 1px solid #b9b29a | flex · padding 12px 0px · top 6px double #303e42 · bottom 1px solid #b9b29a | flex · padding 12px 0px · top 6px double #303e42 · bottom 1px solid #b9b29a |
 | `.data-row` | padding 16px · top 1px solid #b9b29a · bottom 1px solid #b9b29a | padding 16px · top 1px solid #b9b29a · bottom 1px solid #b9b29a | padding 16px · top 1px solid #b9b29a · bottom 1px solid #b9b29a |
 | `.footer` | flex · padding 9px 0px 0px · top 1px solid #b9b29a | flex · padding 9px 0px 0px · top 1px solid #b9b29a | flex · padding 9px 0px 0px · top 1px solid #b9b29a |
@@ -198,7 +195,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | max 1260px · padding 32px | max 1260px · padding 32px | max 100% · padding 20px 16px |
 | `.panel` | padding 15px · top 1px solid #b9b29a · bottom 1px solid #b9b29a | padding 15px · top 1px solid #b9b29a · bottom 1px solid #b9b29a | padding 15px · top 1px solid #b9b29a · bottom 1px solid #b9b29a |
 | `.system-grid` | grid · 3 tracks · gap 24px · padding 28px · top 1px solid #b9b29a · bottom 1px solid #b9b29a | grid · 2 × 311px · gap 24px · padding 28px · top 1px solid #b9b29a · bottom 1px solid #b9b29a | grid · 1 × 357px · gap 28px · padding 28px 0px · top 1px solid #b9b29a · bottom 1px solid #b9b29a |
 | `.component-demo` | padding 24px · top 5px solid #2f7191 · bottom 1px solid #b9b29a | padding 24px 22px · top 5px solid #2f7191 · bottom 1px solid #b9b29a | padding 22px · top 5px solid #2f7191 · bottom 1px solid #b9b29a |
@@ -280,7 +276,7 @@ This style defines a **single colour scheme** (tokens above). No `prefers-color-
 
 ## Motion
 
-Computed motion census at 1440px (elements inside `#app`):
+Computed motion census at 1440px (elements inside the specimen root):
 
 - **Pulse:** 0 of 100 elements transition, 0 animate.
 - **The Daily:** 0 of 53 elements transition, 0 animate.

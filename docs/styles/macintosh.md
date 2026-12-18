@@ -34,7 +34,7 @@ Stylesheet order: `fonts.css` → `specimen.css` → `macintosh.css`.
 
 ## Typography
 
-Element rows describe the first matching element inside `#app` at the widest captured viewport; the scale table lists every element whose size changes across viewports.
+Element rows describe the first matching element inside the specimen root (`#app`, or the main element of bespoke pages) at the widest captured viewport; the scale table lists every element whose size changes across viewports.
 
 ### Pulse
 
@@ -148,7 +148,6 @@ Container geometry below is computed from live renders at 1440, 768, 390px. Grid
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | block flow | block flow | block flow |
 | `.date` | block flow | none | none |
 | `.weather` | top 1px solid #000000 · bottom 1px solid #000000 | top 1px solid #000000 · bottom 1px solid #000000 | top 1px solid #000000 · bottom 1px solid #000000 |
 | `.energy` | top 1px solid #000000 · bottom 1px solid #000000 | top 1px solid #000000 · bottom 1px solid #000000 | top 1px solid #000000 · bottom 1px solid #000000 |
@@ -159,7 +158,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | block flow | block flow | block flow |
 | `.date` | block flow | none | none |
 | `.article-list` | block flow | block flow | block flow |
 | `.filter` | grid · 1 × 319.281px · gap 12px | grid · 1 × 252px · gap 12px | grid · 1 × 330px · gap 12px |
@@ -171,7 +169,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | block flow | block flow | block flow |
 | `.date` | block flow | none | none |
 | `.data-row` | grid · 2 tracks · gap 7.5px · padding 0px 0px 14px · bottom 1px dotted #000000 | grid · 2 tracks · gap 7.5px · padding 0px 0px 14px · bottom 1px dotted #000000 | grid · 1 × 330px · gap 7.5px · padding 0px 0px 14px · bottom 1px dotted #000000 |
 | `.filter` | grid · 1 × 319.281px · gap 12px | grid · 1 × 252px · gap 12px | grid · 1 × 330px · gap 12px |
@@ -183,7 +180,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | block flow | block flow | block flow |
 | `.date` | block flow | none | none |
 | `.panel` | max 100% · padding 15px · top 1px solid #000000 · bottom 1px solid #000000 | max 100% · padding 15px · top 1px solid #000000 · bottom 1px solid #000000 | max 100% · padding 15px · top 1px solid #000000 · bottom 1px solid #000000 |
 | `.component-demo` | padding 13.5px · top 1px solid #000000 · bottom 1px solid #000000 | padding 13.5px · top 1px solid #000000 · bottom 1px solid #000000 | padding 13.5px · top 1px solid #000000 · bottom 1px solid #000000 |
@@ -264,7 +260,7 @@ This style defines a **single colour scheme** (tokens above). No `prefers-color-
 
 ## Motion
 
-Computed motion census at 1440px (elements inside `#app`):
+Computed motion census at 1440px (elements inside the specimen root):
 
 - **Pulse:** 0 of 164 elements transition, 0 animate.
 - **The Daily:** 0 of 113 elements transition, 0 animate.

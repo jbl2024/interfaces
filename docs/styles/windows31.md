@@ -37,7 +37,7 @@ Stylesheet order: `fonts.css` → `specimen.css` → `studies.css` → `refineme
 
 ## Typography
 
-Element rows describe the first matching element inside `#app` at the widest captured viewport; the scale table lists every element whose size changes across viewports.
+Element rows describe the first matching element inside the specimen root (`#app`, or the main element of bespoke pages) at the widest captured viewport; the scale table lists every element whose size changes across viewports.
 
 ### Pulse
 
@@ -155,7 +155,6 @@ Container geometry below is computed from live renders at 1440, 768, 390px. Grid
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | max 1240px · padding 30px | max 1240px · padding 30px | max 100% · padding 20px 16px |
 | `.bar` | flex · padding 8px 12px | flex · padding 8px 12px | flex · padding 8px 12px |
 | `.energy` | block flow | block flow | block flow |
 | `.panel` | block flow | block flow | block flow |
@@ -171,7 +170,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | max 1240px · padding 30px | max 1240px · padding 30px | max 100% · padding 20px 16px |
 | `.bar` | flex · padding 8px 12px | flex · padding 8px 12px | flex · padding 8px 12px |
 | `.article-list` | grid · 2 × 528px · gap 24px | grid · 2 × 292px · gap 24px | block flow |
 | `.footer` | flex · padding 12px | flex · padding 12px | flex · padding 12px |
@@ -184,7 +182,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | max 1240px · padding 30px | max 1240px · padding 30px | max 100% · padding 20px 16px |
 | `.bar` | flex · padding 8px 12px | flex · padding 8px 12px | flex · padding 8px 12px |
 | `.data-row` | padding 12px 5px | padding 12px 5px | padding 12px 5px |
 | `.footer` | flex · padding 12px | flex · padding 12px | flex · padding 12px |
@@ -197,7 +194,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | max 1240px · padding 30px | max 1240px · padding 30px | max 100% · padding 20px 16px |
 | `.panel` | padding 15px · top 1px solid #444444 · bottom 1px solid #444444 | padding 15px · top 1px solid #444444 · bottom 1px solid #444444 | padding 15px · top 1px solid #444444 · bottom 1px solid #444444 |
 | `.system-grid` | grid · 3 tracks · gap 24px · padding 22px | grid · 2 × 314px · gap 24px · padding 22px | grid · 1 × 349px · gap 28px · padding 22px 0px |
 | `.component-demo` | padding 22px | padding 22px | padding 22px |
@@ -279,7 +275,7 @@ This style defines a **single colour scheme** (tokens above). No `prefers-color-
 
 ## Motion
 
-Computed motion census at 1440px (elements inside `#app`):
+Computed motion census at 1440px (elements inside the specimen root):
 
 - **Pulse:** 0 of 89 elements transition, 0 animate.
 - **The Daily:** 0 of 56 elements transition, 0 animate.

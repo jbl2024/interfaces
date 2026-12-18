@@ -37,7 +37,7 @@ Stylesheet order: `fonts.css` → `specimen.css` → `studies.css` → `refineme
 
 ## Typography
 
-Element rows describe the first matching element inside `#app` at the widest captured viewport; the scale table lists every element whose size changes across viewports.
+Element rows describe the first matching element inside the specimen root (`#app`, or the main element of bespoke pages) at the widest captured viewport; the scale table lists every element whose size changes across viewports.
 
 ### Pulse
 
@@ -141,7 +141,6 @@ Container geometry below is computed from live renders at 1440, 768, 390px. Grid
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | max 1236px · padding 32px 28px 22px | max 1236px · padding 22px 18px | max 100% · padding 20px 16px |
 | `.identity` | flex | flex | block flow |
 | `.weather` | padding 0px 28px 0px 4px | padding 0px 17px 0px 4px | padding 0px 0px 21px |
 | `.energy` | padding 0px 4px 0px 28px | padding 0px 4px 0px 17px | padding 19px 0px 0px · top 1px solid #a2977b |
@@ -153,7 +152,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | max 1236px · padding 32px 28px 22px | max 1236px · padding 22px 18px | max 100% · padding 20px 16px |
 | `.identity` | flex | flex | block flow |
 | `.article-list` | grid · 2 × 480px · gap 26px | grid · 2 × 272px · gap 26px | block flow |
 | `.filter` | flex | flex | flex |
@@ -165,7 +163,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | max 1236px · padding 32px 28px 22px | max 1236px · padding 22px 18px | max 100% · padding 20px 16px |
 | `.identity` | flex | flex | block flow |
 | `.archive-layout` | grid · 2 tracks · gap 22px | grid · 1 × 648px · gap 22px | grid · 1 × 298px · gap 22px |
 | `.data-row` | grid · 2 tracks · gap 16px · padding 12px 12px 11px · top 1px solid #bba78b · bottom 1px solid #bba78b | grid · 2 tracks · gap 16px · padding 12px 12px 11px · top 1px solid #bba78b · bottom 1px solid #bba78b | grid · 1 × 222px · gap 16px · padding 22px 12px · top 1px solid #bba78b · bottom 1px solid #bba78b |
@@ -178,7 +175,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | max 1236px · padding 32px 28px 22px | max 1236px · padding 22px 18px | max 100% · padding 20px 16px |
 | `.identity` | flex | flex | block flow |
 | `.panel` | padding 16px · top 1px solid #594735 · bottom 1px solid #594735 | padding 16px · top 1px solid #594735 · bottom 1px solid #594735 | padding 16px · top 1px solid #594735 · bottom 1px solid #594735 |
 | `.system-grid` | grid · 3 tracks · gap 20px | grid · 2 × 312px · gap 24px | grid · 1 × 298px · gap 12px |
@@ -194,17 +190,17 @@ All twelve categories were probed on `showroom/system-skeuo.html` at 1440px (com
 
 | Category | Control | Resolved specification |
 |---|---|---|
-| Actions | `Action button` | IBM Plex Sans 14px · #40382a · border top 1px solid #f5e8c8, bottom 1px solid #8e8063, left 1px solid #8e8063, right 1px solid #8e8063 · radius 3px · padding 6.75px 12px · shadow #817154 0px 3px 0px 0px, rgba(69, 56, 32, 0.4) 0px 4px 3px 0px, rgba(255, 255, 255, 0.667) 0px 0px 0px 1px inset |
-| Actions | `Disabled button` | IBM Plex Sans 14px · #40382a · border top 1px solid #f5e8c8, bottom 1px solid #8e8063, left 1px solid #8e8063, right 1px solid #8e8063 · radius 3px · padding 6.75px 12px · shadow rgba(255, 255, 255, 0.533) 0px 1px 0px 0px inset · opacity 0.55 |
+| Actions | `Action button` | IBM Plex Sans 14px · #40382a · image linear-gradient(rgb(245, 237, 218) 0px, rgb(229, 219, 192) 12%, rgb(210, 196, 164) 84%,… · border top 1px solid #f5e8c8, bottom 1px solid #8e8063, left 1px solid #8e8063, right 1px solid #8e8063 · radius 3px · padding 6.75px 12px · shadow #817154 0px 3px 0px 0px, rgba(69, 56, 32, 0.4) 0px 4px 3px 0px, rgba(255, 255, 255, 0.667) 0px 0px 0px 1px inset |
+| Actions | `Disabled button` | IBM Plex Sans 14px · #40382a · image linear-gradient(rgb(245, 237, 218) 0px, rgb(229, 219, 192) 12%, rgb(210, 196, 164) 84%,… · border top 1px solid #f5e8c8, bottom 1px solid #8e8063, left 1px solid #8e8063, right 1px solid #8e8063 · radius 3px · padding 6.75px 12px · shadow rgba(255, 255, 255, 0.533) 0px 1px 0px 0px inset · opacity 0.55 |
 | Form validation | `Text input` | IBM Plex Sans 12.75px/600 · #302a22 on #fffcf1 · border 1px solid #8a785d · radius 3px · padding 7.5px 10.5px · shadow rgba(86, 67, 46, 0.25) 0px 2px 4px 0px inset, rgba(255, 255, 255, 0.533) 0px 1px 0px 0px |
 | Selection | `Select` | IBM Plex Sans 12.75px/600 · #302a22 on #fffcf1 · border 1px solid #8a785d · radius 3px · padding 6.75px 12px · shadow rgba(86, 67, 46, 0.25) 0px 2px 4px 0px inset, rgba(255, 255, 255, 0.533) 0px 1px 0px 0px |
 | Binary state | `Checkbox` | IBM Plex Sans 12.75px/600 · #302a22 on #6c6555 · border 1px solid #5b5140 · radius 15px · padding 7.5px 10.5px · shadow rgba(36, 27, 20, 0.467) 0px 2px 4px 0px inset · accent-color #75412d |
-| Navigation | `Nav button` | IBM Plex Sans 14px · #322b20 · border top 1px solid #786b53, bottom 1px solid #b7aa8d, left 1px solid #786b53, right 1px solid #786b53 · radius 3px · padding 6.75px 12px · shadow rgba(70, 60, 43, 0.533) 0px 2px 4px 0px inset, #f2e7cb 0px 1px 0px 0px |
-| Navigation | `Pressed nav button` | IBM Plex Sans 14px · #322b20 · border top 1px solid #786b53, bottom 1px solid #b7aa8d, left 1px solid #786b53, right 1px solid #786b53 · radius 3px · padding 6.75px 12px · shadow rgba(70, 60, 43, 0.533) 0px 2px 4px 0px inset, #f2e7cb 0px 1px 0px 0px |
+| Navigation | `Nav button` | IBM Plex Sans 14px · #322b20 · image linear-gradient(rgb(126, 112, 85), rgb(169, 155, 124) 25%, rgb(162, 148, 116) 86%, rgb(… · border top 1px solid #786b53, bottom 1px solid #b7aa8d, left 1px solid #786b53, right 1px solid #786b53 · radius 3px · padding 6.75px 12px · shadow rgba(70, 60, 43, 0.533) 0px 2px 4px 0px inset, #f2e7cb 0px 1px 0px 0px |
+| Navigation | `Pressed nav button` | IBM Plex Sans 14px · #322b20 · image linear-gradient(rgb(126, 112, 85), rgb(169, 155, 124) 25%, rgb(162, 148, 116) 86%, rgb(… · border top 1px solid #786b53, bottom 1px solid #b7aa8d, left 1px solid #786b53, right 1px solid #786b53 · radius 3px · padding 6.75px 12px · shadow rgba(70, 60, 43, 0.533) 0px 2px 4px 0px inset, #f2e7cb 0px 1px 0px 0px |
 | Data table | `Table` | IBM Plex Sans 13.5px · #302a22 on #fff7e2 · shadow rgba(90, 64, 42, 0.267) 0px 2px 3px 0px |
 | Data table | `Header cell` | IBM Plex Sans 13.5px/700 · #302a22 on #ded0af · border bottom 1px solid #8a785d · padding 10px 6px |
 | Data table | `Body cell` | IBM Plex Sans 13.5px · #302a22 · border bottom 1px solid #8a785d · padding 10px 6px |
-| Notification | `Alert panel` | IBM Plex Sans 14px · #302a22 · border 1px solid #594735 · radius 5px · padding 16px · shadow rgba(255, 255, 255, 0.6) 0px 1px 0px 0px inset, rgba(44, 24, 14, 0.4) 0px 3px 5px 0px |
+| Notification | `Alert panel` | IBM Plex Sans 14px · #302a22 · image linear-gradient(120deg, rgb(246, 238, 219), rgb(226, 214, 188)) · border 1px solid #594735 · radius 5px · padding 16px · shadow rgba(255, 255, 255, 0.6) 0px 1px 0px 0px inset, rgba(44, 24, 14, 0.4) 0px 3px 5px 0px |
 | Modal dialog | `Dialog (opened)` | IBM Plex Sans 14px · #302a22 on #fff3d8 · radius 5px · padding 24px · shadow rgba(0, 0, 0, 0.533) 0px 12px 30px 0px |
 | Progress | `Progress bar` | IBM Plex Sans 12.75px/600 · #302a22 on #a39980 · border 1px solid #766449 · radius 4px · shadow rgba(59, 43, 29, 0.4) 0px 2px 3px 0px inset · accent-color #75412d |
 | Progress | `Range input` | IBM Plex Sans 12.75px/600 · #302a22 on #f7efdc · border 1px solid #8a785d · accent-color #75412d |
@@ -235,7 +231,10 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 
 | App | Control | Rest | Hover |
 |---|---|---|---|
-| — | — | No computed change on the probed control in any application. | — |
+| Pulse | `button` “°C” | bg `transparent`, text `#322b20`, shadow rgba(70, 60, 43, 0.533) 0px 2px 4px 0px inset, #f2e7cb 0px 1px 0px 0px, image linear-gradient(rgb(126, 112, 85), rgb(169, 155, 124) 25%, rgb(162,… | bg `transparent`, text `#322b20`, shadow rgba(70, 60, 43, 0.533) 0px 2px 4px 0px inset, #f2e7cb 0px 1px 0px 0px, image linear-gradient(rgb(248, 240, 221), rgb(233, 223, 196) 12%, rgb(216… |
+| The Daily | `button` “Show saved” | bg `transparent`, text `#40382a`, shadow #fff5df 0px 0px 0px 3px, image linear-gradient(rgb(245, 237, 218) 0px, rgb(229, 219, 192) 12%, rgb… | bg `transparent`, text `#40382a`, shadow #fff5df 0px 0px 0px 3px, image linear-gradient(rgb(248, 240, 221), rgb(233, 223, 196) 12%, rgb(216… |
+| Archive | `button` “Show saved” | bg `transparent`, text `#40382a`, shadow #817154 0px 3px 0px 0px, rgba(69, 56, 32, 0.4) 0px 4px 3px 0px, rgb…, image linear-gradient(rgb(245, 237, 218) 0px, rgb(229, 219, 192) 12%, rgb… | bg `transparent`, text `#40382a`, shadow #817154 0px 3px 0px 0px, rgba(69, 56, 32, 0.4) 0px 4px 3px 0px, rgb…, image linear-gradient(rgb(248, 240, 221), rgb(233, 223, 196) 12%, rgb(216… |
+| Design System | `button` “Continue” | bg `transparent`, text `#40382a`, shadow #817154 0px 3px 0px 0px, rgba(69, 56, 32, 0.4) 0px 4px 3px 0px, rgb…, image linear-gradient(rgb(245, 237, 218) 0px, rgb(229, 219, 192) 12%, rgb… | bg `transparent`, text `#40382a`, shadow #817154 0px 3px 0px 0px, rgba(69, 56, 32, 0.4) 0px 4px 3px 0px, rgb…, image linear-gradient(rgb(248, 240, 221), rgb(233, 223, 196) 12%, rgb(216… |
 
 ### Pressed (`[aria-pressed=true]`)
 
@@ -261,7 +260,7 @@ This style defines a **single colour scheme** (tokens above). No `prefers-color-
 
 ## Motion
 
-Computed motion census at 1440px (elements inside `#app`):
+Computed motion census at 1440px (elements inside the specimen root):
 
 - **Pulse:** 0 of 641 elements transition, 0 animate.
 - **The Daily:** 0 of 94 elements transition, 0 animate.

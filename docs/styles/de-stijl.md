@@ -45,7 +45,7 @@ Stylesheet order: `fonts.css` → `specimen.css` → `studies.css` → `refineme
 
 ## Typography
 
-Element rows describe the first matching element inside `#app` at the widest captured viewport; the scale table lists every element whose size changes across viewports.
+Element rows describe the first matching element inside the specimen root (`#app`, or the main element of bespoke pages) at the widest captured viewport; the scale table lists every element whose size changes across viewports.
 
 ### Pulse
 
@@ -185,7 +185,6 @@ Container geometry below is computed from live renders at 1440, 768, 390px. Grid
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | max 1180px · padding 30px 32px 32px | max 1180px · padding 24px 20px | max 1180px · padding 16px 12px |
 | `.date` | flex · padding 18px 22px | flex · padding 18px 22px | flex · padding 12px 10px |
 | `.weather` | grid · 2 tracks · gap 7px · column 1 | grid · 2 tracks · gap 5px · column 1 | grid · 2 tracks · gap 5px · column 1 |
 | `.energy` | flex · column 2 | flex · column 1 | flex · column 1 |
@@ -197,7 +196,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | max 1180px · padding 30px 32px 32px | max 1180px · padding 24px 20px | max 1180px · padding 16px 12px |
 | `.date` | flex · padding 18px 22px | flex · padding 18px 22px | flex · padding 12px 10px |
 | `.filter` | flex | grid · 1 × 670px · gap 12px | flex |
 | `.actions` | flex | flex | flex |
@@ -208,7 +206,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | max 1180px · padding 30px 32px 32px | max 1180px · padding 24px 20px | max 1180px · padding 16px 12px |
 | `.date` | flex · padding 18px 22px | flex · padding 18px 22px | flex · padding 12px 10px |
 | `.data-row` | flex · padding 14px 0px · bottom 1px solid #151515 | flex · padding 14px 0px · bottom 1px solid #151515 | flex · padding 14px 0px · bottom 1px solid #151515 |
 | `.filter` | flex | grid · 1 × 670px · gap 12px | flex |
@@ -220,7 +217,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | max 1180px · padding 30px 32px 32px | max 1180px · padding 24px 20px | max 1180px · padding 16px 12px |
 | `.date` | flex · padding 18px 22px | flex · padding 18px 22px | flex · padding 12px 10px |
 | `.panel` | column 1 / -1 · padding 24px | column 1 / -1 · padding 24px | column 1 / -1 · padding 16px |
 | `.component-demo` | padding 24px | padding 24px | padding 16px |
@@ -301,7 +297,7 @@ This style defines a **single colour scheme** (tokens above). No `prefers-color-
 
 ## Motion
 
-Computed motion census at 1440px (elements inside `#app`):
+Computed motion census at 1440px (elements inside the specimen root):
 
 - **Pulse:** 0 of 112 elements transition, 0 animate.
 - **The Daily:** 0 of 63 elements transition, 0 animate.

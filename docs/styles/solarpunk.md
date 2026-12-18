@@ -46,7 +46,7 @@ Stylesheet order: `fonts.css` → `specimen.css` → `studies.css` → `refineme
 
 ## Typography
 
-Element rows describe the first matching element inside `#app` at the widest captured viewport; the scale table lists every element whose size changes across viewports.
+Element rows describe the first matching element inside the specimen root (`#app`, or the main element of bespoke pages) at the widest captured viewport; the scale table lists every element whose size changes across viewports.
 
 ### Pulse
 
@@ -174,7 +174,6 @@ Container geometry below is computed from live renders at 1440, 768, 390px. Grid
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | block flow | block flow | block flow |
 | `.mast` | flex · padding 0px 0px 16px · bottom 1px solid #214d3d | flex · padding 0px 0px 16px · bottom 1px solid #214d3d | flex · padding 0px 0px 16px · bottom 1px solid #214d3d |
 | `.identity` | flex | flex | flex |
 | `.weather` | padding 9px 0px 8px | padding 9px 0px 8px | block flow |
@@ -189,7 +188,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | block flow | block flow | block flow |
 | `.mast` | flex · padding 0px 0px 16px · bottom 1px solid #214d3d | flex · padding 0px 0px 16px · bottom 1px solid #214d3d | flex · padding 0px 0px 16px · bottom 1px solid #214d3d |
 | `.identity` | flex | flex | flex |
 | `.footer` | flex · padding 12px 0px 0px · top 1px solid #acb69a | flex · padding 12px 0px 0px · top 1px solid #acb69a | flex · padding 12px 0px 0px · top 1px solid #acb69a |
@@ -202,7 +200,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | block flow | block flow | block flow |
 | `.mast` | flex · padding 0px 0px 16px · bottom 1px solid #214d3d | flex · padding 0px 0px 16px · bottom 1px solid #214d3d | flex · padding 0px 0px 16px · bottom 1px solid #214d3d |
 | `.identity` | flex | flex | flex |
 | `.data-row` | flex · padding 20px 0px · bottom 1px solid #acb69a | flex · padding 20px 0px · bottom 1px solid #acb69a | flex · padding 20px 0px · bottom 1px solid #acb69a |
@@ -216,7 +213,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | block flow | block flow | block flow |
 | `.mast` | flex · padding 0px 0px 16px · bottom 1px solid #214d3d | flex · padding 0px 0px 16px · bottom 1px solid #214d3d | flex · padding 0px 0px 16px · bottom 1px solid #214d3d |
 | `.identity` | flex | flex | flex |
 | `.panel` | block flow | block flow | block flow |
@@ -299,7 +295,7 @@ This style defines a **single colour scheme** (tokens above). No `prefers-color-
 
 ## Motion
 
-Computed motion census at 1440px (elements inside `#app`):
+Computed motion census at 1440px (elements inside the specimen root):
 
 - **Pulse:** 0 of 202 elements transition, 0 animate.
 - **The Daily:** 0 of 65 elements transition, 0 animate.

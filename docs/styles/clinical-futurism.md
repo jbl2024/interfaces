@@ -49,7 +49,7 @@ Stylesheet order: `fonts.css` → `specimen.css` → `studies.css` → `refineme
 
 ## Typography
 
-Element rows describe the first matching element inside `#app` at the widest captured viewport; the scale table lists every element whose size changes across viewports.
+Element rows describe the first matching element inside the specimen root (`#app`, or the main element of bespoke pages) at the widest captured viewport; the scale table lists every element whose size changes across viewports.
 
 ### Pulse
 
@@ -185,7 +185,6 @@ Container geometry below is computed from live renders at 1440, 768, 390px. Grid
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | block flow | block flow | block flow |
 | `.identity` | flex | flex | flex |
 | `.date` | block flow | block flow | block flow |
 | `.weather` | padding 16px 16px 14px 0px | padding 16px 16px 14px 0px | padding 14px 0px · bottom 1px solid #36535b |
@@ -197,7 +196,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | block flow | block flow | block flow |
 | `.identity` | flex | flex | flex |
 | `.date` | block flow | block flow | block flow |
 | `.filter` | flex | flex | block flow |
@@ -209,7 +207,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | block flow | block flow | block flow |
 | `.identity` | flex | flex | flex |
 | `.date` | block flow | block flow | block flow |
 | `.data-row` | flex · padding 17px 0px · bottom 1px solid #31505b | flex · padding 17px 0px · bottom 1px solid #31505b | flex · padding 17px 0px · bottom 1px solid #31505b |
@@ -222,7 +219,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | block flow | block flow | block flow |
 | `.identity` | flex | flex | flex |
 | `.date` | block flow | block flow | block flow |
 | `.panel` | padding 12px · top 1px solid #456a77 · bottom 1px solid #456a77 | padding 12px · top 1px solid #456a77 · bottom 1px solid #456a77 | padding 12px · top 1px solid #456a77 · bottom 1px solid #456a77 |
@@ -304,7 +300,7 @@ This style defines a **single colour scheme** (tokens above). No `prefers-color-
 
 ## Motion
 
-Computed motion census at 1440px (elements inside `#app`):
+Computed motion census at 1440px (elements inside the specimen root):
 
 - **Pulse:** 6 of 454 elements transition, 0 animate.
 - **The Daily:** 1 of 88 elements transition, 0 animate.

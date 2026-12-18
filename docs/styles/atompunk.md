@@ -61,7 +61,7 @@ Stylesheet order: `fonts.css` → `specimen.css` → `studies.css` → `atompunk
 
 ## Typography
 
-Element rows describe the first matching element inside `#app` at the widest captured viewport; the scale table lists every element whose size changes across viewports.
+Element rows describe the first matching element inside the specimen root (`#app`, or the main element of bespoke pages) at the widest captured viewport; the scale table lists every element whose size changes across viewports.
 
 ### Pulse
 
@@ -171,6 +171,8 @@ Container geometry below is computed from live renders at 1440, 768, 390px. Grid
 
 ### Pulse
 
+Probe root: `main.console` — this page does not use `#app`; every probe for this application is scoped to that root.
+
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
 | `.bar` | inline | inline | inline |
@@ -184,7 +186,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | max 1180px | max 1180px | max 1180px |
 | `.bar` | none · padding 12px 0px · top 6px solid #274735 · bottom 2px solid #274735 | none · padding 12px 0px · top 6px solid #274735 · bottom 2px solid #274735 | none · padding 12px 0px · top 6px solid #274735 · bottom 2px solid #274735 |
 | `.date` | block flow | block flow | block flow |
 | `.article-list` | grid · 2 tracks · gap 24px | grid · 2 tracks · gap 24px | grid · 1 × 280px · gap 24px |
@@ -198,7 +199,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | max 1180px | max 1180px | max 1180px |
 | `.bar` | none · padding 12px 0px · top 6px solid #274735 · bottom 2px solid #274735 | none · padding 12px 0px · top 6px solid #274735 · bottom 2px solid #274735 | none · padding 12px 0px · top 6px solid #274735 · bottom 2px solid #274735 |
 | `.date` | block flow | block flow | block flow |
 | `.data-row` | grid · 2 tracks · gap 16px · padding 16px 0px · bottom 1px solid #9a9e85 | grid · 2 tracks · gap 16px · padding 16px 0px · bottom 1px solid #9a9e85 | grid · 1 × 282px · gap 16px · padding 16px 0px · bottom 1px solid #9a9e85 |
@@ -212,7 +212,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | max 1180px | max 1180px | max 1180px |
 | `.date` | block flow | block flow | block flow |
 | `.panel` | padding 15px · top 1px solid #8a9680 · bottom 1px solid #8a9680 | padding 15px · top 1px solid #8a9680 · bottom 1px solid #8a9680 | padding 15px · top 1px solid #8a9680 · bottom 1px solid #8a9680 |
 | `.system-grid` | grid · 3 tracks · gap 18px | grid · 2 × 320px · gap 18px | grid · 1 × 308px · gap 18px |
@@ -227,13 +226,13 @@ All twelve categories were probed on `showroom/system-atompunk.html` at 1440px (
 
 | Category | Control | Resolved specification |
 |---|---|---|
-| Actions | `Action button` | Arial Narrow 15px/700 · #233d3a · border 1px solid #6f7868 · radius 6px · padding 8px 13px · shadow #fffcea 0px 1px 1px 0px inset, #807d69 0px 3px 0px 0px, rgba(48, 69, 60, 0.267) 0px 4px 4px 0px |
-| Actions | `Disabled button` | Arial Narrow 15px/700 · #233d3a · border 1px solid #6f7868 · radius 6px · padding 8px 13px · opacity 0.55 |
+| Actions | `Action button` | Arial Narrow 15px/700 · #233d3a · image linear-gradient(rgb(255, 243, 213), rgb(232, 217, 178) 53%, rgb(196, 179, 140)) · border 1px solid #6f7868 · radius 6px · padding 8px 13px · shadow #fffcea 0px 1px 1px 0px inset, #807d69 0px 3px 0px 0px, rgba(48, 69, 60, 0.267) 0px 4px 4px 0px |
+| Actions | `Disabled button` | Arial Narrow 15px/700 · #233d3a · image linear-gradient(rgb(255, 243, 213), rgb(232, 217, 178) 53%, rgb(196, 179, 140)) · border 1px solid #6f7868 · radius 6px · padding 8px 13px · opacity 0.55 |
 | Form validation | `Text input` | Arial Narrow 15px · #233d3a on #faf0d3 · border 2px solid #657a6c · radius 4px · padding 7.5px 10.5px · shadow rgba(61, 81, 67, 0.17) 0px 2px 4px 0px inset |
 | Selection | `Select` | Arial Narrow 15px · #233d3a on #faf0d3 · border 2px solid #657a6c · radius 4px · padding 7.5px 10.5px · shadow rgba(61, 81, 67, 0.17) 0px 2px 4px 0px inset |
 | Binary state | `Checkbox` | Arial Narrow 15px · #233d3a on #faf0d3 · accent-color #a13c28 |
-| Navigation | `Nav button` | Arial Narrow 15px/700 · #fff4d4 · border 1px solid #a13c28 · radius 6px · padding 8px 13px · shadow rgba(94, 41, 30, 0.533) 0px 2px 4px 0px inset, #704333 0px 1px 0px 0px |
-| Navigation | `Pressed nav button` | Arial Narrow 15px/700 · #fff4d4 · border 1px solid #a13c28 · radius 6px · padding 8px 13px · shadow rgba(94, 41, 30, 0.533) 0px 2px 4px 0px inset, #704333 0px 1px 0px 0px |
+| Navigation | `Nav button` | Arial Narrow 15px/700 · #fff4d4 · image linear-gradient(rgb(187, 88, 59), rgb(148, 55, 36)) · border 1px solid #a13c28 · radius 6px · padding 8px 13px · shadow rgba(94, 41, 30, 0.533) 0px 2px 4px 0px inset, #704333 0px 1px 0px 0px |
+| Navigation | `Pressed nav button` | Arial Narrow 15px/700 · #fff4d4 · image linear-gradient(rgb(187, 88, 59), rgb(148, 55, 36)) · border 1px solid #a13c28 · radius 6px · padding 8px 13px · shadow rgba(94, 41, 30, 0.533) 0px 2px 4px 0px inset, #704333 0px 1px 0px 0px |
 | Data table | `Table` | Arial Narrow 15px · #233d3a |
 | Data table | `Header cell` | Arial Narrow 15px/700 · #233d3a · border bottom 1px solid #8a9680 · padding 7.5px |
 | Data table | `Body cell` | Arial Narrow 15px · #233d3a · border bottom 1px solid #8a9680 · padding 7.5px |
@@ -255,6 +254,8 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 
 | App | Focus stop | Computed outline |
 |---|---|---|
+| Pulse | `button.key` “°C” | `#183f83` solid 3px, offset 5px |
+| Pulse | `button.key` “°F” | `#183f83` solid 3px, offset 5px |
 | The Daily | `input` “” | `#183f83` solid 3px, offset 4px |
 | The Daily | `select` “AllDesignCultureTechnology” | `#183f83` solid 3px, offset 4px |
 | Archive | `input` “” | `#183f83` solid 3px, offset 4px |
@@ -272,6 +273,7 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 
 | App | Control | Background | Text | Marker |
 |---|---|---|---|---|
+| Pulse | `button.key` “°C” | `transparent` | `#fff3d1` | none |
 | Design System | `button` “Overview” | `transparent` | `#fff4d4` | none |
 
 ### Disabled controls
@@ -291,9 +293,9 @@ This style defines a **single colour scheme** (tokens above). No `prefers-color-
 
 ## Motion
 
-Computed motion census at 1440px (elements inside `#app`):
+Computed motion census at 1440px (elements inside the specimen root):
 
-- **Pulse:** 0 of 0 elements transition, 0 animate.
+- **Pulse:** 18 of 234 elements transition, 0 animate.
 - **The Daily:** 0 of 78 elements transition, 0 animate.
 - **Archive:** 0 of 102 elements transition, 0 animate.
 - **Design System:** 0 of 151 elements transition, 0 animate.

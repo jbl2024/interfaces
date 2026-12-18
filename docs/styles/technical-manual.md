@@ -37,7 +37,7 @@ Stylesheet order: `fonts.css` → `specimen.css` → `studies.css` → `refineme
 
 ## Typography
 
-Element rows describe the first matching element inside `#app` at the widest captured viewport; the scale table lists every element whose size changes across viewports.
+Element rows describe the first matching element inside the specimen root (`#app`, or the main element of bespoke pages) at the widest captured viewport; the scale table lists every element whose size changes across viewports.
 
 ### Pulse
 
@@ -155,7 +155,6 @@ Container geometry below is computed from live renders at 1440, 768, 390px. Grid
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | max 1240px · padding 32px · top 12px solid #26343c | max 1240px · padding 32px · top 12px solid #26343c | max 100% · padding 20px 16px · top 12px solid #26343c |
 | `.bar` | flex · padding 16px 0px · top 6px solid #26343c · bottom 1px solid #9faab0 | flex · padding 16px 0px · top 6px solid #26343c · bottom 1px solid #9faab0 | flex · padding 16px 0px · top 6px solid #26343c · bottom 1px solid #9faab0 |
 | `.energy` | block flow | block flow | block flow |
 | `.panel` | block flow | block flow | block flow |
@@ -171,7 +170,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | max 1240px · padding 32px · top 12px solid #26343c | max 1240px · padding 32px · top 12px solid #26343c | max 100% · padding 20px 16px · top 12px solid #26343c |
 | `.bar` | flex · padding 16px 0px · top 6px solid #26343c · bottom 1px solid #9faab0 | flex · padding 16px 0px · top 6px solid #26343c · bottom 1px solid #9faab0 | flex · padding 16px 0px · top 6px solid #26343c · bottom 1px solid #9faab0 |
 | `.article-list` | block flow | block flow | block flow |
 | `.footer` | flex · padding 9px 0px 0px · top 1px solid #9baab0 | flex · padding 9px 0px 0px · top 1px solid #9baab0 | flex · padding 9px 0px 0px · top 1px solid #9baab0 |
@@ -184,7 +182,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | max 1240px · padding 32px · top 12px solid #26343c | max 1240px · padding 32px · top 12px solid #26343c | max 100% · padding 20px 16px · top 12px solid #26343c |
 | `.bar` | flex · padding 16px 0px · top 6px solid #26343c · bottom 1px solid #9faab0 | flex · padding 16px 0px · top 6px solid #26343c · bottom 1px solid #9faab0 | flex · padding 16px 0px · top 6px solid #26343c · bottom 1px solid #9faab0 |
 | `.data-row` | grid · 2 tracks · gap 16px · padding 24px 0px · top 1px solid #9faab0 · bottom 1px solid #9baab0 | grid · 2 tracks · gap 16px · padding 24px 0px · top 1px solid #9faab0 · bottom 1px solid #9baab0 | grid · 1 × 358px · gap 16px · padding 22px 0px · top 1px solid #9faab0 · bottom 1px solid #9baab0 |
 | `.footer` | flex · padding 9px 0px 0px · top 1px solid #9baab0 | flex · padding 9px 0px 0px · top 1px solid #9baab0 | flex · padding 9px 0px 0px · top 1px solid #9baab0 |
@@ -197,7 +194,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | max 1240px · padding 32px · top 12px solid #26343c | max 1240px · padding 32px · top 12px solid #26343c | max 100% · padding 20px 16px · top 12px solid #26343c |
 | `.panel` | padding 15px · top 1px solid #9baab0 · bottom 1px solid #9baab0 | padding 15px · top 1px solid #9baab0 · bottom 1px solid #9baab0 | padding 15px · top 1px solid #9baab0 · bottom 1px solid #9baab0 |
 | `.system-grid` | block flow | block flow | grid · 1 × 358px · gap 28px |
 | `.component-demo` | grid · 2 tracks · gap 35px · padding 28px 0px · top 2px solid #26343c | grid · 1 × 660px · gap 35px · padding 28px 22px · top 2px solid #26343c | padding 22px 0px · top 2px solid #26343c |
@@ -279,7 +275,7 @@ This style defines a **single colour scheme** (tokens above). No `prefers-color-
 
 ## Motion
 
-Computed motion census at 1440px (elements inside `#app`):
+Computed motion census at 1440px (elements inside the specimen root):
 
 - **Pulse:** 0 of 89 elements transition, 0 animate.
 - **The Daily:** 0 of 64 elements transition, 0 animate.

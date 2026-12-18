@@ -37,7 +37,7 @@ Stylesheet order: `fonts.css` → `specimen.css` → `studies.css` → `refineme
 
 ## Typography
 
-Element rows describe the first matching element inside `#app` at the widest captured viewport; the scale table lists every element whose size changes across viewports.
+Element rows describe the first matching element inside the specimen root (`#app`, or the main element of bespoke pages) at the widest captured viewport; the scale table lists every element whose size changes across viewports.
 
 ### Pulse
 
@@ -148,7 +148,6 @@ Container geometry below is computed from live renders at 1440, 768, 390px. Grid
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | block flow | block flow | block flow |
 | `.weather` | flex · padding 24px · top 1px solid rgba(255, 255, 255, 0.82) · bottom 1px solid rgba(255, 255, 255, 0.82) | flex · padding 24px · top 1px solid rgba(255, 255, 255, 0.82) · bottom 1px solid rgba(255, 255, 255, 0.82) | flex · padding 18px · top 1px solid rgba(255, 255, 255, 0.82) · bottom 1px solid rgba(255, 255, 255, 0.82) |
 | `.energy` | padding 24px · top 1px solid rgba(255, 255, 255, 0.82) · bottom 1px solid rgba(255, 255, 255, 0.82) | padding 24px · top 1px solid rgba(255, 255, 255, 0.82) · bottom 1px solid rgba(255, 255, 255, 0.82) | padding 18px · top 1px solid rgba(255, 255, 255, 0.82) · bottom 1px solid rgba(255, 255, 255, 0.82) |
 | `.panel` | flex · padding 24px · top 1px solid rgba(255, 255, 255, 0.82) · bottom 1px solid rgba(255, 255, 255, 0.82) | flex · padding 24px · top 1px solid rgba(255, 255, 255, 0.82) · bottom 1px solid rgba(255, 255, 255, 0.82) | flex · padding 18px · top 1px solid rgba(255, 255, 255, 0.82) · bottom 1px solid rgba(255, 255, 255, 0.82) |
@@ -159,7 +158,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | block flow | block flow | block flow |
 | `.panel` | padding 24px · top 1px solid rgba(255, 255, 255, 0.82) · bottom 1px solid rgba(255, 255, 255, 0.82) | padding 24px · top 1px solid rgba(255, 255, 255, 0.82) · bottom 1px solid rgba(255, 255, 255, 0.82) | padding 18px · top 1px solid rgba(255, 255, 255, 0.82) · bottom 1px solid rgba(255, 255, 255, 0.82) |
 | `.lead` | padding 24px · top 1px solid rgba(255, 255, 255, 0.82) · bottom 1px solid rgba(255, 255, 255, 0.82) | padding 24px · top 1px solid rgba(255, 255, 255, 0.82) · bottom 1px solid rgba(255, 255, 255, 0.82) | padding 18px · top 1px solid rgba(255, 255, 255, 0.82) · bottom 1px solid rgba(255, 255, 255, 0.82) |
 | `.digest` | padding 24px · top 1px solid rgba(255, 255, 255, 0.82) · bottom 1px solid rgba(255, 255, 255, 0.82) | padding 24px · top 1px solid rgba(255, 255, 255, 0.82) · bottom 1px solid rgba(255, 255, 255, 0.82) | padding 18px · top 1px solid rgba(255, 255, 255, 0.82) · bottom 1px solid rgba(255, 255, 255, 0.82) |
@@ -172,7 +170,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | block flow | block flow | block flow |
 | `.panel` | padding 24px · top 1px solid rgba(255, 255, 255, 0.82) · bottom 1px solid rgba(255, 255, 255, 0.82) | padding 24px · top 1px solid rgba(255, 255, 255, 0.82) · bottom 1px solid rgba(255, 255, 255, 0.82) | padding 18px · top 1px solid rgba(255, 255, 255, 0.82) · bottom 1px solid rgba(255, 255, 255, 0.82) |
 | `.data-row` | flex | flex | flex |
 | `.filter` | flex | flex | flex |
@@ -184,7 +181,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | block flow | block flow | block flow |
 | `.panel` | padding 24px · top 1px solid rgba(255, 255, 255, 0.82) · bottom 1px solid rgba(255, 255, 255, 0.82) | padding 24px · top 1px solid rgba(255, 255, 255, 0.82) · bottom 1px solid rgba(255, 255, 255, 0.82) | padding 18px · top 1px solid rgba(255, 255, 255, 0.82) · bottom 1px solid rgba(255, 255, 255, 0.82) |
 | `.component-demo` | padding 24px · top 1px solid rgba(255, 255, 255, 0.82) · bottom 1px solid rgba(255, 255, 255, 0.82) | padding 24px · top 1px solid rgba(255, 255, 255, 0.82) · bottom 1px solid rgba(255, 255, 255, 0.82) | padding 18px · top 1px solid rgba(255, 255, 255, 0.82) · bottom 1px solid rgba(255, 255, 255, 0.82) |
 | `.actions` | flex | flex | flex |
@@ -264,7 +260,7 @@ This style defines a **single colour scheme** (tokens above). No `prefers-color-
 
 ## Motion
 
-Computed motion census at 1440px (elements inside `#app`):
+Computed motion census at 1440px (elements inside the specimen root):
 
 - **Pulse:** 0 of 142 elements transition, 0 animate.
 - **The Daily:** 0 of 80 elements transition, 0 animate.

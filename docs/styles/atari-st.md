@@ -43,7 +43,7 @@ Stylesheet order: `fonts.css` → `specimen.css` → `studies.css` → `refineme
 
 ## Typography
 
-Element rows describe the first matching element inside `#app` at the widest captured viewport; the scale table lists every element whose size changes across viewports.
+Element rows describe the first matching element inside the specimen root (`#app`, or the main element of bespoke pages) at the widest captured viewport; the scale table lists every element whose size changes across viewports.
 
 ### Pulse
 
@@ -150,7 +150,6 @@ Container geometry below is computed from live renders at 1440, 768, 390px. Grid
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | block flow | block flow | block flow |
 | `.weather` | flex · top 2px solid #111111 · bottom 2px solid #111111 | flex · top 2px solid #111111 · bottom 2px solid #111111 | flex · top 2px solid #111111 · bottom 2px solid #111111 |
 | `.energy` | flex · column 1 / -1 · top 2px solid #111111 · bottom 2px solid #111111 | flex · column 1 / -1 · top 2px solid #111111 · bottom 2px solid #111111 | flex · top 2px solid #111111 · bottom 2px solid #111111 |
 
@@ -160,7 +159,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | block flow | block flow | block flow |
 | `.filter` | grid · 1 × 312.656px · gap 12px | grid · 1 × 684px · gap 12px | flex |
 | `.actions` | flex | flex | flex |
 
@@ -170,7 +168,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | block flow | block flow | block flow |
 | `.data-row` | grid · 2 tracks · gap 12px · padding 12px 0px · bottom 1px dotted #111111 | grid · 2 tracks · gap 12px · padding 12px 0px · bottom 1px dotted #111111 | grid · 1 × 322px · gap 8px · padding 12px 0px · bottom 1px dotted #111111 |
 | `.filter` | flex | flex | flex |
 | `.actions` | flex | flex | flex |
@@ -181,7 +178,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | block flow | block flow | block flow |
 | `.panel` | padding 15px · top 1px solid #111111 · bottom 1px solid #111111 | padding 15px · top 1px solid #111111 · bottom 1px solid #111111 | padding 15px · top 1px solid #111111 · bottom 1px solid #111111 |
 | `.component-demo` | flex · top 2px solid #111111 · bottom 2px solid #111111 | flex · top 2px solid #111111 · bottom 2px solid #111111 | flex · top 2px solid #111111 · bottom 2px solid #111111 |
 | `.actions` | flex | flex | flex |
@@ -264,7 +260,7 @@ This style defines a **single colour scheme** (tokens above). No `prefers-color-
 
 ## Motion
 
-Computed motion census at 1440px (elements inside `#app`):
+Computed motion census at 1440px (elements inside the specimen root):
 
 - **Pulse:** 0 of 161 elements transition, 0 animate.
 - **The Daily:** 0 of 95 elements transition, 0 animate.

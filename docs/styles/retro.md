@@ -46,7 +46,7 @@ Stylesheet order: `fonts.css` → `specimen.css` → `studies.css` → `retro.cs
 
 ## Typography
 
-Element rows describe the first matching element inside `#app` at the widest captured viewport; the scale table lists every element whose size changes across viewports.
+Element rows describe the first matching element inside the specimen root (`#app`, or the main element of bespoke pages) at the widest captured viewport; the scale table lists every element whose size changes across viewports.
 
 ### Pulse
 
@@ -168,7 +168,6 @@ Container geometry below is computed from live renders at 1440, 768, 390px. Grid
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | padding 44px 26px 35px | padding 26px 16px | padding 13px 10px 25px |
 | `.mast` | flex | flex | flex |
 | `.weather` | padding 16px 17px · top 1px solid #807d60 · bottom 1px solid #807d60 | padding 16px 17px · top 1px solid #807d60 · bottom 1px solid #807d60 | padding 13px · top 1px solid #807d60 · bottom 1px solid #807d60 |
 | `.chart` | block flow | block flow | block flow |
@@ -179,7 +178,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | padding 44px 26px 35px | padding 26px 16px | padding 13px 10px 25px |
 | `.mast` | flex | flex | flex |
 | `.weather` | padding 16px 17px · top 1px solid #807d60 · bottom 1px solid #807d60 | padding 16px 17px · top 1px solid #807d60 · bottom 1px solid #807d60 | padding 13px · top 1px solid #807d60 · bottom 1px solid #807d60 |
 | `.filter` | block flow | block flow | flex |
@@ -191,7 +189,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | padding 44px 26px 35px | padding 26px 16px | padding 13px 10px 25px |
 | `.mast` | flex | flex | flex |
 | `.weather` | padding 16px 17px · top 1px solid #807d60 · bottom 1px solid #807d60 | padding 16px 17px · top 1px solid #807d60 · bottom 1px solid #807d60 | padding 13px · top 1px solid #807d60 · bottom 1px solid #807d60 |
 | `.data-row` | flex · padding 20px 0px · bottom 1px solid #977b4c | flex · padding 20px 0px · bottom 1px solid #977b4c | flex · padding 20px 0px · bottom 1px solid #977b4c |
@@ -204,7 +201,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | padding 44px 26px 35px | padding 26px 16px | padding 13px 10px 25px |
 | `.mast` | flex | flex | flex |
 | `.weather` | padding 16px 17px · top 1px solid #807d60 · bottom 1px solid #807d60 | padding 16px 17px · top 1px solid #807d60 · bottom 1px solid #807d60 | padding 13px · top 1px solid #807d60 · bottom 1px solid #807d60 |
 | `.panel` | padding 14px · top 1px solid #977b4c · bottom 1px solid #977b4c | padding 14px · top 1px solid #977b4c · bottom 1px solid #977b4c | padding 14px · top 1px solid #977b4c · bottom 1px solid #977b4c |
@@ -219,13 +215,13 @@ All twelve categories were probed on `showroom/system-retro.html` at 1440px (com
 
 | Category | Control | Resolved specification |
 |---|---|---|
-| Actions | `Action button` | Helvetica Neue 12px/600 · #302d24 · border 1px solid #827763 · radius 5px · padding 9px 12px · shadow #fff3d6 0px 1px 1px 0px inset, #8e7f64 0px 3px 0px 0px |
-| Actions | `Disabled button` | Helvetica Neue 12px/600 · #302d24 · border 1px solid #827763 · radius 5px · padding 9px 12px · shadow #fff3d6 0px 1px 1px 0px inset, #8e7f64 0px 3px 0px 0px · opacity 0.5 |
+| Actions | `Action button` | Helvetica Neue 12px/600 · #302d24 · image url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='170' height='1… · border 1px solid #827763 · radius 5px · padding 9px 12px · shadow #fff3d6 0px 1px 1px 0px inset, #8e7f64 0px 3px 0px 0px |
+| Actions | `Disabled button` | Helvetica Neue 12px/600 · #302d24 · image url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='170' height='1… · border 1px solid #827763 · radius 5px · padding 9px 12px · shadow #fff3d6 0px 1px 1px 0px inset, #8e7f64 0px 3px 0px 0px · opacity 0.5 |
 | Form validation | `Text input` | Helvetica Neue 13px · #302d24 on #e9dfc8 · border 1px solid #28271e · radius 3px · padding 9px 10px · shadow rgba(48, 44, 37, 0.19) 0px 2px 3px 0px inset |
 | Selection | `Select` | Helvetica Neue 13px · #302d24 on #e9dfc8 · border 1px solid #28271e · radius 3px · padding 9px 10px · shadow rgba(48, 44, 37, 0.19) 0px 2px 3px 0px inset |
 | Binary state | `Checkbox` | Helvetica Neue 13px · #f7c779 on #e9dfc8 · accent-color #f4c078 |
-| Navigation | `Nav button` | Helvetica Neue 12px/600 · #30251a · border 1px solid #9c5729 · radius 5px · padding 9px 12px · shadow rgba(142, 74, 40, 0.333) 0px 2px 4px 0px inset, #92613a 0px 2px 0px 0px |
-| Navigation | `Pressed nav button` | Helvetica Neue 12px/600 · #30251a · border 1px solid #9c5729 · radius 5px · padding 9px 12px · shadow rgba(142, 74, 40, 0.333) 0px 2px 4px 0px inset, #92613a 0px 2px 0px 0px |
+| Navigation | `Nav button` | Helvetica Neue 12px/600 · #30251a · image url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='170' height='1… · border 1px solid #9c5729 · radius 5px · padding 9px 12px · shadow rgba(142, 74, 40, 0.333) 0px 2px 4px 0px inset, #92613a 0px 2px 0px 0px |
+| Navigation | `Pressed nav button` | Helvetica Neue 12px/600 · #30251a · image url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='170' height='1… · border 1px solid #9c5729 · radius 5px · padding 9px 12px · shadow rgba(142, 74, 40, 0.333) 0px 2px 4px 0px inset, #92613a 0px 2px 0px 0px |
 | Data table | `Table` | Courier New 12px · #f7c779 |
 | Data table | `Header cell` | Courier New 12px/600 · #f7c779 on #3a3122 · border bottom 1px solid #80683f · padding 4px |
 | Data table | `Body cell` | Courier New 12px · #f7c779 · border bottom 1px solid #80683f · padding 4px |
@@ -286,7 +282,7 @@ This style defines a **single colour scheme** (tokens above). No `prefers-color-
 
 ## Motion
 
-Computed motion census at 1440px (elements inside `#app`):
+Computed motion census at 1440px (elements inside the specimen root):
 
 - **Pulse:** 1 of 248 elements transition, 0 animate.
 - **The Daily:** 0 of 72 elements transition, 0 animate.

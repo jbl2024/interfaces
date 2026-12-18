@@ -47,7 +47,7 @@ Stylesheet order: `fonts.css` → `specimen.css` → `studies.css` → `her.css`
 
 ## Typography
 
-Element rows describe the first matching element inside `#app` at the widest captured viewport; the scale table lists every element whose size changes across viewports.
+Element rows describe the first matching element inside the specimen root (`#app`, or the main element of bespoke pages) at the widest captured viewport; the scale table lists every element whose size changes across viewports.
 
 ### Pulse
 
@@ -159,7 +159,6 @@ Container geometry below is computed from live renders at 1440, 768, 390px. Grid
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | max 1180px | max 1180px | max 1180px |
 | `.bar` | flex · padding 12px 0px · bottom 1px solid #d8c6b5 | flex · padding 12px 0px · bottom 1px solid #d8c6b5 | flex · padding 12px 0px · bottom 1px solid #d8c6b5 |
 | `.date` | block flow | block flow | block flow |
 | `.energy` | block flow | block flow | block flow |
@@ -170,7 +169,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | max 1180px | max 1180px | max 1180px |
 | `.date` | block flow | block flow | block flow |
 | `.article-list` | contents | contents | contents |
 | `.filter` | flex | flex | block flow |
@@ -182,7 +180,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | max 1180px | max 1180px | max 1180px |
 | `.date` | block flow | block flow | block flow |
 | `.data-row` | grid · 2 tracks · gap 14px · padding 22px 0px · bottom 1px solid #d8c6b5 | grid · 2 tracks · gap 14px · padding 22px 0px · bottom 1px solid #d8c6b5 | grid · 2 tracks · gap 10px · padding 22px 0px · bottom 1px solid #d8c6b5 |
 | `.filter` | block flow | block flow | block flow |
@@ -194,7 +191,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | max 1180px | max 1180px | max 1180px |
 | `.panel` | padding 16px · top 1px solid #d8c6b5 · bottom 1px solid #d8c6b5 | padding 16px · top 1px solid #d8c6b5 · bottom 1px solid #d8c6b5 | padding 16px · top 1px solid #d8c6b5 · bottom 1px solid #d8c6b5 |
 | `.system-grid` | grid · 2 × 519px · gap 32px | grid · 2 × 297px · gap 32px | grid · 1 × 314px · gap 32px |
 | `.component-demo` | padding 26px 0px · bottom 1px solid #d8c6b5 | padding 26px 0px · bottom 1px solid #d8c6b5 | padding 26px 0px · bottom 1px solid #d8c6b5 |
@@ -278,7 +274,7 @@ This style defines a **single colour scheme** (tokens above). No `prefers-color-
 
 ## Motion
 
-Computed motion census at 1440px (elements inside `#app`):
+Computed motion census at 1440px (elements inside the specimen root):
 
 - **Pulse:** 0 of 147 elements transition, 0 animate.
 - **The Daily:** 0 of 60 elements transition, 0 animate.

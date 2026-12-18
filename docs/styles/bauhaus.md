@@ -44,7 +44,7 @@ Stylesheet order: `fonts.css` → `specimen.css` → `studies.css` → `refineme
 
 ## Typography
 
-Element rows describe the first matching element inside `#app` at the widest captured viewport; the scale table lists every element whose size changes across viewports.
+Element rows describe the first matching element inside the specimen root (`#app`, or the main element of bespoke pages) at the widest captured viewport; the scale table lists every element whose size changes across viewports.
 
 ### Pulse
 
@@ -196,7 +196,6 @@ Container geometry below is computed from live renders at 1440, 768, 390px. Grid
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | block flow | block flow | block flow |
 | `.sheet` | max 1280px · padding 35px 48px 23px | max 1280px · padding 21px 24px | max 1280px · padding 17px 16px |
 | `.mast` | grid · 3 tracks · gap 22px · padding 0px 0px 20px · bottom 3px solid #202321 | grid · 2 × 352px · gap 16px · padding 0px 0px 20px · bottom 3px solid #202321 | grid · 2 × 173px · gap 12px · padding 0px 0px 15px · bottom 3px solid #202321 |
 | `.bar` | block flow | block flow | block flow |
@@ -213,7 +212,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | block flow | block flow | block flow |
 | `.sheet` | max 1280px · padding 35px 48px 23px | max 1280px · padding 21px 24px | max 1280px · padding 17px 16px |
 | `.mast` | grid · 3 tracks · gap 22px · padding 0px 0px 20px · bottom 3px solid #202321 | grid · 2 × 352px · gap 16px · padding 0px 0px 20px · bottom 3px solid #202321 | grid · 2 × 173px · gap 12px · padding 0px 0px 15px · bottom 3px solid #202321 |
 | `.identity` | flex | flex | flex |
@@ -227,7 +225,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | block flow | block flow | block flow |
 | `.sheet` | max 1280px · padding 35px 48px 23px | max 1280px · padding 21px 24px | max 1280px · padding 17px 16px |
 | `.mast` | grid · 3 tracks · gap 22px · padding 0px 0px 20px · bottom 3px solid #202321 | grid · 2 × 352px · gap 16px · padding 0px 0px 20px · bottom 3px solid #202321 | grid · 2 × 173px · gap 12px · padding 0px 0px 15px · bottom 3px solid #202321 |
 | `.identity` | flex | flex | flex |
@@ -242,7 +239,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | block flow | block flow | block flow |
 | `.sheet` | max 1280px · padding 35px 48px 23px | max 1280px · padding 21px 24px | max 1280px · padding 17px 16px |
 | `.mast` | grid · 3 tracks · gap 22px · padding 0px 0px 20px · bottom 3px solid #202321 | grid · 2 × 352px · gap 16px · padding 0px 0px 20px · bottom 3px solid #202321 | grid · 2 × 173px · gap 12px · padding 0px 0px 15px · bottom 3px solid #202321 |
 | `.identity` | flex | flex | flex |
@@ -326,7 +322,7 @@ This style defines a **single colour scheme** (tokens above). No `prefers-color-
 
 ## Motion
 
-Computed motion census at 1440px (elements inside `#app`):
+Computed motion census at 1440px (elements inside the specimen root):
 
 - **Pulse:** 0 of 179 elements transition, 0 animate.
 - **The Daily:** 0 of 61 elements transition, 0 animate.

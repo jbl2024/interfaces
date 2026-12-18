@@ -40,7 +40,7 @@ Stylesheet order: `fonts.css` → `specimen.css` → `borland.css`.
 
 ## Typography
 
-Element rows describe the first matching element inside `#app` at the widest captured viewport; the scale table lists every element whose size changes across viewports.
+Element rows describe the first matching element inside the specimen root (`#app`, or the main element of bespoke pages) at the widest captured viewport; the scale table lists every element whose size changes across viewports.
 
 ### Pulse
 
@@ -187,7 +187,6 @@ Container geometry below is computed from live renders at 1440, 768, 390px. Grid
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | flex | flex | flex |
 | `.identity` | block flow | block flow | padding 0px 0px 1.425px |
 | `.weather` | column 1 · padding 18.5328px 18.531px 14.4144px | column 1 · padding 13.5px 9px 10.5px | column 1 · padding 13.5px 9px 10.5px |
 | `.energy` | column 1 · padding 18.5328px 18.531px 14.4144px | column 1 · padding 13.5px 9px 10.5px | column 1 · padding 13.5px 9px 10.5px |
@@ -199,7 +198,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | flex | flex | flex |
 | `.identity` | block flow | block flow | padding 0px 0px 1.425px |
 | `.article-list` | block flow | block flow | block flow |
 | `.filter` | flex | flex | flex |
@@ -211,7 +209,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | flex | flex | flex |
 | `.identity` | block flow | block flow | padding 0px 0px 1.425px |
 | `.data-row` | grid · 2 tracks · gap 7.5px · padding 12.3552px 0px · bottom 1px solid #aaaaaa | grid · 1 × 710.406px · gap 7.5px · padding 9px 0px · bottom 1px solid #aaaaaa | grid · 1 × 332.406px · gap 7.5px · padding 9px 0px · bottom 1px solid #aaaaaa |
 | `.filter` | flex | flex | flex |
@@ -223,7 +220,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | flex | flex | flex |
 | `.identity` | block flow | block flow | padding 0px 0px 1.425px |
 | `.panel` | max 100% · padding 10.296px · top 1px solid #000000 · bottom 1px solid #000000 | max 100% · padding 7.5px · top 1px solid #000000 · bottom 1px solid #000000 | max 100% · padding 7.5px · top 1px solid #000000 · bottom 1px solid #000000 |
 | `.component-demo` | padding 18.5328px 18.531px 14.4144px | padding 13.5px 9px 10.5px | padding 13.5px 9px 10.5px |
@@ -307,7 +303,7 @@ This style defines a **single colour scheme** (tokens above). No `prefers-color-
 
 ## Motion
 
-Computed motion census at 1440px (elements inside `#app`):
+Computed motion census at 1440px (elements inside the specimen root):
 
 - **Pulse:** 0 of 183 elements transition, 0 animate.
 - **The Daily:** 0 of 92 elements transition, 0 animate.

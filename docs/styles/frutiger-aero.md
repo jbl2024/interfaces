@@ -42,7 +42,7 @@ Stylesheet order: `fonts.css` → `specimen.css` → `studies.css` → `refineme
 
 ## Typography
 
-Element rows describe the first matching element inside `#app` at the widest captured viewport; the scale table lists every element whose size changes across viewports.
+Element rows describe the first matching element inside the specimen root (`#app`, or the main element of bespoke pages) at the widest captured viewport; the scale table lists every element whose size changes across viewports.
 
 ### Pulse
 
@@ -171,7 +171,6 @@ Container geometry below is computed from live renders at 1440, 768, 390px. Grid
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | block flow | block flow | block flow |
 | `.mast` | flex · padding 17px 25px · bottom 1px solid #9cc9d7 | flex · padding 17px 25px · bottom 1px solid #9cc9d7 | flex · padding 12px 10px · bottom 1px solid #9cc9d7 |
 | `.energy` | block flow | block flow | block flow |
 | `.chart` | block flow | block flow | block flow |
@@ -183,7 +182,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | block flow | block flow | block flow |
 | `.mast` | flex · padding 17px 25px · bottom 1px solid #9cc9d7 | flex · padding 17px 25px · bottom 1px solid #9cc9d7 | flex · padding 12px 10px · bottom 1px solid #9cc9d7 |
 | `.footer` | flex · padding 12px 24px · top 1px solid #b9d9df | flex · padding 12px 24px · top 1px solid #b9d9df | flex · padding 10px · top 1px solid #b9d9df |
 | `.filter` | flex | flex | flex |
@@ -195,7 +193,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | block flow | block flow | block flow |
 | `.mast` | flex · padding 17px 25px · bottom 1px solid #9cc9d7 | flex · padding 17px 25px · bottom 1px solid #9cc9d7 | flex · padding 12px 10px · bottom 1px solid #9cc9d7 |
 | `.data-row` | flex · padding 17px 0px · bottom 1px solid #c8dce2 | flex · padding 17px 0px · bottom 1px solid #c8dce2 | flex · padding 17px 0px · bottom 1px solid #c8dce2 |
 | `.footer` | flex · padding 12px 24px · top 1px solid #b9d9df | flex · padding 12px 24px · top 1px solid #b9d9df | flex · padding 10px · top 1px solid #b9d9df |
@@ -208,7 +205,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | block flow | block flow | block flow |
 | `.mast` | flex · padding 17px 25px · bottom 1px solid #9cc9d7 | flex · padding 17px 25px · bottom 1px solid #9cc9d7 | flex · padding 12px 10px · bottom 1px solid #9cc9d7 |
 | `.panel` | padding 12px · top 1px solid #e3c878 · bottom 1px solid #e3c878 | padding 12px · top 1px solid #e3c878 · bottom 1px solid #e3c878 | padding 12px · top 1px solid #e3c878 · bottom 1px solid #e3c878 |
 | `.footer` | flex · padding 12px 24px · top 1px solid #b9d9df | flex · padding 12px 24px · top 1px solid #b9d9df | flex · padding 10px · top 1px solid #b9d9df |
@@ -223,25 +219,25 @@ All twelve categories were probed on `showroom/system-frutiger-aero.html` at 144
 
 | Category | Control | Resolved specification |
 |---|---|---|
-| Actions | `Action button` | Segoe UI 13px/600 · #174a61 · border 1px solid #8caeb9 · radius 18px · padding 6px 16px · shadow #ffffff 0px 1px 1px 0px inset, rgba(71, 127, 153, 0.15) 0px 1px 3px 0px |
-| Actions | `Disabled button` | Segoe UI 13px/600 · #174a61 · border 1px solid #8caeb9 · radius 18px · padding 6px 16px · shadow #ffffff 0px 1px 1px 0px inset, rgba(71, 127, 153, 0.15) 0px 1px 3px 0px · opacity 0.5 |
-| Form validation | `Text input` | Segoe UI 13px · #163e55 · border 1px solid #85b1c2 · radius 5px · padding 8px 10px · shadow rgba(123, 180, 197, 0.18) 0px 1px 3px 0px inset |
-| Selection | `Select` | Segoe UI 13px · #163e55 · border 1px solid #85b1c2 · radius 5px · padding 8px 10px · shadow rgba(123, 180, 197, 0.18) 0px 1px 3px 0px inset |
+| Actions | `Action button` | Segoe UI 13px/600 · #174a61 · image linear-gradient(rgb(255, 255, 255) 0%, rgb(255, 255, 255) 34%, rgb(218, 237, 243) 49%, … · border 1px solid #8caeb9 · radius 18px · padding 6px 16px · shadow #ffffff 0px 1px 1px 0px inset, rgba(71, 127, 153, 0.15) 0px 1px 3px 0px |
+| Actions | `Disabled button` | Segoe UI 13px/600 · #174a61 · image linear-gradient(rgb(255, 255, 255) 0%, rgb(255, 255, 255) 34%, rgb(218, 237, 243) 49%, … · border 1px solid #8caeb9 · radius 18px · padding 6px 16px · shadow #ffffff 0px 1px 1px 0px inset, rgba(71, 127, 153, 0.15) 0px 1px 3px 0px · opacity 0.5 |
+| Form validation | `Text input` | Segoe UI 13px · #163e55 · image linear-gradient(rgb(241, 250, 255), rgb(255, 255, 255) 40%) · border 1px solid #85b1c2 · radius 5px · padding 8px 10px · shadow rgba(123, 180, 197, 0.18) 0px 1px 3px 0px inset |
+| Selection | `Select` | Segoe UI 13px · #163e55 · image linear-gradient(rgb(241, 250, 255), rgb(255, 255, 255) 40%) · border 1px solid #85b1c2 · radius 5px · padding 8px 10px · shadow rgba(123, 180, 197, 0.18) 0px 1px 3px 0px inset |
 | Binary state | `Checkbox` | Segoe UI 13px · #163e55 on #f9ffff · accent-color #147db6 |
-| Navigation | `Nav button` | Segoe UI 13px/600 · #073d59 · border 1px solid #2777a1 · radius 18px · padding 6px 16px · shadow #ffffff 0px 1px 1px 0px inset, rgba(71, 127, 153, 0.15) 0px 1px 3px 0px |
-| Navigation | `Pressed nav button` | Segoe UI 13px/600 · #073d59 · border 1px solid #2777a1 · radius 18px · padding 6px 16px · shadow #ffffff 0px 1px 1px 0px inset, rgba(71, 127, 153, 0.15) 0px 1px 3px 0px |
+| Navigation | `Nav button` | Segoe UI 13px/600 · #073d59 · image linear-gradient(rgb(247, 255, 255), rgb(181, 237, 255) 19%, rgb(85, 195, 237) 48%, rgb(… · border 1px solid #2777a1 · radius 18px · padding 6px 16px · shadow #ffffff 0px 1px 1px 0px inset, rgba(71, 127, 153, 0.15) 0px 1px 3px 0px |
+| Navigation | `Pressed nav button` | Segoe UI 13px/600 · #073d59 · image linear-gradient(rgb(247, 255, 255), rgb(181, 237, 255) 19%, rgb(85, 195, 237) 48%, rgb(… · border 1px solid #2777a1 · radius 18px · padding 6px 16px · shadow #ffffff 0px 1px 1px 0px inset, rgba(71, 127, 153, 0.15) 0px 1px 3px 0px |
 | Data table | `Table` | Segoe UI 12px · #0b3d5c |
 | Data table | `Header cell` | Segoe UI 12px/700 · #0b3d5c · border bottom 1px solid #c8dce2 · padding 5px 7px |
 | Data table | `Body cell` | Segoe UI 12px · #0b3d5c · border bottom 1px solid #c8dce2 · padding 5px 7px |
-| Notification | `Alert panel` | Segoe UI 15px · #66501b · border 1px solid #e3c878 · radius 10px · padding 12px · shadow #ffffff 0px 1px 0px 0px inset |
+| Notification | `Alert panel` | Segoe UI 15px · #66501b · image linear-gradient(rgb(255, 253, 241), rgb(255, 245, 213)) · border 1px solid #e3c878 · radius 10px · padding 12px · shadow #ffffff 0px 1px 0px 0px inset |
 | Modal dialog | `Dialog (opened)` | Segoe UI 15px · #163e55 on #f9ffff · border 1px solid #8bc7df · radius 14px · padding 24px · shadow rgba(22, 103, 137, 0.337) 0px 12px 45px 0px |
 | Progress | `Progress bar` | Segoe UI 13px · #163e55 · accent-color #147db6 |
 | Progress | `Range input` | Segoe UI 13px · #163e55 on #f9ffff · border 1px solid #b3d2db · accent-color #147db6 |
-| Status indicators | `Badge` | Segoe UI 12px · #365b32 · border 1px solid #9db67a · radius 5px · padding 4px 8px |
+| Status indicators | `Badge` | Segoe UI 12px · #365b32 · image linear-gradient(rgb(237, 255, 210), rgb(210, 236, 172)) · border 1px solid #9db67a · radius 5px · padding 4px 8px |
 | Status indicators | `Status indicator` | Segoe UI 12px · #365b32 · padding 4px 0px |
 | Disclosure | `Disclosure` | Segoe UI 15px · #0b3d5c · border bottom 1px solid #b3d2db · padding 12px 0px |
 | Disclosure | `Summary` | Segoe UI 15px · #145e88 · padding 4px 0px |
-| Search | `Search input` | Segoe UI 13px · #163e55 · border 1px solid #85b1c2 · radius 5px · padding 8px 10px · shadow rgba(123, 180, 197, 0.18) 0px 1px 3px 0px inset |
+| Search | `Search input` | Segoe UI 13px · #163e55 · image linear-gradient(rgb(241, 250, 255), rgb(255, 255, 255) 40%) · border 1px solid #85b1c2 · radius 5px · padding 8px 10px · shadow rgba(123, 180, 197, 0.18) 0px 1px 3px 0px inset |
 
 ## States and feedback
 
@@ -290,7 +286,7 @@ This style defines a **single colour scheme** (tokens above). No `prefers-color-
 
 ## Motion
 
-Computed motion census at 1440px (elements inside `#app`):
+Computed motion census at 1440px (elements inside the specimen root):
 
 - **Pulse:** 0 of 243 elements transition, 0 animate.
 - **The Daily:** 0 of 61 elements transition, 0 animate.

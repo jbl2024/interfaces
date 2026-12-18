@@ -44,7 +44,7 @@ Stylesheet order: `fonts.css` → `specimen.css` → `studies.css` → `refineme
 
 ## Typography
 
-Element rows describe the first matching element inside `#app` at the widest captured viewport; the scale table lists every element whose size changes across viewports.
+Element rows describe the first matching element inside the specimen root (`#app`, or the main element of bespoke pages) at the widest captured viewport; the scale table lists every element whose size changes across viewports.
 
 ### Pulse
 
@@ -144,7 +144,6 @@ Container geometry below is computed from live renders at 1440, 768, 390px. Grid
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | block flow | block flow | block flow |
 | `.sheet` | max 1120px · padding 22px 40px 30px | max 1120px · padding 22px 40px 30px | max 1120px · padding 14px 13px 20px |
 | `.mast` | flex | flex | block flow |
 | `.bar` | flex · padding 12px 0px · bottom 7px solid #161716 | flex · padding 12px 0px · bottom 7px solid #161716 | flex · padding 12px 0px · bottom 7px solid #161716 |
@@ -159,7 +158,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | block flow | block flow | block flow |
 | `.sheet` | max 1120px · padding 22px 40px 30px | max 1120px · padding 22px 40px 30px | max 1120px · padding 14px 13px 20px |
 | `.mast` | flex | flex | block flow |
 | `.filter` | flex | flex | flex |
@@ -171,7 +169,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | block flow | block flow | block flow |
 | `.sheet` | max 1120px · padding 22px 40px 30px | max 1120px · padding 22px 40px 30px | max 1120px · padding 14px 13px 20px |
 | `.mast` | flex | flex | block flow |
 | `.data-row` | flex · padding 18px 15px | flex · padding 18px 15px | flex · padding 16px 12px |
@@ -184,7 +181,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | block flow | block flow | block flow |
 | `.sheet` | max 1120px · padding 22px 40px 30px | max 1120px · padding 22px 40px 30px | max 1120px · padding 14px 13px 20px |
 | `.mast` | flex | flex | block flow |
 | `.panel` | block flow | block flow | block flow |
@@ -204,8 +200,8 @@ All twelve categories were probed on `showroom/system-punk-zine.html` at 1440px 
 | Form validation | `Text input` | Courier Prime 14px · #131313 on #f9f8f2 · border 2px solid #131313 · padding 9px 10px |
 | Selection | `Select` | Courier Prime 14px · #131313 on #f9f8f2 · border 2px solid #131313 · padding 9px 10px |
 | Binary state | `Checkbox` | Courier Prime 13px · #131313 on #f3f2e9 · accent-color #b52220 |
-| Navigation | `Nav button` | Courier Prime 13px/700 · #f3f2e9 on #131313 · border 2px solid #131313 · padding 7px 12px |
-| Navigation | `Pressed nav button` | Courier Prime 13px/700 · #f3f2e9 on #131313 · border 2px solid #131313 · padding 7px 12px |
+| Navigation | `Nav button` | Courier Prime 13px/700 · #f3f2e9 on #131313 · image url("file:///Users/jbl2024/jbl42/interfaces/assets/punk-zine/wear.png") · border 2px solid #131313 · padding 7px 12px |
+| Navigation | `Pressed nav button` | Courier Prime 13px/700 · #f3f2e9 on #131313 · image url("file:///Users/jbl2024/jbl42/interfaces/assets/punk-zine/wear.png") · border 2px solid #131313 · padding 7px 12px |
 | Data table | `Table` | Courier Prime 13px · #131313 |
 | Data table | `Header cell` | Courier Prime 13px/700 · #131313 · border bottom 1px dashed #777777 · padding 8px 4px |
 | Data table | `Body cell` | Courier Prime 13px · #131313 · border bottom 1px dashed #777777 · padding 8px 4px |
@@ -213,7 +209,7 @@ All twelve categories were probed on `showroom/system-punk-zine.html` at 1440px 
 | Modal dialog | `Dialog (opened)` | Courier Prime 15px · #131313 on #f3f2e9 · border 4px solid #111111 · padding 24px |
 | Progress | `Progress bar` | Courier Prime 13px · #131313 · accent-color #131313 |
 | Progress | `Range input` | Courier Prime 13px · #131313 on #f3f2e9 · border 1px solid #131313 · accent-color #b52220 |
-| Status indicators | `Badge` | Courier Prime 12px/700 · #f3f2e9 on #131313 · padding 5px 9px |
+| Status indicators | `Badge` | Courier Prime 12px/700 · #f3f2e9 on #131313 · image url("file:///Users/jbl2024/jbl42/interfaces/assets/punk-zine/wear.png") · padding 5px 9px |
 | Status indicators | `Status indicator` | Courier Prime 13px · #131313 |
 | Disclosure | `Disclosure` | Courier Prime 16px · #131313 · border bottom 1px solid #131313 · padding 12px 0px |
 | Disclosure | `Summary` | Courier Prime 16px · #131313 |
@@ -266,7 +262,7 @@ This style defines a **single colour scheme** (tokens above). No `prefers-color-
 
 ## Motion
 
-Computed motion census at 1440px (elements inside `#app`):
+Computed motion census at 1440px (elements inside the specimen root):
 
 - **Pulse:** 0 of 166 elements transition, 0 animate.
 - **The Daily:** 0 of 73 elements transition, 0 animate.

@@ -48,7 +48,7 @@ Stylesheet order: `fonts.css` → `specimen.css` → `studies.css` → `refineme
 
 ## Typography
 
-Element rows describe the first matching element inside `#app` at the widest captured viewport; the scale table lists every element whose size changes across viewports.
+Element rows describe the first matching element inside the specimen root (`#app`, or the main element of bespoke pages) at the widest captured viewport; the scale table lists every element whose size changes across viewports.
 
 ### Pulse
 
@@ -170,7 +170,6 @@ Container geometry below is computed from live renders at 1440, 768, 390px. Grid
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | padding 36px 22px 24px | padding 36px 22px 24px | padding 13px 8px |
 | `.mast` | grid · 3 tracks · gap 12px · padding 3px 4px 19px · bottom 4px double #ae9671 | grid · 3 tracks · gap 12px · padding 3px 4px 19px · bottom 4px double #ae9671 | grid · 2 × 160px · gap 14px · padding 3px 0px 13px · bottom 4px double #ae9671 |
 | `.bar` | max 44px · top 1px solid #264d46 | max 44px · top 1px solid #264d46 | max 44px · top 1px solid #264d46 |
 | `.weather` | flex · padding 16px 10px 15px · top 1px solid #254a47 · bottom 1px solid #254a47 | flex · padding 16px 10px 15px · top 1px solid #254a47 · bottom 1px solid #254a47 | grid · 2 × 150px · gap 4px · padding 14px · top 1px solid #254a47 · bottom 1px solid #254a47 |
@@ -184,7 +183,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | padding 36px 22px 24px | padding 36px 22px 24px | padding 13px 8px |
 | `.mast` | grid · 3 tracks · gap 12px · padding 3px 4px 19px · bottom 4px double #ae9671 | grid · 3 tracks · gap 12px · padding 3px 4px 19px · bottom 4px double #ae9671 | grid · 2 × 160px · gap 14px · padding 3px 0px 13px · bottom 4px double #ae9671 |
 | `.panel` | padding 9px · top 1px solid #153637 · bottom 1px solid #153637 | padding 9px · top 1px solid #153637 · bottom 1px solid #153637 | padding 5px · top 1px solid #153637 · bottom 1px solid #153637 |
 | `.footer` | flex · padding 13px 0px 0px | flex · padding 13px 0px 0px | flex · padding 13px 0px 0px |
@@ -197,7 +195,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | padding 36px 22px 24px | padding 36px 22px 24px | padding 13px 8px |
 | `.mast` | grid · 3 tracks · gap 12px · padding 3px 4px 19px · bottom 4px double #ae9671 | grid · 3 tracks · gap 12px · padding 3px 4px 19px · bottom 4px double #ae9671 | grid · 2 × 160px · gap 14px · padding 3px 0px 13px · bottom 4px double #ae9671 |
 | `.panel` | padding 9px · top 1px solid #153637 · bottom 1px solid #153637 | padding 9px · top 1px solid #153637 · bottom 1px solid #153637 | padding 5px · top 1px solid #153637 · bottom 1px solid #153637 |
 | `.data-row` | flex · padding 20px 0px · bottom 1px solid #ae9671 | flex · padding 20px 0px · bottom 1px solid #ae9671 | flex · padding 20px 0px · bottom 1px solid #ae9671 |
@@ -211,7 +208,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | padding 36px 22px 24px | padding 36px 22px 24px | padding 13px 8px |
 | `.mast` | grid · 3 tracks · gap 12px · padding 3px 4px 19px · bottom 4px double #ae9671 | grid · 3 tracks · gap 12px · padding 3px 4px 19px · bottom 4px double #ae9671 | grid · 2 × 160px · gap 14px · padding 3px 0px 13px · bottom 4px double #ae9671 |
 | `.panel` | padding 9px · top 1px solid #153637 · bottom 1px solid #153637 | padding 9px · top 1px solid #153637 · bottom 1px solid #153637 | padding 5px · top 1px solid #153637 · bottom 1px solid #153637 |
 | `.footer` | flex · padding 13px 0px 0px | flex · padding 13px 0px 0px | flex · padding 13px 0px 0px |
@@ -226,13 +222,13 @@ All twelve categories were probed on `showroom/system-art-deco.html` at 1440px (
 
 | Category | Control | Resolved specification |
 |---|---|---|
-| Actions | `Action button` | Avenir Next 11px · #203b3e · border 1px solid #876d4e · padding 8px 13px |
-| Actions | `Disabled button` | Avenir Next 11px · #203b3e · border 1px solid #876d4e · padding 8px 13px · opacity 0.55 |
+| Actions | `Action button` | Avenir Next 11px · #203b3e · image linear-gradient(rgb(251, 237, 208), rgb(225, 205, 168)) · border 1px solid #876d4e · padding 8px 13px |
+| Actions | `Disabled button` | Avenir Next 11px · #203b3e · image linear-gradient(rgb(251, 237, 208), rgb(225, 205, 168)) · border 1px solid #876d4e · padding 8px 13px · opacity 0.55 |
 | Form validation | `Text input` | Avenir Next 13px · #203b3e on #fff5df · border 1px solid #83684d · padding 9px 10px |
 | Selection | `Select` | Avenir Next 13px · #203b3e on #fff5df · border 1px solid #83684d · padding 9px 10px |
 | Binary state | `Checkbox` | Avenir Next 15px · #203b3e on #fff5df · accent-color #2c5654 |
-| Navigation | `Nav button` | Avenir Next 11px · #fff5df · border 1px solid #254745 · padding 8px 13px |
-| Navigation | `Pressed nav button` | Avenir Next 11px · #fff5df · border 1px solid #254745 · padding 8px 13px |
+| Navigation | `Nav button` | Avenir Next 11px · #fff5df · image linear-gradient(rgb(56, 96, 90), rgb(30, 65, 65)) · border 1px solid #254745 · padding 8px 13px |
+| Navigation | `Pressed nav button` | Avenir Next 11px · #fff5df · image linear-gradient(rgb(56, 96, 90), rgb(30, 65, 65)) · border 1px solid #254745 · padding 8px 13px |
 | Data table | `Table` | Avenir Next 13px · #203b3e |
 | Data table | `Header cell` | Avenir Next 13px/700 · #203b3e · border bottom 1px solid #bcae91 · padding 5px |
 | Data table | `Body cell` | Avenir Next 13px · #203b3e · border bottom 1px solid #bcae91 · padding 5px |
@@ -293,7 +289,7 @@ This style defines a **single colour scheme** (tokens above). No `prefers-color-
 
 ## Motion
 
-Computed motion census at 1440px (elements inside `#app`):
+Computed motion census at 1440px (elements inside the specimen root):
 
 - **Pulse:** 0 of 192 elements transition, 0 animate.
 - **The Daily:** 0 of 61 elements transition, 0 animate.

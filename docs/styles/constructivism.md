@@ -44,7 +44,7 @@ Stylesheet order: `fonts.css` → `specimen.css` → `studies.css` → `refineme
 
 ## Typography
 
-Element rows describe the first matching element inside `#app` at the widest captured viewport; the scale table lists every element whose size changes across viewports.
+Element rows describe the first matching element inside the specimen root (`#app`, or the main element of bespoke pages) at the widest captured viewport; the scale table lists every element whose size changes across viewports.
 
 ### Pulse
 
@@ -166,7 +166,6 @@ Container geometry below is computed from live renders at 1440, 768, 390px. Grid
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | block flow | block flow | block flow |
 | `.sheet` | max 1180px · padding 30px 38px 24px | max 1180px · padding 24px | max 1180px · padding 16px 14px |
 | `.mast` | grid · 2 tracks · gap 12px · padding 10px 0px 15px · top 11px solid #b72b23 · bottom 5px solid #201e1a | grid · 2 tracks · gap 12px · padding 10px 0px 15px · top 11px solid #b72b23 · bottom 5px solid #201e1a | grid · 2 tracks · gap 12px · padding 10px 0px 15px · top 8px solid #b72b23 · bottom 5px solid #201e1a |
 | `.weather` | padding 0px 0px 19px · bottom 3px solid #201e1a | padding 0px 0px 19px · bottom 3px solid #201e1a | padding 0px 0px 19px · bottom 3px solid #201e1a |
@@ -180,7 +179,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | block flow | block flow | block flow |
 | `.sheet` | max 1180px · padding 30px 38px 24px | max 1180px · padding 24px | max 1180px · padding 16px 14px |
 | `.mast` | grid · 2 tracks · gap 12px · padding 10px 0px 15px · top 11px solid #b72b23 · bottom 5px solid #201e1a | grid · 2 tracks · gap 12px · padding 10px 0px 15px · top 11px solid #b72b23 · bottom 5px solid #201e1a | grid · 1 × 362px · gap 12px · padding 10px 0px 15px · top 8px solid #b72b23 · bottom 5px solid #201e1a |
 | `.footer` | flex · padding 12px 0px 0px · top 5px solid #201e1a | flex · padding 12px 0px 0px · top 5px solid #201e1a | flex · padding 12px 0px 0px · top 5px solid #201e1a |
@@ -193,7 +191,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | block flow | block flow | block flow |
 | `.sheet` | max 1180px · padding 30px 38px 24px | max 1180px · padding 24px | max 1180px · padding 16px 14px |
 | `.mast` | grid · 2 tracks · gap 12px · padding 10px 0px 15px · top 11px solid #b72b23 · bottom 5px solid #201e1a | grid · 2 tracks · gap 12px · padding 10px 0px 15px · top 11px solid #b72b23 · bottom 5px solid #201e1a | grid · 1 × 362px · gap 12px · padding 10px 0px 15px · top 8px solid #b72b23 · bottom 5px solid #201e1a |
 | `.data-row` | flex · padding 18px 0px · bottom 1px solid #817767 | flex · padding 18px 0px · bottom 1px solid #817767 | flex · padding 18px 0px · bottom 1px solid #817767 |
@@ -207,7 +204,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | block flow | block flow | block flow |
 | `.sheet` | max 1180px · padding 30px 38px 24px | max 1180px · padding 24px | max 1180px · padding 16px 14px |
 | `.mast` | grid · 2 tracks · gap 12px · padding 10px 0px 15px · top 11px solid #b72b23 · bottom 5px solid #201e1a | grid · 2 tracks · gap 12px · padding 10px 0px 15px · top 11px solid #b72b23 · bottom 5px solid #201e1a | grid · 1 × 362px · gap 12px · padding 10px 0px 15px · top 8px solid #b72b23 · bottom 5px solid #201e1a |
 | `.panel` | padding 14px · top 3px solid #b72b23 · bottom 3px solid #b72b23 | padding 14px · top 3px solid #b72b23 · bottom 3px solid #b72b23 | padding 14px · top 3px solid #b72b23 · bottom 3px solid #b72b23 |
@@ -290,7 +286,7 @@ This style defines a **single colour scheme** (tokens above). No `prefers-color-
 
 ## Motion
 
-Computed motion census at 1440px (elements inside `#app`):
+Computed motion census at 1440px (elements inside the specimen root):
 
 - **Pulse:** 0 of 184 elements transition, 0 animate.
 - **The Daily:** 0 of 59 elements transition, 0 animate.

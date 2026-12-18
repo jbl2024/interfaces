@@ -47,7 +47,7 @@ Stylesheet order: `fonts.css` → `specimen.css` → `studies.css` → `refineme
 
 ## Typography
 
-Element rows describe the first matching element inside `#app` at the widest captured viewport; the scale table lists every element whose size changes across viewports.
+Element rows describe the first matching element inside the specimen root (`#app`, or the main element of bespoke pages) at the widest captured viewport; the scale table lists every element whose size changes across viewports.
 
 ### Pulse
 
@@ -169,7 +169,6 @@ Container geometry below is computed from live renders at 1440, 768, 390px. Grid
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | padding 44px 30px 24px | padding 44px 30px 24px | padding 12px 10px 20px |
 | `.mast` | flex · padding 0px 0px 23px · bottom 1px solid #b8bab1 | flex · padding 0px 0px 23px · bottom 1px solid #b8bab1 | flex · padding 0px 0px 17px · bottom 1px solid #b8bab1 |
 | `.identity` | flex | flex | block flow |
 | `.weather` | flex | flex | flex |
@@ -182,7 +181,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | padding 44px 30px 24px | padding 44px 30px 24px | padding 12px 10px 20px |
 | `.mast` | flex · padding 0px 0px 23px · bottom 1px solid #b8bab1 | flex · padding 0px 0px 23px · bottom 1px solid #b8bab1 | flex · padding 0px 0px 17px · bottom 1px solid #b8bab1 |
 | `.identity` | flex | flex | block flow |
 | `.filter` | block flow | block flow | flex |
@@ -194,7 +192,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | padding 44px 30px 24px | padding 44px 30px 24px | padding 12px 10px 20px |
 | `.mast` | flex · padding 0px 0px 23px · bottom 1px solid #b8bab1 | flex · padding 0px 0px 23px · bottom 1px solid #b8bab1 | flex · padding 0px 0px 17px · bottom 1px solid #b8bab1 |
 | `.identity` | flex | flex | block flow |
 | `.data-row` | flex · padding 18px 0px · bottom 1px solid #b8bab1 | flex · padding 18px 0px · bottom 1px solid #b8bab1 | flex · padding 18px 0px · bottom 1px solid #b8bab1 |
@@ -207,7 +204,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | padding 44px 30px 24px | padding 44px 30px 24px | padding 12px 10px 20px |
 | `.mast` | flex · padding 0px 0px 23px · bottom 1px solid #b8bab1 | flex · padding 0px 0px 23px · bottom 1px solid #b8bab1 | flex · padding 0px 0px 17px · bottom 1px solid #b8bab1 |
 | `.identity` | flex | flex | block flow |
 | `.panel` | block flow | block flow | block flow |
@@ -222,13 +218,13 @@ All twelve categories were probed on `showroom/system-braun.html` at 1440px (com
 
 | Category | Control | Resolved specification |
 |---|---|---|
-| Actions | `Action button` | Helvetica Neue 12px · #252722 · border 1px solid #9a9f95 · radius 22px · padding 10px 17px · shadow rgba(68, 68, 68, 0.267) 0px 2px 2px 0px, #ffffff 0px 1px 0px 0px inset |
-| Actions | `Disabled button` | Helvetica Neue 12px · #252722 · border 1px solid #9a9f95 · radius 22px · padding 10px 17px · shadow rgba(68, 68, 68, 0.267) 0px 2px 2px 0px, #ffffff 0px 1px 0px 0px inset · opacity 0.55 |
+| Actions | `Action button` | Helvetica Neue 12px · #252722 · image url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='1… · border 1px solid #9a9f95 · radius 22px · padding 10px 17px · shadow rgba(68, 68, 68, 0.267) 0px 2px 2px 0px, #ffffff 0px 1px 0px 0px inset |
+| Actions | `Disabled button` | Helvetica Neue 12px · #252722 · image url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='1… · border 1px solid #9a9f95 · radius 22px · padding 10px 17px · shadow rgba(68, 68, 68, 0.267) 0px 2px 2px 0px, #ffffff 0px 1px 0px 0px inset · opacity 0.55 |
 | Form validation | `Text input` | Helvetica Neue 12px · #252722 on #f5f5ee · border 1px solid #969c90 · radius 3px · padding 9px 10px · shadow rgba(52, 58, 49, 0.133) 0px 1px 3px 0px inset |
 | Selection | `Select` | Helvetica Neue 12px · #252722 on #f5f5ee · border 1px solid #969c90 · radius 3px · padding 9px 10px · shadow rgba(52, 58, 49, 0.133) 0px 1px 3px 0px inset |
 | Binary state | `Checkbox` | Helvetica Neue 12px · #252722 on #f1f1eb · accent-color #ce4d20 |
-| Navigation | `Nav button` | Helvetica Neue 12px · #ffffff · border 1px solid #30352f · radius 22px · padding 10px 17px · shadow rgba(17, 17, 17, 0.467) 0px 1px 2px 0px inset |
-| Navigation | `Pressed nav button` | Helvetica Neue 12px · #ffffff · border 1px solid #30352f · radius 22px · padding 10px 17px · shadow rgba(17, 17, 17, 0.467) 0px 1px 2px 0px inset |
+| Navigation | `Nav button` | Helvetica Neue 12px · #ffffff · image linear-gradient(155deg, rgb(81, 86, 78), rgb(48, 53, 47)) · border 1px solid #30352f · radius 22px · padding 10px 17px · shadow rgba(17, 17, 17, 0.467) 0px 1px 2px 0px inset |
+| Navigation | `Pressed nav button` | Helvetica Neue 12px · #ffffff · image linear-gradient(155deg, rgb(81, 86, 78), rgb(48, 53, 47)) · border 1px solid #30352f · radius 22px · padding 10px 17px · shadow rgba(17, 17, 17, 0.467) 0px 1px 2px 0px inset |
 | Data table | `Table` | Helvetica Neue 13px · #252722 |
 | Data table | `Header cell` | Helvetica Neue 13px/700 · #252722 · border bottom 1px solid #b8bab1 · padding 10px 6px |
 | Data table | `Body cell` | Helvetica Neue 13px · #252722 · border bottom 1px solid #b8bab1 · padding 10px 6px |
@@ -289,7 +285,7 @@ This style defines a **single colour scheme** (tokens above). No `prefers-color-
 
 ## Motion
 
-Computed motion census at 1440px (elements inside `#app`):
+Computed motion census at 1440px (elements inside the specimen root):
 
 - **Pulse:** 0 of 197 elements transition, 0 animate.
 - **The Daily:** 0 of 62 elements transition, 0 animate.

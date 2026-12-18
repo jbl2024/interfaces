@@ -45,7 +45,7 @@ Stylesheet order: `fonts.css` → `specimen.css` → `studies.css` → `refineme
 
 ## Typography
 
-Element rows describe the first matching element inside `#app` at the widest captured viewport; the scale table lists every element whose size changes across viewports.
+Element rows describe the first matching element inside the specimen root (`#app`, or the main element of bespoke pages) at the widest captured viewport; the scale table lists every element whose size changes across viewports.
 
 ### Pulse
 
@@ -171,7 +171,6 @@ Container geometry below is computed from live renders at 1440, 768, 390px. Grid
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | block flow | block flow | block flow |
 | `.weather` | grid · 1 × 448.5px | grid · 1 × 297.156px | grid · 1 × 338px |
 | `.chart` | block flow | block flow | block flow |
 
@@ -181,7 +180,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | block flow | block flow | block flow |
 | `.filter` | flex | flex | flex |
 | `.actions` | flex | flex | flex |
 
@@ -191,7 +189,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | block flow | block flow | block flow |
 | `.data-row` | flex · padding 19px 0px · top 1px solid #bcb7aa | flex · padding 19px 0px · top 1px solid #bcb7aa | flex · padding 19px 0px · top 1px solid #bcb7aa |
 | `.filter` | flex | flex | flex |
 | `.actions` | flex | flex | flex |
@@ -202,7 +199,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | block flow | block flow | block flow |
 | `.panel` | padding 15px · top 1px solid #aaa798 · bottom 1px solid #aaa798 | padding 15px · top 1px solid #aaa798 · bottom 1px solid #aaa798 | padding 15px · top 1px solid #aaa798 · bottom 1px solid #aaa798 |
 | `.component-demo` | padding 19px 0px · top 1px solid #bcb7aa | padding 19px 0px · top 1px solid #bcb7aa | padding 19px 0px · top 1px solid #bcb7aa |
 | `.actions` | flex | flex | flex |
@@ -215,13 +211,13 @@ All twelve categories were probed on `showroom/system-space-age.html` at 1440px 
 
 | Category | Control | Resolved specification |
 |---|---|---|
-| Actions | `Action button` | Arial 14px/700 · #243a35 · border 1px solid #aba798 · radius 50px · padding 10px 18px · shadow #918d7e 0px 2px 1px 0px |
-| Actions | `Disabled button` | Arial 14px/700 · #243a35 · border 1px solid #aba798 · radius 50px · padding 10px 18px · shadow #918d7e 0px 2px 1px 0px · opacity 0.55 |
+| Actions | `Action button` | Arial 14px/700 · #243a35 · image linear-gradient(rgb(255, 253, 243), rgb(231, 225, 211)) · border 1px solid #aba798 · radius 50px · padding 10px 18px · shadow #918d7e 0px 2px 1px 0px |
+| Actions | `Disabled button` | Arial 14px/700 · #243a35 · image linear-gradient(rgb(255, 253, 243), rgb(231, 225, 211)) · border 1px solid #aba798 · radius 50px · padding 10px 18px · shadow #918d7e 0px 2px 1px 0px · opacity 0.55 |
 | Form validation | `Text input` | Jost 17px/600 · #243a35 on #fffdf6 · border 1px solid #aaa798 · radius 12px · padding 7.5px 10.5px · shadow rgba(70, 63, 48, 0.2) 0px 2px 4px 0px inset |
 | Selection | `Select` | Jost 17px/600 · #243a35 on #fffdf6 · border 1px solid #aaa798 · radius 12px · padding 7.5px 10.5px · shadow rgba(70, 63, 48, 0.2) 0px 2px 4px 0px inset |
 | Binary state | `Checkbox` | Jost 17px/600 · #243a35 on #f6f2e7 · accent-color #ac3713 |
-| Navigation | `Nav button` | Arial 14px/700 · #ffffff · border 1px solid #aba798 · radius 50px · padding 10px 18px · shadow #702806 0px 2px 3px 0px inset |
-| Navigation | `Pressed nav button` | Arial 14px/700 · #ffffff · border 1px solid #aba798 · radius 50px · padding 10px 18px · shadow #702806 0px 2px 3px 0px inset |
+| Navigation | `Nav button` | Arial 14px/700 · #ffffff · image linear-gradient(rgb(197, 74, 24), rgb(172, 55, 19)) · border 1px solid #aba798 · radius 50px · padding 10px 18px · shadow #702806 0px 2px 3px 0px inset |
+| Navigation | `Pressed nav button` | Arial 14px/700 · #ffffff · image linear-gradient(rgb(197, 74, 24), rgb(172, 55, 19)) · border 1px solid #aba798 · radius 50px · padding 10px 18px · shadow #702806 0px 2px 3px 0px inset |
 | Data table | `Table` | Jost 13.5px · #243a35 |
 | Data table | `Header cell` | Jost 13.5px/700 · #243a35 · border bottom 1px solid #aaa798 · padding 10px 6px |
 | Data table | `Body cell` | Jost 13.5px · #243a35 · border bottom 1px solid #aaa798 · padding 10px 6px |
@@ -282,7 +278,7 @@ This style defines a **single colour scheme** (tokens above). No `prefers-color-
 
 ## Motion
 
-Computed motion census at 1440px (elements inside `#app`):
+Computed motion census at 1440px (elements inside the specimen root):
 
 - **Pulse:** 4 of 131 elements transition, 0 animate.
 - **The Daily:** 0 of 73 elements transition, 0 animate.

@@ -37,7 +37,7 @@ Stylesheet order: `fonts.css` → `specimen.css` → `studies.css` → `refineme
 
 ## Typography
 
-Element rows describe the first matching element inside `#app` at the widest captured viewport; the scale table lists every element whose size changes across viewports.
+Element rows describe the first matching element inside the specimen root (`#app`, or the main element of bespoke pages) at the widest captured viewport; the scale table lists every element whose size changes across viewports.
 
 ### Pulse
 
@@ -155,7 +155,6 @@ Container geometry below is computed from live renders at 1440, 768, 390px. Grid
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | max 1260px · padding 36px 80px | max 1260px · padding 36px 46.08px | max 100% · padding 20px 16px |
 | `.bar` | flex · padding 20px 0px · bottom 1px solid #b7ad9a | flex · padding 20px 0px · bottom 1px solid #b7ad9a | flex · padding 20px 0px · bottom 1px solid #b7ad9a |
 | `.energy` | block flow | block flow | block flow |
 | `.panel` | block flow | block flow | block flow |
@@ -171,7 +170,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | max 1260px · padding 36px 80px | max 1260px · padding 36px 46.08px | max 100% · padding 20px 16px |
 | `.bar` | flex · padding 20px 0px · bottom 1px solid #b7ad9a | flex · padding 20px 0px · bottom 1px solid #b7ad9a | flex · padding 20px 0px · bottom 1px solid #b7ad9a |
 | `.article-list` | block flow | block flow | block flow |
 | `.footer` | flex · padding 9px 0px 0px · top 1px solid #b9ad9a | flex · padding 9px 0px 0px · top 1px solid #b9ad9a | flex · padding 9px 0px 0px · top 1px solid #b9ad9a |
@@ -184,7 +182,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | max 1260px · padding 36px 80px | max 1260px · padding 36px 46.08px | max 100% · padding 20px 16px |
 | `.bar` | flex · padding 20px 0px · bottom 1px solid #b7ad9a | flex · padding 20px 0px · bottom 1px solid #b7ad9a | flex · padding 20px 0px · bottom 1px solid #b7ad9a |
 | `.data-row` | grid · 2 tracks · gap 16px · padding 28px 0px · bottom 1px solid #b7ad9a | grid · 2 tracks · gap 16px · padding 28px 0px · bottom 1px solid #b7ad9a | grid · 1 × 358px · gap 16px · padding 22px 0px · bottom 1px solid #b7ad9a |
 | `.footer` | flex · padding 9px 0px 0px · top 1px solid #b9ad9a | flex · padding 9px 0px 0px · top 1px solid #b9ad9a | flex · padding 9px 0px 0px · top 1px solid #b9ad9a |
@@ -197,7 +194,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | max 1260px · padding 36px 80px | max 1260px · padding 36px 46.08px | max 100% · padding 20px 16px |
 | `.panel` | padding 15px · top 1px solid #b9ad9a · bottom 1px solid #b9ad9a | padding 15px · top 1px solid #b9ad9a · bottom 1px solid #b9ad9a | padding 15px · top 1px solid #b9ad9a · bottom 1px solid #b9ad9a |
 | `.system-grid` | grid · 2 × 520px · gap 60px | grid · 2 × 325.922px · gap 24px | grid · 1 × 358px · gap 28px |
 | `.component-demo` | padding 26px 0px · top 1px solid #b7ad9a | padding 26px 22px · top 1px solid #b7ad9a | padding 22px 0px · top 1px solid #b7ad9a |
@@ -279,7 +275,7 @@ This style defines a **single colour scheme** (tokens above). No `prefers-color-
 
 ## Motion
 
-Computed motion census at 1440px (elements inside `#app`):
+Computed motion census at 1440px (elements inside the specimen root):
 
 - **Pulse:** 0 of 82 elements transition, 0 animate.
 - **The Daily:** 0 of 66 elements transition, 0 animate.

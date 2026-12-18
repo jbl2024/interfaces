@@ -49,7 +49,7 @@ Stylesheet order: `fonts.css` → `specimen.css` → `studies.css` → `nosedive
 
 ## Typography
 
-Element rows describe the first matching element inside `#app` at the widest captured viewport; the scale table lists every element whose size changes across viewports.
+Element rows describe the first matching element inside the specimen root (`#app`, or the main element of bespoke pages) at the widest captured viewport; the scale table lists every element whose size changes across viewports.
 
 ### Pulse
 
@@ -162,7 +162,6 @@ Container geometry below is computed from live renders at 1440, 768, 390px. Grid
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | max 1070px · padding 32px 38px 24px · top 10px solid #fff9f5 · bottom 10px solid #fff9f5 | max 1070px · padding 32px 38px 24px · top 10px solid #fff9f5 · bottom 10px solid #fff9f5 | max 1070px · padding 22px 20px 16px · top 7px solid #fff9f5 · bottom 7px solid #fff9f5 |
 | `.date` | block flow | block flow | none |
 | `.energy` | flex | flex | flex |
 | `.panel` | flex | flex | flex |
@@ -177,7 +176,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | max 1070px · padding 32px 38px 24px · top 10px solid #fff9f5 · bottom 10px solid #fff9f5 | max 1070px · padding 32px 38px 24px · top 10px solid #fff9f5 · bottom 10px solid #fff9f5 | max 1070px · padding 22px 20px 16px · top 7px solid #fff9f5 · bottom 7px solid #fff9f5 |
 | `.article-list` | grid · 3 tracks · gap 30px | grid · 3 × 189.328px · gap 30px | block flow |
 | `.footer` | flex · padding 13px 0px 0px · top 1px solid rgba(177, 138, 154, 0.396) | flex · padding 13px 0px 0px · top 1px solid rgba(177, 138, 154, 0.396) | flex · padding 13px 0px 0px · top 1px solid rgba(177, 138, 154, 0.396) |
 | `.filter` | flex | flex | block flow |
@@ -189,7 +187,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | max 1070px · padding 32px 38px 24px · top 10px solid #fff9f5 · bottom 10px solid #fff9f5 | max 1070px · padding 32px 38px 24px · top 10px solid #fff9f5 · bottom 10px solid #fff9f5 | max 1070px · padding 22px 20px 16px · top 7px solid #fff9f5 · bottom 7px solid #fff9f5 |
 | `.data-row` | grid · 2 tracks · gap 16px · padding 25px 0px · bottom 1px solid rgba(177, 138, 154, 0.396) | grid · 2 tracks · gap 16px · padding 25px 0px · bottom 1px solid rgba(177, 138, 154, 0.396) | grid · 2 tracks · gap 16px · padding 25px 0px · bottom 1px solid rgba(177, 138, 154, 0.396) |
 | `.footer` | flex · padding 13px 0px 0px · top 1px solid rgba(177, 138, 154, 0.396) | flex · padding 13px 0px 0px · top 1px solid rgba(177, 138, 154, 0.396) | flex · padding 13px 0px 0px · top 1px solid rgba(177, 138, 154, 0.396) |
 | `.filter` | block flow | block flow | block flow |
@@ -201,7 +198,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | max 1070px · padding 32px 38px 24px · top 10px solid #fff9f5 · bottom 10px solid #fff9f5 | max 1070px · padding 32px 38px 24px · top 10px solid #fff9f5 · bottom 10px solid #fff9f5 | max 1070px · padding 22px 20px 16px · top 7px solid #fff9f5 · bottom 7px solid #fff9f5 |
 | `.panel` | top 1px solid rgba(177, 138, 154, 0.396) · bottom 1px solid rgba(177, 138, 154, 0.396) | top 1px solid rgba(177, 138, 154, 0.396) · bottom 1px solid rgba(177, 138, 154, 0.396) | top 1px solid rgba(177, 138, 154, 0.396) · bottom 1px solid rgba(177, 138, 154, 0.396) |
 | `.system-grid` | grid · 2 × 472px · gap 30px | grid · 2 × 299px · gap 30px | grid · 1 × 316px · gap 30px |
 | `.component-demo` | padding 24px 0px | padding 24px 0px | padding 24px 0px |
@@ -216,7 +212,7 @@ All twelve categories were probed on `showroom/system-nosedive.html` at 1440px (
 
 | Category | Control | Resolved specification |
 |---|---|---|
-| Actions | `Action button` | Helvetica Neue 12px · #6f485c on rgba(255, 248, 243, 0.04) · border bottom 1px solid rgba(177, 138, 154, 0.396) · padding 8px 12px |
+| Actions | `Action button` | Helvetica Neue 12px · #744c60 on rgba(255, 248, 243, 0.004) · border bottom 1px solid rgba(177, 138, 154, 0.396) · padding 8px 12px |
 | Actions | `Disabled button` | Helvetica Neue 12px · #754d61 · border bottom 1px solid rgba(177, 138, 154, 0.396) · padding 8px 12px · opacity 0.6 |
 | Form validation | `Text input` | Helvetica Neue 12.75px/500 · #57424e on rgba(255, 248, 243, 0.3) · border 1px solid rgba(173, 135, 155, 0.5) · radius 2px · padding 11px 13px |
 | Selection | `Select` | Helvetica Neue 12.75px/500 · #57424e on rgba(255, 248, 243, 0.3) · border 1px solid rgba(173, 135, 155, 0.5) · radius 2px · padding 11px 13px |
@@ -286,7 +282,7 @@ This style defines a **single colour scheme** (tokens above). No `prefers-color-
 
 ## Motion
 
-Computed motion census at 1440px (elements inside `#app`):
+Computed motion census at 1440px (elements inside the specimen root):
 
 - **Pulse:** 6 of 196 elements transition, 0 animate.
 - **The Daily:** 10 of 66 elements transition, 0 animate.

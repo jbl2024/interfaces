@@ -59,7 +59,7 @@ Stylesheet order: `fonts.css` → `specimen.css` → `studies.css` → `refineme
 
 ## Typography
 
-Element rows describe the first matching element inside `#app` at the widest captured viewport; the scale table lists every element whose size changes across viewports.
+Element rows describe the first matching element inside the specimen root (`#app`, or the main element of bespoke pages) at the widest captured viewport; the scale table lists every element whose size changes across viewports.
 
 ### Pulse
 
@@ -207,7 +207,6 @@ Container geometry below is computed from live renders at 1440, 768, 390px. Grid
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | block flow | block flow | block flow |
 | `.sheet` | grid · 12 × 80px · gap 24px · max 1320px · padding 24px 48px 18px | grid · 12 × 42.1562px · gap 18px · max 1320px · padding 24px 32px 18px | grid · 6 × 49.6562px · gap 12px · max 1320px · padding 16px |
 | `.mast` | grid · 14 tracks · column 1 / -1 · padding 16px 0px 17px · top 7px solid #171717 · bottom 1px solid #171717 | grid · 14 tracks · column 1 / -1 · padding 16px 0px 17px · top 7px solid #171717 · bottom 1px solid #171717 | grid · 8 tracks · column 1 / -1 · padding 16px 0px · top 7px solid #171717 · bottom 1px solid #171717 |
 | `.bar` | block flow | block flow | block flow |
@@ -228,7 +227,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | max 1280px · padding 32px 57.6px | max 1280px · padding 32px 30.72px | max 100% · padding 20px 16px |
 | `.bar` | flex · padding 12px 0px · bottom 1px solid #171717 | flex · padding 12px 0px · bottom 1px solid #171717 | flex · padding 12px 0px · bottom 1px solid #171717 |
 | `.article-list` | grid · 2 tracks · gap 40px | grid · 2 tracks · gap 40px | block flow |
 | `.footer` | flex · padding 9px 0px 0px · top 1px solid #cccccc | flex · padding 9px 0px 0px · top 1px solid #cccccc | flex · padding 9px 0px 0px · top 1px solid #cccccc |
@@ -241,7 +239,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | max 1280px · padding 32px 57.6px | max 1280px · padding 32px 30.72px | max 100% · padding 20px 16px |
 | `.bar` | flex · padding 12px 0px · bottom 1px solid #171717 | flex · padding 12px 0px · bottom 1px solid #171717 | flex · padding 12px 0px · bottom 1px solid #171717 |
 | `.archive-layout` | grid · 2 tracks · gap 48px | grid · 1 × 706.562px · gap 48px | grid · 1 × 358px · gap 48px |
 | `.data-row` | grid · 2 tracks · gap 16px · padding 22px 0px · top 1px solid #171717 · bottom 1px solid #cccccc | grid · 2 tracks · gap 16px · padding 22px 0px · top 1px solid #171717 · bottom 1px solid #cccccc | grid · 1 × 358px · gap 16px · padding 22px 0px · top 1px solid #171717 · bottom 1px solid #cccccc |
@@ -255,7 +252,6 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.wrap` | max 1280px · padding 32px 57.6px | max 1280px · padding 32px 30.72px | max 100% · padding 20px 16px |
 | `.panel` | padding 24px 0px · top 1px solid #171717 | padding 24px 0px · top 1px solid #171717 | padding 24px 0px · top 1px solid #171717 |
 | `.system-grid` | grid · 12 × 75.0625px · gap 24px | grid · 2 × 341.281px · gap 24px | grid · 1 × 358px · gap 28px |
 | `.component-demo` | column span 4 · padding 18px 0px · top 2px solid #171717 | padding 18px 22px · top 2px solid #171717 | padding 22px 0px · top 2px solid #171717 |
@@ -337,7 +333,7 @@ This style defines a **single colour scheme** (tokens above). No `prefers-color-
 
 ## Motion
 
-Computed motion census at 1440px (elements inside `#app`):
+Computed motion census at 1440px (elements inside the specimen root):
 
 - **Pulse:** 0 of 170 elements transition, 0 animate.
 - **The Daily:** 0 of 56 elements transition, 0 animate.
