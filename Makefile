@@ -5,7 +5,7 @@ IMAGE ?= interfaces:local
 PYTHON := uv run --locked python
 export PORT IMAGE STYLE NAME
 
-.PHONY: help serve build run down dist generate homepage check test test-browser new-style add-style style-previews list-styles substack
+.PHONY: help serve build run down dist generate homepage check test test-browser new-style add-style style-previews style-docs list-styles substack
 
 help:
 	@echo "make test-release                            Audit dist and capture contact sheets (ARGS='--engine firefox')"
@@ -21,6 +21,7 @@ help:
 	@echo 'make substack ARGS="dark-mode"               Export a journal essay as Substack-ready Markdown (dev-only, no API)'
 	@echo 'make new-style STYLE=my-style NAME="My Style"  Create an unpublished design draft'
 	@echo 'make style-previews STYLE=my-style             Capture the four app previews'
+	@echo 'make style-docs STYLE=my-style                  Regenerate the implementation guide from rendered specs'
 	@echo 'make add-style STYLE=my-style                  Register a completed draft and rebuild'
 	@echo 'make list-styles                               List registered IDs and draft names'
 	@echo 'make test-browser                              Run browser journeys + specimen smoke against dist/ (set CHROME if no chromium/google-chrome on PATH)'
@@ -69,3 +70,9 @@ substack:
 
 style-previews add-style:
 	uv run --locked --with playwright python -m tools.style $@
+
+# Optional: needs development Playwright and a Chrome/Chromium binary (CHROME).
+# Without STYLE, regenerates every guide; without Playwright the tool falls
+# back to stylesheet scraping (run python3 tools/build_style_docs.py directly).
+style-docs:
+	uv run --locked --with playwright python tools/build_style_docs.py $(STYLE)

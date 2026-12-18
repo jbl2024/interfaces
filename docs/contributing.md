@@ -30,7 +30,14 @@ Define fictional fixtures, supported tasks, state transitions and reset. Add ren
 
 ## Style implementation guides
 
-`docs/styles/<id>.md` is the complete implementation guide for one style (tokens, typography, layout, components, states, colour variants, motion, accessibility, plus the editorial chapters). All 85 guides follow the same 18-chapter pattern; regenerate them with `python3 tools/build_style_docs.py` after changing catalog metadata, per-style CSS tokens or study profiles. Prose chapters are preserved from the existing guide; the test suite asserts the chapter pattern.
+`docs/styles/<id>.md` is the complete implementation guide for one style (tokens, typography, layout, components, states, colour variants, motion, accessibility, plus the editorial chapters). All 85 guides follow the same 18-chapter pattern, asserted by the test suite; keep level-two headings exactly as they are and put detail in level-three subsections and tables.
+
+Technical chapters are generated, prose chapters (Principles, Visual grammar, Interaction, Do and do not, Application translations, Limitations, Sources, Implementation acceptance) are preserved from the existing guide. Regenerate after changing catalog metadata, per-style CSS, renderers or study profiles:
+
+- `make style-docs STYLE=my-style` (or `uv run --locked --with playwright python tools/build_style_docs.py my-style`) captures **computed styles from live renders** of all four application pages at 390/768/1440px via `tools/style_specs.py` (headless Chrome, development Playwright). The guide then states resolved per-application tokens, type scales, grid geometry, component styling and probed interaction states (keyboard focus, hover, pressed, disabled), so it cannot drift from the real cascade. A provenance line records the capture date, browser and viewports.
+- `python3 tools/build_style_docs.py my-style` without Playwright falls back to regex scraping of `assets/specimen.css` / `studies.css` / `retro.css` and says so in the provenance line. Prefer the rendered capture; the fallback exists for environments without a browser.
+
+Generation is idempotent: re-running never duplicates preserved prose or generated lines. Curated prose belongs in the prose chapters only — hand edits to technical chapters are overwritten. Computed values depend on the rendering machine (system font stacks, Chrome version); recapture on the reference macOS Chrome setup after rendering changes, and treat the guide as a snapshot, not a live measurement.
 
 ## Add an article
 
