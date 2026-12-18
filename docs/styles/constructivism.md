@@ -247,7 +247,7 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 
 | App | Focus stop | Computed outline |
 |---|---|---|
-| Pulse | `button` “Hide travel notice” | `#23618b` dashed 3px, offset 4px |
+| Pulse | `button` “Hide travel notice” | `#f8efd9` dashed 3px, offset 4px |
 | Pulse | `button` “°C” | `#23618b` dashed 3px, offset 4px |
 | The Daily | `input` “” | `#23618b` solid 3px, offset 4px |
 | The Daily | `select` “AllDesignCultureTechnology” | `#23618b` solid 3px, offset 4px |
@@ -260,7 +260,10 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 
 | App | Control | Rest | Hover |
 |---|---|---|---|
-| — | — | No computed change on the probed control in any application. | — |
+| Pulse | `button` “Hide travel notice” | bg `#f8efd9`, text `#201e1a` | bg `#f8efd9`, text `#201e1a`, outline #f8efd9 solid 2px 2px |
+| The Daily | `button` “Show saved” | bg `transparent`, text `#201e1a` | bg `transparent`, text `#201e1a`, outline #201e1a solid 2px 2px |
+| Archive | `button` “Show saved” | bg `transparent`, text `#201e1a` | bg `transparent`, text `#201e1a`, outline #201e1a solid 2px 2px |
+| Design System | `button` “Continue” | bg `transparent`, text `#201e1a` | bg `transparent`, text `#201e1a`, outline #201e1a solid 2px 2px |
 
 ### Pressed (`[aria-pressed=true]`)
 

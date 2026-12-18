@@ -200,8 +200,8 @@ All twelve categories were probed on `showroom/system-punk-zine.html` at 1440px 
 | Form validation | `Text input` | Courier Prime 14px · #131313 on #f9f8f2 · border 2px solid #131313 · padding 9px 10px |
 | Selection | `Select` | Courier Prime 14px · #131313 on #f9f8f2 · border 2px solid #131313 · padding 9px 10px |
 | Binary state | `Checkbox` | Courier Prime 13px · #131313 on #f3f2e9 · accent-color #b52220 |
-| Navigation | `Nav button` | Courier Prime 13px/700 · #f3f2e9 on #131313 · image url("file:///Users/jbl2024/jbl42/interfaces/assets/punk-zine/wear.png") · border 2px solid #131313 · padding 7px 12px |
-| Navigation | `Pressed nav button` | Courier Prime 13px/700 · #f3f2e9 on #131313 · image url("file:///Users/jbl2024/jbl42/interfaces/assets/punk-zine/wear.png") · border 2px solid #131313 · padding 7px 12px |
+| Navigation | `Nav button` | Courier Prime 13px/700 · #f3f2e9 on #131313 · image url("/assets/punk-zine/wear.png") · border 2px solid #131313 · padding 7px 12px |
+| Navigation | `Pressed nav button` | Courier Prime 13px/700 · #f3f2e9 on #131313 · image url("/assets/punk-zine/wear.png") · border 2px solid #131313 · padding 7px 12px |
 | Data table | `Table` | Courier Prime 13px · #131313 |
 | Data table | `Header cell` | Courier Prime 13px/700 · #131313 · border bottom 1px dashed #777777 · padding 8px 4px |
 | Data table | `Body cell` | Courier Prime 13px · #131313 · border bottom 1px dashed #777777 · padding 8px 4px |
@@ -209,7 +209,7 @@ All twelve categories were probed on `showroom/system-punk-zine.html` at 1440px 
 | Modal dialog | `Dialog (opened)` | Courier Prime 15px · #131313 on #f3f2e9 · border 4px solid #111111 · padding 24px |
 | Progress | `Progress bar` | Courier Prime 13px · #131313 · accent-color #131313 |
 | Progress | `Range input` | Courier Prime 13px · #131313 on #f3f2e9 · border 1px solid #131313 · accent-color #b52220 |
-| Status indicators | `Badge` | Courier Prime 12px/700 · #f3f2e9 on #131313 · image url("file:///Users/jbl2024/jbl42/interfaces/assets/punk-zine/wear.png") · padding 5px 9px |
+| Status indicators | `Badge` | Courier Prime 12px/700 · #f3f2e9 on #131313 · image url("/assets/punk-zine/wear.png") · padding 5px 9px |
 | Status indicators | `Status indicator` | Courier Prime 13px · #131313 |
 | Disclosure | `Disclosure` | Courier Prime 16px · #131313 · border bottom 1px solid #131313 · padding 12px 0px |
 | Disclosure | `Summary` | Courier Prime 16px · #131313 |
@@ -223,7 +223,7 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 
 | App | Focus stop | Computed outline |
 |---|---|---|
-| Pulse | `button.notice-toggle` “[ HIDE NOTICE ]” | `#b52220` solid 3px, offset 4px |
+| Pulse | `button.notice-toggle` “[ HIDE NOTICE ]” | `#131313` dashed 1px, offset 2px |
 | Pulse | `button` “°C” | `#b52220` solid 3px, offset 4px |
 | The Daily | `input` “” | `#b52220` solid 3px, offset 4px |
 | The Daily | `select` “AllDesignCultureTechnology” | `#b52220` solid 3px, offset 4px |
@@ -236,7 +236,10 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 
 | App | Control | Rest | Hover |
 |---|---|---|---|
-| — | — | No computed change on the probed control in any application. | — |
+| Pulse | `button.notice-toggle` “[ HIDE NOTICE ]” | bg `#f3f2e9`, text `#131313`, transform matrix(0.999848, 0.0174524, -0.0174524, 0.999848, 0, 0) | bg `#f3f2e9`, text `#131313`, outline #131313 dashed 1px 2px, transform matrix(0.999848, 0.0174524, -0.0174524, 0.999848, 0, 0) |
+| The Daily | `button` “Show saved” | bg `#f3f2e9`, text `#131313` | bg `#f3f2e9`, text `#131313`, outline #131313 dashed 1px 2px |
+| Archive | `button` “Show saved” | bg `#f3f2e9`, text `#131313` | bg `#f3f2e9`, text `#131313`, outline #131313 dashed 1px 2px |
+| Design System | `button` “Continue” | bg `#f3f2e9`, text `#131313` | bg `#f3f2e9`, text `#131313`, outline #131313 dashed 1px 2px |
 
 ### Pressed (`[aria-pressed=true]`)
 

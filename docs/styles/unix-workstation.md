@@ -232,7 +232,10 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 
 | App | Control | Rest | Hover |
 |---|---|---|---|
-| — | — | No computed change on the probed control in any application. | — |
+| Pulse | `button` “Weather” | bg `transparent`, text `#262522` | bg `transparent`, text `#262522`, decoration underline |
+| The Daily | `button` “Query” | bg `transparent`, text `#262522` | bg `transparent`, text `#262522`, decoration underline |
+| Archive | `button` “Query” | bg `transparent`, text `#262522` | bg `transparent`, text `#262522`, decoration underline |
+| Design System | `button` “Controls” | bg `transparent`, text `#262522` | bg `transparent`, text `#262522`, decoration underline |
 
 ### Pressed (`[aria-pressed=true]`)
 

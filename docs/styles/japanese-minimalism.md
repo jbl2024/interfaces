@@ -253,10 +253,10 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 
 | App | Control | Rest | Hover |
 |---|---|---|---|
-| Pulse | `button` “°C” | bg `#252722`, text `#f8f7f3` | bg `#252722`, text `#f8f7f3` |
-| The Daily | `button` “Show saved” | bg `#f8f7f3`, text `#252722` | bg `#f8f7f3`, text `#252722` |
-| Archive | `button` “Show saved” | bg `#f8f7f3`, text `#252722` | bg `#f8f7f3`, text `#252722` |
-| Design System | `button` “Continue” | bg `#f8f7f3`, text `#252722` | bg `#f8f7f3`, text `#252722` |
+| Pulse | `button` “°C” | bg `#252722`, text `#f8f7f3` | bg `#252722`, text `#f8f7f3`, decoration underline |
+| The Daily | `button` “Show saved” | bg `#f8f7f3`, text `#252722` | bg `#f8f7f3`, text `#252722`, decoration underline |
+| Archive | `button` “Show saved” | bg `#f8f7f3`, text `#252722` | bg `#f8f7f3`, text `#252722`, decoration underline |
+| Design System | `button` “Continue” | bg `#f8f7f3`, text `#252722` | bg `#f8f7f3`, text `#252722`, decoration underline |
 
 ### Pressed (`[aria-pressed=true]`)
 

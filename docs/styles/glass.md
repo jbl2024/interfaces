@@ -234,7 +234,10 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 
 | App | Control | Rest | Hover |
 |---|---|---|---|
-| — | — | No computed change on the probed control in any application. | — |
+| Pulse | `button` “°C” | bg `#17566c`, text `#ffffff`, shadow rgba(34, 74, 101, 0.314) 0px 1px 5px 0px | bg `#17566c`, text `#ffffff`, shadow rgba(34, 74, 101, 0.314) 0px 1px 5px 0px, decoration underline |
+| The Daily | `button` “Show saved” | bg `rgba(255, 255, 255, 0.72)`, text `#132f43` | bg `rgba(255, 255, 255, 0.72)`, text `#132f43`, decoration underline |
+| Archive | `button` “Show saved” | bg `rgba(255, 255, 255, 0.72)`, text `#132f43` | bg `rgba(255, 255, 255, 0.72)`, text `#132f43`, decoration underline |
+| Design System | `button` “Continue” | bg `#17566c`, text `#ffffff` | bg `#17566c`, text `#ffffff`, decoration underline |
 
 ### Pressed (`[aria-pressed=true]`)
 
