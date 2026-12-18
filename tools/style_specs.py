@@ -195,9 +195,7 @@ FOCUS_JS = r"""
 """
 
 HOVER_JS = r"""
-() => {
-  const el = [...document.querySelectorAll('#app button')]
-    .find(b => b.getClientRects().length);
+(el) => {
   if (!el) return null;
   const s = getComputedStyle(el);
   return {cls: (el.className || '').toString().slice(0, 40),
@@ -290,7 +288,7 @@ def capture(root, sid, apps, chrome, widths=WIDTHS, log=print):
                 page = browser.new_page(viewport={'width': max(widths), 'height': 2000})
                 try:
                     page.goto(page_path.as_uri() + '?embed=1')
-                    page.locator('#app h1, h1').first.wait_for()
+                    page.locator('#app h1, h1').first.wait_for(timeout=10000)
                     page.evaluate('document.fonts.ready')
                     page.wait_for_timeout(250)
                     states = {}
@@ -307,12 +305,14 @@ def capture(root, sid, apps, chrome, widths=WIDTHS, log=print):
                     except Exception as exc:
                         states['focusError'] = str(exc).splitlines()[0][:120]
                     try:
-                        states['hover'] = page.evaluate(HOVER_JS)
+                        # Evaluate on the same element Playwright hovers, so the
+                        # before/after pair cannot describe two different buttons.
                         btn = page.locator('#app button:visible').first
-                        if states['hover'] and btn.count():
+                        if btn.count():
+                            states['hover'] = btn.evaluate(HOVER_JS)
                             btn.hover(timeout=5000)
                             page.wait_for_timeout(150)
-                            states['hoverAfter'] = page.evaluate(HOVER_JS)
+                            states['hoverAfter'] = btn.evaluate(HOVER_JS)
                     except Exception as exc:
                         states['hoverError'] = str(exc).splitlines()[0][:120]
                     for key, js in (('pressed', PRESSED_JS), ('disabled', DISABLED_JS)):

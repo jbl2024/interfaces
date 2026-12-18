@@ -169,14 +169,20 @@ LAYOUT_ROWS = ['.wrap', '.sheet', '.mast', '.bar', '.identity', '.date',
 
 
 def _hex(value):
-    """Compact computed colours: rgb() to hex, transparent alpha to a word."""
+    """Compact computed colours: rgb() to hex, transparent alpha to a word.
+
+    Translucent colours keep their rgba() notation: dropping alpha would
+    misdocument frosted or blended surfaces as solid fills.
+    """
     v = (value or '').strip()
     m = re.fullmatch(r'rgba?\((\d+), (\d+), (\d+)(?:, ([\d.]+))?\)', v)
     if m:
         r, g, b, a = m.groups()
-        if a is not None and float(a) == 0:
+        if a is None or float(a) == 1:
+            return '#%02x%02x%02x' % (int(r), int(g), int(b))
+        if float(a) == 0:
             return 'transparent'
-        return '#%02x%02x%02x' % (int(r), int(g), int(b))
+        return v
     return v
 
 
@@ -228,7 +234,8 @@ def spec_tokens(specs, style, apps):
             groups.append((items, [app]))
     lines = [f'Resolved custom properties on `body.{sid}`, captured from live renders at {width}px. '
              'Values are computed, after every stylesheet layer (later sheets override earlier ones). '
-             'Applications with identical resolved tokens are grouped.', '']
+             'Applications with identical resolved tokens are grouped. '
+             'Tokens defined on descendant elements rather than `body` are not listed.', '']
     for items, group_apps in groups:
         label = ' · '.join(_app_label(apps, a) for a in group_apps)
         lines += [f'### {label}', '']
@@ -342,7 +349,8 @@ def spec_layout(specs, style, apps, profile_note):
                 props = data['layout'].get(sel) if data else None
                 cells.append(_layout_cell(props) if props else '—')
             lines.append(f'| `{sel}` | ' + ' | '.join(cells) + ' |')
-        overflow = [w for w in widths if _app_data(specs, app, str(w))['meta']['overflowX']]
+        overflow = [w for w in widths
+                    if ((_app_data(specs, app, str(w)) or {}).get('meta') or {}).get('overflowX')]
         note = (f'Horizontal overflow detected at {overflow}px.' if overflow
                 else f'No horizontal overflow at any captured width (document width tracks the viewport).')
         lines += ['', note, '']
@@ -411,6 +419,8 @@ def spec_components(specs, style, apps):
             lines.append(f'| {label} | `{control}` | {_spec_cell(props)} |')
     if missing:
         lines += ['', 'Not found on the Design System page at capture time: ' + ', '.join(missing) + '.']
+    if specs.get('categoriesError'):
+        lines += ['', f'Probe note: {specs["categoriesError"]}']
     return '\n'.join(lines).rstrip()
 
 
@@ -432,13 +442,15 @@ def spec_states(specs, apps):
             if not stop['focusVisible']:
                 ring += ' (not :focus-visible)'
             lines.append(f'| {_app_label(apps, app)} | {desc} | {ring} |')
-    lines += ['', '### Hover (first `#app button`)', '',
+    lines += ['', '### Hover (first visible `#app button`)', '',
               '| App | Control | Rest | Hover |', '|---|---|---|---|']
     any_hover = False
+    probed_hover = False
     for app in apps:
         states = specs.get('states', {}).get(app)
         if not states or not states.get('hover'):
             continue
+        probed_hover = True
         before, after = states['hover'], states.get('hoverAfter') or states['hover']
         if (before['bg'], before['color'], before['border']) == (after['bg'], after['color'], after['border']):
             continue
@@ -447,7 +459,9 @@ def spec_states(specs, apps):
         lines.append(f'| {_app_label(apps, app)} | {desc} | bg `{_hex(before["bg"])}`, text `{_hex(before["color"])}` '
                      f'| bg `{_hex(after["bg"])}`, text `{_hex(after["color"])}` |')
     if not any_hover:
-        lines.append('| — | — | No computed change on the probed control in any application. | — |')
+        msg = ('No computed change on the probed control in any application.' if probed_hover
+               else 'No visible button was found to probe in any application.')
+        lines.append(f'| — | — | {msg} | — |')
     lines += ['', '### Pressed (`[aria-pressed=true]`)', '',
               '| App | Control | Background | Text | Marker |', '|---|---|---|---|---|']
     any_pressed = False
@@ -481,6 +495,14 @@ def spec_states(specs, apps):
                      f'`{_hex(disabled["color"])}` | {disabled["cursor"]} |')
     if not any_disabled:
         lines.append('| — | — | No disabled control in the default fixture state. | — | — |')
+    notes = []
+    for app in apps:
+        st = specs.get('states', {}).get(app) or {}
+        for k, v in sorted(st.items()):
+            if k == 'error' or k.endswith('Error'):
+                notes.append(f'- **{_app_label(apps, app)}** {k}: {v}')
+    if notes:
+        lines += ['', 'Probe notes (recorded at capture; not resolved in this guide):'] + notes
     lines += ['',
               '- Required states: hover, keyboard focus, active/selected, disabled (not focusable, visibly '
               'muted) and error (textual message, never colour alone).',
@@ -540,7 +562,7 @@ def spec_acceptance_note(specs, apps):
     for app in apps:
         errors = specs.get('errors', {}).get(app) or []
         if errors:
-            problems.append(f'{_app_label(apps, app)}: {len(errors)} page error(s)')
+            problems.append(f'{_app_label(apps, app)}: {len(errors)} capture problem(s)')
         for w in widths:
             data = _app_data(specs, app, str(w))
             if data and data['meta']['overflowX']:
