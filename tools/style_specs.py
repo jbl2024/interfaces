@@ -196,7 +196,8 @@ FOCUS_JS = r"""
 
 HOVER_JS = r"""
 () => {
-  const el = document.querySelector('#app button');
+  const el = [...document.querySelectorAll('#app button')]
+    .find(b => b.getClientRects().length);
   if (!el) return null;
   const s = getComputedStyle(el);
   return {cls: (el.className || '').toString().slice(0, 40),
@@ -266,54 +267,76 @@ def capture(root, sid, apps, chrome, widths=WIDTHS, log=print):
                 for width in widths:
                     page = browser.new_page(viewport={'width': width, 'height': 2000})
                     page.on('pageerror', lambda e, errs=errors: errs.append(str(e)[:200]))
-                    page.goto(page_path.as_uri() + '?embed=1')
-                    page.locator('#app h1, h1').first.wait_for()
-                    page.evaluate('document.fonts.ready')
-                    page.wait_for_timeout(250)
-                    result['apps'][app][str(width)] = page.evaluate(PROBE_JS, props)
-                    page.close()
+                    try:
+                        page.goto(page_path.as_uri() + '?embed=1')
+                        page.locator('#app h1, h1').first.wait_for(timeout=10000)
+                        page.evaluate('document.fonts.ready')
+                        page.wait_for_timeout(250)
+                        result['apps'][app][str(width)] = page.evaluate(PROBE_JS, props)
+                    except Exception as exc:
+                        errors.append(f'{width}px probe: ' + str(exc).splitlines()[0][:120])
+                    finally:
+                        page.close()
                 result['errors'][app] = errors
                 log(f'  {app}: captured at {", ".join(str(w) for w in widths)}'
                     + (f' ({len(errors)} page errors)' if errors else ''))
             # Interaction states, one fresh page per app at the widest viewport.
+            # Each probe is fault-tolerant: a hidden or missing control must not
+            # downgrade the whole style to the scraping fallback.
             for app in apps:
                 page_path = root / 'showroom' / f'{app}-{sid}.html'
                 if not page_path.is_file():
                     continue
                 page = browser.new_page(viewport={'width': max(widths), 'height': 2000})
-                page.goto(page_path.as_uri() + '?embed=1')
-                page.locator('#app h1, h1').first.wait_for()
-                page.evaluate('document.fonts.ready')
-                page.wait_for_timeout(250)
-                states = {}
-                focus = []
-                for _ in range(40):
-                    page.keyboard.press('Tab')
-                    info = page.evaluate(FOCUS_JS)
-                    if info and info['inApp']:
-                        focus.append(info)
-                        if len(focus) >= 3:
-                            break
-                states['focus'] = focus
-                states['hover'] = page.evaluate(HOVER_JS)
-                btn = page.locator('#app button').first
-                if states['hover'] and btn.count():
-                    btn.hover()
-                    page.wait_for_timeout(150)
-                    states['hoverAfter'] = page.evaluate(HOVER_JS)
-                states['pressed'] = page.evaluate(PRESSED_JS)
-                states['disabled'] = page.evaluate(DISABLED_JS)
-                result['states'][app] = states
-                if app == 'system':
-                    # Open the dialog before probing category controls.
-                    opener = page.locator('#component-dialog [data-demo=open]')
-                    if opener.count():
-                        opener.click()
-                        page.wait_for_timeout(150)
-                    probes = [list(p) for p in CATEGORY_PROBES]
-                    result['categories'] = page.evaluate(
-                        CATEGORY_JS, {'probes': probes, 'props': STATE_PROPS})
-                page.close()
+                try:
+                    page.goto(page_path.as_uri() + '?embed=1')
+                    page.locator('#app h1, h1').first.wait_for()
+                    page.evaluate('document.fonts.ready')
+                    page.wait_for_timeout(250)
+                    states = {}
+                    try:
+                        focus = []
+                        for _ in range(40):
+                            page.keyboard.press('Tab')
+                            info = page.evaluate(FOCUS_JS)
+                            if info and info['inApp']:
+                                focus.append(info)
+                                if len(focus) >= 3:
+                                    break
+                        states['focus'] = focus
+                    except Exception as exc:
+                        states['focusError'] = str(exc).splitlines()[0][:120]
+                    try:
+                        states['hover'] = page.evaluate(HOVER_JS)
+                        btn = page.locator('#app button:visible').first
+                        if states['hover'] and btn.count():
+                            btn.hover(timeout=5000)
+                            page.wait_for_timeout(150)
+                            states['hoverAfter'] = page.evaluate(HOVER_JS)
+                    except Exception as exc:
+                        states['hoverError'] = str(exc).splitlines()[0][:120]
+                    for key, js in (('pressed', PRESSED_JS), ('disabled', DISABLED_JS)):
+                        try:
+                            states[key] = page.evaluate(js)
+                        except Exception as exc:
+                            states[key + 'Error'] = str(exc).splitlines()[0][:120]
+                    result['states'][app] = states
+                    if app == 'system':
+                        try:
+                            # Open the dialog before probing category controls.
+                            opener = page.locator('#component-dialog [data-demo=open]')
+                            if opener.count():
+                                opener.click(timeout=5000)
+                                page.wait_for_timeout(150)
+                            probes = [list(p) for p in CATEGORY_PROBES]
+                            result['categories'] = page.evaluate(
+                                CATEGORY_JS, {'probes': probes, 'props': STATE_PROPS})
+                        except Exception as exc:
+                            result['categoriesError'] = str(exc).splitlines()[0][:120]
+                except Exception as exc:
+                    result['states'][app] = {'error': str(exc).splitlines()[0][:120]}
+                finally:
+                    page.close()
         finally:
             browser.close()
     return result
