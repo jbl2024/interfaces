@@ -15,7 +15,7 @@ An original interpretation of the soft, pristine pastel world of Black Mirror’
 
 ## Design tokens
 
-Resolved custom properties on `body.nosedive`, captured from live renders at 1440px. Values are computed, after every stylesheet layer (later sheets override earlier ones). Applications with identical resolved tokens are grouped.
+Resolved custom properties on `body.nosedive`, captured from live renders at 1440px. Values are computed, after every stylesheet layer (later sheets override earlier ones). Applications with identical resolved tokens are grouped. Tokens defined on descendant elements rather than `body` are not listed.
 
 ### Pulse · The Daily · Archive · Design System
 
@@ -167,7 +167,7 @@ Container geometry below is computed from live renders at 1440, 768, 390px. Grid
 | `.energy` | flex | flex | flex |
 | `.panel` | flex | flex | flex |
 | `.chart` | block flow | block flow | block flow |
-| `.footer` | flex · padding 13px 0px 0px · top 1px solid #b18a9a | flex · padding 13px 0px 0px · top 1px solid #b18a9a | flex · padding 13px 0px 0px · top 1px solid #b18a9a |
+| `.footer` | flex · padding 13px 0px 0px · top 1px solid rgba(177, 138, 154, 0.396) | flex · padding 13px 0px 0px · top 1px solid rgba(177, 138, 154, 0.396) | flex · padding 13px 0px 0px · top 1px solid rgba(177, 138, 154, 0.396) |
 | `.actions` | flex | flex | flex |
 | `.summary` | block flow | block flow | block flow |
 
@@ -179,7 +179,7 @@ No horizontal overflow at any captured width (document width tracks the viewport
 |---|---|---|---|
 | `.wrap` | max 1070px · padding 32px 38px 24px · top 10px solid #fff9f5 · bottom 10px solid #fff9f5 | max 1070px · padding 32px 38px 24px · top 10px solid #fff9f5 · bottom 10px solid #fff9f5 | max 1070px · padding 22px 20px 16px · top 7px solid #fff9f5 · bottom 7px solid #fff9f5 |
 | `.article-list` | grid · 3 tracks · gap 30px | grid · 3 × 189.328px · gap 30px | block flow |
-| `.footer` | flex · padding 13px 0px 0px · top 1px solid #b18a9a | flex · padding 13px 0px 0px · top 1px solid #b18a9a | flex · padding 13px 0px 0px · top 1px solid #b18a9a |
+| `.footer` | flex · padding 13px 0px 0px · top 1px solid rgba(177, 138, 154, 0.396) | flex · padding 13px 0px 0px · top 1px solid rgba(177, 138, 154, 0.396) | flex · padding 13px 0px 0px · top 1px solid rgba(177, 138, 154, 0.396) |
 | `.filter` | flex | flex | block flow |
 | `.actions` | flex | flex | flex |
 
@@ -190,8 +190,8 @@ No horizontal overflow at any captured width (document width tracks the viewport
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
 | `.wrap` | max 1070px · padding 32px 38px 24px · top 10px solid #fff9f5 · bottom 10px solid #fff9f5 | max 1070px · padding 32px 38px 24px · top 10px solid #fff9f5 · bottom 10px solid #fff9f5 | max 1070px · padding 22px 20px 16px · top 7px solid #fff9f5 · bottom 7px solid #fff9f5 |
-| `.data-row` | grid · 2 tracks · gap 16px · padding 25px 0px · bottom 1px solid #b18a9a | grid · 2 tracks · gap 16px · padding 25px 0px · bottom 1px solid #b18a9a | grid · 2 tracks · gap 16px · padding 25px 0px · bottom 1px solid #b18a9a |
-| `.footer` | flex · padding 13px 0px 0px · top 1px solid #b18a9a | flex · padding 13px 0px 0px · top 1px solid #b18a9a | flex · padding 13px 0px 0px · top 1px solid #b18a9a |
+| `.data-row` | grid · 2 tracks · gap 16px · padding 25px 0px · bottom 1px solid rgba(177, 138, 154, 0.396) | grid · 2 tracks · gap 16px · padding 25px 0px · bottom 1px solid rgba(177, 138, 154, 0.396) | grid · 2 tracks · gap 16px · padding 25px 0px · bottom 1px solid rgba(177, 138, 154, 0.396) |
+| `.footer` | flex · padding 13px 0px 0px · top 1px solid rgba(177, 138, 154, 0.396) | flex · padding 13px 0px 0px · top 1px solid rgba(177, 138, 154, 0.396) | flex · padding 13px 0px 0px · top 1px solid rgba(177, 138, 154, 0.396) |
 | `.filter` | block flow | block flow | block flow |
 | `.actions` | flex | flex | flex |
 
@@ -202,10 +202,10 @@ No horizontal overflow at any captured width (document width tracks the viewport
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
 | `.wrap` | max 1070px · padding 32px 38px 24px · top 10px solid #fff9f5 · bottom 10px solid #fff9f5 | max 1070px · padding 32px 38px 24px · top 10px solid #fff9f5 · bottom 10px solid #fff9f5 | max 1070px · padding 22px 20px 16px · top 7px solid #fff9f5 · bottom 7px solid #fff9f5 |
-| `.panel` | top 1px solid #b18a9a · bottom 1px solid #b18a9a | top 1px solid #b18a9a · bottom 1px solid #b18a9a | top 1px solid #b18a9a · bottom 1px solid #b18a9a |
+| `.panel` | top 1px solid rgba(177, 138, 154, 0.396) · bottom 1px solid rgba(177, 138, 154, 0.396) | top 1px solid rgba(177, 138, 154, 0.396) · bottom 1px solid rgba(177, 138, 154, 0.396) | top 1px solid rgba(177, 138, 154, 0.396) · bottom 1px solid rgba(177, 138, 154, 0.396) |
 | `.system-grid` | grid · 2 × 472px · gap 30px | grid · 2 × 299px · gap 30px | grid · 1 × 316px · gap 30px |
 | `.component-demo` | padding 24px 0px | padding 24px 0px | padding 24px 0px |
-| `.reference-index` | grid · 4 × 230px · gap 18px · padding 23px 0px · bottom 1px solid #b18a9a | grid · 3 × 197.328px · gap 18px · padding 23px 0px · bottom 1px solid #b18a9a | grid · 2 × 150px · gap 16px · padding 23px 0px · bottom 1px solid #b18a9a |
+| `.reference-index` | grid · 4 × 230px · gap 18px · padding 23px 0px · bottom 1px solid rgba(177, 138, 154, 0.396) | grid · 3 × 197.328px · gap 18px · padding 23px 0px · bottom 1px solid rgba(177, 138, 154, 0.396) | grid · 2 × 150px · gap 16px · padding 23px 0px · bottom 1px solid rgba(177, 138, 154, 0.396) |
 | `.actions` | flex | flex | flex |
 
 No horizontal overflow at any captured width (document width tracks the viewport).
@@ -216,25 +216,25 @@ All twelve categories were probed on `showroom/system-nosedive.html` at 1440px (
 
 | Category | Control | Resolved specification |
 |---|---|---|
-| Actions | `Action button` | Helvetica Neue 12px · #754d61 · border bottom 1px solid #b18a9a · padding 8px 12px |
-| Actions | `Disabled button` | Helvetica Neue 12px · #754d61 · border bottom 1px solid #b18a9a · padding 8px 12px · opacity 0.6 |
-| Form validation | `Text input` | Helvetica Neue 12.75px/500 · #57424e on #fff8f3 · border 1px solid #ad879b · radius 2px · padding 11px 13px |
-| Selection | `Select` | Helvetica Neue 12.75px/500 · #57424e on #fff8f3 · border 1px solid #ad879b · radius 2px · padding 11px 13px |
+| Actions | `Action button` | Helvetica Neue 12px · #6f485c on rgba(255, 248, 243, 0.04) · border bottom 1px solid rgba(177, 138, 154, 0.396) · padding 8px 12px |
+| Actions | `Disabled button` | Helvetica Neue 12px · #754d61 · border bottom 1px solid rgba(177, 138, 154, 0.396) · padding 8px 12px · opacity 0.6 |
+| Form validation | `Text input` | Helvetica Neue 12.75px/500 · #57424e on rgba(255, 248, 243, 0.3) · border 1px solid rgba(173, 135, 155, 0.5) · radius 2px · padding 11px 13px |
+| Selection | `Select` | Helvetica Neue 12.75px/500 · #57424e on rgba(255, 248, 243, 0.3) · border 1px solid rgba(173, 135, 155, 0.5) · radius 2px · padding 11px 13px |
 | Binary state | `Checkbox` | Helvetica Neue 12.75px/500 · #57424e on #fff8f4 · accent-color #975d78 |
 | Navigation | `Nav button` | Helvetica Neue 12px/600 · #72465c · border bottom 2px solid #a16680 · padding 8px 12px |
 | Navigation | `Pressed nav button` | Helvetica Neue 12px/600 · #72465c · border bottom 2px solid #a16680 · padding 8px 12px |
 | Data table | `Table` | Helvetica Neue 12.75px · #57424e |
-| Data table | `Header cell` | Helvetica Neue 12.75px/700 · #57424e · border bottom 1px solid #b18a9a · padding 12px 8px |
-| Data table | `Body cell` | Helvetica Neue 12.75px · #57424e · border bottom 1px solid #b18a9a · padding 12px 8px |
-| Notification | `Alert panel` | Helvetica Neue 15px · #57424e on #fff8f3 · border 1px solid #b18a9a · radius 2px |
+| Data table | `Header cell` | Helvetica Neue 12.75px/700 · #57424e · border bottom 1px solid rgba(177, 138, 154, 0.396) · padding 12px 8px |
+| Data table | `Body cell` | Helvetica Neue 12.75px · #57424e · border bottom 1px solid rgba(177, 138, 154, 0.396) · padding 12px 8px |
+| Notification | `Alert panel` | Helvetica Neue 15px · #57424e on rgba(255, 248, 243, 0.3) · border 1px solid rgba(177, 138, 154, 0.396) · radius 2px |
 | Modal dialog | `Dialog (opened)` | Helvetica Neue 15px · #57424e on #fff8f4 · border 1px solid #aa8793 · radius 20px · padding 30px |
 | Progress | `Progress bar` | Helvetica Neue 12px · #57424e · accent-color #975d78 |
-| Progress | `Range input` | Helvetica Neue 12.75px/500 · #57424e on #fff8f4 · border 1px solid #b18a9a · accent-color #975d78 |
-| Status indicators | `Badge` | Helvetica Neue 10.8px · #57424e on #fff8f3 · border 1px solid #b18a9a · radius 2px · padding 5px 12px |
+| Progress | `Range input` | Helvetica Neue 12.75px/500 · #57424e on #fff8f4 · border 1px solid rgba(177, 138, 154, 0.396) · accent-color #975d78 |
+| Status indicators | `Badge` | Helvetica Neue 10.8px · #57424e on rgba(255, 248, 243, 0.3) · border 1px solid rgba(177, 138, 154, 0.396) · radius 2px · padding 5px 12px |
 | Status indicators | `Status indicator` | Helvetica Neue 12px · #57424e |
 | Disclosure | `Disclosure` | Helvetica Neue 12.75px · #57424e · border bottom 1px solid #c9b0b8 · padding 14px 0px |
 | Disclosure | `Summary` | Helvetica Neue 12.75px · #57424e |
-| Search | `Search input` | Helvetica Neue 12.75px/500 · #57424e on #fff8f3 · border 1px solid #ad879b · radius 2px · padding 11px 13px |
+| Search | `Search input` | Helvetica Neue 12.75px/500 · #57424e on rgba(255, 248, 243, 0.3) · border 1px solid rgba(173, 135, 155, 0.5) · radius 2px · padding 11px 13px |
 
 ## States and feedback
 
@@ -253,14 +253,14 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 | Design System | `a` “01 Actions” | `#774663` solid 2px, offset 4px |
 | Design System | `a` “02 Form validation” | `#774663` solid 2px, offset 4px |
 
-### Hover (first `#app button`)
+### Hover (first visible `#app button`)
 
 | App | Control | Rest | Hover |
 |---|---|---|---|
 | Pulse | `button` “°C” | bg `transparent`, text `#72465c` | bg `#804657`, text `#fffaf7` |
-| The Daily | `button` “Show saved” | bg `transparent`, text `#754d61` | bg `#fff8f3`, text `#4d2a3e` |
-| Archive | `button` “Show saved” | bg `transparent`, text `#754d61` | bg `#fff8f3`, text `#4d2a3e` |
-| Design System | `button` “Continue” | bg `transparent`, text `#754d61` | bg `#fff8f3`, text `#4d2a3e` |
+| The Daily | `button` “Show saved” | bg `transparent`, text `#754d61` | bg `rgba(255, 248, 243, 0.267)`, text `#4d2a3e` |
+| Archive | `button` “Show saved” | bg `transparent`, text `#754d61` | bg `rgba(255, 248, 243, 0.267)`, text `#4d2a3e` |
+| Design System | `button` “Continue” | bg `transparent`, text `#754d61` | bg `rgba(255, 248, 243, 0.267)`, text `#4d2a3e` |
 
 ### Pressed (`[aria-pressed=true]`)
 

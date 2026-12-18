@@ -15,7 +15,7 @@ A design approach that carries familiar characteristics of physical objects into
 
 ## Design tokens
 
-Resolved custom properties on `body.skeuo`, captured from live renders at 1440px. Values are computed, after every stylesheet layer (later sheets override earlier ones). Applications with identical resolved tokens are grouped.
+Resolved custom properties on `body.skeuo`, captured from live renders at 1440px. Values are computed, after every stylesheet layer (later sheets override earlier ones). Applications with identical resolved tokens are grouped. Tokens defined on descendant elements rather than `body` are not listed.
 
 ### Pulse · The Daily · Archive · Design System
 
@@ -194,25 +194,25 @@ All twelve categories were probed on `showroom/system-skeuo.html` at 1440px (com
 
 | Category | Control | Resolved specification |
 |---|---|---|
-| Actions | `Action button` | IBM Plex Sans 14px · #40382a · border top 1px solid #f5e8c8, bottom 1px solid #8e8063, left 1px solid #8e8063, right 1px solid #8e8063 · radius 3px · padding 6.75px 12px · shadow #817154 0px 3px 0px 0px, #453820 0px 4px 3px 0px, #ffffff 0px 0px 0px 1px inset |
-| Actions | `Disabled button` | IBM Plex Sans 14px · #40382a · border top 1px solid #f5e8c8, bottom 1px solid #8e8063, left 1px solid #8e8063, right 1px solid #8e8063 · radius 3px · padding 6.75px 12px · shadow #ffffff 0px 1px 0px 0px inset · opacity 0.55 |
-| Form validation | `Text input` | IBM Plex Sans 12.75px/600 · #302a22 on #fffcf1 · border 1px solid #8a785d · radius 3px · padding 7.5px 10.5px · shadow #56432e 0px 2px 4px 0px inset, #ffffff 0px 1px 0px 0px |
-| Selection | `Select` | IBM Plex Sans 12.75px/600 · #302a22 on #fffcf1 · border 1px solid #8a785d · radius 3px · padding 6.75px 12px · shadow #56432e 0px 2px 4px 0px inset, #ffffff 0px 1px 0px 0px |
-| Binary state | `Checkbox` | IBM Plex Sans 12.75px/600 · #302a22 on #6c6555 · border 1px solid #5b5140 · radius 15px · padding 7.5px 10.5px · shadow #241b14 0px 2px 4px 0px inset · accent-color #75412d |
-| Navigation | `Nav button` | IBM Plex Sans 14px · #322b20 · border top 1px solid #786b53, bottom 1px solid #b7aa8d, left 1px solid #786b53, right 1px solid #786b53 · radius 3px · padding 6.75px 12px · shadow #463c2b 0px 2px 4px 0px inset, #f2e7cb 0px 1px 0px 0px |
-| Navigation | `Pressed nav button` | IBM Plex Sans 14px · #322b20 · border top 1px solid #786b53, bottom 1px solid #b7aa8d, left 1px solid #786b53, right 1px solid #786b53 · radius 3px · padding 6.75px 12px · shadow #463c2b 0px 2px 4px 0px inset, #f2e7cb 0px 1px 0px 0px |
-| Data table | `Table` | IBM Plex Sans 13.5px · #302a22 on #fff7e2 · shadow #5a402a 0px 2px 3px 0px |
+| Actions | `Action button` | IBM Plex Sans 14px · #40382a · border top 1px solid #f5e8c8, bottom 1px solid #8e8063, left 1px solid #8e8063, right 1px solid #8e8063 · radius 3px · padding 6.75px 12px · shadow #817154 0px 3px 0px 0px, rgba(69, 56, 32, 0.4) 0px 4px 3px 0px, rgba(255, 255, 255, 0.667) 0px 0px 0px 1px inset |
+| Actions | `Disabled button` | IBM Plex Sans 14px · #40382a · border top 1px solid #f5e8c8, bottom 1px solid #8e8063, left 1px solid #8e8063, right 1px solid #8e8063 · radius 3px · padding 6.75px 12px · shadow rgba(255, 255, 255, 0.533) 0px 1px 0px 0px inset · opacity 0.55 |
+| Form validation | `Text input` | IBM Plex Sans 12.75px/600 · #302a22 on #fffcf1 · border 1px solid #8a785d · radius 3px · padding 7.5px 10.5px · shadow rgba(86, 67, 46, 0.25) 0px 2px 4px 0px inset, rgba(255, 255, 255, 0.533) 0px 1px 0px 0px |
+| Selection | `Select` | IBM Plex Sans 12.75px/600 · #302a22 on #fffcf1 · border 1px solid #8a785d · radius 3px · padding 6.75px 12px · shadow rgba(86, 67, 46, 0.25) 0px 2px 4px 0px inset, rgba(255, 255, 255, 0.533) 0px 1px 0px 0px |
+| Binary state | `Checkbox` | IBM Plex Sans 12.75px/600 · #302a22 on #6c6555 · border 1px solid #5b5140 · radius 15px · padding 7.5px 10.5px · shadow rgba(36, 27, 20, 0.467) 0px 2px 4px 0px inset · accent-color #75412d |
+| Navigation | `Nav button` | IBM Plex Sans 14px · #322b20 · border top 1px solid #786b53, bottom 1px solid #b7aa8d, left 1px solid #786b53, right 1px solid #786b53 · radius 3px · padding 6.75px 12px · shadow rgba(70, 60, 43, 0.533) 0px 2px 4px 0px inset, #f2e7cb 0px 1px 0px 0px |
+| Navigation | `Pressed nav button` | IBM Plex Sans 14px · #322b20 · border top 1px solid #786b53, bottom 1px solid #b7aa8d, left 1px solid #786b53, right 1px solid #786b53 · radius 3px · padding 6.75px 12px · shadow rgba(70, 60, 43, 0.533) 0px 2px 4px 0px inset, #f2e7cb 0px 1px 0px 0px |
+| Data table | `Table` | IBM Plex Sans 13.5px · #302a22 on #fff7e2 · shadow rgba(90, 64, 42, 0.267) 0px 2px 3px 0px |
 | Data table | `Header cell` | IBM Plex Sans 13.5px/700 · #302a22 on #ded0af · border bottom 1px solid #8a785d · padding 10px 6px |
 | Data table | `Body cell` | IBM Plex Sans 13.5px · #302a22 · border bottom 1px solid #8a785d · padding 10px 6px |
-| Notification | `Alert panel` | IBM Plex Sans 14px · #302a22 · border 1px solid #594735 · radius 5px · padding 16px · shadow #ffffff 0px 1px 0px 0px inset, #2c180e 0px 3px 5px 0px |
-| Modal dialog | `Dialog (opened)` | IBM Plex Sans 14px · #302a22 on #fff3d8 · radius 5px · padding 24px · shadow #000000 0px 12px 30px 0px |
-| Progress | `Progress bar` | IBM Plex Sans 12.75px/600 · #302a22 on #a39980 · border 1px solid #766449 · radius 4px · shadow #3b2b1d 0px 2px 3px 0px inset · accent-color #75412d |
+| Notification | `Alert panel` | IBM Plex Sans 14px · #302a22 · border 1px solid #594735 · radius 5px · padding 16px · shadow rgba(255, 255, 255, 0.6) 0px 1px 0px 0px inset, rgba(44, 24, 14, 0.4) 0px 3px 5px 0px |
+| Modal dialog | `Dialog (opened)` | IBM Plex Sans 14px · #302a22 on #fff3d8 · radius 5px · padding 24px · shadow rgba(0, 0, 0, 0.533) 0px 12px 30px 0px |
+| Progress | `Progress bar` | IBM Plex Sans 12.75px/600 · #302a22 on #a39980 · border 1px solid #766449 · radius 4px · shadow rgba(59, 43, 29, 0.4) 0px 2px 3px 0px inset · accent-color #75412d |
 | Progress | `Range input` | IBM Plex Sans 12.75px/600 · #302a22 on #f7efdc · border 1px solid #8a785d · accent-color #75412d |
-| Status indicators | `Badge` | IBM Plex Sans 11.25px · #302a22 on #fff6dc · padding 2px 8px · shadow #50351e 0px 1px 2px 0px |
+| Status indicators | `Badge` | IBM Plex Sans 11.25px · #302a22 on #fff6dc · padding 2px 8px · shadow rgba(80, 53, 30, 0.333) 0px 1px 2px 0px |
 | Status indicators | `Status indicator` | IBM Plex Sans 12px · #302a22 |
-| Disclosure | `Disclosure` | IBM Plex Sans 14px · #302a22 on #f6ecd4 · border 1px solid #a89570 · padding 12px · shadow #5e432d 0px 2px 2px 0px |
+| Disclosure | `Disclosure` | IBM Plex Sans 14px · #302a22 on #f6ecd4 · border 1px solid #a89570 · padding 12px · shadow rgba(94, 67, 45, 0.2) 0px 2px 2px 0px |
 | Disclosure | `Summary` | IBM Plex Sans 14px/600 · #302a22 |
-| Search | `Search input` | IBM Plex Sans 12.75px/600 · #302a22 on #fffcf1 · border 1px solid #8a785d · radius 3px · padding 7.5px 10.5px · shadow #56432e 0px 2px 4px 0px inset, #ffffff 0px 1px 0px 0px |
+| Search | `Search input` | IBM Plex Sans 12.75px/600 · #302a22 on #fffcf1 · border 1px solid #8a785d · radius 3px · padding 7.5px 10.5px · shadow rgba(86, 67, 46, 0.25) 0px 2px 4px 0px inset, rgba(255, 255, 255, 0.533) 0px 1px 0px 0px |
 
 ## States and feedback
 
@@ -231,7 +231,7 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 | Design System | `a` “01 Actions” | `#9d321b` solid 3px, offset 4px |
 | Design System | `a` “02 Form validation” | `#9d321b` solid 3px, offset 4px |
 
-### Hover (first `#app button`)
+### Hover (first visible `#app button`)
 
 | App | Control | Rest | Hover |
 |---|---|---|---|

@@ -15,7 +15,7 @@ A contemporary fictional workstation interpretation. An ivory institutional hous
 
 ## Design tokens
 
-Resolved custom properties on `body.corporate-dystopian`, captured from live renders at 1440px. Values are computed, after every stylesheet layer (later sheets override earlier ones). Applications with identical resolved tokens are grouped.
+Resolved custom properties on `body.corporate-dystopian`, captured from live renders at 1440px. Values are computed, after every stylesheet layer (later sheets override earlier ones). Applications with identical resolved tokens are grouped. Tokens defined on descendant elements rather than `body` are not listed.
 
 ### Pulse · The Daily · Archive · Design System
 
@@ -269,20 +269,20 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 | Design System | `a` “01Actions” | `#fff3a7` solid 2px, offset 4px |
 | Design System | `a` “02Form validation” | `#fff3a7` solid 2px, offset 4px |
 
-### Hover (first `#app button`)
+### Hover (first visible `#app button`)
 
 | App | Control | Rest | Hover |
 |---|---|---|---|
-| Pulse | `button` “°C” | bg `#b2e8e9`, text `#092638` | bg `#b2e8e9`, text `#092638` |
-| The Daily | `button` “Show saved” | bg `transparent`, text `#b2e8e9` | bg `#b2e8e9`, text `#b2e8e9` |
-| Archive | `button` “Show saved” | bg `transparent`, text `#b2e8e9` | bg `#b2e8e9`, text `#b2e8e9` |
-| Design System | `button` “Continue” | bg `transparent`, text `#b2e8e9` | bg `#b2e8e9`, text `#b2e8e9` |
+| Pulse | `button` “°C” | bg `#b2e8e9`, text `#092638` | bg `rgba(178, 232, 233, 0.1)`, text `#092638` |
+| The Daily | `button` “Show saved” | bg `transparent`, text `#b2e8e9` | bg `rgba(178, 232, 233, 0.1)`, text `#b2e8e9` |
+| Archive | `button` “Show saved” | bg `transparent`, text `#b2e8e9` | bg `rgba(178, 232, 233, 0.1)`, text `#b2e8e9` |
+| Design System | `button` “Continue” | bg `transparent`, text `#b2e8e9` | bg `rgba(178, 232, 233, 0.1)`, text `#b2e8e9` |
 
 ### Pressed (`[aria-pressed=true]`)
 
 | App | Control | Background | Text | Marker |
 |---|---|---|---|---|
-| Pulse | `button` “°C” | `#b2e8e9` | `#092638` | none |
+| Pulse | `button` “°C” | `rgba(178, 232, 233, 0.1)` | `#092638` | none |
 | Design System | `button` “Overview” | `#b2e8e9` | `#092638` | none |
 
 ### Disabled controls

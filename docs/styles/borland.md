@@ -15,7 +15,7 @@ A Borland-inspired text interface: a stippled blue desktop, numbered windows, gr
 
 ## Design tokens
 
-Resolved custom properties on `body.borland`, captured from live renders at 1440px. Values are computed, after every stylesheet layer (later sheets override earlier ones). Applications with identical resolved tokens are grouped.
+Resolved custom properties on `body.borland`, captured from live renders at 1440px. Values are computed, after every stylesheet layer (later sheets override earlier ones). Applications with identical resolved tokens are grouped. Tokens defined on descendant elements rather than `body` are not listed.
 
 ### Pulse · The Daily · Archive · Design System
 
@@ -237,13 +237,13 @@ All twelve categories were probed on `showroom/system-borland.html` at 1440px (c
 
 | Category | Control | Resolved specification |
 |---|---|---|
-| Actions | `Action button` | PxPlus IBM VGA8 20.592px · #000000 on #00aaaa · padding 2.0592px 12.354px · shadow #000000 4.9416px 4.1184px 0px 0px |
-| Actions | `Disabled button` | PxPlus IBM VGA8 20.592px · #000000 on #00aaaa · padding 2.0592px 12.354px · shadow #000000 4.9416px 4.1184px 0px 0px · opacity 0.5 |
-| Form validation | `Text input` | PxPlus IBM VGA8 20.592px · #ffffff on #0000aa · padding 2.0592px 12.354px · shadow #000000 4.9416px 4.1184px 0px 0px |
-| Selection | `Select` | PxPlus IBM VGA8 20.592px · #000000 on #00aaaa · padding 2.0592px 12.354px · shadow #000000 4.9416px 4.1184px 0px 0px |
+| Actions | `Action button` | PxPlus IBM VGA8 20.592px · #000000 on #00aaaa · padding 2.0592px 12.354px · shadow rgba(0, 0, 0, 0.6) 4.9416px 4.1184px 0px 0px |
+| Actions | `Disabled button` | PxPlus IBM VGA8 20.592px · #000000 on #00aaaa · padding 2.0592px 12.354px · shadow rgba(0, 0, 0, 0.6) 4.9416px 4.1184px 0px 0px · opacity 0.5 |
+| Form validation | `Text input` | PxPlus IBM VGA8 20.592px · #ffffff on #0000aa · padding 2.0592px 12.354px · shadow rgba(0, 0, 0, 0.6) 4.9416px 4.1184px 0px 0px |
+| Selection | `Select` | PxPlus IBM VGA8 20.592px · #000000 on #00aaaa · padding 2.0592px 12.354px · shadow rgba(0, 0, 0, 0.6) 4.9416px 4.1184px 0px 0px |
 | Binary state | `Checkbox` | PxPlus IBM VGA8 20.592px · #000000 on #aaaaaa · accent-color #00aaaa |
-| Navigation | `Nav button` | PxPlus IBM VGA8 20.592px · #000000 on #00aa00 · padding 2.0592px 12.354px · shadow #000000 4.9416px 4.1184px 0px 0px |
-| Navigation | `Pressed nav button` | PxPlus IBM VGA8 20.592px · #000000 on #00aa00 · padding 2.0592px 12.354px · shadow #000000 4.9416px 4.1184px 0px 0px |
+| Navigation | `Nav button` | PxPlus IBM VGA8 20.592px · #000000 on #00aa00 · padding 2.0592px 12.354px · shadow rgba(0, 0, 0, 0.6) 4.9416px 4.1184px 0px 0px |
+| Navigation | `Pressed nav button` | PxPlus IBM VGA8 20.592px · #000000 on #00aa00 · padding 2.0592px 12.354px · shadow rgba(0, 0, 0, 0.6) 4.9416px 4.1184px 0px 0px |
 | Data table | `Table` | PxPlus IBM VGA8 20.592px · #000000 |
 | Data table | `Header cell` | PxPlus IBM VGA8 20.592px · #000000 · padding 1px |
 | Data table | `Body cell` | PxPlus IBM VGA8 20.592px · #000000 · padding 1px |
@@ -255,7 +255,7 @@ All twelve categories were probed on `showroom/system-borland.html` at 1440px (c
 | Status indicators | `Status indicator` | PxPlus IBM VGA8 11.7px · #000000 |
 | Disclosure | `Disclosure` | PxPlus IBM VGA8 20.592px · #000000 |
 | Disclosure | `Summary` | PxPlus IBM VGA8 20.592px · #000000 · padding 2.67696px 6.177px |
-| Search | `Search input` | PxPlus IBM VGA8 20.592px · #ffffff on #0000aa · padding 2.0592px 12.354px · shadow #000000 4.9416px 4.1184px 0px 0px |
+| Search | `Search input` | PxPlus IBM VGA8 20.592px · #ffffff on #0000aa · padding 2.0592px 12.354px · shadow rgba(0, 0, 0, 0.6) 4.9416px 4.1184px 0px 0px |
 
 ## States and feedback
 
@@ -274,11 +274,14 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 | Design System | `summary` “File” | `#000000` solid 2px, offset 2px |
 | Design System | `summary` “View” | `#000000` solid 2px, offset 2px |
 
-### Hover (first `#app button`)
+### Hover (first visible `#app button`)
 
 | App | Control | Rest | Hover |
 |---|---|---|---|
-| — | — | No computed change on the probed control in any application. | — |
+| Pulse | `button` “Help” | bg `transparent`, text `#000000` | bg `#00aa00`, text `#000000` |
+| The Daily | `button` “Help” | bg `transparent`, text `#000000` | bg `#00aa00`, text `#000000` |
+| Archive | `button` “Help” | bg `transparent`, text `#000000` | bg `#00aa00`, text `#000000` |
+| Design System | `button` “Help” | bg `transparent`, text `#000000` | bg `#00aa00`, text `#000000` |
 
 ### Pressed (`[aria-pressed=true]`)
 

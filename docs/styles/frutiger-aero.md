@@ -15,7 +15,7 @@ A bright landscape lies behind a household display of glassy controls, water and
 
 ## Design tokens
 
-Resolved custom properties on `body.frutiger-aero`, captured from live renders at 1440px. Values are computed, after every stylesheet layer (later sheets override earlier ones). Applications with identical resolved tokens are grouped.
+Resolved custom properties on `body.frutiger-aero`, captured from live renders at 1440px. Values are computed, after every stylesheet layer (later sheets override earlier ones). Applications with identical resolved tokens are grouped. Tokens defined on descendant elements rather than `body` are not listed.
 
 ### Pulse · The Daily · Archive · Design System
 
@@ -223,25 +223,25 @@ All twelve categories were probed on `showroom/system-frutiger-aero.html` at 144
 
 | Category | Control | Resolved specification |
 |---|---|---|
-| Actions | `Action button` | Segoe UI 13px/600 · #174a61 · border 1px solid #8caeb9 · radius 18px · padding 6px 16px · shadow #ffffff 0px 1px 1px 0px inset, #477f99 0px 1px 3px 0px |
-| Actions | `Disabled button` | Segoe UI 13px/600 · #174a61 · border 1px solid #8caeb9 · radius 18px · padding 6px 16px · shadow #ffffff 0px 1px 1px 0px inset, #477f99 0px 1px 3px 0px · opacity 0.5 |
-| Form validation | `Text input` | Segoe UI 13px · #163e55 · border 1px solid #85b1c2 · radius 5px · padding 8px 10px · shadow #7bb4c5 0px 1px 3px 0px inset |
-| Selection | `Select` | Segoe UI 13px · #163e55 · border 1px solid #85b1c2 · radius 5px · padding 8px 10px · shadow #7bb4c5 0px 1px 3px 0px inset |
+| Actions | `Action button` | Segoe UI 13px/600 · #174a61 · border 1px solid #8caeb9 · radius 18px · padding 6px 16px · shadow #ffffff 0px 1px 1px 0px inset, rgba(71, 127, 153, 0.15) 0px 1px 3px 0px |
+| Actions | `Disabled button` | Segoe UI 13px/600 · #174a61 · border 1px solid #8caeb9 · radius 18px · padding 6px 16px · shadow #ffffff 0px 1px 1px 0px inset, rgba(71, 127, 153, 0.15) 0px 1px 3px 0px · opacity 0.5 |
+| Form validation | `Text input` | Segoe UI 13px · #163e55 · border 1px solid #85b1c2 · radius 5px · padding 8px 10px · shadow rgba(123, 180, 197, 0.18) 0px 1px 3px 0px inset |
+| Selection | `Select` | Segoe UI 13px · #163e55 · border 1px solid #85b1c2 · radius 5px · padding 8px 10px · shadow rgba(123, 180, 197, 0.18) 0px 1px 3px 0px inset |
 | Binary state | `Checkbox` | Segoe UI 13px · #163e55 on #f9ffff · accent-color #147db6 |
-| Navigation | `Nav button` | Segoe UI 13px/600 · #073d59 · border 1px solid #2777a1 · radius 18px · padding 6px 16px · shadow #ffffff 0px 1px 1px 0px inset, #477f99 0px 1px 3px 0px |
-| Navigation | `Pressed nav button` | Segoe UI 13px/600 · #073d59 · border 1px solid #2777a1 · radius 18px · padding 6px 16px · shadow #ffffff 0px 1px 1px 0px inset, #477f99 0px 1px 3px 0px |
+| Navigation | `Nav button` | Segoe UI 13px/600 · #073d59 · border 1px solid #2777a1 · radius 18px · padding 6px 16px · shadow #ffffff 0px 1px 1px 0px inset, rgba(71, 127, 153, 0.15) 0px 1px 3px 0px |
+| Navigation | `Pressed nav button` | Segoe UI 13px/600 · #073d59 · border 1px solid #2777a1 · radius 18px · padding 6px 16px · shadow #ffffff 0px 1px 1px 0px inset, rgba(71, 127, 153, 0.15) 0px 1px 3px 0px |
 | Data table | `Table` | Segoe UI 12px · #0b3d5c |
 | Data table | `Header cell` | Segoe UI 12px/700 · #0b3d5c · border bottom 1px solid #c8dce2 · padding 5px 7px |
 | Data table | `Body cell` | Segoe UI 12px · #0b3d5c · border bottom 1px solid #c8dce2 · padding 5px 7px |
 | Notification | `Alert panel` | Segoe UI 15px · #66501b · border 1px solid #e3c878 · radius 10px · padding 12px · shadow #ffffff 0px 1px 0px 0px inset |
-| Modal dialog | `Dialog (opened)` | Segoe UI 15px · #163e55 on #f9ffff · border 1px solid #8bc7df · radius 14px · padding 24px · shadow #166789 0px 12px 45px 0px |
+| Modal dialog | `Dialog (opened)` | Segoe UI 15px · #163e55 on #f9ffff · border 1px solid #8bc7df · radius 14px · padding 24px · shadow rgba(22, 103, 137, 0.337) 0px 12px 45px 0px |
 | Progress | `Progress bar` | Segoe UI 13px · #163e55 · accent-color #147db6 |
 | Progress | `Range input` | Segoe UI 13px · #163e55 on #f9ffff · border 1px solid #b3d2db · accent-color #147db6 |
 | Status indicators | `Badge` | Segoe UI 12px · #365b32 · border 1px solid #9db67a · radius 5px · padding 4px 8px |
 | Status indicators | `Status indicator` | Segoe UI 12px · #365b32 · padding 4px 0px |
 | Disclosure | `Disclosure` | Segoe UI 15px · #0b3d5c · border bottom 1px solid #b3d2db · padding 12px 0px |
 | Disclosure | `Summary` | Segoe UI 15px · #145e88 · padding 4px 0px |
-| Search | `Search input` | Segoe UI 13px · #163e55 · border 1px solid #85b1c2 · radius 5px · padding 8px 10px · shadow #7bb4c5 0px 1px 3px 0px inset |
+| Search | `Search input` | Segoe UI 13px · #163e55 · border 1px solid #85b1c2 · radius 5px · padding 8px 10px · shadow rgba(123, 180, 197, 0.18) 0px 1px 3px 0px inset |
 
 ## States and feedback
 
@@ -260,7 +260,7 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 | Design System | `a` “01Actions” | `#073e76` solid 3px, offset 4px |
 | Design System | `a` “02Form validation” | `#073e76` solid 3px, offset 4px |
 
-### Hover (first `#app button`)
+### Hover (first visible `#app button`)
 
 | App | Control | Rest | Hover |
 |---|---|---|---|

@@ -15,7 +15,7 @@ A palette of sand, dusty rose and muted blue could make an expensive engineering
 
 ## Design tokens
 
-Resolved custom properties on `body.unix-workstation`, captured from live renders at 1440px. Values are computed, after every stylesheet layer (later sheets override earlier ones). Applications with identical resolved tokens are grouped.
+Resolved custom properties on `body.unix-workstation`, captured from live renders at 1440px. Values are computed, after every stylesheet layer (later sheets override earlier ones). Applications with identical resolved tokens are grouped. Tokens defined on descendant elements rather than `body` are not listed.
 
 ### Pulse · The Daily · Archive · Design System
 
@@ -232,7 +232,7 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 | Design System | `button` “Controls” | `#203957` solid 2px, offset 2px |
 | Design System | `button` “Feedback” | `#203957` solid 2px, offset 2px |
 
-### Hover (first `#app button`)
+### Hover (first visible `#app button`)
 
 | App | Control | Rest | Hover |
 |---|---|---|---|

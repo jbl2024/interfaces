@@ -15,7 +15,7 @@ The future once came in moulded plastic. Televisions resembled astronauts’ hel
 
 ## Design tokens
 
-Resolved custom properties on `body.space-age`, captured from live renders at 1440px. Values are computed, after every stylesheet layer (later sheets override earlier ones). Applications with identical resolved tokens are grouped.
+Resolved custom properties on `body.space-age`, captured from live renders at 1440px. Values are computed, after every stylesheet layer (later sheets override earlier ones). Applications with identical resolved tokens are grouped. Tokens defined on descendant elements rather than `body` are not listed.
 
 ### Pulse · The Daily · Archive · Design System
 
@@ -217,8 +217,8 @@ All twelve categories were probed on `showroom/system-space-age.html` at 1440px 
 |---|---|---|
 | Actions | `Action button` | Arial 14px/700 · #243a35 · border 1px solid #aba798 · radius 50px · padding 10px 18px · shadow #918d7e 0px 2px 1px 0px |
 | Actions | `Disabled button` | Arial 14px/700 · #243a35 · border 1px solid #aba798 · radius 50px · padding 10px 18px · shadow #918d7e 0px 2px 1px 0px · opacity 0.55 |
-| Form validation | `Text input` | Jost 17px/600 · #243a35 on #fffdf6 · border 1px solid #aaa798 · radius 12px · padding 7.5px 10.5px · shadow #463f30 0px 2px 4px 0px inset |
-| Selection | `Select` | Jost 17px/600 · #243a35 on #fffdf6 · border 1px solid #aaa798 · radius 12px · padding 7.5px 10.5px · shadow #463f30 0px 2px 4px 0px inset |
+| Form validation | `Text input` | Jost 17px/600 · #243a35 on #fffdf6 · border 1px solid #aaa798 · radius 12px · padding 7.5px 10.5px · shadow rgba(70, 63, 48, 0.2) 0px 2px 4px 0px inset |
+| Selection | `Select` | Jost 17px/600 · #243a35 on #fffdf6 · border 1px solid #aaa798 · radius 12px · padding 7.5px 10.5px · shadow rgba(70, 63, 48, 0.2) 0px 2px 4px 0px inset |
 | Binary state | `Checkbox` | Jost 17px/600 · #243a35 on #f6f2e7 · accent-color #ac3713 |
 | Navigation | `Nav button` | Arial 14px/700 · #ffffff · border 1px solid #aba798 · radius 50px · padding 10px 18px · shadow #702806 0px 2px 3px 0px inset |
 | Navigation | `Pressed nav button` | Arial 14px/700 · #ffffff · border 1px solid #aba798 · radius 50px · padding 10px 18px · shadow #702806 0px 2px 3px 0px inset |
@@ -228,12 +228,12 @@ All twelve categories were probed on `showroom/system-space-age.html` at 1440px 
 | Notification | `Alert panel` | Jost 17px · #243a35 on #f6f2e7 · border 1px solid #aaa798 · padding 15px |
 | Modal dialog | `Dialog (opened)` | Jost 17px · #243a35 on #f6f2e7 · border 2px solid #aaa798 · padding 28px |
 | Progress | `Progress bar` | Jost 17px/600 · #243a35 · accent-color #ac3713 |
-| Progress | `Range input` | Jost 17px/600 · #243a35 on #fffdf6 · border 1px solid #aaa798 · radius 12px · shadow #463f30 0px 2px 4px 0px inset · accent-color #ac3713 |
+| Progress | `Range input` | Jost 17px/600 · #243a35 on #fffdf6 · border 1px solid #aaa798 · radius 12px · shadow rgba(70, 63, 48, 0.2) 0px 2px 4px 0px inset · accent-color #ac3713 |
 | Status indicators | `Badge` | Jost 17px · #243a35 |
 | Status indicators | `Status indicator` | Jost 11.7px · #243a35 |
 | Disclosure | `Disclosure` | Jost 17px · #243a35 |
 | Disclosure | `Summary` | Jost 17px · #243a35 |
-| Search | `Search input` | Jost 17px/600 · #243a35 on #fffdf6 · border 1px solid #aaa798 · radius 12px · padding 7.5px 10.5px · shadow #463f30 0px 2px 4px 0px inset |
+| Search | `Search input` | Jost 17px/600 · #243a35 on #fffdf6 · border 1px solid #aaa798 · radius 12px · padding 7.5px 10.5px · shadow rgba(70, 63, 48, 0.2) 0px 2px 4px 0px inset |
 
 ## States and feedback
 
@@ -252,7 +252,7 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 | Design System | `a` “01 Actions” | `#ffb975` solid 2px, offset 5px |
 | Design System | `a` “02 Form validation” | `#ffb975` solid 2px, offset 5px |
 
-### Hover (first `#app button`)
+### Hover (first visible `#app button`)
 
 | App | Control | Rest | Hover |
 |---|---|---|---|

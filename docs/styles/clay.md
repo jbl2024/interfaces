@@ -15,7 +15,7 @@ A contemporary software interpretation. Soft objects form a workspace. Rounded v
 
 ## Design tokens
 
-Resolved custom properties on `body.clay`, captured from live renders at 1440px. Values are computed, after every stylesheet layer (later sheets override earlier ones). Applications with identical resolved tokens are grouped.
+Resolved custom properties on `body.clay`, captured from live renders at 1440px. Values are computed, after every stylesheet layer (later sheets override earlier ones). Applications with identical resolved tokens are grouped. Tokens defined on descendant elements rather than `body` are not listed.
 
 ### Pulse · The Daily · Archive · Design System
 
@@ -212,13 +212,13 @@ All twelve categories were probed on `showroom/system-clay.html` at 1440px (comp
 
 | Category | Control | Resolved specification |
 |---|---|---|
-| Actions | `Action button` | Nunito 16px · #403328 on #eac4a3 · border 1px solid #9f7959 · radius 20px · padding 7.5px 10.5px · shadow #ffffff 0px 3px 3px 0px inset, #aa7e5d 0px 3px 0px 0px |
-| Actions | `Disabled button` | Nunito 16px · #403328 on #eac4a3 · border 1px solid #9f7959 · radius 20px · padding 7.5px 10.5px · shadow #ffffff 0px 3px 3px 0px inset, #aa7e5d 0px 3px 0px 0px · opacity 0.55 |
+| Actions | `Action button` | Nunito 16px · #403328 on #eac4a3 · border 1px solid #9f7959 · radius 20px · padding 7.5px 10.5px · shadow rgba(255, 255, 255, 0.6) 0px 3px 3px 0px inset, #aa7e5d 0px 3px 0px 0px |
+| Actions | `Disabled button` | Nunito 16px · #403328 on #eac4a3 · border 1px solid #9f7959 · radius 20px · padding 7.5px 10.5px · shadow rgba(255, 255, 255, 0.6) 0px 3px 3px 0px inset, #aa7e5d 0px 3px 0px 0px · opacity 0.55 |
 | Form validation | `Text input` | Nunito 16px · #403328 on #f7e3c9 · border 1px solid #b59072 · padding 7.5px 10.5px |
 | Selection | `Select` | Nunito 16px · #403328 on #f7e3c9 · border 1px solid #b59072 · padding 7.5px 10.5px |
 | Binary state | `Checkbox` | Nunito 16px · #403328 on #f7e3c9 · accent-color #955131 |
-| Navigation | `Nav button` | Nunito 16px · #ffffff on #955131 · border 1px solid #955131 · radius 20px · padding 7.5px 10.5px · shadow #ffffff 0px 3px 3px 0px inset, #aa7e5d 0px 3px 0px 0px |
-| Navigation | `Pressed nav button` | Nunito 16px · #ffffff on #955131 · border 1px solid #955131 · radius 20px · padding 7.5px 10.5px · shadow #ffffff 0px 3px 3px 0px inset, #aa7e5d 0px 3px 0px 0px |
+| Navigation | `Nav button` | Nunito 16px · #ffffff on #955131 · border 1px solid #955131 · radius 20px · padding 7.5px 10.5px · shadow rgba(255, 255, 255, 0.6) 0px 3px 3px 0px inset, #aa7e5d 0px 3px 0px 0px |
+| Navigation | `Pressed nav button` | Nunito 16px · #ffffff on #955131 · border 1px solid #955131 · radius 20px · padding 7.5px 10.5px · shadow rgba(255, 255, 255, 0.6) 0px 3px 3px 0px inset, #aa7e5d 0px 3px 0px 0px |
 | Data table | `Table` | Nunito 13.5px · #403328 |
 | Data table | `Header cell` | Nunito 13.5px/700 · #403328 · border bottom 1px solid #b59072 · padding 10px 6px |
 | Data table | `Body cell` | Nunito 13.5px · #403328 · border bottom 1px solid #b59072 · padding 10px 6px |
@@ -249,7 +249,7 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 | Design System | `a` “01 Actions” | `#902f20` solid 3px, offset 4px |
 | Design System | `a` “02 Form validation” | `#902f20` solid 3px, offset 4px |
 
-### Hover (first `#app button`)
+### Hover (first visible `#app button`)
 
 | App | Control | Rest | Hover |
 |---|---|---|---|

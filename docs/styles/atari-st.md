@@ -15,7 +15,7 @@ Close the window in Pulse. The readings disappear, but the menu bar stays at the
 
 ## Design tokens
 
-Resolved custom properties on `body.atari-st`, captured from live renders at 1440px. Values are computed, after every stylesheet layer (later sheets override earlier ones). Applications with identical resolved tokens are grouped.
+Resolved custom properties on `body.atari-st`, captured from live renders at 1440px. Values are computed, after every stylesheet layer (later sheets override earlier ones). Applications with identical resolved tokens are grouped. Tokens defined on descendant elements rather than `body` are not listed.
 
 ### Pulse · The Daily · Archive · Design System
 
@@ -231,11 +231,14 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 | Design System | `summary` “Desk” | `#bd1818` dashed 2px, offset 2px |
 | Design System | `summary` “File” | `#bd1818` dashed 2px, offset 2px |
 
-### Hover (first `#app button`)
+### Hover (first visible `#app button`)
 
 | App | Control | Rest | Hover |
 |---|---|---|---|
-| — | — | No computed change on the probed control in any application. | — |
+| Pulse | `button.desktop-icon` “PULSE.PRG” | bg `transparent`, text `#111111` | bg `#111111`, text `#ffffff` |
+| The Daily | `button.desktop-icon` “DAILY.PRG” | bg `transparent`, text `#111111` | bg `#111111`, text `#ffffff` |
+| Archive | `button.desktop-icon` “ARCHIVE.PRG” | bg `transparent`, text `#111111` | bg `#111111`, text `#ffffff` |
+| Design System | `button.desktop-icon` “SYSTEM.PRG” | bg `transparent`, text `#111111` | bg `#111111`, text `#ffffff` |
 
 ### Pressed (`[aria-pressed=true]`)
 

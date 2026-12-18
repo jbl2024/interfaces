@@ -15,7 +15,7 @@ A contemporary software interpretation. A gentle interface can still be explicit
 
 ## Design tokens
 
-Resolved custom properties on `body.soft-ui`, captured from live renders at 1440px. Values are computed, after every stylesheet layer (later sheets override earlier ones). Applications with identical resolved tokens are grouped.
+Resolved custom properties on `body.soft-ui`, captured from live renders at 1440px. Values are computed, after every stylesheet layer (later sheets override earlier ones). Applications with identical resolved tokens are grouped. Tokens defined on descendant elements rather than `body` are not listed.
 
 ### Pulse · The Daily · Archive · Design System
 
@@ -212,13 +212,13 @@ All twelve categories were probed on `showroom/system-soft-ui.html` at 1440px (c
 
 | Category | Control | Resolved specification |
 |---|---|---|
-| Actions | `Action button` | Nunito Sans 16px · #3b453c on #f8f6ed · border 1px solid #a5af9c · radius 12px · padding 7.5px 10.5px · shadow #4d5942 0px 2px 4px 0px |
-| Actions | `Disabled button` | Nunito Sans 16px · #3b453c on #f8f6ed · border 1px solid #a5af9c · radius 12px · padding 7.5px 10.5px · shadow #4d5942 0px 2px 4px 0px · opacity 0.55 |
+| Actions | `Action button` | Nunito Sans 16px · #3b453c on #f8f6ed · border 1px solid #a5af9c · radius 12px · padding 7.5px 10.5px · shadow rgba(77, 89, 66, 0.133) 0px 2px 4px 0px |
+| Actions | `Disabled button` | Nunito Sans 16px · #3b453c on #f8f6ed · border 1px solid #a5af9c · radius 12px · padding 7.5px 10.5px · shadow rgba(77, 89, 66, 0.133) 0px 2px 4px 0px · opacity 0.55 |
 | Form validation | `Text input` | Nunito Sans 16px · #3b453c on #f8f6ed · border 1px solid #a5af9c · padding 7.5px 10.5px |
 | Selection | `Select` | Nunito Sans 16px · #3b453c on #f8f6ed · border 1px solid #a5af9c · padding 7.5px 10.5px |
 | Binary state | `Checkbox` | Nunito Sans 16px · #3b453c on #f8f6ed · accent-color #526c54 |
-| Navigation | `Nav button` | Nunito Sans 16px · #ffffff on #526c54 · border 1px solid #526c54 · radius 12px · padding 7.5px 10.5px · shadow #4d5942 0px 2px 4px 0px |
-| Navigation | `Pressed nav button` | Nunito Sans 16px · #ffffff on #526c54 · border 1px solid #526c54 · radius 12px · padding 7.5px 10.5px · shadow #4d5942 0px 2px 4px 0px |
+| Navigation | `Nav button` | Nunito Sans 16px · #ffffff on #526c54 · border 1px solid #526c54 · radius 12px · padding 7.5px 10.5px · shadow rgba(77, 89, 66, 0.133) 0px 2px 4px 0px |
+| Navigation | `Pressed nav button` | Nunito Sans 16px · #ffffff on #526c54 · border 1px solid #526c54 · radius 12px · padding 7.5px 10.5px · shadow rgba(77, 89, 66, 0.133) 0px 2px 4px 0px |
 | Data table | `Table` | Nunito Sans 13.5px · #3b453c |
 | Data table | `Header cell` | Nunito Sans 13.5px/700 · #3b453c · border bottom 1px solid #a5af9c · padding 10px 6px |
 | Data table | `Body cell` | Nunito Sans 13.5px · #3b453c · border bottom 1px solid #a5af9c · padding 10px 6px |
@@ -249,7 +249,7 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 | Design System | `a` “01 Actions” | `#902f20` solid 3px, offset 4px |
 | Design System | `a` “02 Form validation” | `#902f20` solid 3px, offset 4px |
 
-### Hover (first `#app button`)
+### Hover (first visible `#app button`)
 
 | App | Control | Rest | Hover |
 |---|---|---|---|

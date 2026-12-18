@@ -15,7 +15,7 @@ On a Braun calculator, the eye goes to the display and the fingers go to the key
 
 ## Design tokens
 
-Resolved custom properties on `body.braun`, captured from live renders at 1440px. Values are computed, after every stylesheet layer (later sheets override earlier ones). Applications with identical resolved tokens are grouped.
+Resolved custom properties on `body.braun`, captured from live renders at 1440px. Values are computed, after every stylesheet layer (later sheets override earlier ones). Applications with identical resolved tokens are grouped. Tokens defined on descendant elements rather than `body` are not listed.
 
 ### Pulse · The Daily · Archive · Design System
 
@@ -222,13 +222,13 @@ All twelve categories were probed on `showroom/system-braun.html` at 1440px (com
 
 | Category | Control | Resolved specification |
 |---|---|---|
-| Actions | `Action button` | Helvetica Neue 12px · #252722 · border 1px solid #9a9f95 · radius 22px · padding 10px 17px · shadow #444444 0px 2px 2px 0px, #ffffff 0px 1px 0px 0px inset |
-| Actions | `Disabled button` | Helvetica Neue 12px · #252722 · border 1px solid #9a9f95 · radius 22px · padding 10px 17px · shadow #444444 0px 2px 2px 0px, #ffffff 0px 1px 0px 0px inset · opacity 0.55 |
-| Form validation | `Text input` | Helvetica Neue 12px · #252722 on #f5f5ee · border 1px solid #969c90 · radius 3px · padding 9px 10px · shadow #343a31 0px 1px 3px 0px inset |
-| Selection | `Select` | Helvetica Neue 12px · #252722 on #f5f5ee · border 1px solid #969c90 · radius 3px · padding 9px 10px · shadow #343a31 0px 1px 3px 0px inset |
+| Actions | `Action button` | Helvetica Neue 12px · #252722 · border 1px solid #9a9f95 · radius 22px · padding 10px 17px · shadow rgba(68, 68, 68, 0.267) 0px 2px 2px 0px, #ffffff 0px 1px 0px 0px inset |
+| Actions | `Disabled button` | Helvetica Neue 12px · #252722 · border 1px solid #9a9f95 · radius 22px · padding 10px 17px · shadow rgba(68, 68, 68, 0.267) 0px 2px 2px 0px, #ffffff 0px 1px 0px 0px inset · opacity 0.55 |
+| Form validation | `Text input` | Helvetica Neue 12px · #252722 on #f5f5ee · border 1px solid #969c90 · radius 3px · padding 9px 10px · shadow rgba(52, 58, 49, 0.133) 0px 1px 3px 0px inset |
+| Selection | `Select` | Helvetica Neue 12px · #252722 on #f5f5ee · border 1px solid #969c90 · radius 3px · padding 9px 10px · shadow rgba(52, 58, 49, 0.133) 0px 1px 3px 0px inset |
 | Binary state | `Checkbox` | Helvetica Neue 12px · #252722 on #f1f1eb · accent-color #ce4d20 |
-| Navigation | `Nav button` | Helvetica Neue 12px · #ffffff · border 1px solid #30352f · radius 22px · padding 10px 17px · shadow #111111 0px 1px 2px 0px inset |
-| Navigation | `Pressed nav button` | Helvetica Neue 12px · #ffffff · border 1px solid #30352f · radius 22px · padding 10px 17px · shadow #111111 0px 1px 2px 0px inset |
+| Navigation | `Nav button` | Helvetica Neue 12px · #ffffff · border 1px solid #30352f · radius 22px · padding 10px 17px · shadow rgba(17, 17, 17, 0.467) 0px 1px 2px 0px inset |
+| Navigation | `Pressed nav button` | Helvetica Neue 12px · #ffffff · border 1px solid #30352f · radius 22px · padding 10px 17px · shadow rgba(17, 17, 17, 0.467) 0px 1px 2px 0px inset |
 | Data table | `Table` | Helvetica Neue 13px · #252722 |
 | Data table | `Header cell` | Helvetica Neue 13px/700 · #252722 · border bottom 1px solid #b8bab1 · padding 10px 6px |
 | Data table | `Body cell` | Helvetica Neue 13px · #252722 · border bottom 1px solid #b8bab1 · padding 10px 6px |
@@ -240,7 +240,7 @@ All twelve categories were probed on `showroom/system-braun.html` at 1440px (com
 | Status indicators | `Status indicator` | Helvetica Neue 11.7px · #252722 |
 | Disclosure | `Disclosure` | Helvetica Neue 15px · #252722 · border bottom 1px solid #b8bab1 · padding 12px 0px |
 | Disclosure | `Summary` | Helvetica Neue 15px · #252722 |
-| Search | `Search input` | Helvetica Neue 12px · #252722 on #f5f5ee · border 1px solid #969c90 · radius 3px · padding 9px 10px · shadow #343a31 0px 1px 3px 0px inset |
+| Search | `Search input` | Helvetica Neue 12px · #252722 on #f5f5ee · border 1px solid #969c90 · radius 3px · padding 9px 10px · shadow rgba(52, 58, 49, 0.133) 0px 1px 3px 0px inset |
 
 ## States and feedback
 
@@ -259,7 +259,7 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 | Design System | `a` “01 Actions” | `#185579` solid 2px, offset 5px |
 | Design System | `a` “02 Form validation” | `#185579` solid 2px, offset 5px |
 
-### Hover (first `#app button`)
+### Hover (first visible `#app button`)
 
 | App | Control | Rest | Hover |
 |---|---|---|---|

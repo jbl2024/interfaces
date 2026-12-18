@@ -15,7 +15,7 @@ A chrome rim encloses a teal appliance with an analogue weather dial and a row o
 
 ## Design tokens
 
-Resolved custom properties on `body.atompunk`, captured from live renders at 1440px. Values are computed, after every stylesheet layer (later sheets override earlier ones). Applications with identical resolved tokens are grouped.
+Resolved custom properties on `body.atompunk`, captured from live renders at 1440px. Values are computed, after every stylesheet layer (later sheets override earlier ones). Applications with identical resolved tokens are grouped. Tokens defined on descendant elements rather than `body` are not listed.
 
 ### Pulse
 
@@ -227,25 +227,25 @@ All twelve categories were probed on `showroom/system-atompunk.html` at 1440px (
 
 | Category | Control | Resolved specification |
 |---|---|---|
-| Actions | `Action button` | Arial Narrow 15px/700 · #233d3a · border 1px solid #6f7868 · radius 6px · padding 8px 13px · shadow #fffcea 0px 1px 1px 0px inset, #807d69 0px 3px 0px 0px, #30453c 0px 4px 4px 0px |
+| Actions | `Action button` | Arial Narrow 15px/700 · #233d3a · border 1px solid #6f7868 · radius 6px · padding 8px 13px · shadow #fffcea 0px 1px 1px 0px inset, #807d69 0px 3px 0px 0px, rgba(48, 69, 60, 0.267) 0px 4px 4px 0px |
 | Actions | `Disabled button` | Arial Narrow 15px/700 · #233d3a · border 1px solid #6f7868 · radius 6px · padding 8px 13px · opacity 0.55 |
-| Form validation | `Text input` | Arial Narrow 15px · #233d3a on #faf0d3 · border 2px solid #657a6c · radius 4px · padding 7.5px 10.5px · shadow #3d5143 0px 2px 4px 0px inset |
-| Selection | `Select` | Arial Narrow 15px · #233d3a on #faf0d3 · border 2px solid #657a6c · radius 4px · padding 7.5px 10.5px · shadow #3d5143 0px 2px 4px 0px inset |
+| Form validation | `Text input` | Arial Narrow 15px · #233d3a on #faf0d3 · border 2px solid #657a6c · radius 4px · padding 7.5px 10.5px · shadow rgba(61, 81, 67, 0.17) 0px 2px 4px 0px inset |
+| Selection | `Select` | Arial Narrow 15px · #233d3a on #faf0d3 · border 2px solid #657a6c · radius 4px · padding 7.5px 10.5px · shadow rgba(61, 81, 67, 0.17) 0px 2px 4px 0px inset |
 | Binary state | `Checkbox` | Arial Narrow 15px · #233d3a on #faf0d3 · accent-color #a13c28 |
-| Navigation | `Nav button` | Arial Narrow 15px/700 · #fff4d4 · border 1px solid #a13c28 · radius 6px · padding 8px 13px · shadow #5e291e 0px 2px 4px 0px inset, #704333 0px 1px 0px 0px |
-| Navigation | `Pressed nav button` | Arial Narrow 15px/700 · #fff4d4 · border 1px solid #a13c28 · radius 6px · padding 8px 13px · shadow #5e291e 0px 2px 4px 0px inset, #704333 0px 1px 0px 0px |
+| Navigation | `Nav button` | Arial Narrow 15px/700 · #fff4d4 · border 1px solid #a13c28 · radius 6px · padding 8px 13px · shadow rgba(94, 41, 30, 0.533) 0px 2px 4px 0px inset, #704333 0px 1px 0px 0px |
+| Navigation | `Pressed nav button` | Arial Narrow 15px/700 · #fff4d4 · border 1px solid #a13c28 · radius 6px · padding 8px 13px · shadow rgba(94, 41, 30, 0.533) 0px 2px 4px 0px inset, #704333 0px 1px 0px 0px |
 | Data table | `Table` | Arial Narrow 15px · #233d3a |
 | Data table | `Header cell` | Arial Narrow 15px/700 · #233d3a · border bottom 1px solid #8a9680 · padding 7.5px |
 | Data table | `Body cell` | Arial Narrow 15px · #233d3a · border bottom 1px solid #8a9680 · padding 7.5px |
 | Notification | `Alert panel` | Arial Narrow 15px · #233d3a · border 1px solid #8a9680 · padding 15px |
 | Modal dialog | `Dialog (opened)` | Arial Narrow 15px · #233d3a on #f1e5c7 · border 7px double #657a6c · radius 10px · padding 28px |
 | Progress | `Progress bar` | Arial Narrow 15px · #233d3a · accent-color #a13c28 |
-| Progress | `Range input` | Arial Narrow 15px · #233d3a on #faf0d3 · border 2px solid #657a6c · radius 4px · shadow #3d5143 0px 2px 4px 0px inset · accent-color #a13c28 |
+| Progress | `Range input` | Arial Narrow 15px · #233d3a on #faf0d3 · border 2px solid #657a6c · radius 4px · shadow rgba(61, 81, 67, 0.17) 0px 2px 4px 0px inset · accent-color #a13c28 |
 | Status indicators | `Badge` | Arial Narrow 15px · #fff4d4 on #233d3a · border 1px solid #233d3a · padding 4.5px 9px |
 | Status indicators | `Status indicator` | Arial Narrow 11.7px · #233d3a |
 | Disclosure | `Disclosure` | Arial Narrow 15px · #233d3a · border bottom 1px solid #8a9680 · padding 12px 0px |
 | Disclosure | `Summary` | Arial Narrow 15px · #233d3a |
-| Search | `Search input` | Arial Narrow 15px · #233d3a on #faf0d3 · border 2px solid #657a6c · radius 4px · padding 7.5px 10.5px · shadow #3d5143 0px 2px 4px 0px inset |
+| Search | `Search input` | Arial Narrow 15px · #233d3a on #faf0d3 · border 2px solid #657a6c · radius 4px · padding 7.5px 10.5px · shadow rgba(61, 81, 67, 0.17) 0px 2px 4px 0px inset |
 
 ## States and feedback
 
@@ -262,7 +262,7 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 | Design System | `button` “Continue” | `#183f83` solid 3px, offset 4px |
 | Design System | `input` “” | `#183f83` solid 3px, offset 4px |
 
-### Hover (first `#app button`)
+### Hover (first visible `#app button`)
 
 | App | Control | Rest | Hover |
 |---|---|---|---|

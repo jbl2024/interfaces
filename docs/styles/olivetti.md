@@ -15,7 +15,7 @@ A contemporary software interpretation. The office machine has a human scale. An
 
 ## Design tokens
 
-Resolved custom properties on `body.olivetti`, captured from live renders at 1440px. Values are computed, after every stylesheet layer (later sheets override earlier ones). Applications with identical resolved tokens are grouped.
+Resolved custom properties on `body.olivetti`, captured from live renders at 1440px. Values are computed, after every stylesheet layer (later sheets override earlier ones). Applications with identical resolved tokens are grouped. Tokens defined on descendant elements rather than `body` are not listed.
 
 ### Pulse · The Daily · Archive · Design System
 
@@ -158,7 +158,7 @@ Container geometry below is computed from live renders at 1440, 768, 390px. Grid
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
 | `.wrap` | padding 38px 28px 30px | padding 24px 18px | padding 15px 10px 20px |
-| `.mast` | flex · padding 0px 0px 22px · bottom 1px solid #95682f | flex · padding 0px 0px 22px · bottom 1px solid #95682f | flex · padding 0px 0px 17px · bottom 1px solid #95682f |
+| `.mast` | flex · padding 0px 0px 22px · bottom 1px solid rgba(149, 104, 47, 0.4) | flex · padding 0px 0px 22px · bottom 1px solid rgba(149, 104, 47, 0.4) | flex · padding 0px 0px 17px · bottom 1px solid rgba(149, 104, 47, 0.4) |
 | `.weather` | padding 27px 0px 24px | padding 27px 0px 24px | padding 21px 0px |
 | `.chart` | block flow | block flow | block flow |
 
@@ -169,7 +169,7 @@ No horizontal overflow at any captured width (document width tracks the viewport
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
 | `.wrap` | padding 38px 28px 30px | padding 24px 18px | padding 15px 10px 20px |
-| `.mast` | flex · padding 0px 0px 22px · bottom 1px solid #95682f | flex · padding 0px 0px 22px · bottom 1px solid #95682f | flex · padding 0px 0px 17px · bottom 1px solid #95682f |
+| `.mast` | flex · padding 0px 0px 22px · bottom 1px solid rgba(149, 104, 47, 0.4) | flex · padding 0px 0px 22px · bottom 1px solid rgba(149, 104, 47, 0.4) | flex · padding 0px 0px 17px · bottom 1px solid rgba(149, 104, 47, 0.4) |
 | `.filter` | block flow | block flow | flex |
 | `.actions` | flex | flex | flex |
 
@@ -180,7 +180,7 @@ No horizontal overflow at any captured width (document width tracks the viewport
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
 | `.wrap` | padding 38px 28px 30px | padding 24px 18px | padding 15px 10px 20px |
-| `.mast` | flex · padding 0px 0px 22px · bottom 1px solid #95682f | flex · padding 0px 0px 22px · bottom 1px solid #95682f | flex · padding 0px 0px 17px · bottom 1px solid #95682f |
+| `.mast` | flex · padding 0px 0px 22px · bottom 1px solid rgba(149, 104, 47, 0.4) | flex · padding 0px 0px 22px · bottom 1px solid rgba(149, 104, 47, 0.4) | flex · padding 0px 0px 17px · bottom 1px solid rgba(149, 104, 47, 0.4) |
 | `.data-row` | flex · padding 19px 0px · bottom 1px solid #c9bdab | flex · padding 19px 0px · bottom 1px solid #c9bdab | flex · padding 19px 0px · bottom 1px solid #c9bdab |
 | `.filter` | block flow | block flow | flex |
 | `.actions` | flex | flex | flex |
@@ -192,7 +192,7 @@ No horizontal overflow at any captured width (document width tracks the viewport
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
 | `.wrap` | padding 38px 28px 30px | padding 24px 18px | padding 15px 10px 20px |
-| `.mast` | flex · padding 0px 0px 22px · bottom 1px solid #95682f | flex · padding 0px 0px 22px · bottom 1px solid #95682f | flex · padding 0px 0px 17px · bottom 1px solid #95682f |
+| `.mast` | flex · padding 0px 0px 22px · bottom 1px solid rgba(149, 104, 47, 0.4) | flex · padding 0px 0px 22px · bottom 1px solid rgba(149, 104, 47, 0.4) | flex · padding 0px 0px 17px · bottom 1px solid rgba(149, 104, 47, 0.4) |
 | `.panel` | block flow | block flow | block flow |
 | `.component-demo` | padding 0px 0px 24px · bottom 1px dashed #aa9b85 | padding 0px 0px 24px · bottom 1px dashed #aa9b85 | padding 0px 0px 24px · bottom 1px dashed #aa9b85 |
 | `.actions` | flex | flex | flex |
@@ -205,13 +205,13 @@ All twelve categories were probed on `showroom/system-olivetti.html` at 1440px (
 
 | Category | Control | Resolved specification |
 |---|---|---|
-| Actions | `Action button` | Avenir Next 12px · #30291f · border 1px solid #a57134 · radius 25px · padding 10px 15px · shadow #99602b 0px 2px 1px 0px, #ffe2ad 0px 1px 2px 0px inset |
-| Actions | `Disabled button` | Avenir Next 12px · #30291f · border 1px solid #a57134 · radius 25px · padding 10px 15px · shadow #99602b 0px 2px 1px 0px, #ffe2ad 0px 1px 2px 0px inset · opacity 0.55 |
-| Form validation | `Text input` | Avenir Next 13px · #30291f on #f8e6c6 · border 1px solid #a57134 · radius 6px · padding 9px 10px · shadow #835725 0px 2px 3px 0px inset |
-| Selection | `Select` | Avenir Next 13px · #30291f on #f8e6c6 · border 1px solid #a57134 · radius 6px · padding 9px 10px · shadow #835725 0px 2px 3px 0px inset |
+| Actions | `Action button` | Avenir Next 12px · #30291f · border 1px solid #a57134 · radius 25px · padding 10px 15px · shadow rgba(153, 96, 43, 0.5) 0px 2px 1px 0px, rgba(255, 226, 173, 0.62) 0px 1px 2px 0px inset |
+| Actions | `Disabled button` | Avenir Next 12px · #30291f · border 1px solid #a57134 · radius 25px · padding 10px 15px · shadow rgba(153, 96, 43, 0.5) 0px 2px 1px 0px, rgba(255, 226, 173, 0.62) 0px 1px 2px 0px inset · opacity 0.55 |
+| Form validation | `Text input` | Avenir Next 13px · #30291f on #f8e6c6 · border 1px solid #a57134 · radius 6px · padding 9px 10px · shadow rgba(131, 87, 37, 0.133) 0px 2px 3px 0px inset |
+| Selection | `Select` | Avenir Next 13px · #30291f on #f8e6c6 · border 1px solid #a57134 · radius 6px · padding 9px 10px · shadow rgba(131, 87, 37, 0.133) 0px 2px 3px 0px inset |
 | Binary state | `Checkbox` | Avenir Next 13px · #30291f on #f8f2e4 · accent-color #a63828 |
-| Navigation | `Nav button` | Avenir Next 12px · #fff8e9 · border 1px solid #3e5a4d · radius 25px · padding 10px 15px · shadow #99602b 0px 2px 1px 0px, #ffe2ad 0px 1px 2px 0px inset |
-| Navigation | `Pressed nav button` | Avenir Next 12px · #fff8e9 · border 1px solid #3e5a4d · radius 25px · padding 10px 15px · shadow #99602b 0px 2px 1px 0px, #ffe2ad 0px 1px 2px 0px inset |
+| Navigation | `Nav button` | Avenir Next 12px · #fff8e9 · border 1px solid #3e5a4d · radius 25px · padding 10px 15px · shadow rgba(153, 96, 43, 0.5) 0px 2px 1px 0px, rgba(255, 226, 173, 0.62) 0px 1px 2px 0px inset |
+| Navigation | `Pressed nav button` | Avenir Next 12px · #fff8e9 · border 1px solid #3e5a4d · radius 25px · padding 10px 15px · shadow rgba(153, 96, 43, 0.5) 0px 2px 1px 0px, rgba(255, 226, 173, 0.62) 0px 1px 2px 0px inset |
 | Data table | `Table` | Courier New 12px · #30291f |
 | Data table | `Header cell` | Courier New 12px/700 · #30291f · border bottom 1px solid #c9bdab · padding 8px 4px |
 | Data table | `Body cell` | Courier New 12px · #30291f · border bottom 1px solid #c9bdab · padding 8px 4px |
@@ -223,7 +223,7 @@ All twelve categories were probed on `showroom/system-olivetti.html` at 1440px (
 | Status indicators | `Status indicator` | Avenir Next 11.7px · #30291f |
 | Disclosure | `Disclosure` | Avenir Next 15px · #30291f · border bottom 1px solid #b47a34 · padding 12px 0px |
 | Disclosure | `Summary` | Avenir Next 15px · #30291f |
-| Search | `Search input` | Avenir Next 13px · #30291f on #f8e6c6 · border 1px solid #a57134 · radius 6px · padding 9px 10px · shadow #835725 0px 2px 3px 0px inset |
+| Search | `Search input` | Avenir Next 13px · #30291f on #f8e6c6 · border 1px solid #a57134 · radius 6px · padding 9px 10px · shadow rgba(131, 87, 37, 0.133) 0px 2px 3px 0px inset |
 
 ## States and feedback
 
@@ -242,7 +242,7 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 | Design System | `a` “01Actions” | `#214e75` solid 3px, offset 4px |
 | Design System | `a` “02Form validation” | `#214e75` solid 3px, offset 4px |
 
-### Hover (first `#app button`)
+### Hover (first visible `#app button`)
 
 | App | Control | Rest | Hover |
 |---|---|---|---|

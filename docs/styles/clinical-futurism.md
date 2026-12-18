@@ -15,7 +15,7 @@ A contemporary software interpretation of a light-table terminal: a pale instrum
 
 ## Design tokens
 
-Resolved custom properties on `body.clinical-futurism`, captured from live renders at 1440px. Values are computed, after every stylesheet layer (later sheets override earlier ones). Applications with identical resolved tokens are grouped.
+Resolved custom properties on `body.clinical-futurism`, captured from live renders at 1440px. Values are computed, after every stylesheet layer (later sheets override earlier ones). Applications with identical resolved tokens are grouped. Tokens defined on descendant elements rather than `body` are not listed.
 
 ### Pulse · The Daily · Archive · Design System
 
@@ -248,7 +248,7 @@ All twelve categories were probed on `showroom/system-clinical-futurism.html` at
 | Data table | `Header cell` | SFMono-Regular 11px/700 · #d9f4f8 · border bottom 1px solid #243b44 · padding 6px 4px |
 | Data table | `Body cell` | SFMono-Regular 11px · #d9f4f8 · border bottom 1px solid #243b44 · padding 6px 4px |
 | Notification | `Alert panel` | Avenir Next 14px · #ffd2c5 on #221c1e · border top 1px solid #456a77, bottom 1px solid #456a77, left 3px solid #ff917d, right 1px solid #456a77 · padding 12px |
-| Modal dialog | `Dialog (opened)` | Avenir Next 14px · #d9f4f8 on #071419 · border 1px solid #83d6ea · padding 24px · shadow #000000 0px 12px 40px 0px |
+| Modal dialog | `Dialog (opened)` | Avenir Next 14px · #d9f4f8 on #071419 · border 1px solid #83d6ea · padding 24px · shadow rgba(0, 0, 0, 0.533) 0px 12px 40px 0px |
 | Progress | `Progress bar` | SFMono-Regular 11px · #a6d8e6 · accent-color #83d6ea |
 | Progress | `Range input` | SFMono-Regular 11px · #d9f4f8 on #0d222a · border 1px solid #456a77 · accent-color #83d6ea |
 | Status indicators | `Badge` | SFMono-Regular 10px · #a6d8e6 on #0d222a · border 1px solid #456a77 · padding 4px 8px |
@@ -274,7 +274,7 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 | Design System | `a` “01Actions” | `#ffffff` solid 2px, offset 3px |
 | Design System | `a` “02Form validation” | `#ffffff` solid 2px, offset 3px |
 
-### Hover (first `#app button`)
+### Hover (first visible `#app button`)
 
 | App | Control | Rest | Hover |
 |---|---|---|---|

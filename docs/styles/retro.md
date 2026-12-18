@@ -15,7 +15,7 @@ An original Interfaces interpretation of French domestic télématique: a warm t
 
 ## Design tokens
 
-Resolved custom properties on `body.retro`, captured from live renders at 1440px. Values are computed, after every stylesheet layer (later sheets override earlier ones). Applications with identical resolved tokens are grouped.
+Resolved custom properties on `body.retro`, captured from live renders at 1440px. Values are computed, after every stylesheet layer (later sheets override earlier ones). Applications with identical resolved tokens are grouped. Tokens defined on descendant elements rather than `body` are not listed.
 
 ### Pulse · The Daily · Archive · Design System
 
@@ -221,23 +221,23 @@ All twelve categories were probed on `showroom/system-retro.html` at 1440px (com
 |---|---|---|
 | Actions | `Action button` | Helvetica Neue 12px/600 · #302d24 · border 1px solid #827763 · radius 5px · padding 9px 12px · shadow #fff3d6 0px 1px 1px 0px inset, #8e7f64 0px 3px 0px 0px |
 | Actions | `Disabled button` | Helvetica Neue 12px/600 · #302d24 · border 1px solid #827763 · radius 5px · padding 9px 12px · shadow #fff3d6 0px 1px 1px 0px inset, #8e7f64 0px 3px 0px 0px · opacity 0.5 |
-| Form validation | `Text input` | Helvetica Neue 13px · #302d24 on #e9dfc8 · border 1px solid #28271e · radius 3px · padding 9px 10px · shadow #302c25 0px 2px 3px 0px inset |
-| Selection | `Select` | Helvetica Neue 13px · #302d24 on #e9dfc8 · border 1px solid #28271e · radius 3px · padding 9px 10px · shadow #302c25 0px 2px 3px 0px inset |
+| Form validation | `Text input` | Helvetica Neue 13px · #302d24 on #e9dfc8 · border 1px solid #28271e · radius 3px · padding 9px 10px · shadow rgba(48, 44, 37, 0.19) 0px 2px 3px 0px inset |
+| Selection | `Select` | Helvetica Neue 13px · #302d24 on #e9dfc8 · border 1px solid #28271e · radius 3px · padding 9px 10px · shadow rgba(48, 44, 37, 0.19) 0px 2px 3px 0px inset |
 | Binary state | `Checkbox` | Helvetica Neue 13px · #f7c779 on #e9dfc8 · accent-color #f4c078 |
-| Navigation | `Nav button` | Helvetica Neue 12px/600 · #30251a · border 1px solid #9c5729 · radius 5px · padding 9px 12px · shadow #8e4a28 0px 2px 4px 0px inset, #92613a 0px 2px 0px 0px |
-| Navigation | `Pressed nav button` | Helvetica Neue 12px/600 · #30251a · border 1px solid #9c5729 · radius 5px · padding 9px 12px · shadow #8e4a28 0px 2px 4px 0px inset, #92613a 0px 2px 0px 0px |
+| Navigation | `Nav button` | Helvetica Neue 12px/600 · #30251a · border 1px solid #9c5729 · radius 5px · padding 9px 12px · shadow rgba(142, 74, 40, 0.333) 0px 2px 4px 0px inset, #92613a 0px 2px 0px 0px |
+| Navigation | `Pressed nav button` | Helvetica Neue 12px/600 · #30251a · border 1px solid #9c5729 · radius 5px · padding 9px 12px · shadow rgba(142, 74, 40, 0.333) 0px 2px 4px 0px inset, #92613a 0px 2px 0px 0px |
 | Data table | `Table` | Courier New 12px · #f7c779 |
 | Data table | `Header cell` | Courier New 12px/600 · #f7c779 on #3a3122 · border bottom 1px solid #80683f · padding 4px |
 | Data table | `Body cell` | Courier New 12px · #f7c779 · border bottom 1px solid #80683f · padding 4px |
 | Notification | `Alert panel` | Courier New 14px · #f7c779 · border 1px solid #977b4c · padding 14px |
-| Modal dialog | `Dialog (opened)` | Helvetica Neue 14px · #302d24 on #d8cbb1 · border 4px solid #302c25 · radius 8px · padding 25px · shadow #000000 0px 10px 24px 0px |
+| Modal dialog | `Dialog (opened)` | Helvetica Neue 14px · #302d24 on #d8cbb1 · border 4px solid #302c25 · radius 8px · padding 25px · shadow rgba(0, 0, 0, 0.533) 0px 10px 24px 0px |
 | Progress | `Progress bar` | Helvetica Neue 13px · #f7c779 on #31432c · border 1px solid #8f9e79 · accent-color #e29a50 |
 | Progress | `Range input` | Helvetica Neue 13px · #f7c779 on #e9dfc8 · border 1px solid #a7987c · accent-color #f4c078 |
 | Status indicators | `Badge` | Courier New 12px · #f7c779 · border 1px solid #977b4c · padding 5px 8px |
 | Status indicators | `Status indicator` | Courier New 13px · #f7c779 |
 | Disclosure | `Disclosure` | Courier New 12px · #f7c779 · border top 1px dashed #7b8b68 · padding 14px 0px |
 | Disclosure | `Summary` | Courier New 12px · #f7c779 · padding 5px 0px |
-| Search | `Search input` | Helvetica Neue 13px · #302d24 on #e9dfc8 · border 1px solid #28271e · radius 3px · padding 9px 10px · shadow #302c25 0px 2px 3px 0px inset |
+| Search | `Search input` | Helvetica Neue 13px · #302d24 on #e9dfc8 · border 1px solid #28271e · radius 3px · padding 9px 10px · shadow rgba(48, 44, 37, 0.19) 0px 2px 3px 0px inset |
 
 ## States and feedback
 
@@ -256,7 +256,7 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 | Design System | `a` “01Actions” | `#fff1a4` solid 3px, offset 4px |
 | Design System | `a` “02Form validation” | `#fff1a4` solid 3px, offset 4px |
 
-### Hover (first `#app button`)
+### Hover (first visible `#app button`)
 
 | App | Control | Rest | Hover |
 |---|---|---|---|

@@ -15,7 +15,7 @@ On a household thermometer, the small degree sign belongs to the figure beside i
 
 ## Design tokens
 
-Resolved custom properties on `body.japanese-minimalism`, captured from live renders at 1440px. Values are computed, after every stylesheet layer (later sheets override earlier ones). Applications with identical resolved tokens are grouped.
+Resolved custom properties on `body.japanese-minimalism`, captured from live renders at 1440px. Values are computed, after every stylesheet layer (later sheets override earlier ones). Applications with identical resolved tokens are grouped. Tokens defined on descendant elements rather than `body` are not listed.
 
 ### Pulse · The Daily · Archive · Design System
 
@@ -216,7 +216,7 @@ All twelve categories were probed on `showroom/system-japanese-minimalism.html` 
 
 | Category | Control | Resolved specification |
 |---|---|---|
-| Actions | `Action button` | M PLUS 1p 12px/500 · #252722 on #f8f7f3 · border 1px solid #d0d1c9 · padding 7.5px 10.5px |
+| Actions | `Action button` | M PLUS 1p 12px/500 · #252722 on #f8f7f3 · border 1px solid #c5c7bf · padding 7.5px 10.5px |
 | Actions | `Disabled button` | M PLUS 1p 12px/500 · #252722 on #f8f7f3 · border 1px solid #d0d1c9 · padding 7.5px 10.5px · opacity 0.5 |
 | Form validation | `Text input` | M PLUS 1p 14px · #252722 on #f8f7f3 · border 1px solid #d0d1c9 · padding 7.5px 10.5px · accent-color #596d5c |
 | Selection | `Select` | M PLUS 1p 14px · #252722 on #f8f7f3 · border 1px solid #d0d1c9 · padding 7.5px 10.5px |
@@ -253,7 +253,7 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 | Design System | `a.skip` “Skip to content” | `#a2372a` solid 2px, offset 4px |
 | Design System | `a.brand` “Design System” | `#a2372a` solid 2px, offset 4px |
 
-### Hover (first `#app button`)
+### Hover (first visible `#app button`)
 
 | App | Control | Rest | Hover |
 |---|---|---|---|

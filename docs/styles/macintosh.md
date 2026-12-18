@@ -15,7 +15,7 @@ The first Macintosh system typeface had a working name that suited its weight. S
 
 ## Design tokens
 
-Resolved custom properties on `body.macintosh`, captured from live renders at 1440px. Values are computed, after every stylesheet layer (later sheets override earlier ones). Applications with identical resolved tokens are grouped.
+Resolved custom properties on `body.macintosh`, captured from live renders at 1440px. Values are computed, after every stylesheet layer (later sheets override earlier ones). Applications with identical resolved tokens are grouped. Tokens defined on descendant elements rather than `body` are not listed.
 
 ### Pulse · The Daily · Archive · Design System
 
@@ -234,7 +234,7 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 | Design System | `summary.apple` “” | `#000000` dashed 2px, offset 3px |
 | Design System | `summary` “File” | `#000000` dashed 2px, offset 3px |
 
-### Hover (first `#app button`)
+### Hover (first visible `#app button`)
 
 | App | Control | Rest | Hover |
 |---|---|---|---|

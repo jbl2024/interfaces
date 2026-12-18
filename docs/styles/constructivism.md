@@ -15,7 +15,7 @@ Suppose you have to find a poem while an audience waits. In 1923 El Lissitzky ga
 
 ## Design tokens
 
-Resolved custom properties on `body.constructivism`, captured from live renders at 1440px. Values are computed, after every stylesheet layer (later sheets override earlier ones). Applications with identical resolved tokens are grouped.
+Resolved custom properties on `body.constructivism`, captured from live renders at 1440px. Values are computed, after every stylesheet layer (later sheets override earlier ones). Applications with identical resolved tokens are grouped. Tokens defined on descendant elements rather than `body` are not listed.
 
 ### Pulse · The Daily · Archive · Design System
 
@@ -260,7 +260,7 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 | Design System | `a` “01Actions” | `#f8b5a3` dashed 3px, offset 4px |
 | Design System | `a` “02Form validation” | `#f8b5a3` dashed 3px, offset 4px |
 
-### Hover (first `#app button`)
+### Hover (first visible `#app button`)
 
 | App | Control | Rest | Hover |
 |---|---|---|---|

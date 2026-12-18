@@ -15,7 +15,7 @@ Put a sheet of tracing paper over a newspaper. The headline survives longer than
 
 ## Design tokens
 
-Resolved custom properties on `body.glass`, captured from live renders at 1440px. Values are computed, after every stylesheet layer (later sheets override earlier ones). Applications with identical resolved tokens are grouped.
+Resolved custom properties on `body.glass`, captured from live renders at 1440px. Values are computed, after every stylesheet layer (later sheets override earlier ones). Applications with identical resolved tokens are grouped. Tokens defined on descendant elements rather than `body` are not listed.
 
 ### Pulse · The Daily · Archive · Design System
 
@@ -149,9 +149,9 @@ Container geometry below is computed from live renders at 1440, 768, 390px. Grid
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
 | `.wrap` | block flow | block flow | block flow |
-| `.weather` | flex · padding 24px · top 1px solid #ffffff · bottom 1px solid #ffffff | flex · padding 24px · top 1px solid #ffffff · bottom 1px solid #ffffff | flex · padding 18px · top 1px solid #ffffff · bottom 1px solid #ffffff |
-| `.energy` | padding 24px · top 1px solid #ffffff · bottom 1px solid #ffffff | padding 24px · top 1px solid #ffffff · bottom 1px solid #ffffff | padding 18px · top 1px solid #ffffff · bottom 1px solid #ffffff |
-| `.panel` | flex · padding 24px · top 1px solid #ffffff · bottom 1px solid #ffffff | flex · padding 24px · top 1px solid #ffffff · bottom 1px solid #ffffff | flex · padding 18px · top 1px solid #ffffff · bottom 1px solid #ffffff |
+| `.weather` | flex · padding 24px · top 1px solid rgba(255, 255, 255, 0.82) · bottom 1px solid rgba(255, 255, 255, 0.82) | flex · padding 24px · top 1px solid rgba(255, 255, 255, 0.82) · bottom 1px solid rgba(255, 255, 255, 0.82) | flex · padding 18px · top 1px solid rgba(255, 255, 255, 0.82) · bottom 1px solid rgba(255, 255, 255, 0.82) |
+| `.energy` | padding 24px · top 1px solid rgba(255, 255, 255, 0.82) · bottom 1px solid rgba(255, 255, 255, 0.82) | padding 24px · top 1px solid rgba(255, 255, 255, 0.82) · bottom 1px solid rgba(255, 255, 255, 0.82) | padding 18px · top 1px solid rgba(255, 255, 255, 0.82) · bottom 1px solid rgba(255, 255, 255, 0.82) |
+| `.panel` | flex · padding 24px · top 1px solid rgba(255, 255, 255, 0.82) · bottom 1px solid rgba(255, 255, 255, 0.82) | flex · padding 24px · top 1px solid rgba(255, 255, 255, 0.82) · bottom 1px solid rgba(255, 255, 255, 0.82) | flex · padding 18px · top 1px solid rgba(255, 255, 255, 0.82) · bottom 1px solid rgba(255, 255, 255, 0.82) |
 
 No horizontal overflow at any captured width (document width tracks the viewport).
 
@@ -160,9 +160,9 @@ No horizontal overflow at any captured width (document width tracks the viewport
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
 | `.wrap` | block flow | block flow | block flow |
-| `.panel` | padding 24px · top 1px solid #ffffff · bottom 1px solid #ffffff | padding 24px · top 1px solid #ffffff · bottom 1px solid #ffffff | padding 18px · top 1px solid #ffffff · bottom 1px solid #ffffff |
-| `.lead` | padding 24px · top 1px solid #ffffff · bottom 1px solid #ffffff | padding 24px · top 1px solid #ffffff · bottom 1px solid #ffffff | padding 18px · top 1px solid #ffffff · bottom 1px solid #ffffff |
-| `.digest` | padding 24px · top 1px solid #ffffff · bottom 1px solid #ffffff | padding 24px · top 1px solid #ffffff · bottom 1px solid #ffffff | padding 18px · top 1px solid #ffffff · bottom 1px solid #ffffff |
+| `.panel` | padding 24px · top 1px solid rgba(255, 255, 255, 0.82) · bottom 1px solid rgba(255, 255, 255, 0.82) | padding 24px · top 1px solid rgba(255, 255, 255, 0.82) · bottom 1px solid rgba(255, 255, 255, 0.82) | padding 18px · top 1px solid rgba(255, 255, 255, 0.82) · bottom 1px solid rgba(255, 255, 255, 0.82) |
+| `.lead` | padding 24px · top 1px solid rgba(255, 255, 255, 0.82) · bottom 1px solid rgba(255, 255, 255, 0.82) | padding 24px · top 1px solid rgba(255, 255, 255, 0.82) · bottom 1px solid rgba(255, 255, 255, 0.82) | padding 18px · top 1px solid rgba(255, 255, 255, 0.82) · bottom 1px solid rgba(255, 255, 255, 0.82) |
+| `.digest` | padding 24px · top 1px solid rgba(255, 255, 255, 0.82) · bottom 1px solid rgba(255, 255, 255, 0.82) | padding 24px · top 1px solid rgba(255, 255, 255, 0.82) · bottom 1px solid rgba(255, 255, 255, 0.82) | padding 18px · top 1px solid rgba(255, 255, 255, 0.82) · bottom 1px solid rgba(255, 255, 255, 0.82) |
 | `.filter` | flex | flex | flex |
 | `.actions` | flex | flex | flex |
 
@@ -173,7 +173,7 @@ No horizontal overflow at any captured width (document width tracks the viewport
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
 | `.wrap` | block flow | block flow | block flow |
-| `.panel` | padding 24px · top 1px solid #ffffff · bottom 1px solid #ffffff | padding 24px · top 1px solid #ffffff · bottom 1px solid #ffffff | padding 18px · top 1px solid #ffffff · bottom 1px solid #ffffff |
+| `.panel` | padding 24px · top 1px solid rgba(255, 255, 255, 0.82) · bottom 1px solid rgba(255, 255, 255, 0.82) | padding 24px · top 1px solid rgba(255, 255, 255, 0.82) · bottom 1px solid rgba(255, 255, 255, 0.82) | padding 18px · top 1px solid rgba(255, 255, 255, 0.82) · bottom 1px solid rgba(255, 255, 255, 0.82) |
 | `.data-row` | flex | flex | flex |
 | `.filter` | flex | flex | flex |
 | `.actions` | flex | flex | flex |
@@ -185,8 +185,8 @@ No horizontal overflow at any captured width (document width tracks the viewport
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
 | `.wrap` | block flow | block flow | block flow |
-| `.panel` | padding 24px · top 1px solid #ffffff · bottom 1px solid #ffffff | padding 24px · top 1px solid #ffffff · bottom 1px solid #ffffff | padding 18px · top 1px solid #ffffff · bottom 1px solid #ffffff |
-| `.component-demo` | padding 24px · top 1px solid #ffffff · bottom 1px solid #ffffff | padding 24px · top 1px solid #ffffff · bottom 1px solid #ffffff | padding 18px · top 1px solid #ffffff · bottom 1px solid #ffffff |
+| `.panel` | padding 24px · top 1px solid rgba(255, 255, 255, 0.82) · bottom 1px solid rgba(255, 255, 255, 0.82) | padding 24px · top 1px solid rgba(255, 255, 255, 0.82) · bottom 1px solid rgba(255, 255, 255, 0.82) | padding 18px · top 1px solid rgba(255, 255, 255, 0.82) · bottom 1px solid rgba(255, 255, 255, 0.82) |
+| `.component-demo` | padding 24px · top 1px solid rgba(255, 255, 255, 0.82) · bottom 1px solid rgba(255, 255, 255, 0.82) | padding 24px · top 1px solid rgba(255, 255, 255, 0.82) · bottom 1px solid rgba(255, 255, 255, 0.82) | padding 18px · top 1px solid rgba(255, 255, 255, 0.82) · bottom 1px solid rgba(255, 255, 255, 0.82) |
 | `.actions` | flex | flex | flex |
 
 No horizontal overflow at any captured width (document width tracks the viewport).
@@ -197,25 +197,25 @@ All twelve categories were probed on `showroom/system-glass.html` at 1440px (com
 
 | Category | Control | Resolved specification |
 |---|---|---|
-| Actions | `Action button` | Inter 13px/550 · #ffffff on #17566c · border 1px solid #536e84 · radius 10px · padding 8px 13px · accent-color #17566c |
-| Actions | `Disabled button` | Inter 13px/550 · #132f43 on #ffffff · border 1px solid #536e84 · radius 10px · padding 8px 13px · opacity 0.55 · accent-color #17566c |
-| Form validation | `Text input` | Inter 13px/550 · #132f43 on #ffffff · border 1px solid #536e84 · radius 10px · padding 8px 13px · accent-color #17566c |
-| Selection | `Select` | Inter 13px/550 · #132f43 on #ffffff · border 1px solid #536e84 · radius 10px · padding 8px 13px · accent-color #17566c |
+| Actions | `Action button` | Inter 13px/550 · #ffffff on #17566c · border 1px solid rgba(83, 110, 132, 0.4) · radius 10px · padding 8px 13px · accent-color #17566c |
+| Actions | `Disabled button` | Inter 13px/550 · #132f43 on rgba(255, 255, 255, 0.72) · border 1px solid rgba(83, 110, 132, 0.4) · radius 10px · padding 8px 13px · opacity 0.55 · accent-color #17566c |
+| Form validation | `Text input` | Inter 13px/550 · #132f43 on rgba(255, 255, 255, 0.72) · border 1px solid rgba(83, 110, 132, 0.4) · radius 10px · padding 8px 13px · accent-color #17566c |
+| Selection | `Select` | Inter 13px/550 · #132f43 on rgba(255, 255, 255, 0.72) · border 1px solid rgba(83, 110, 132, 0.4) · radius 10px · padding 8px 13px · accent-color #17566c |
 | Binary state | `Checkbox` | Inter 14px · #132f43 on #eef5fa · accent-color #17566c |
-| Navigation | `Nav button` | Inter 13px/550 · #ffffff on #17566c · border 1px solid #536e84 · radius 10px · padding 8px 13px · accent-color #17566c |
-| Navigation | `Pressed nav button` | Inter 13px/550 · #ffffff on #17566c · border 1px solid #536e84 · radius 10px · padding 8px 13px · accent-color #17566c |
+| Navigation | `Nav button` | Inter 13px/550 · #ffffff on #17566c · border 1px solid rgba(83, 110, 132, 0.4) · radius 10px · padding 8px 13px · accent-color #17566c |
+| Navigation | `Pressed nav button` | Inter 13px/550 · #ffffff on #17566c · border 1px solid rgba(83, 110, 132, 0.4) · radius 10px · padding 8px 13px · accent-color #17566c |
 | Data table | `Table` | Inter 13.5px · #132f43 |
 | Data table | `Header cell` | Inter 13.5px/700 · #132f43 · border bottom 1px solid #536e84 · padding 10px 6px |
 | Data table | `Body cell` | Inter 13.5px · #132f43 · border bottom 1px solid #536e84 · padding 10px 6px |
-| Notification | `Alert panel` | Inter 14px · #693f2b on #fff6e8 · border 1px solid #ffffff · radius 12px · padding 14px |
-| Modal dialog | `Dialog (opened)` | Inter 14px · #132f43 on #eef5fa · border 1px solid #ffffff · radius 18px · padding 28px |
+| Notification | `Alert panel` | Inter 14px · #693f2b on #fff6e8 · border 1px solid rgba(255, 255, 255, 0.82) · radius 12px · padding 14px |
+| Modal dialog | `Dialog (opened)` | Inter 14px · #132f43 on #eef5fa · border 1px solid rgba(255, 255, 255, 0.82) · radius 18px · padding 28px |
 | Progress | `Progress bar` | Inter 14px · #132f43 · accent-color #17566c |
 | Progress | `Range input` | Inter 14px · #132f43 on #eef5fa · border 1px solid #536e84 · accent-color #17566c |
-| Status indicators | `Badge` | Inter 14px · #ffffff on #17566c · border 1px solid #ffffff · radius 20px · padding 4px 10px |
+| Status indicators | `Badge` | Inter 14px · #ffffff on #17566c · border 1px solid rgba(255, 255, 255, 0.82) · radius 20px · padding 4px 10px |
 | Status indicators | `Status indicator` | Inter 14px · #132f43 |
 | Disclosure | `Disclosure` | Inter 14px · #132f43 |
 | Disclosure | `Summary` | Inter 14px · #132f43 |
-| Search | `Search input` | Inter 13px/550 · #132f43 on #ffffff · border 1px solid #536e84 · radius 10px · padding 8px 13px · accent-color #17566c |
+| Search | `Search input` | Inter 13px/550 · #132f43 on rgba(255, 255, 255, 0.72) · border 1px solid rgba(83, 110, 132, 0.4) · radius 10px · padding 8px 13px · accent-color #17566c |
 
 ## States and feedback
 
@@ -234,7 +234,7 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 | Design System | `a` “01 Actions” | `#163f5b` solid 3px, offset 3px |
 | Design System | `a` “02 Form validation” | `#163f5b` solid 3px, offset 3px |
 
-### Hover (first `#app button`)
+### Hover (first visible `#app button`)
 
 | App | Control | Rest | Hover |
 |---|---|---|---|

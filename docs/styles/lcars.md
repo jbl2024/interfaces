@@ -15,7 +15,7 @@ A long coloured rail turns the corner of the screen and becomes a row of destina
 
 ## Design tokens
 
-Resolved custom properties on `body.lcars`, captured from live renders at 1440px. Values are computed, after every stylesheet layer (later sheets override earlier ones). Applications with identical resolved tokens are grouped.
+Resolved custom properties on `body.lcars`, captured from live renders at 1440px. Values are computed, after every stylesheet layer (later sheets override earlier ones). Applications with identical resolved tokens are grouped. Tokens defined on descendant elements rather than `body` are not listed.
 
 ### Pulse · The Daily · Archive · Design System
 
@@ -263,7 +263,7 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 | Design System | `a.key` “01Actions” | `#ffffff` solid 3px, offset 3px |
 | Design System | `a.key` “02Form validation” | `#ffffff` solid 3px, offset 3px |
 
-### Hover (first `#app button`)
+### Hover (first visible `#app button`)
 
 | App | Control | Rest | Hover |
 |---|---|---|---|
