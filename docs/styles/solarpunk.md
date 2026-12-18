@@ -5,75 +5,308 @@
 **Specimens:** `showroom/pulse-solarpunk.html` · `showroom/daily-solarpunk.html` · `showroom/archive-solarpunk.html` · `showroom/system-solarpunk.html` (all twelve component categories on one page) · `showroom/component-solarpunk.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.solarpunk`; canonical composition profile `environment` (`assets/study-profiles.js`).
 
+**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py solarpunk`; without Playwright the technical chapters fall back to stylesheet scraping.
+
 ## Overview
 
 Organic forms, ecological themes, natural colours and environmental information.
 
 A contemporary software interpretation of a neighbourhood almanac: cream paper, green serif headings, a leafy seal and an illustrated ecological district.
 
-An ecological metaphor can organise information as a connected local system. Warm reading fields and branching section rules link weather, energy and shared status. The sample values remain fictional and carry no claim of measured sustainability.
-
 ## Design tokens
 
-Canonical overrides: `assets/solarpunk.css`, loaded last by all five specimen entries. The supplied paper, ink, teal, fern, gold, clay, line and system font variables define this edition.
+Resolved custom properties on `body.solarpunk`, captured from live renders at 1440px. Values are computed, after every stylesheet layer (later sheets override earlier ones). Applications with identical resolved tokens are grouped.
+
+### Pulse · The Daily · Archive · Design System
+
+Stylesheet order: `fonts.css` → `specimen.css` → `studies.css` → `refinements.css` → `solarpunk.css`.
 
 | Token | Value | Role |
 |---|---|---|
-| `--paper` | `#f5efd9` | Almanac sheet |
-| `--ink` | `#214d3d` | Text and primary controls |
-| `--teal` | `#44796c` | Consumption readings |
-| `--fern` | `#7e965b` | Illustration foliage |
-| `--gold` | `#e4b85e` | Illustration accents |
-| `--clay` | `#a64e32` | Peak, delayed service and focus |
-| `--line` | `#acb69a` | Fine rules |
+| `--bg` | `#e2e8d3` | Page background |
+| `--fg` | `#214d3d` | Primary text and foreground |
+| `--surface` | `#f5efd9` | Panel / raised surface |
+| `--edge` | `#acb69a` | Borders, rules, separators |
+| `--accent` | `#214d3d` | Accent: selection, primary actions, emphasis |
+| `--on-accent` | `#f5efd9` | Text/icon colour on accent fills |
+| `--focus` | `#a64e32` | Keyboard focus ring colour |
+| `--font` | `'Trebuchet MS',Arial,sans-serif` | Body font stack |
+| `--font-display` | `'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif` | Display / heading font stack |
+| `--clay` | `#a64e32` | Style-specific token |
+| `--fern` | `#7e965b` | Style-specific token |
+| `--gold` | `#e4b85e` | Style-specific token |
+| `--ink` | `#214d3d` | Style-specific token |
+| `--line` | `#acb69a` | Style-specific token |
+| `--paper` | `#f5efd9` | Style-specific token |
+| `--sans` | `'Trebuchet MS',Arial,sans-serif` | Style-specific token |
+| `--serif` | `'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif` | Style-specific token |
+| `--teal` | `#44796c` | Style-specific token |
+
+**Palette:** `#f5efd9`, `#214d3d`, `#44796c`, `#a64e32`
 
 ## Typography
 
+Element rows describe the first matching element inside `#app` at the widest captured viewport; the scale table lists every element whose size changes across viewports.
+
+### Pulse
+
+Body: `15px/21.75px` Trebuchet MS stack, text `#214d3d` on `#e2e8d3`.
+
+| Element | Family | Size | Weight | Line | Tracking | Colour |
+|---|---|---|---|---|---|---|
+| `h1` | Iowan Old Style | 54px | 400 | 51.3px | -3px | #214d3d |
+| `h2` | Iowan Old Style | 48px | 400 | 48.96px | -1.3px | #214d3d |
+| `h3` | Iowan Old Style | 25px | 400 | normal | normal | #a64e32 |
+| `p` | Trebuchet MS | 15px | 400 | 21.75px | normal | #214d3d |
+| `.brand` | Iowan Old Style | 54px | 400 | 51.3px | -3px | #214d3d |
+| `button` | Trebuchet MS | 13px | 700 | 18.85px | normal | #f5efd9 |
+| `table` | Trebuchet MS | 12px | 400 | 17.4px | normal | #214d3d |
+| `th` | Trebuchet MS | 12px | 700 | 17.4px | normal | #214d3d |
+| `td` | Trebuchet MS | 12px | 400 | 17.4px | normal | #214d3d |
+| `.state` | Trebuchet MS | 10px | 700 | normal | 0.6px | #214d3d |
+| `summary` | Trebuchet MS | 12px | 700 | 17.4px | normal | #214d3d |
+| `.footer` | Trebuchet MS | 11px | 400 | 15.95px | normal | #49634a |
+| `.notice` | Trebuchet MS | 12px | 400 | 17.4px | normal | #214d3d |
+| `.reset` | Trebuchet MS | 12px | 700 | 17.4px | normal | #214d3d |
+
+Size changes across viewports:
+
+| Element | 1440px | 768px | 390px |
+|---|---|---|---|
+| `h1` | 54px | 54px | 44px |
+| `h2` | 48px | 29.184px | 31px |
+| `.brand` | 54px | 54px | 44px |
+
+### The Daily
+
+Body: `15px/21.75px` Trebuchet MS stack, text `#214d3d` on `#e2e8d3`.
+
+| Element | Family | Size | Weight | Line | Tracking | Colour |
+|---|---|---|---|---|---|---|
+| `h1` | Iowan Old Style | 48px | 400 | 45.6px | -2px | #214d3d |
+| `h2` | Iowan Old Style | 29px | 400 | 31.9px | -0.7px | #214d3d |
+| `p` | Trebuchet MS | 12px | 400 | normal | normal | #49634a |
+| `.brand` | Iowan Old Style | 48px | 400 | 45.6px | -2px | #214d3d |
+| `button` | Trebuchet MS | 12px | 700 | 15.6px | normal | #214d3d |
+| `input` | Trebuchet MS | 13px | 400 | normal | normal | #214d3d |
+| `select` | Trebuchet MS | 13px | 400 | normal | normal | #214d3d |
+| `label` | Trebuchet MS | 12px | 400 | normal | normal | #214d3d |
+| `.footer` | Trebuchet MS | 11px | 400 | 15.95px | normal | #49634a |
+| `.reset` | Trebuchet MS | 12px | 700 | 15.6px | normal | #214d3d |
+
+Size changes across viewports:
+
+| Element | 1440px | 768px | 390px |
+|---|---|---|---|
+| `h1` | 48px | 34px | 34px |
+| `h2` | 29px | 29px | 26px |
+| `.brand` | 48px | 34px | 34px |
+
+### Archive
+
+Body: `15px/21.75px` Trebuchet MS stack, text `#214d3d` on `#e2e8d3`.
+
+| Element | Family | Size | Weight | Line | Tracking | Colour |
+|---|---|---|---|---|---|---|
+| `h1` | Iowan Old Style | 48px | 400 | 45.6px | -2px | #214d3d |
+| `h2` | Iowan Old Style | 29px | 400 | 31.9px | -0.7px | #214d3d |
+| `p` | Trebuchet MS | 11px | 400 | 16.5px | 0.55px | #57764d |
+| `.brand` | Iowan Old Style | 48px | 400 | 45.6px | -2px | #214d3d |
+| `.kicker` | Trebuchet MS | 11px | 400 | 16.5px | 0.55px | #57764d |
+| `button` | Trebuchet MS | 12px | 700 | 15.6px | normal | #214d3d |
+| `input` | Trebuchet MS | 13px | 400 | normal | normal | #214d3d |
+| `select` | Trebuchet MS | 13px | 400 | normal | normal | #214d3d |
+| `label` | Trebuchet MS | 12px | 400 | normal | normal | #214d3d |
+| `.footer` | Trebuchet MS | 11px | 400 | 15.95px | normal | #49634a |
+| `.notice` | Trebuchet MS | 14px | 400 | 21px | normal | #214d3d |
+| `.reset` | Trebuchet MS | 12px | 700 | 15.6px | normal | #214d3d |
+
+Size changes across viewports:
+
+| Element | 1440px | 768px | 390px |
+|---|---|---|---|
+| `h1` | 48px | 34px | 34px |
+| `h2` | 29px | 29px | 26px |
+| `.brand` | 48px | 34px | 34px |
+
+### Design System
+
+Body: `15px/21.75px` Trebuchet MS stack, text `#214d3d` on `#e2e8d3`.
+
+| Element | Family | Size | Weight | Line | Tracking | Colour |
+|---|---|---|---|---|---|---|
+| `h1` | Iowan Old Style | 48px | 400 | 45.6px | -2px | #214d3d |
+| `h2` | Iowan Old Style | 29px | 400 | 31.9px | -0.7px | #214d3d |
+| `p` | Trebuchet MS | 12px | 400 | 18px | normal | #49634a |
+| `.brand` | Iowan Old Style | 48px | 400 | 45.6px | -2px | #214d3d |
+| `button` | Trebuchet MS | 12px | 700 | 15.6px | normal | #214d3d |
+| `input` | Trebuchet MS | 13px | 400 | normal | normal | #214d3d |
+| `select` | Trebuchet MS | 13px | 400 | normal | normal | #214d3d |
+| `table` | Trebuchet MS | 13px | 400 | 19.5px | normal | #214d3d |
+| `th` | Trebuchet MS | 13px | 700 | 19.5px | normal | #214d3d |
+| `td` | Trebuchet MS | 13px | 400 | 19.5px | normal | #214d3d |
+| `.badge` | Trebuchet MS | 12px | 400 | normal | normal | #214d3d |
+| `.state` | Trebuchet MS | 10px | 400 | 15px | normal | #214d3d |
+| `summary` | Trebuchet MS | 12px | 700 | 17.4px | normal | #214d3d |
+| `label` | Trebuchet MS | 13px | 400 | 19.5px | normal | #214d3d |
+| `.footer` | Trebuchet MS | 11px | 400 | 15.95px | normal | #49634a |
+| `.reset` | Trebuchet MS | 12px | 700 | 15.6px | normal | #214d3d |
+
+Size changes across viewports:
+
+| Element | 1440px | 768px | 390px |
+|---|---|---|---|
+| `h1` | 48px | 34px | 34px |
+| `h2` | 29px | 29px | 27px |
+| `.brand` | 48px | 34px | 34px |
+
 System stacks from the supplied design: Iowan Old Style, Palatino Linotype, Palatino and Georgia for headings; Trebuchet MS and Arial for labels and body. Rendering varies with installed fonts. No fonts are preloaded by these entries or requested externally.
+
+Faces are self-hosted WOFF2 (latin subset) under `assets/fonts/`, declared in `assets/fonts/fonts.css`; licences and provenance are in each family directory and `docs/fonts.md`. No font is fetched from the network at runtime. System stacks resolve to whatever the rendering machine provides.
 
 ## Layout and composition
 
-**Supplied almanac revision (9 December 2026):** `solarpunk-pulse.html` supplies the double paper frame, leafy symbol, illustration, typography and chart treatment. The page has a 1260px maximum width, 900px intermediate breakpoint and 680px stacked layout. Dedicated renderers in `assets/apps.js` preserve independent application compositions. The shared neutral navigation stays outside the paper frame and its texture.
+Composition profile: `environment` (entry `solarpunk` in `assets/study-profiles.js`).
 
-Pulse pairs weather with the arched district scene, then electricity with services. Archive uses a collection and inspection column; The Daily uses an illustrated edition header and lead/digest hierarchy. The reference index leads to twelve numbered studies in a ruled two-column field guide that stacks on mobile. Standalone components use the same frame and controls.
+Container geometry below is computed from live renders at 1440, 768, 390px. Grids report their resolved track sizes; `column` notes a grid-column span.
 
-The original district SVG is extracted unchanged to `assets/solarpunk/district.svg`. Source, hash and supplied-asset licence limitations are recorded in `assets/solarpunk/provenance.json`. Its infrastructure is explicitly imagined. The energy fixture measures fictional consumption only; week mode keeps the canonical twelve illustrative readings, with no inferred generation or environmental impact.
+### Pulse
+
+| Container | 1440px | 768px | 390px |
+|---|---|---|---|
+| `.wrap` | block flow | block flow | block flow |
+| `.mast` | flex · padding 0px 0px 16px · bottom 1px solid #214d3d | flex · padding 0px 0px 16px · bottom 1px solid #214d3d | flex · padding 0px 0px 16px · bottom 1px solid #214d3d |
+| `.identity` | flex | flex | flex |
+| `.weather` | padding 9px 0px 8px | padding 9px 0px 8px | block flow |
+| `.energy` | block flow | block flow | block flow |
+| `.lower` | grid · 2 tracks · gap 30px · padding 17px 0px 0px · top 3px double #214d3d | grid · 2 tracks · gap 22px · padding 17px 0px 0px · top 3px double #214d3d | grid · 1 × 346px · gap 20px · padding 17px 0px 0px · top 3px double #214d3d |
+| `.chart` | block flow | block flow | block flow |
+| `.footer` | flex · padding 12px 0px 0px · top 1px solid #acb69a | flex · padding 12px 0px 0px · top 1px solid #acb69a | flex · padding 12px 0px 0px · top 1px solid #acb69a |
+
+No horizontal overflow at any captured width (document width tracks the viewport).
+
+### The Daily
+
+| Container | 1440px | 768px | 390px |
+|---|---|---|---|
+| `.wrap` | block flow | block flow | block flow |
+| `.mast` | flex · padding 0px 0px 16px · bottom 1px solid #214d3d | flex · padding 0px 0px 16px · bottom 1px solid #214d3d | flex · padding 0px 0px 16px · bottom 1px solid #214d3d |
+| `.identity` | flex | flex | flex |
+| `.footer` | flex · padding 12px 0px 0px · top 1px solid #acb69a | flex · padding 12px 0px 0px · top 1px solid #acb69a | flex · padding 12px 0px 0px · top 1px solid #acb69a |
+| `.filter` | block flow | block flow | flex |
+| `.actions` | flex | flex | flex |
+
+No horizontal overflow at any captured width (document width tracks the viewport).
+
+### Archive
+
+| Container | 1440px | 768px | 390px |
+|---|---|---|---|
+| `.wrap` | block flow | block flow | block flow |
+| `.mast` | flex · padding 0px 0px 16px · bottom 1px solid #214d3d | flex · padding 0px 0px 16px · bottom 1px solid #214d3d | flex · padding 0px 0px 16px · bottom 1px solid #214d3d |
+| `.identity` | flex | flex | flex |
+| `.data-row` | flex · padding 20px 0px · bottom 1px solid #acb69a | flex · padding 20px 0px · bottom 1px solid #acb69a | flex · padding 20px 0px · bottom 1px solid #acb69a |
+| `.footer` | flex · padding 12px 0px 0px · top 1px solid #acb69a | flex · padding 12px 0px 0px · top 1px solid #acb69a | flex · padding 12px 0px 0px · top 1px solid #acb69a |
+| `.filter` | flex | flex | flex |
+| `.actions` | flex | flex | flex |
+
+No horizontal overflow at any captured width (document width tracks the viewport).
+
+### Design System
+
+| Container | 1440px | 768px | 390px |
+|---|---|---|---|
+| `.wrap` | block flow | block flow | block flow |
+| `.mast` | flex · padding 0px 0px 16px · bottom 1px solid #214d3d | flex · padding 0px 0px 16px · bottom 1px solid #214d3d | flex · padding 0px 0px 16px · bottom 1px solid #214d3d |
+| `.identity` | flex | flex | flex |
+| `.panel` | block flow | block flow | block flow |
+| `.footer` | flex · padding 12px 0px 0px · top 1px solid #acb69a | flex · padding 12px 0px 0px · top 1px solid #acb69a | flex · padding 12px 0px 0px · top 1px solid #acb69a |
+| `.component-demo` | padding 24px 0px · bottom 1px solid #acb69a | padding 24px 0px · bottom 1px solid #acb69a | padding 24px 0px · bottom 1px solid #acb69a |
+| `.actions` | flex | flex | flex |
+
+No horizontal overflow at any captured width (document width tracks the viewport).
 
 ## Components
 
-All specimens implement the same twelve component categories (shared markup in `componentHTML`, `assets/apps.js`):
+All twelve categories were probed on `showroom/system-solarpunk.html` at 1440px (computed styles; the dialog study was opened before probing). Verify any component visually on the Design System page.
 
-- **Actions** (`button`)
-- **Form validation** (`input`)
-- **Selection** (`select`)
-- **Binary state** (`toggle`)
-- **Navigation** (`navigation`)
-- **Data table** (`table`)
-- **Notification** (`alert`)
-- **Modal dialog** (`dialog`)
-- **Progress** (`progress`)
-- **Status indicators** (`badge`)
-- **Disclosure** (`accordion`)
-- **Search** (`search`)
-
-- Per-component overrides live in `assets/solarpunk.css` under the `.solarpunk #app` scope.
-- Verify any component visually on the Design System page: `showroom/system-solarpunk.html`.
-
-Use the same native control contracts as the other specimens: labelled inputs, explicit pressed states, a real dialog, observable progress, sortable rows and resettable notices. The composition class `composition-environment` describes a layout vocabulary, not a required DOM template. Canonical overrides are in `assets/solarpunk.css`; application composition is in `assets/apps.js`.
+| Category | Control | Resolved specification |
+|---|---|---|
+| Actions | `Action button` | Trebuchet MS 12px/700 · #214d3d · border 1px solid #214d3d · radius 100px · padding 8px 15px |
+| Actions | `Disabled button` | Trebuchet MS 12px/700 · #214d3d · border 1px solid #214d3d · radius 100px · padding 8px 15px · opacity 0.55 |
+| Form validation | `Text input` | Trebuchet MS 13px · #214d3d on #fcf8e9 · border 1px solid #8da288 · radius 5px · padding 9px 10px |
+| Selection | `Select` | Trebuchet MS 13px · #214d3d on #fcf8e9 · border 1px solid #8da288 · radius 5px · padding 9px 10px |
+| Binary state | `Checkbox` | Trebuchet MS 13px · #214d3d on #f5efd9 · accent-color #214d3d |
+| Navigation | `Nav button` | Trebuchet MS 12px/700 · #f5efd9 on #214d3d · border 1px solid #214d3d · radius 100px · padding 8px 15px |
+| Navigation | `Pressed nav button` | Trebuchet MS 12px/700 · #f5efd9 on #214d3d · border 1px solid #214d3d · radius 100px · padding 8px 15px |
+| Data table | `Table` | Trebuchet MS 13px · #214d3d |
+| Data table | `Header cell` | Trebuchet MS 13px/700 · #214d3d · border bottom 1px solid #acb69a · padding 9px 5px |
+| Data table | `Body cell` | Trebuchet MS 13px · #214d3d · border bottom 1px solid #acb69a · padding 9px 5px |
+| Notification | `Alert panel` | Trebuchet MS 15px · #214d3d |
+| Modal dialog | `Dialog (opened)` | Trebuchet MS 15px · #214d3d on #f5efd9 · border top 4px solid #44796c, bottom 1px solid #8da288, left 1px solid #8da288, right 1px solid #8da288 · radius 0px 30px 0px 0px · padding 25px |
+| Progress | `Progress bar` | Trebuchet MS 13px · #214d3d · accent-color #44796c |
+| Progress | `Range input` | Trebuchet MS 13px · #214d3d on #f5efd9 · border 1px solid #acb69a · accent-color #214d3d |
+| Status indicators | `Badge` | Trebuchet MS 12px · #214d3d on #e4e9d0 · border 1px solid #acb69a · padding 5px 8px |
+| Status indicators | `Status indicator` | Trebuchet MS 10px · #214d3d |
+| Disclosure | `Disclosure` | Trebuchet MS 12px · #214d3d · border top 1px solid #acb69a, bottom 1px solid #acb69a · padding 7px 0px 12px |
+| Disclosure | `Summary` | Trebuchet MS 12px/700 · #214d3d · padding 6px 0px · decoration underline |
+| Search | `Search input` | Trebuchet MS 13px · #214d3d on #fcf8e9 · border 1px solid #8da288 · radius 5px · padding 9px 10px |
 
 ## States and feedback
 
-- Base focus rule: `:focus-visible{outline:3px solid var(--focus);outline-offset:3px}` (`assets/specimen.css`).
+Interaction states below were probed with a real keyboard and pointer at 1440px (Tab focus, hover, pressed and disabled controls).
+
+### Keyboard focus ring
+
+| App | Focus stop | Computed outline |
+|---|---|---|
+| Pulse | `button` “°C” | `#a64e32` solid 3px, offset 4px |
+| Pulse | `button` “°F” | `#a64e32` solid 3px, offset 4px |
+| The Daily | `input` “” | `#a64e32` solid 3px, offset 4px |
+| The Daily | `select` “AllDesignCultureTechnology” | `#a64e32` solid 3px, offset 4px |
+| Archive | `input` “” | `#a64e32` solid 3px, offset 4px |
+| Archive | `select` “AllDesignTechnologyCulture” | `#a64e32` solid 3px, offset 4px |
+| Design System | `a` “01Actions” | `#a64e32` solid 3px, offset 4px |
+| Design System | `a` “02Form validation” | `#a64e32` solid 3px, offset 4px |
+
+### Hover (first `#app button`)
+
+| App | Control | Rest | Hover |
+|---|---|---|---|
+| — | — | No computed change on the probed control in any application. | — |
+
+### Pressed (`[aria-pressed=true]`)
+
+| App | Control | Background | Text | Marker |
+|---|---|---|---|---|
+| Pulse | `button` “°C” | `#214d3d` | `#f5efd9` | none |
+| Design System | `button` “Overview” | `#214d3d` | `#f5efd9` | none |
+
+### Disabled controls
+
+| App | Control | Opacity | Text | Cursor |
+|---|---|---|---|---|
+| Design System | `button` “Unavailable” | 0.55 | `#214d3d` | pointer |
+
 - Required states: hover, keyboard focus, active/selected, disabled (not focusable, visibly muted) and error (textual message, never colour alone).
 - Selection/active markers must remain visible without hover and be announced by accessible names or status text.
 
 ## Colour variants (dark/light)
 
-This style defines a **single light colour scheme** (tokens above). No `prefers-color-scheme` switching is implemented in the specimens; do not add a dark/light variant without an explicit project decision. The publication shell around specimens stays monochrome and is not themed per style.
+Computed on `body` at 1440px: `light` colour scheme, background `#e2e8d3` — Pulse · The Daily · Archive · Design System.
+
+This style defines a **single colour scheme** (tokens above). No `prefers-color-scheme` switching is implemented in the specimens; do not add a dark/light variant without an explicit project decision. The publication shell around specimens stays monochrome and is not themed per style.
 
 ## Motion
 
-- No style-specific transitions or animations. The global `@media (prefers-reduced-motion: reduce)` rule disables animation and smooth scrolling; every state change must also be observable through text or a status region, not motion alone.
+Computed motion census at 1440px (elements inside `#app`):
+
+- **Pulse:** 0 of 202 elements transition, 0 animate.
+- **The Daily:** 0 of 65 elements transition, 0 animate.
+- **Archive:** 0 of 90 elements transition, 0 animate.
+- **Design System:** 0 of 174 elements transition, 0 animate.
+
+The global `@media (prefers-reduced-motion: reduce)` rule disables animation and smooth scrolling; every state change must also be observable through text or a status region, not motion alone.
 
 ## Accessibility
 
@@ -81,6 +314,7 @@ This style defines a **single light colour scheme** (tokens above). No `prefers-
 - Every input has a visible label; dynamic changes use a `role="status"` region.
 - Do not claim WCAG conformance: contrast, focus and keyboard behaviour are test requirements, not audited guarantees.
 - Respect reduced motion (see above) and keep touch targets at least 44px where the layout allows.
+- Keyboard focus rings were verified by Tab probe on every application at capture time (see States and feedback).
 
 ## Principles
 
@@ -119,6 +353,7 @@ The illustration needs room to breathe; narrow screens stack the almanac while k
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
+- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 

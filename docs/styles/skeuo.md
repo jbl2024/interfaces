@@ -5,6 +5,8 @@
 **Specimens:** `showroom/pulse-skeuo.html` · `showroom/daily-skeuo.html` · `showroom/archive-skeuo.html` · `showroom/system-skeuo.html` (all twelve component categories on one page) · `showroom/component-skeuo.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.skeuo`; canonical composition profile `base specimen layout` (`assets/study-profiles.js`).
 
+**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py skeuo`; without Playwright the technical chapters fall back to stylesheet scraping.
+
 ## Overview
 
 Digital controls modelled on familiar physical objects and materials.
@@ -13,71 +15,260 @@ A design approach that carries familiar characteristics of physical objects into
 
 ## Design tokens
 
-Single source of truth: the custom-property block `.skeuo` in `assets/specimen.css`. Components must consume these variables, not hardcoded values.
+Resolved custom properties on `body.skeuo`, captured from live renders at 1440px. Values are computed, after every stylesheet layer (later sheets override earlier ones). Applications with identical resolved tokens are grouped.
+
+### Pulse · The Daily · Archive · Design System
+
+Stylesheet order: `fonts.css` → `specimen.css` → `studies.css` → `refinements.css`.
 
 | Token | Value | Role |
 |---|---|---|
-| `--accent` | `#75412d` | Accent: selection, primary actions, emphasis |
 | `--bg` | `#36352f` | Page background |
-| `--edge` | `#8a785d` | Borders, rules, separators |
 | `--fg` | `#302a22` | Primary text and foreground |
+| `--surface` | `#f7efdc` | Panel / raised surface |
+| `--edge` | `#8a785d` | Borders, rules, separators |
+| `--accent` | `#75412d` | Accent: selection, primary actions, emphasis |
+| `--on-accent` | `#fff8e9` | Text/icon colour on accent fills |
 | `--focus` | `#9d321b` | Keyboard focus ring colour |
 | `--font` | `'IBM Plex Sans',Arial,Helvetica,sans-serif` | Body font stack |
 | `--font-display` | `'Lora',Georgia,'Times New Roman',serif` | Display / heading font stack |
-| `--on-accent` | `#fff8e9` | Text/icon colour on accent fills |
-| `--surface` | `#f7efdc` | Panel / raised surface |
 
 **Palette:** `#754a30`, `#302a22`, `#75412d`, `#f7efdc`
 
 ## Typography
 
-- **Body:** `--font` = `'IBM Plex Sans',Arial,Helvetica,sans-serif`
-- **Display/headings:** `--font-display` = `'Lora',Georgia,'Times New Roman',serif`
-- Base sizes: specimen body `15px/1.5`; study display text `1.1rem/1.7` (see `assets/specimen.css` / `assets/studies.css` `body` rules).
-- Faces are self-hosted WOFF2 (latin subset) under `assets/fonts/`, declared in `assets/fonts/fonts.css`; licences and provenance are in each family directory and `docs/fonts.md`. No font is fetched from the network at runtime.
+Element rows describe the first matching element inside `#app` at the widest captured viewport; the scale table lists every element whose size changes across viewports.
+
+### Pulse
+
+Body: `16px/24.8px` IBM Plex Sans stack, text `#302a22` on `#36352f`.
+
+| Element | Family | Size | Weight | Line | Tracking | Colour |
+|---|---|---|---|---|---|---|
+| `h1` | Lora | 52px | 700 | 49.4px | -4.16px | #3b382e |
+| `h2` | IBM Plex Sans | 12px | 700 | 15.6px | 1.92px | #3b382e |
+| `p` | IBM Plex Sans | 10px | 400 | 14.5px | normal | #625b4b |
+| `.metric` | ui-monospace | 25px | 700 | 25px | -2px | #3b382e |
+| `button` | IBM Plex Sans | 14px | 400 | 20.3px | normal | #322b20 |
+
+Size changes across viewports:
+
+| Element | 1440px | 768px | 390px |
+|---|---|---|---|
+| `h1` | 52px | 46px | 43px |
+| `h2` | 12px | 11px | 11px |
+
+### The Daily
+
+Body: `16px/24.8px` IBM Plex Sans stack, text `#302a22` on `#36352f`.
+
+| Element | Family | Size | Weight | Line | Tracking | Colour |
+|---|---|---|---|---|---|---|
+| `h1` | Lora | 52px | 700 | 49.4px | -4.16px | #3b382e |
+| `h2` | IBM Plex Sans | 12px | 700 | 15.6px | 1.92px | #3b382e |
+| `p` | ui-monospace | 10px | 400 | 14px | 0.5px | #625b4b |
+| `.kicker` | IBM Plex Sans | 10.2px | 700 | 14.79px | 0.816px | #302a22 |
+| `button` | IBM Plex Sans | 14px | 400 | 20.3px | normal | #40382a |
+| `input` | IBM Plex Sans | 11.25px | 600 | 16.3125px | normal | #302a22 |
+| `select` | IBM Plex Sans | 11.25px | 600 | normal | normal | #302a22 |
+| `label` | IBM Plex Sans | 11.25px | 600 | 16.3125px | normal | #40382a |
+
+Size changes across viewports:
+
+| Element | 1440px | 768px | 390px |
+|---|---|---|---|
+| `h1` | 52px | 46px | 43px |
+| `h2` | 12px | 11px | 11px |
+
+### Archive
+
+Body: `16px/24.8px` IBM Plex Sans stack, text `#302a22` on `#36352f`.
+
+| Element | Family | Size | Weight | Line | Tracking | Colour |
+|---|---|---|---|---|---|---|
+| `h1` | Lora | 52px | 700 | 49.4px | -4.16px | #3b382e |
+| `h2` | IBM Plex Sans | 12px | 700 | 15.6px | 1.92px | #3b382e |
+| `p` | ui-monospace | 10px | 400 | 14px | 0.5px | #625b4b |
+| `button` | IBM Plex Sans | 14px | 400 | 20.3px | normal | #40382a |
+| `input` | IBM Plex Sans | 11.25px | 600 | 16.3125px | normal | #302a22 |
+| `select` | IBM Plex Sans | 11.25px | 600 | normal | normal | #302a22 |
+| `label` | IBM Plex Sans | 11.25px | 600 | 16.3125px | normal | #40382a |
+| `.notice` | IBM Plex Sans | 12px | 400 | 17.4px | normal | #302a22 |
+
+Size changes across viewports:
+
+| Element | 1440px | 768px | 390px |
+|---|---|---|---|
+| `h1` | 52px | 46px | 43px |
+| `h2` | 12px | 11px | 11px |
+
+### Design System
+
+Body: `16px/24.8px` IBM Plex Sans stack, text `#302a22` on `#36352f`.
+
+| Element | Family | Size | Weight | Line | Tracking | Colour |
+|---|---|---|---|---|---|---|
+| `h1` | Lora | 52px | 700 | 49.4px | -4.16px | #3b382e |
+| `h2` | IBM Plex Sans | 12px | 700 | 15.6px | 1.92px | #3b382e |
+| `p` | ui-monospace | 12px | 400 | normal | normal | #4a4132 |
+| `button` | IBM Plex Sans | 14px | 400 | 20.3px | normal | #40382a |
+| `input` | IBM Plex Sans | 12.75px | 600 | 19.125px | normal | #302a22 |
+| `select` | IBM Plex Sans | 12.75px | 600 | normal | normal | #302a22 |
+| `table` | IBM Plex Sans | 13.5px | 400 | 19.575px | normal | #302a22 |
+| `th` | IBM Plex Sans | 13.5px | 700 | 19.575px | normal | #302a22 |
+| `td` | IBM Plex Sans | 13.5px | 400 | 19.575px | normal | #302a22 |
+| `.badge` | IBM Plex Sans | 11.25px | 400 | 16.3125px | normal | #302a22 |
+| `.state` | IBM Plex Sans | 12px | 400 | 17.4px | normal | #302a22 |
+| `summary` | IBM Plex Sans | 14px | 600 | 20.3px | normal | #302a22 |
+| `label` | IBM Plex Sans | 12.75px | 600 | 19.125px | normal | #302a22 |
+| `.component-number` | monospace | 10.5px | 400 | normal | 1.08px | #302a22 |
+
+Size changes across viewports:
+
+| Element | 1440px | 768px | 390px |
+|---|---|---|---|
+| `h1` | 52px | 46px | 43px |
+
+Faces are self-hosted WOFF2 (latin subset) under `assets/fonts/`, declared in `assets/fonts/fonts.css`; licences and provenance are in each family directory and `docs/fonts.md`. No font is fetched from the network at runtime. System stacks resolve to whatever the rendering machine provides.
 
 ## Layout and composition
 
-- Composition profile: `base specimen layout` — the original six styles use the base specimen layout in `assets/specimen.css`.
-- Base container: `.study .wrap` — `max-width:1180px;padding:clamp(16px,3vw,40px)` (mobile `padding:16px` under 520px).
-- Style-specific container rules: `.skeuo .wrap{max-width:1236px;margin:0 auto;padding:32px 28px 22px;font-size:14px;line-height:1.45}`; `.skeuo .cabinet{max-width:1180px;margin:0 auto;padding:19px 24px 23px;border:1px solid #34231a;border-radius:12px;background:linear-gradient(180deg,#ffffff17,transparent 11%,transparent 84%,#0005),repeating-linear-gradient(91deg,#3a1f0d12 0 2px,transparent 2px 6px,#5d341d10 6px 8px,transparent 8px 15px),repeating-linear-gradient(89deg,transparent 0 34px,#2c160a0d 34px 37px,transparent 37px 73px),linear-gradient(100deg,#754a30,#a97549 24%,#855334 62%,#694129);box-shadow:0 25px 48px #10120e9c,0 4px 8px #0008,inset 0 1px 2px #c28b5470,inset 0 -3px 4px #271a13,inset 2px 0 3px #8f603d66,inset -2px 0 3px #24170e}`
-- Style-specific grids: `.skeuo .masthead{display:grid;grid-template-columns:1fr auto;align-items:center;gap:20px;padding:2px 4px 20px;border-bottom:1px solid #8e856e;box-shadow:0 1px #fff8}`; `.skeuo .instrument-grid{display:grid;grid-template-columns:minmax(0,.87fr) minmax(0,1.13fr);padding-block:26px 23px;gap:0}`; `.skeuo .article-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}`
-- Breakpoints: 520px and 850px media queries in the stylesheets; narrow layouts collapse grids to one column.
+Composition profile: `base specimen layout` — the original six styles use the base specimen layout in `assets/specimen.css`.
+
+Container geometry below is computed from live renders at 1440, 768, 390px. Grids report their resolved track sizes; `column` notes a grid-column span.
+
+### Pulse
+
+| Container | 1440px | 768px | 390px |
+|---|---|---|---|
+| `.wrap` | max 1236px · padding 32px 28px 22px | max 1236px · padding 22px 18px | max 100% · padding 20px 16px |
+| `.identity` | flex | flex | block flow |
+| `.weather` | padding 0px 28px 0px 4px | padding 0px 17px 0px 4px | padding 0px 0px 21px |
+| `.energy` | padding 0px 4px 0px 28px | padding 0px 4px 0px 17px | padding 19px 0px 0px · top 1px solid #a2977b |
+| `.chart` | block flow | block flow | block flow |
+
+No horizontal overflow at any captured width (document width tracks the viewport).
+
+### The Daily
+
+| Container | 1440px | 768px | 390px |
+|---|---|---|---|
+| `.wrap` | max 1236px · padding 32px 28px 22px | max 1236px · padding 22px 18px | max 100% · padding 20px 16px |
+| `.identity` | flex | flex | block flow |
+| `.article-list` | grid · 2 × 480px · gap 26px | grid · 2 × 272px · gap 26px | block flow |
+| `.filter` | flex | flex | flex |
+| `.actions` | flex | flex | flex |
+
+No horizontal overflow at any captured width (document width tracks the viewport).
+
+### Archive
+
+| Container | 1440px | 768px | 390px |
+|---|---|---|---|
+| `.wrap` | max 1236px · padding 32px 28px 22px | max 1236px · padding 22px 18px | max 100% · padding 20px 16px |
+| `.identity` | flex | flex | block flow |
+| `.archive-layout` | grid · 2 tracks · gap 22px | grid · 1 × 648px · gap 22px | grid · 1 × 298px · gap 22px |
+| `.data-row` | grid · 2 tracks · gap 16px · padding 12px 12px 11px · top 1px solid #bba78b · bottom 1px solid #bba78b | grid · 2 tracks · gap 16px · padding 12px 12px 11px · top 1px solid #bba78b · bottom 1px solid #bba78b | grid · 1 × 222px · gap 16px · padding 22px 12px · top 1px solid #bba78b · bottom 1px solid #bba78b |
+| `.filter` | flex | flex | flex |
+| `.actions` | flex | flex | flex |
+
+No horizontal overflow at any captured width (document width tracks the viewport).
+
+### Design System
+
+| Container | 1440px | 768px | 390px |
+|---|---|---|---|
+| `.wrap` | max 1236px · padding 32px 28px 22px | max 1236px · padding 22px 18px | max 100% · padding 20px 16px |
+| `.identity` | flex | flex | block flow |
+| `.panel` | padding 16px · top 1px solid #594735 · bottom 1px solid #594735 | padding 16px · top 1px solid #594735 · bottom 1px solid #594735 | padding 16px · top 1px solid #594735 · bottom 1px solid #594735 |
+| `.system-grid` | grid · 3 tracks · gap 20px | grid · 2 × 312px · gap 24px | grid · 1 × 298px · gap 12px |
+| `.component-demo` | padding 16px · top 1px solid #594735 · bottom 1px solid #594735 | padding 16px 22px · top 1px solid #594735 · bottom 1px solid #594735 | padding 12px · top 1px solid #594735 · bottom 1px solid #594735 |
+| `.reference-index` | flex · padding 14px 0px · bottom 1px solid #8a785d | flex · padding 14px 0px · bottom 1px solid #8a785d | grid · 2 × 141px · gap 16px · padding 16px 0px · bottom 1px solid #8a785d |
+| `.actions` | flex | flex | flex |
+
+No horizontal overflow at any captured width (document width tracks the viewport).
 
 ## Components
 
-All specimens implement the same twelve component categories (shared markup in `componentHTML`, `assets/apps.js`):
+All twelve categories were probed on `showroom/system-skeuo.html` at 1440px (computed styles; the dialog study was opened before probing). Verify any component visually on the Design System page.
 
-- **Actions** (`button`)
-- **Form validation** (`input`)
-- **Selection** (`select`)
-- **Binary state** (`toggle`)
-- **Navigation** (`navigation`)
-- **Data table** (`table`)
-- **Notification** (`alert`)
-- **Modal dialog** (`dialog`)
-- **Progress** (`progress`)
-- **Status indicators** (`badge`)
-- **Disclosure** (`accordion`)
-- **Search** (`search`)
-
-- Per-component styling lives in `assets/specimen.css` / `assets/studies.css` under the `.skeuo` scope.
-- Verify any component visually on the Design System page: `showroom/system-skeuo.html`.
-
+| Category | Control | Resolved specification |
+|---|---|---|
+| Actions | `Action button` | IBM Plex Sans 14px · #40382a · border top 1px solid #f5e8c8, bottom 1px solid #8e8063, left 1px solid #8e8063, right 1px solid #8e8063 · radius 3px · padding 6.75px 12px · shadow #817154 0px 3px 0px 0px, #453820 0px 4px 3px 0px, #ffffff 0px 0px 0px 1px inset |
+| Actions | `Disabled button` | IBM Plex Sans 14px · #40382a · border top 1px solid #f5e8c8, bottom 1px solid #8e8063, left 1px solid #8e8063, right 1px solid #8e8063 · radius 3px · padding 6.75px 12px · shadow #ffffff 0px 1px 0px 0px inset · opacity 0.55 |
+| Form validation | `Text input` | IBM Plex Sans 12.75px/600 · #302a22 on #fffcf1 · border 1px solid #8a785d · radius 3px · padding 7.5px 10.5px · shadow #56432e 0px 2px 4px 0px inset, #ffffff 0px 1px 0px 0px |
+| Selection | `Select` | IBM Plex Sans 12.75px/600 · #302a22 on #fffcf1 · border 1px solid #8a785d · radius 3px · padding 6.75px 12px · shadow #56432e 0px 2px 4px 0px inset, #ffffff 0px 1px 0px 0px |
+| Binary state | `Checkbox` | IBM Plex Sans 12.75px/600 · #302a22 on #6c6555 · border 1px solid #5b5140 · radius 15px · padding 7.5px 10.5px · shadow #241b14 0px 2px 4px 0px inset · accent-color #75412d |
+| Navigation | `Nav button` | IBM Plex Sans 14px · #322b20 · border top 1px solid #786b53, bottom 1px solid #b7aa8d, left 1px solid #786b53, right 1px solid #786b53 · radius 3px · padding 6.75px 12px · shadow #463c2b 0px 2px 4px 0px inset, #f2e7cb 0px 1px 0px 0px |
+| Navigation | `Pressed nav button` | IBM Plex Sans 14px · #322b20 · border top 1px solid #786b53, bottom 1px solid #b7aa8d, left 1px solid #786b53, right 1px solid #786b53 · radius 3px · padding 6.75px 12px · shadow #463c2b 0px 2px 4px 0px inset, #f2e7cb 0px 1px 0px 0px |
+| Data table | `Table` | IBM Plex Sans 13.5px · #302a22 on #fff7e2 · shadow #5a402a 0px 2px 3px 0px |
+| Data table | `Header cell` | IBM Plex Sans 13.5px/700 · #302a22 on #ded0af · border bottom 1px solid #8a785d · padding 10px 6px |
+| Data table | `Body cell` | IBM Plex Sans 13.5px · #302a22 · border bottom 1px solid #8a785d · padding 10px 6px |
+| Notification | `Alert panel` | IBM Plex Sans 14px · #302a22 · border 1px solid #594735 · radius 5px · padding 16px · shadow #ffffff 0px 1px 0px 0px inset, #2c180e 0px 3px 5px 0px |
+| Modal dialog | `Dialog (opened)` | IBM Plex Sans 14px · #302a22 on #fff3d8 · radius 5px · padding 24px · shadow #000000 0px 12px 30px 0px |
+| Progress | `Progress bar` | IBM Plex Sans 12.75px/600 · #302a22 on #a39980 · border 1px solid #766449 · radius 4px · shadow #3b2b1d 0px 2px 3px 0px inset · accent-color #75412d |
+| Progress | `Range input` | IBM Plex Sans 12.75px/600 · #302a22 on #f7efdc · border 1px solid #8a785d · accent-color #75412d |
+| Status indicators | `Badge` | IBM Plex Sans 11.25px · #302a22 on #fff6dc · padding 2px 8px · shadow #50351e 0px 1px 2px 0px |
+| Status indicators | `Status indicator` | IBM Plex Sans 12px · #302a22 |
+| Disclosure | `Disclosure` | IBM Plex Sans 14px · #302a22 on #f6ecd4 · border 1px solid #a89570 · padding 12px · shadow #5e432d 0px 2px 2px 0px |
+| Disclosure | `Summary` | IBM Plex Sans 14px/600 · #302a22 |
+| Search | `Search input` | IBM Plex Sans 12.75px/600 · #302a22 on #fffcf1 · border 1px solid #8a785d · radius 3px · padding 7.5px 10.5px · shadow #56432e 0px 2px 4px 0px inset, #ffffff 0px 1px 0px 0px |
 
 ## States and feedback
 
-- Style-specific focus rule: `.skeuo :focus-visible{outline:3px solid var(--focus);outline-offset:4px;box-shadow:0 0 0 3px #fff5df}`
+Interaction states below were probed with a real keyboard and pointer at 1440px (Tab focus, hover, pressed and disabled controls).
+
+### Keyboard focus ring
+
+| App | Focus stop | Computed outline |
+|---|---|---|
+| Pulse | `button` “°C” | `#9d321b` solid 3px, offset 4px |
+| Pulse | `button` “°F” | `#9d321b` solid 3px, offset 4px |
+| The Daily | `input` “” | `#9d321b` solid 3px, offset 4px |
+| The Daily | `select` “AllDesignCultureTechnology” | `#9d321b` solid 3px, offset 4px |
+| Archive | `input` “” | `#9d321b` solid 3px, offset 4px |
+| Archive | `select` “AllDesignTechnologyCulture” | `#9d321b` solid 3px, offset 4px |
+| Design System | `a` “01 Actions” | `#9d321b` solid 3px, offset 4px |
+| Design System | `a` “02 Form validation” | `#9d321b` solid 3px, offset 4px |
+
+### Hover (first `#app button`)
+
+| App | Control | Rest | Hover |
+|---|---|---|---|
+| — | — | No computed change on the probed control in any application. | — |
+
+### Pressed (`[aria-pressed=true]`)
+
+| App | Control | Background | Text | Marker |
+|---|---|---|---|---|
+| Pulse | `button` “°C” | `transparent` | `#322b20` | `::before` #5b713b 5px×5px |
+| Design System | `button` “Overview” | `transparent` | `#322b20` | none |
+
+### Disabled controls
+
+| App | Control | Opacity | Text | Cursor |
+|---|---|---|---|---|
+| Design System | `button` “Unavailable” | 0.55 | `#40382a` | not-allowed |
+
 - Required states: hover, keyboard focus, active/selected, disabled (not focusable, visibly muted) and error (textual message, never colour alone).
 - Selection/active markers must remain visible without hover and be announced by accessible names or status text.
 
 ## Colour variants (dark/light)
 
-This style defines a **single dark colour scheme** (tokens above). No `prefers-color-scheme` switching is implemented in the specimens; do not add a dark/light variant without an explicit project decision. The publication shell around specimens stays monochrome and is not themed per style.
+Computed on `body` at 1440px: `light` colour scheme, background `#36352f` — Pulse · The Daily · Archive · Design System.
+
+This style defines a **single colour scheme** (tokens above). No `prefers-color-scheme` switching is implemented in the specimens; do not add a dark/light variant without an explicit project decision. The publication shell around specimens stays monochrome and is not themed per style.
 
 ## Motion
 
-- Style-specific transition/animation rules found: 1. The global `@media (prefers-reduced-motion: reduce)` rule disables animation and smooth scrolling; every state change must also be observable through text or a status region, not motion alone.
+Computed motion census at 1440px (elements inside `#app`):
+
+- **Pulse:** 0 of 641 elements transition, 0 animate.
+- **The Daily:** 0 of 94 elements transition, 0 animate.
+- **Archive:** 0 of 113 elements transition, 0 animate.
+- **Design System:** 0 of 191 elements transition, 0 animate.
+
+The global `@media (prefers-reduced-motion: reduce)` rule disables animation and smooth scrolling; every state change must also be observable through text or a status region, not motion alone.
 
 ## Accessibility
 
@@ -85,6 +276,7 @@ This style defines a **single dark colour scheme** (tokens above). No `prefers-c
 - Every input has a visible label; dynamic changes use a `role="status"` region.
 - Do not claim WCAG conformance: contrast, focus and keyboard behaviour are test requirements, not audited guarantees.
 - Respect reduced motion (see above) and keep touch targets at least 44px where the layout allows.
+- Keyboard focus rings were verified by Tab probe on every application at capture time (see States and feedback).
 
 ## Principles
 
@@ -125,6 +317,7 @@ This is an original contemporary interpretation for a fictional collection, not 
 - The Daily's folio reflows to a single reading column on narrow screens. Bookmark keys retain explicit save labels and pressed state. No page-flip animation or simulated pagination.
 - The Design System renders the twelve component categories as instrument modules inside the same cabinet; each keeps native inputs, labels, dialogs and progress semantics, and the sliding checkbox has an observable text status.
 - Materials and illustrations are original CSS and SVG, with no external image, font or runtime dependencies. The cited examples inform the material approach; their screenshots are not redistributed.
+- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 

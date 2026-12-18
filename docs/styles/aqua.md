@@ -5,89 +5,277 @@
 **Specimens:** `showroom/pulse-aqua.html` · `showroom/daily-aqua.html` · `showroom/archive-aqua.html` · `showroom/system-aqua.html` (all twelve component categories on one page) · `showroom/component-aqua.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.aqua`; canonical composition profile `inspector` (`assets/study-profiles.js`).
 
+**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py aqua`; without Playwright the technical chapters fall back to stylesheet scraping.
+
 ## Overview
 
 Glossy controls, layered translucent surfaces and early Mac OS X styling.
 
 A contemporary software interpretation. Controls sit above the document. Pinstriped framing and glossy blue buttons surround a clean white content well.
 
-Aqua provides a reference for the contrast between glossy controls and clean document surfaces. Here pinstriped framing and blue buttons surround a white reading well. Material effects stop at the edge of long text.
-
 ## Design tokens
 
-Single source of truth: the custom-property block `.aqua` in `assets/studies.css`. Components must consume these variables, not hardcoded values.
+Resolved custom properties on `body.aqua`, captured from live renders at 1440px. Values are computed, after every stylesheet layer (later sheets override earlier ones). Applications with identical resolved tokens are grouped.
+
+### Pulse · The Daily · Archive · Design System
+
+Stylesheet order: `fonts.css` → `specimen.css` → `studies.css` → `refinements.css` → `aqua.css`.
 
 | Token | Value | Role |
 |---|---|---|
-| `--accent` | `#175fac` | Accent: selection, primary actions, emphasis |
 | `--bg` | `#dfe5ec` | Page background |
-| `--edge` | `#6b849c` | Borders, rules, separators |
-| `--fg` | `#203043` | Primary text and foreground |
-| `--focus` | `#902f20` | Keyboard focus ring colour |
-| `--font` | `'Arimo', Arial, Helvetica, sans-serif` | Body font stack |
-| `--font-display` | `'Nunito Sans', Arial, Helvetica, sans-serif` | Display / heading font stack |
-| `--on-accent` | `#ffffff` | Text/icon colour on accent fills |
-| `--surface` | `#f4f7fb` | Panel / raised surface |
+| `--fg` | `#202020` | Primary text and foreground |
+| `--surface` | `#f9f9f9` | Panel / raised surface |
+| `--edge` | `#aaa` | Borders, rules, separators |
+| `--accent` | `#146ad3` | Accent: selection, primary actions, emphasis |
+| `--on-accent` | `#fff` | Text/icon colour on accent fills |
+| `--focus` | `#1c6dcc` | Keyboard focus ring colour |
+| `--font` | `'Lucida Grande','Lucida Sans Unicode','Lucida Sans',Verdana,Arial,sans-serif` | Body font stack |
+| `--font-display` | `'Lucida Grande','Lucida Sans Unicode','Lucida Sans',Verdana,Arial,sans-serif` | Display / heading font stack |
+| `--blue` | `#146ad3` | Style-specific token |
+| `--line` | `#aaa` | Style-specific token |
+| `--stripe` | `repeating-linear-gradient(0deg,#f7f7f7 0px,#f7f7f7 2px,#e6e6e6 2px,#e6e6e6 3px,#f1f1f1 3px,#f1f1f1 4px)` | Style-specific token |
+| `--text` | `#202020` | Style-specific token |
 
-**Window palette:** `#3569ae`, `#202020`, `#146ad3`, `#f7f7f7`
+**Palette:** `#3569ae`, `#202020`, `#146ad3`, `#f7f7f7`
 
 ## Typography
 
-- **Body:** `--font` = `'Arimo', Arial, Helvetica, sans-serif`
-- **Display/headings:** `--font-display` = `'Nunito Sans', Arial, Helvetica, sans-serif`
-- Base sizes: finished specimens `16px/1.55`; individual reading surfaces retain style-specific measures (see `assets/specimen.css` / `assets/studies.css` `body` rules).
-- Faces are self-hosted WOFF2 (latin subset) under `assets/fonts/`, declared in `assets/fonts/fonts.css`; licences and provenance are in each family directory and `docs/fonts.md`. No font is fetched from the network at runtime.
+Element rows describe the first matching element inside `#app` at the widest captured viewport; the scale table lists every element whose size changes across viewports.
+
+### Pulse
+
+Body: `13px/18.85px` Lucida Grande stack, text `#202020` on `#3569ae`.
+
+| Element | Family | Size | Weight | Line | Tracking | Colour |
+|---|---|---|---|---|---|---|
+| `h1` | Lucida Grande | 13px | 700 | 15.6px | normal | #222222 |
+| `h2` | Lucida Grande | 13px | 700 | 16.9px | normal | #202020 |
+| `p` | Lucida Grande | 12px | 400 | 17.4px | normal | #444444 |
+| `button` | Lucida Grande | 13px | 400 | 18.85px | normal | #6b1511 |
+| `input` | Lucida Grande | 12px | 400 | 17.4px | normal | #202020 |
+| `table` | Lucida Grande | 11px | 400 | 15.95px | normal | #202020 |
+| `th` | Lucida Grande | 11px | 700 | 15.95px | normal | #202020 |
+| `td` | Lucida Grande | 11px | 400 | 15.95px | normal | #202020 |
+| `summary` | Lucida Grande | 11px | 400 | 15.95px | normal | #333333 |
+| `label` | Lucida Grande | 12px | 400 | 17.4px | normal | #202020 |
+| `.footer` | Lucida Grande | 10.8px | 400 | 15.66px | normal | #202020 |
+| `.notice` | Lucida Grande | 12px | 400 | 17.4px | normal | #202020 |
+| `.summary strong` | Lucida Grande | 15px | 700 | 21.75px | normal | #134e93 |
+| `.peak` | Lucida Grande | 12px | 400 | 17.4px | normal | #202020 |
+| `.notice strong` | Lucida Grande | 12px | 700 | 17.4px | normal | #202020 |
+
+### The Daily
+
+Body: `13px/18.85px` Lucida Grande stack, text `#202020` on `#3569ae`.
+
+| Element | Family | Size | Weight | Line | Tracking | Colour |
+|---|---|---|---|---|---|---|
+| `h1` | Lucida Grande | 24px | 600 | 28.8px | -0.72px | #202020 |
+| `h2` | Lucida Grande | 36px | 700 | 41.4px | normal | #202020 |
+| `p` | Lucida Grande | 10.2px | 700 | 14.79px | 0.816px | #202020 |
+| `.brand` | Lucida Grande | 23.25px | 700 | 33.7125px | -1.395px | #202020 |
+| `.kicker` | Lucida Grande | 10.2px | 700 | 14.79px | 0.816px | #202020 |
+| `button` | Lucida Grande | 13px | 400 | 18.85px | normal | #6b1511 |
+| `input` | Lucida Grande | 11.25px | 400 | 16.3125px | normal | #202020 |
+| `select` | Lucida Grande | 11.25px | 400 | normal | normal | #202020 |
+| `label` | Lucida Grande | 11.25px | 400 | 16.3125px | normal | #202020 |
+| `.footer` | Lucida Grande | 10.8px | 400 | 15.66px | normal | #202020 |
+
+Size changes across viewports:
+
+| Element | 1440px | 768px | 390px |
+|---|---|---|---|
+| `h2` | 36px | 23.04px | 28.5px |
+
+### Archive
+
+Body: `13px/18.85px` Lucida Grande stack, text `#202020` on `#3569ae`.
+
+| Element | Family | Size | Weight | Line | Tracking | Colour |
+|---|---|---|---|---|---|---|
+| `h1` | Lucida Grande | 24px | 600 | 28.8px | -0.72px | #202020 |
+| `h2` | Lucida Grande | 10.8px | 700 | 16.2px | normal | #202020 |
+| `p` | Lucida Grande | 10.2px | 700 | 14.79px | 0.816px | #202020 |
+| `.brand` | Lucida Grande | 23.25px | 700 | 33.7125px | -1.395px | #202020 |
+| `.kicker` | Lucida Grande | 10.2px | 700 | 14.79px | 0.816px | #202020 |
+| `button` | Lucida Grande | 13px | 400 | 18.85px | normal | #6b1511 |
+| `input` | Lucida Grande | 11.25px | 400 | 16.3125px | normal | #202020 |
+| `select` | Lucida Grande | 11.25px | 400 | normal | normal | #202020 |
+| `label` | Lucida Grande | 11.25px | 400 | 16.3125px | normal | #202020 |
+| `.footer` | Lucida Grande | 10.8px | 400 | 15.66px | normal | #202020 |
+| `.notice` | Lucida Grande | 12px | 400 | 17.4px | normal | #202020 |
+
+### Design System
+
+Body: `13px/18.85px` Lucida Grande stack, text `#202020` on `#3569ae`.
+
+| Element | Family | Size | Weight | Line | Tracking | Colour |
+|---|---|---|---|---|---|---|
+| `h1` | Lucida Grande | 24px | 600 | 28.8px | -0.72px | #202020 |
+| `h2` | Lucida Grande | 13.5px | 600 | 17.55px | normal | #202020 |
+| `p` | Lucida Grande | 10.2px | 700 | 14.79px | 0.816px | #202020 |
+| `.kicker` | Lucida Grande | 10.2px | 700 | 14.79px | 0.816px | #202020 |
+| `button` | Lucida Grande | 13px | 400 | 18.85px | normal | #6b1511 |
+| `input` | Lucida Grande | 13px | 400 | 19.5px | normal | #202020 |
+| `select` | Lucida Grande | 13px | 400 | normal | normal | #202020 |
+| `table` | Lucida Grande | 13.5px | 400 | 19.575px | normal | #202020 |
+| `th` | Lucida Grande | 13.5px | 700 | 19.575px | normal | #202020 |
+| `td` | Lucida Grande | 13.5px | 400 | 19.575px | normal | #202020 |
+| `.badge` | Lucida Grande | 13px | 400 | 18.85px | normal | #202020 |
+| `.state` | Lucida Grande | 11.7px | 400 | 16.965px | normal | #202020 |
+| `summary` | Lucida Grande | 13px | 400 | 18.85px | normal | #202020 |
+| `label` | Lucida Grande | 13px | 400 | 19.5px | normal | #202020 |
+| `.component-number` | monospace | 10.5px | 400 | normal | normal | #202020 |
+
+Size changes across viewports:
+
+| Element | 1440px | 768px | 390px |
+|---|---|---|---|
+| `p` | 10.2px | 10.2px | 12.75px |
+| `.kicker` | 10.2px | 10.2px | 12.75px |
+
+Faces are self-hosted WOFF2 (latin subset) under `assets/fonts/`, declared in `assets/fonts/fonts.css`; licences and provenance are in each family directory and `docs/fonts.md`. No font is fetched from the network at runtime. System stacks resolve to whatever the rendering machine provides.
 
 ## Layout and composition
 
-**Window revision (14 December 2026)** All Aqua routes load `assets/aqua.css` last. `aquaPulse()` adapts the supplied `aqua-pulse.html`: original SVG ribbon wallpaper, pinstriped window, gel tabs, native radio units and notice checkbox, glossy service icons and table. System Lucida Grande / Lucida Sans Unicode / Lucida Sans / Verdana / Arial follow the reference; no Apple assets or font files are added. The aquaDesktop wrapper contains a two-pane Archive inspector, a Daily reading sheet with a filter palette and a grid of component wells. Scope chart bars to .plot so the application bar can span the window.
+Composition profile: `inspector` (entry `aqua` in `assets/study-profiles.js`).
 
-Close, Done and minimise hide the window and focus Open Pulse; restore returns focus to Zoom. Zoom changes the available window width. These window states are local presentation state; reset restores the default size and all canonical fixture controls. Units, periods, notice and reset keep shared semantic action messaging. Weekly readings use the canonical twelve illustrative intervals instead of the supplied seven-day series. Exact values derive from the same data as bar heights. Check the title bar and document edges at both window sizes. The nearest contrast is Classic Macintosh: compare the same period task to see Aqua’s gel tab and colour readout against the earlier monochrome desktop study.
+Container geometry below is computed from live renders at 1440, 768, 390px. Grids report their resolved track sizes; `column` notes a grid-column span.
 
+### Pulse
 
-**Collection finishing pass (8 December 2026):** pinstriped framing around white content wells, gel only on controls. The canonical finishing rules live in `assets/refinements.css`, linked after the existing specimen styles. The reference app has a working twelve-section index, numbered component headings and explicit reset. Shared fixture actions remain in `assets/apps.js`; the publication shell is unaffected.
+| Container | 1440px | 768px | 390px |
+|---|---|---|---|
+| `.wrap` | block flow | block flow | block flow |
+| `.bar` | max 31px · top 1px solid #4388c9 | max 31px · top 1px solid #4388c9 | max 31px · top 1px solid #4388c9 |
+| `.date` | block flow | block flow | block flow |
+| `.energy` | block flow | block flow | block flow |
+| `.footer` | flex · padding 11px 22px · top 1px solid #b4b4b4 | flex · padding 11px 22px · top 1px solid #b4b4b4 | flex · padding 12px 15px · top 1px solid #b4b4b4 |
+| `.summary` | flex · padding 0px 0px 12px | flex · padding 0px 0px 12px | flex · padding 0px 0px 12px |
 
-- Composition profile: `inspector` (entry `aqua` in `assets/study-profiles.js`).
-- Base container: `.study .wrap` — `max-width:1180px;padding:clamp(16px,3vw,40px)` (mobile `padding:16px` under 520px).
-- No style-specific container override; use the base `.wrap`.
-- Composition and reference-module geometry are refined in the style’s named block in `assets/refinements.css`; keep its task hierarchy when extending it.
-- Finishing breakpoints: 1050px, 800px and 650px in `assets/refinements.css`; reference modules reflow to two columns and then one. Original application breakpoints remain in the base stylesheets. Narrow layouts preserve native controls and complete text.
+No horizontal overflow at any captured width (document width tracks the viewport).
+
+### The Daily
+
+| Container | 1440px | 768px | 390px |
+|---|---|---|---|
+| `.wrap` | block flow | block flow | block flow |
+| `.bar` | flex · padding 14px · top 1px solid #8d9bac · bottom 1px solid #8d9bac | flex · padding 14px · top 1px solid #8d9bac · bottom 1px solid #8d9bac | flex · padding 14px · top 1px solid #8d9bac · bottom 1px solid #8d9bac |
+| `.article-list` | block flow | block flow | block flow |
+| `.footer` | flex · padding 11px 22px · top 1px solid #b4b4b4 | flex · padding 11px 22px · top 1px solid #b4b4b4 | flex · padding 12px 15px · top 1px solid #b4b4b4 |
+| `.filter` | block flow | block flow | flex |
+| `.actions` | flex | flex | flex |
+
+No horizontal overflow at any captured width (document width tracks the viewport).
+
+### Archive
+
+| Container | 1440px | 768px | 390px |
+|---|---|---|---|
+| `.wrap` | block flow | block flow | block flow |
+| `.bar` | flex · padding 14px · top 1px solid #8d9bac · bottom 1px solid #8d9bac | flex · padding 14px · top 1px solid #8d9bac · bottom 1px solid #8d9bac | flex · padding 14px · top 1px solid #8d9bac · bottom 1px solid #8d9bac |
+| `.data-row` | grid · 2 tracks · gap 16px · padding 16px 0px · bottom 1px solid #aaaaaa | grid · 2 tracks · gap 16px · padding 16px 0px · bottom 1px solid #aaaaaa | grid · 1 × 334px · gap 16px · padding 22px 0px · bottom 1px solid #aaaaaa |
+| `.footer` | flex · padding 11px 22px · top 1px solid #b4b4b4 | flex · padding 11px 22px · top 1px solid #b4b4b4 | flex · padding 12px 15px · top 1px solid #b4b4b4 |
+| `.filter` | flex | flex | flex |
+| `.actions` | flex | flex | flex |
+
+No horizontal overflow at any captured width (document width tracks the viewport).
+
+### Design System
+
+| Container | 1440px | 768px | 390px |
+|---|---|---|---|
+| `.wrap` | block flow | block flow | block flow |
+| `.panel` | padding 15px · top 1px solid #aaaaaa · bottom 1px solid #aaaaaa | padding 15px · top 1px solid #aaaaaa · bottom 1px solid #aaaaaa | padding 15px · top 1px solid #aaaaaa · bottom 1px solid #aaaaaa |
+| `.system-grid` | grid · 3 tracks · gap 14px | grid · 2 × 340px · gap 14px | grid · 1 × 352px · gap 14px |
+| `.component-demo` | padding 24px · top 1px solid #8d9bac · bottom 1px solid #8d9bac | padding 24px 22px · top 1px solid #8d9bac · bottom 1px solid #8d9bac | padding 22px · top 1px solid #8d9bac · bottom 1px solid #8d9bac |
+| `.reference-index` | flex · padding 18px · top 1px solid #8d9bac · bottom 1px solid #8d9bac | flex · padding 18px · top 1px solid #8d9bac · bottom 1px solid #8d9bac | grid · 2 × 167px · gap 16px · padding 16px 0px · top 1px solid #8d9bac · bottom 1px solid #8d9bac |
+| `.actions` | flex | flex | flex |
+
+No horizontal overflow at any captured width (document width tracks the viewport).
 
 ## Components
 
-All specimens implement the same twelve component categories (shared markup in `componentHTML`, `assets/apps.js`):
+All twelve categories were probed on `showroom/system-aqua.html` at 1440px (computed styles; the dialog study was opened before probing). Verify any component visually on the Design System page.
 
-- **Actions** (`button`)
-- **Form validation** (`input`)
-- **Selection** (`select`)
-- **Binary state** (`toggle`)
-- **Navigation** (`navigation`)
-- **Data table** (`table`)
-- **Notification** (`alert`)
-- **Modal dialog** (`dialog`)
-- **Progress** (`progress`)
-- **Status indicators** (`badge`)
-- **Disclosure** (`accordion`)
-- **Search** (`search`)
-
-- Per-component styling lives in `assets/specimen.css` / `assets/studies.css` under the `.aqua` scope.
-- Verify any component visually on the Design System page: `showroom/system-aqua.html`.
-
-Use the same native control contracts as the other specimens: labelled inputs, explicit pressed states, a real dialog, observable progress, sortable rows and resettable notices. The composition class `composition-desktop` describes a layout vocabulary, not a required DOM template. Canonical styling is in `assets/studies.css`; application composition is in `assets/apps.js`.
+| Category | Control | Resolved specification |
+|---|---|---|
+| Actions | `Action button` | Lucida Grande 13px · #122c46 · border 1px solid #527da8 · radius 20px · padding 7.5px 10.5px · shadow #ffffff 0px 1px 0px 0px inset |
+| Actions | `Disabled button` | Lucida Grande 13px · #122c46 · border 1px solid #527da8 · radius 20px · padding 7.5px 10.5px · shadow #ffffff 0px 1px 0px 0px inset · opacity 0.55 |
+| Form validation | `Text input` | Lucida Grande 13px · #202020 on #f9f9f9 · border 1px solid #aaaaaa · padding 7.5px 10.5px |
+| Selection | `Select` | Lucida Grande 13px · #202020 on #f9f9f9 · border 1px solid #aaaaaa · padding 7.5px 10.5px |
+| Binary state | `Checkbox` | Lucida Grande 13px · #202020 on #f9f9f9 · accent-color #146ad3 |
+| Navigation | `Nav button` | Lucida Grande 13px · #ffffff on #146ad3 · border 1px solid #146ad3 · radius 20px · padding 7.5px 10.5px · shadow #ffffff 0px 1px 0px 0px inset |
+| Navigation | `Pressed nav button` | Lucida Grande 13px · #ffffff on #146ad3 · border 1px solid #146ad3 · radius 20px · padding 7.5px 10.5px · shadow #ffffff 0px 1px 0px 0px inset |
+| Data table | `Table` | Lucida Grande 13.5px · #202020 |
+| Data table | `Header cell` | Lucida Grande 13.5px/700 · #202020 · border bottom 1px solid #aaaaaa · padding 10px 6px |
+| Data table | `Body cell` | Lucida Grande 13.5px · #202020 · border bottom 1px solid #aaaaaa · padding 10px 6px |
+| Notification | `Alert panel` | Lucida Grande 13px · #202020 on #f9f9f9 · border 1px solid #aaaaaa · padding 15px |
+| Modal dialog | `Dialog (opened)` | Lucida Grande 13px · #202020 on #f9f9f9 · border 2px solid #aaaaaa · padding 28px |
+| Progress | `Progress bar` | Lucida Grande 13px · #202020 · accent-color #146ad3 |
+| Progress | `Range input` | Lucida Grande 13px · #202020 on #f9f9f9 · border 1px solid #aaaaaa · accent-color #146ad3 |
+| Status indicators | `Badge` | Lucida Grande 13px · #202020 · border 1px solid #aaaaaa · padding 4.5px 9px |
+| Status indicators | `Status indicator` | Lucida Grande 11.7px · #202020 |
+| Disclosure | `Disclosure` | Lucida Grande 13px · #202020 · border bottom 1px solid #aaaaaa · padding 12px 0px |
+| Disclosure | `Summary` | Lucida Grande 13px · #202020 |
+| Search | `Search input` | Lucida Grande 13px · #202020 on #f9f9f9 · border 1px solid #aaaaaa · padding 7.5px 10.5px |
 
 ## States and feedback
 
-- Base focus rule: `:focus-visible{outline:3px solid var(--focus);outline-offset:3px}` (`assets/specimen.css`).
+Interaction states below were probed with a real keyboard and pointer at 1440px (Tab focus, hover, pressed and disabled controls).
+
+### Keyboard focus ring
+
+| App | Focus stop | Computed outline |
+|---|---|---|
+| Pulse | `button.light close` “×” | `#154f98` solid 3px, offset 2px |
+| Pulse | `button.light min` “−” | `#154f98` solid 3px, offset 2px |
+| The Daily | `button.light close` “×” | `#154f98` solid 3px, offset 2px |
+| The Daily | `button.light min` “−” | `#154f98` solid 3px, offset 2px |
+| Archive | `button.light close` “×” | `#154f98` solid 3px, offset 2px |
+| Archive | `button.light min` “−” | `#154f98` solid 3px, offset 2px |
+| Design System | `button.light close` “×” | `#154f98` solid 3px, offset 2px |
+| Design System | `button.light min` “−” | `#154f98` solid 3px, offset 2px |
+
+### Hover (first `#app button`)
+
+| App | Control | Rest | Hover |
+|---|---|---|---|
+| — | — | No computed change on the probed control in any application. | — |
+
+### Pressed (`[aria-pressed=true]`)
+
+| App | Control | Background | Text | Marker |
+|---|---|---|---|---|
+| Pulse | `button.tab` “Today” | `transparent` | `#102b46` | none |
+| Design System | `button` “Overview” | `#146ad3` | `#ffffff` | none |
+
+### Disabled controls
+
+| App | Control | Opacity | Text | Cursor |
+|---|---|---|---|---|
+| Design System | `button` “Unavailable” | 0.55 | `#122c46` | not-allowed |
+
 - Required states: hover, keyboard focus, active/selected, disabled (not focusable, visibly muted) and error (textual message, never colour alone).
 - Selection/active markers must remain visible without hover and be announced by accessible names or status text.
 
 ## Colour variants (dark/light)
 
-This style defines a **single light colour scheme** (tokens above). No `prefers-color-scheme` switching is implemented in the specimens; do not add a dark/light variant without an explicit project decision. The publication shell around specimens stays monochrome and is not themed per style.
+Computed on `body` at 1440px: `light` colour scheme, background `#3569ae` — Pulse · The Daily · Archive · Design System.
+
+This style defines a **single colour scheme** (tokens above). No `prefers-color-scheme` switching is implemented in the specimens; do not add a dark/light variant without an explicit project decision. The publication shell around specimens stays monochrome and is not themed per style.
 
 ## Motion
 
-- No style-specific transitions or animations. The global `@media (prefers-reduced-motion: reduce)` rule disables animation and smooth scrolling; every state change must also be observable through text or a status region, not motion alone.
+Computed motion census at 1440px (elements inside `#app`):
+
+- **Pulse:** 0 of 263 elements transition, 0 animate.
+- **The Daily:** 0 of 88 elements transition, 0 animate.
+- **Archive:** 0 of 112 elements transition, 0 animate.
+- **Design System:** 0 of 186 elements transition, 0 animate.
+
+The global `@media (prefers-reduced-motion: reduce)` rule disables animation and smooth scrolling; every state change must also be observable through text or a status region, not motion alone.
 
 ## Accessibility
 
@@ -95,6 +283,7 @@ This style defines a **single light colour scheme** (tokens above). No `prefers-
 - Every input has a visible label; dynamic changes use a `role="status"` region.
 - Do not claim WCAG conformance: contrast, focus and keyboard behaviour are test requirements, not audited guarantees.
 - Respect reduced motion (see above) and keep touch targets at least 44px where the layout allows.
+- Keyboard focus rings were verified by Tab probe on every application at capture time (see States and feedback).
 
 ## Principles
 
@@ -133,6 +322,7 @@ Gradients do not replace explicit focus and pressed states.
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
+- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 

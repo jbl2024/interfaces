@@ -3,91 +3,304 @@
 **Classification:** Historical reference · 1925 · Paris exhibition
 **Family:** Modernism · **Collections:** Systems of Order
 **Specimens:** `showroom/pulse-art-deco.html` · `showroom/daily-art-deco.html` · `showroom/archive-art-deco.html` · `showroom/system-art-deco.html` (all twelve component categories on one page) · `showroom/component-art-deco.html?component=<category>`
-**Styles:** `assets/specimen.css` + `assets/studies.css` + `assets/refinements.css` + `assets/art-deco.css`, scoped to `body.art-deco`; canonical composition profile `ceremony` (`assets/study-profiles.js`).
+**Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.art-deco`; canonical composition profile `ceremony` (`assets/study-profiles.js`).
+
+**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py art-deco`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
 Stepped geometry, symmetry, ornamental rules and architectural lettering.
 
-A contemporary software interpretation. A measured sequence of entrances. A stepped jade surround frames ivory reading bays, copper rules and architectural lettering.
-
-This contemporary interpretation uses a stepped crown and plinth to frame a household report. Double rules separate weather, electricity and services; geometric ornament marks transitions without adding non-functional controls.
+A skyscraper just over two metres tall could fit in a living room. Paul Frankl built his Skyscraper bookcase around 1927 out of maple and Bakelite. The shelves rise in steps, leaving a little roof terrace at the end of each run of books.
 
 ## Design tokens
 
-The current instrument tokens live in `assets/art-deco.css`, loaded last after the legacy defaults in `assets/studies.css`. Components must consume these variables, not hardcoded values.
+Resolved custom properties on `body.art-deco`, captured from live renders at 1440px. Values are computed, after every stylesheet layer (later sheets override earlier ones). Applications with identical resolved tokens are grouped.
+
+### Pulse · The Daily · Archive · Design System
+
+Stylesheet order: `fonts.css` → `specimen.css` → `studies.css` → `refinements.css` → `art-deco.css`.
 
 | Token | Value | Role |
 |---|---|---|
-| `--accent` | `#2c5654` | Accent: selection, primary actions, emphasis |
 | `--bg` | `#ded6c2` | Page background |
-| `--edge` | `#ae9671` | Borders, rules, separators |
 | `--fg` | `#203b3e` | Primary text and foreground |
-| `--focus` | `#197b92` | Keyboard focus ring colour |
-| `--font` | `'Avenir Next', 'Century Gothic', Futura, 'Trebuchet MS', Arial, sans-serif` | Body font stack |
-| `--font-display` | `var(--font)` | Display / heading font stack |
-| `--on-accent` | `#fff5df` | Text/icon colour on accent fills |
 | `--surface` | `#fff5df` | Panel / raised surface |
+| `--edge` | `#ae9671` | Borders, rules, separators |
+| `--accent` | `#2c5654` | Accent: selection, primary actions, emphasis |
+| `--on-accent` | `#fff5df` | Text/icon colour on accent fills |
+| `--focus` | `#197b92` | Keyboard focus ring colour |
+| `--font` | `'Avenir Next','Century Gothic',Futura,'Trebuchet MS',Arial,sans-serif` | Body font stack |
+| `--font-display` | `'Avenir Next','Century Gothic',Futura,'Trebuchet MS',Arial,sans-serif` | Display / heading font stack |
+| `--copper` | `#b67d50` | Style-specific token |
+| `--deep` | `#173638` | Style-specific token |
+| `--grain` | `url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.23'/%3E%3C/svg%3E")` | Style-specific token |
+| `--ink` | `#203b3e` | Style-specific token |
+| `--ivory` | `#fff5df` | Style-specific token |
+| `--jade` | `#2c5654` | Style-specific token |
+| `--muted` | `#665d4d` | Style-specific token |
+| `--oxide` | `#a13e2c` | Style-specific token |
+| `--paper` | `#f0e5cd` | Style-specific token |
+| `--rule` | `#ae9671` | Style-specific token |
+| `--shadow` | `#6e6656` | Style-specific token |
 
-**Palette:** `#ded6c2`, `#203b3e`, `#2c5654`, `#fff5df`
+**Palette:** `#182b2b`, `#f4e3b2`, `#dcc586`, `#223b39`
 
 ## Typography
 
-- **Body:** `--font` = `'Avenir Next', 'Century Gothic', Futura, 'Trebuchet MS', Arial, sans-serif`
-- **Display/headings:** `--font-display` = `var(--font)`
-- Base sizes: finished specimens `16px/1.55`; individual reading surfaces retain style-specific measures (see `assets/specimen.css` / `assets/studies.css` `body` rules).
-- The current study uses system fonts. The Pulse wordmark is original inline SVG from the supplied implementation. No font is fetched from the network at runtime.
+Element rows describe the first matching element inside `#app` at the widest captured viewport; the scale table lists every element whose size changes across viewports.
+
+### Pulse
+
+Body: `15px/21.75px` Avenir Next stack, text `#203b3e` on `transparent`.
+
+| Element | Family | Size | Weight | Line | Tracking | Colour |
+|---|---|---|---|---|---|---|
+| `h1` | Avenir Next | 38px | 500 | 41.8px | normal | #203b3e |
+| `h2` | Avenir Next | 13px | 800 | 18.2px | 2.47px | #203b3e |
+| `h3` | Avenir Next | 10px | 700 | 11px | 1.8px | #793022 |
+| `p` | Avenir Next | 11px | 400 | 16.5px | normal | #793022 |
+| `.brand` | Avenir Next | 23.25px | 400 | 33.7125px | normal | #203b3e |
+| `button` | Avenir Next | 12px | 700 | 14.4px | normal | #fff5df |
+| `table` | Avenir Next | 11px | 400 | 15.95px | normal | #203b3e |
+| `th` | Avenir Next | 11px | 700 | 15.95px | normal | #203b3e |
+| `td` | Avenir Next | 11px | 400 | 15.95px | normal | #203b3e |
+| `summary` | Avenir Next | 11px | 700 | 15.95px | normal | #203b3e |
+| `.footer` | Avenir Next | 10.8px | 400 | 15.66px | normal | #203b3e |
+| `.notice` | Avenir Next | 12px | 400 | 17.4px | normal | #793022 |
+| `.peak` | Avenir Next | 15px | 400 | 21.75px | normal | #203b3e |
+| `.reset` | Avenir Next | 10px | 800 | 14.5px | 1.3px | #203b3e |
+| `.notice-toggle` | Avenir Next | 11px | 400 | 15.95px | normal | #203b3e |
+
+Size changes across viewports:
+
+| Element | 1440px | 768px | 390px |
+|---|---|---|---|
+| `h2` | 13px | 13px | 12px |
+| `.reset` | 10px | 10px | 9px |
+
+### The Daily
+
+Body: `15px/21.75px` Avenir Next stack, text `#203b3e` on `transparent`.
+
+| Element | Family | Size | Weight | Line | Tracking | Colour |
+|---|---|---|---|---|---|---|
+| `h1` | Avenir Next | 38px | 500 | 41.8px | normal | #203b3e |
+| `h2` | Avenir Next | 13px | 800 | 18.2px | 2.47px | #203b3e |
+| `p` | Avenir Next | 10px | 400 | 16px | 1.2px | #665d4d |
+| `.brand` | Avenir Next | 23.25px | 400 | 33.7125px | normal | #203b3e |
+| `button` | Avenir Next | 11px | 400 | 14.3px | 0.77px | #203b3e |
+| `input` | Avenir Next | 13px | 400 | normal | normal | #203b3e |
+| `select` | Avenir Next | 13px | 400 | normal | normal | #203b3e |
+| `label` | Avenir Next | 12px | 400 | 17.4px | normal | #203b3e |
+| `.footer` | Avenir Next | 10.8px | 400 | 15.66px | normal | #203b3e |
+| `.reset` | Avenir Next | 11px | 800 | 14.3px | 0.77px | #203b3e |
+
+Size changes across viewports:
+
+| Element | 1440px | 768px | 390px |
+|---|---|---|---|
+| `h1` | 38px | 38px | 31px |
+| `h2` | 13px | 13px | 12px |
+
+### Archive
+
+Body: `15px/21.75px` Avenir Next stack, text `#203b3e` on `transparent`.
+
+| Element | Family | Size | Weight | Line | Tracking | Colour |
+|---|---|---|---|---|---|---|
+| `h1` | Avenir Next | 38px | 500 | 41.8px | normal | #203b3e |
+| `h2` | Avenir Next | 13px | 800 | 18.2px | 2.47px | #203b3e |
+| `p` | Avenir Next | 10px | 400 | 16px | 1.2px | #665d4d |
+| `.brand` | Avenir Next | 23.25px | 400 | 33.7125px | normal | #203b3e |
+| `.kicker` | Avenir Next | 10px | 400 | 16px | 1.2px | #665d4d |
+| `button` | Avenir Next | 11px | 400 | 14.3px | 0.77px | #203b3e |
+| `input` | Avenir Next | 13px | 400 | normal | normal | #203b3e |
+| `select` | Avenir Next | 13px | 400 | normal | normal | #203b3e |
+| `label` | Avenir Next | 12px | 400 | 17.4px | normal | #203b3e |
+| `.footer` | Avenir Next | 10.8px | 400 | 15.66px | normal | #203b3e |
+| `.notice` | Avenir Next | 12px | 400 | 17.4px | normal | #203b3e |
+| `.reset` | Avenir Next | 11px | 800 | 14.3px | 0.77px | #203b3e |
+
+Size changes across viewports:
+
+| Element | 1440px | 768px | 390px |
+|---|---|---|---|
+| `h1` | 38px | 38px | 31px |
+| `h2` | 13px | 13px | 12px |
+
+### Design System
+
+Body: `15px/21.75px` Avenir Next stack, text `#203b3e` on `transparent`.
+
+| Element | Family | Size | Weight | Line | Tracking | Colour |
+|---|---|---|---|---|---|---|
+| `h1` | Avenir Next | 38px | 500 | 41.8px | normal | #203b3e |
+| `h2` | Avenir Next | 13px | 800 | 18.2px | 1.56px | #203b3e |
+| `p` | Avenir Next | 10px | 400 | 16px | 1.2px | #665d4d |
+| `.brand` | Avenir Next | 23.25px | 400 | 33.7125px | normal | #203b3e |
+| `button` | Avenir Next | 11px | 400 | 14.3px | 0.77px | #203b3e |
+| `input` | Avenir Next | 13px | 400 | normal | normal | #203b3e |
+| `select` | Avenir Next | 13px | 400 | normal | normal | #203b3e |
+| `table` | Avenir Next | 13px | 400 | 18.85px | normal | #203b3e |
+| `th` | Avenir Next | 13px | 700 | 18.85px | normal | #203b3e |
+| `td` | Avenir Next | 13px | 400 | 18.85px | normal | #203b3e |
+| `.badge` | Avenir Next | 12px | 400 | 17.4px | normal | #203b3e |
+| `.state` | Avenir Next | 11.7px | 400 | 16.965px | normal | #203b3e |
+| `summary` | Avenir Next | 15px | 400 | 21.75px | normal | #203b3e |
+| `label` | Avenir Next | 15px | 400 | 22.5px | normal | #203b3e |
+| `.footer` | Avenir Next | 10.8px | 400 | 15.66px | normal | #203b3e |
+| `.reset` | Avenir Next | 11px | 800 | 14.3px | 0.77px | #203b3e |
+
+Size changes across viewports:
+
+| Element | 1440px | 768px | 390px |
+|---|---|---|---|
+| `h1` | 38px | 38px | 31px |
+
+Faces are self-hosted WOFF2 (latin subset) under `assets/fonts/`, declared in `assets/fonts/fonts.css`; licences and provenance are in each family directory and `docs/fonts.md`. No font is fetched from the network at runtime. System stacks resolve to whatever the rendering machine provides.
 
 ## Layout and composition
 
-**Supplied instrument revision (8 December 2026):** all five entries load `assets/art-deco.css` and dedicated renderers in `apps.js`. The jade surround, stepped crown and plinth, double rules, ivory face, geometric weather drawing, architectural Pulse wordmark and cut-corner service marks follow the supplied HTML. Original inline SVG and CSS textures require no asset downloads. System Avenir Next / Century Gothic / Futura / Trebuchet MS / Arial replace the former font mapping. The shell is light; weather is an inverse jade reading field. The neutral specimen navigation stays outside the instrument.
+Composition profile: `ceremony` (entry `art-deco` in `assets/study-profiles.js`).
 
-Pulse keeps the twelve canonical readings and shared actions. The weekly view is explicitly an illustrative interval sample rather than the supplied seven-day series. Exact readings and bar heights derive from the same array; reset closes the disclosure. Archive, Daily and component layouts retain native task controls. The nearest contrast is Braun: compare Pulse’s period task to see Art Deco’s balanced ruled bays against Braun’s separated display and key plate.
+Container geometry below is computed from live renders at 1440, 768, 390px. Grids report their resolved track sizes; `column` notes a grid-column span.
 
+### Pulse
 
-**Earlier collection finishing pass (superseded by the supplied revision):** stepped geometry, tall lettering, calm central axis. The canonical finishing rules live in `assets/refinements.css`, linked after the existing specimen styles. The reference app has a working twelve-section index, numbered component headings and explicit reset. Shared fixture actions remain in `assets/apps.js`; the publication shell is unaffected.
+| Container | 1440px | 768px | 390px |
+|---|---|---|---|
+| `.wrap` | padding 36px 22px 24px | padding 36px 22px 24px | padding 13px 8px |
+| `.mast` | grid · 3 tracks · gap 12px · padding 3px 4px 19px · bottom 4px double #ae9671 | grid · 3 tracks · gap 12px · padding 3px 4px 19px · bottom 4px double #ae9671 | grid · 2 × 160px · gap 14px · padding 3px 0px 13px · bottom 4px double #ae9671 |
+| `.bar` | max 44px · top 1px solid #264d46 | max 44px · top 1px solid #264d46 | max 44px · top 1px solid #264d46 |
+| `.weather` | flex · padding 16px 10px 15px · top 1px solid #254a47 · bottom 1px solid #254a47 | flex · padding 16px 10px 15px · top 1px solid #254a47 · bottom 1px solid #254a47 | grid · 2 × 150px · gap 4px · padding 14px · top 1px solid #254a47 · bottom 1px solid #254a47 |
+| `.energy` | padding 0px 19px 18px | padding 0px 13px 18px | padding 15px 0px 17px · top 4px double #ae9671 |
+| `.panel` | padding 9px · top 1px solid #153637 · bottom 1px solid #153637 | padding 9px · top 1px solid #153637 · bottom 1px solid #153637 | padding 5px · top 1px solid #153637 · bottom 1px solid #153637 |
+| `.footer` | flex · padding 13px 0px 0px | flex · padding 13px 0px 0px | flex · padding 13px 0px 0px |
 
-- Composition profile: `ceremony` (entry `art-deco` in `assets/study-profiles.js`).
-- Base container: `.study .wrap` — `max-width:1180px;padding:clamp(16px,3vw,40px)` (mobile `padding:16px` under 520px).
-- Style-specific container rules: `.art-deco .wrap{border:6px double var(--accent);margin:18px auto;max-width:min(1120px,calc(100% - 32px))}`
-- Composition and reference-module geometry are refined in the style’s named block in `assets/refinements.css`; keep its task hierarchy when extending it.
-- Finishing breakpoints: 1050px, 800px and 650px in `assets/refinements.css`; reference modules reflow to two columns and then one. Original application breakpoints remain in the base stylesheets. Narrow layouts preserve native controls and complete text.
+No horizontal overflow at any captured width (document width tracks the viewport).
+
+### The Daily
+
+| Container | 1440px | 768px | 390px |
+|---|---|---|---|
+| `.wrap` | padding 36px 22px 24px | padding 36px 22px 24px | padding 13px 8px |
+| `.mast` | grid · 3 tracks · gap 12px · padding 3px 4px 19px · bottom 4px double #ae9671 | grid · 3 tracks · gap 12px · padding 3px 4px 19px · bottom 4px double #ae9671 | grid · 2 × 160px · gap 14px · padding 3px 0px 13px · bottom 4px double #ae9671 |
+| `.panel` | padding 9px · top 1px solid #153637 · bottom 1px solid #153637 | padding 9px · top 1px solid #153637 · bottom 1px solid #153637 | padding 5px · top 1px solid #153637 · bottom 1px solid #153637 |
+| `.footer` | flex · padding 13px 0px 0px | flex · padding 13px 0px 0px | flex · padding 13px 0px 0px |
+| `.filter` | flex | flex | flex |
+| `.actions` | flex | flex | flex |
+
+No horizontal overflow at any captured width (document width tracks the viewport).
+
+### Archive
+
+| Container | 1440px | 768px | 390px |
+|---|---|---|---|
+| `.wrap` | padding 36px 22px 24px | padding 36px 22px 24px | padding 13px 8px |
+| `.mast` | grid · 3 tracks · gap 12px · padding 3px 4px 19px · bottom 4px double #ae9671 | grid · 3 tracks · gap 12px · padding 3px 4px 19px · bottom 4px double #ae9671 | grid · 2 × 160px · gap 14px · padding 3px 0px 13px · bottom 4px double #ae9671 |
+| `.panel` | padding 9px · top 1px solid #153637 · bottom 1px solid #153637 | padding 9px · top 1px solid #153637 · bottom 1px solid #153637 | padding 5px · top 1px solid #153637 · bottom 1px solid #153637 |
+| `.data-row` | flex · padding 20px 0px · bottom 1px solid #ae9671 | flex · padding 20px 0px · bottom 1px solid #ae9671 | flex · padding 20px 0px · bottom 1px solid #ae9671 |
+| `.footer` | flex · padding 13px 0px 0px | flex · padding 13px 0px 0px | flex · padding 13px 0px 0px |
+| `.filter` | flex | flex | flex |
+| `.actions` | flex | flex | flex |
+
+No horizontal overflow at any captured width (document width tracks the viewport).
+
+### Design System
+
+| Container | 1440px | 768px | 390px |
+|---|---|---|---|
+| `.wrap` | padding 36px 22px 24px | padding 36px 22px 24px | padding 13px 8px |
+| `.mast` | grid · 3 tracks · gap 12px · padding 3px 4px 19px · bottom 4px double #ae9671 | grid · 3 tracks · gap 12px · padding 3px 4px 19px · bottom 4px double #ae9671 | grid · 2 × 160px · gap 14px · padding 3px 0px 13px · bottom 4px double #ae9671 |
+| `.panel` | padding 9px · top 1px solid #153637 · bottom 1px solid #153637 | padding 9px · top 1px solid #153637 · bottom 1px solid #153637 | padding 5px · top 1px solid #153637 · bottom 1px solid #153637 |
+| `.footer` | flex · padding 13px 0px 0px | flex · padding 13px 0px 0px | flex · padding 13px 0px 0px |
+| `.component-demo` | padding 25px 0px · bottom 4px double #ae9671 | padding 25px 0px · bottom 4px double #ae9671 | padding 25px 0px · bottom 4px double #ae9671 |
+| `.actions` | flex | flex | flex |
+
+No horizontal overflow at any captured width (document width tracks the viewport).
 
 ## Components
 
-All specimens implement the same twelve component categories (shared markup in `componentHTML`, `assets/apps.js`):
+All twelve categories were probed on `showroom/system-art-deco.html` at 1440px (computed styles; the dialog study was opened before probing). Verify any component visually on the Design System page.
 
-- **Actions** (`button`)
-- **Form validation** (`input`)
-- **Selection** (`select`)
-- **Binary state** (`toggle`)
-- **Navigation** (`navigation`)
-- **Data table** (`table`)
-- **Notification** (`alert`)
-- **Modal dialog** (`dialog`)
-- **Progress** (`progress`)
-- **Status indicators** (`badge`)
-- **Disclosure** (`accordion`)
-- **Search** (`search`)
-
-- Per-component styling lives in `assets/specimen.css` / `assets/studies.css` under the `.art-deco` scope.
-- Verify any component visually on the Design System page: `showroom/system-art-deco.html`.
-
-Use the same native control contracts as the other specimens: labelled inputs, explicit pressed states, a real dialog, observable progress, sortable rows and resettable notices. The composition class `composition-ceremony` describes a layout vocabulary, not a required DOM template. Canonical styling is in `assets/studies.css`; application composition is in `assets/apps.js`.
+| Category | Control | Resolved specification |
+|---|---|---|
+| Actions | `Action button` | Avenir Next 11px · #203b3e · border 1px solid #876d4e · padding 8px 13px |
+| Actions | `Disabled button` | Avenir Next 11px · #203b3e · border 1px solid #876d4e · padding 8px 13px · opacity 0.55 |
+| Form validation | `Text input` | Avenir Next 13px · #203b3e on #fff5df · border 1px solid #83684d · padding 9px 10px |
+| Selection | `Select` | Avenir Next 13px · #203b3e on #fff5df · border 1px solid #83684d · padding 9px 10px |
+| Binary state | `Checkbox` | Avenir Next 15px · #203b3e on #fff5df · accent-color #2c5654 |
+| Navigation | `Nav button` | Avenir Next 11px · #fff5df · border 1px solid #254745 · padding 8px 13px |
+| Navigation | `Pressed nav button` | Avenir Next 11px · #fff5df · border 1px solid #254745 · padding 8px 13px |
+| Data table | `Table` | Avenir Next 13px · #203b3e |
+| Data table | `Header cell` | Avenir Next 13px/700 · #203b3e · border bottom 1px solid #bcae91 · padding 5px |
+| Data table | `Body cell` | Avenir Next 13px · #203b3e · border bottom 1px solid #bcae91 · padding 5px |
+| Notification | `Alert panel` | Avenir Next 15px · #203b3e on #fff5df · border 1px solid #ae9671 · padding 14px |
+| Modal dialog | `Dialog (opened)` | Avenir Next 15px · #203b3e on #f0e5cd · border 4px double #ae9671 · padding 25px |
+| Progress | `Progress bar` | Avenir Next 15px · #203b3e · accent-color #2c5654 |
+| Progress | `Range input` | Avenir Next 15px · #203b3e on #fff5df · border 1px solid #ae9671 · accent-color #2c5654 |
+| Status indicators | `Badge` | Avenir Next 12px · #203b3e · border 1px solid #ae9671 · padding 5px 8px |
+| Status indicators | `Status indicator` | Avenir Next 11.7px · #203b3e |
+| Disclosure | `Disclosure` | Avenir Next 15px · #203b3e · border bottom 1px solid #ae9671 · padding 12px 0px |
+| Disclosure | `Summary` | Avenir Next 15px · #203b3e |
+| Search | `Search input` | Avenir Next 13px · #203b3e on #fff5df · border 1px solid #83684d · padding 9px 10px |
 
 ## States and feedback
 
-- Base focus rule: `:focus-visible{outline:3px solid var(--focus);outline-offset:3px}` (`assets/specimen.css`).
+Interaction states below were probed with a real keyboard and pointer at 1440px (Tab focus, hover, pressed and disabled controls).
+
+### Keyboard focus ring
+
+| App | Focus stop | Computed outline |
+|---|---|---|
+| Pulse | `button` “°C” | `#197b92` solid 3px, offset 5px |
+| Pulse | `button` “°F” | `#197b92` solid 3px, offset 4px |
+| The Daily | `input` “” | `#197b92` solid 3px, offset 4px |
+| The Daily | `select` “AllDesignCultureTechnology” | `#197b92` solid 3px, offset 4px |
+| Archive | `input` “” | `#197b92` solid 3px, offset 4px |
+| Archive | `select` “AllDesignTechnologyCulture” | `#197b92` solid 3px, offset 4px |
+| Design System | `a` “01Actions” | `#197b92` solid 3px, offset 4px |
+| Design System | `a` “02Form validation” | `#197b92` solid 3px, offset 4px |
+
+### Hover (first `#app button`)
+
+| App | Control | Rest | Hover |
+|---|---|---|---|
+| — | — | No computed change on the probed control in any application. | — |
+
+### Pressed (`[aria-pressed=true]`)
+
+| App | Control | Background | Text | Marker |
+|---|---|---|---|---|
+| Pulse | `button` “°C” | `transparent` | `#fff5df` | none |
+| Design System | `button` “Overview” | `transparent` | `#fff5df` | none |
+
+### Disabled controls
+
+| App | Control | Opacity | Text | Cursor |
+|---|---|---|---|---|
+| Design System | `button` “Unavailable” | 0.55 | `#203b3e` | pointer |
+
 - Required states: hover, keyboard focus, active/selected, disabled (not focusable, visibly muted) and error (textual message, never colour alone).
 - Selection/active markers must remain visible without hover and be announced by accessible names or status text.
 
 ## Colour variants (dark/light)
 
-This style defines a **single light colour scheme with an inverse jade weather field** (tokens above). No `prefers-color-scheme` switching is implemented in the specimens; do not add a dark/light variant without an explicit project decision. The publication shell around specimens stays monochrome and is not themed per style.
+Computed on `body` at 1440px: `light` colour scheme, background `transparent` — Pulse · The Daily · Archive · Design System.
+
+This style defines a **single colour scheme** (tokens above). No `prefers-color-scheme` switching is implemented in the specimens; do not add a dark/light variant without an explicit project decision. The publication shell around specimens stays monochrome and is not themed per style.
 
 ## Motion
 
-- No style-specific transitions or animations. The global `@media (prefers-reduced-motion: reduce)` rule disables animation and smooth scrolling; every state change must also be observable through text or a status region, not motion alone.
+Computed motion census at 1440px (elements inside `#app`):
+
+- **Pulse:** 0 of 192 elements transition, 0 animate.
+- **The Daily:** 0 of 61 elements transition, 0 animate.
+- **Archive:** 0 of 87 elements transition, 0 animate.
+- **Design System:** 0 of 164 elements transition, 0 animate.
+
+The global `@media (prefers-reduced-motion: reduce)` rule disables animation and smooth scrolling; every state change must also be observable through text or a status region, not motion alone.
 
 ## Accessibility
 
@@ -95,6 +308,7 @@ This style defines a **single light colour scheme with an inverse jade weather f
 - Every input has a visible label; dynamic changes use a `role="status"` region.
 - Do not claim WCAG conformance: contrast, focus and keyboard behaviour are test requirements, not audited guarantees.
 - Respect reduced motion (see above) and keep touch targets at least 44px where the layout allows.
+- Keyboard focus rings were verified by Tab probe on every application at capture time (see States and feedback).
 
 ## Principles
 
@@ -133,6 +347,7 @@ Wide tracking and formal spacing are expensive on narrow screens; allow headings
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
+- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 

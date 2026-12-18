@@ -3,7 +3,9 @@
 **Classification:** Design tradition · 1980 · MUJI launches
 **Family:** Physical & industrial · **Collections:** Systems of Order
 **Specimens:** `showroom/pulse-japanese-minimalism.html` · `showroom/daily-japanese-minimalism.html` · `showroom/archive-japanese-minimalism.html` · `showroom/system-japanese-minimalism.html` (all twelve component categories on one page) · `showroom/component-japanese-minimalism.html?component=<category>`
-**Styles:** `assets/specimen.css` + `assets/japanese-minimalism.css`, scoped to `body.japanese-minimalism`; canonical composition profile `quiet` (`assets/study-profiles.js`).
+**Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.japanese-minimalism`; canonical composition profile `quiet` (`assets/study-profiles.js`).
+
+**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py japanese-minimalism`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
@@ -11,55 +13,287 @@ Quiet typography, purposeful space and the understated precision of everyday Jap
 
 On a household thermometer, the small degree sign belongs to the figure beside it. Move it a few centimetres away and a reading becomes a puzzle. The space between the two carries information.
 
-This study draws on Japanese household objects, packaging, product catalogues and instruction sheets. Its references include MUJI, the graphic design of Kenya Hara and the industrial design of Naoto Fukasawa.
-
 ## Design tokens
 
-The supplied `pulse-japanese-minimalism.html` provides the palette, four-square mark, line drawing of rain and Pulse layout. In `assets/japanese-minimalism.css`, paper (#f8f7f3) and ink (#252722) frame fine stone rules (#d0d1c9). Moss (#596d5c) marks normal service and peak consumption. Vermilion (#a2372a) marks section numbers, focus and a delay identified by a diamond and text.
+Resolved custom properties on `body.japanese-minimalism`, captured from live renders at 1440px. Values are computed, after every stylesheet layer (later sheets override earlier ones). Applications with identical resolved tokens are grouped.
+
+### Pulse · The Daily · Archive · Design System
+
+Stylesheet order: `fonts.css` → `specimen.css` → `japanese-minimalism.css`.
+
+| Token | Value | Role |
+|---|---|---|
+| `--font` | `"M PLUS 1p","Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans CJK JP",Meiryo,sans-serif` | Body font stack |
+| `--green` | `#596d5c` | Style-specific token |
+| `--ink` | `#252722` | Style-specific token |
+| `--line` | `#d0d1c9` | Style-specific token |
+| `--muted` | `#62645e` | Style-specific token |
+| `--paper` | `#f8f7f3` | Style-specific token |
+| `--red` | `#a2372a` | Style-specific token |
+| `--soft` | `#ecece6` | Style-specific token |
+| `--width` | `1056px` | Style-specific token |
+
+**Palette:** `#f8f7f3`, `#252722`, `#d0d1c9`, `#596d5c`, `#a2372a`
 
 ## Typography
 
+Element rows describe the first matching element inside `#app` at the widest captured viewport; the scale table lists every element whose size changes across viewports.
+
+### Pulse
+
+Body: `14px/23.1px` M PLUS 1p stack, text `#252722` on `#f8f7f3`.
+
+| Element | Family | Size | Weight | Line | Tracking | Colour |
+|---|---|---|---|---|---|---|
+| `h1` | M PLUS 1p | 40px | 500 | 51.2px | -1.6px | #252722 |
+| `h2` | M PLUS 1p | 14px | 700 | 15.4px | 0.21px | #252722 |
+| `p` | M PLUS 1p | 10px | 700 | 16.5px | 1.5px | #62645e |
+| `.brand` | M PLUS 1p | 21px | 700 | 34.65px | 0.525px | #252722 |
+| `.kicker` | M PLUS 1p | 10px | 700 | 16.5px | 1.5px | #62645e |
+| `.metric` | M PLUS 1p | 92px | 400 | 92px | -6.9px | #252722 |
+| `button` | M PLUS 1p | 12px | 500 | 19.8px | normal | #f8f7f3 |
+| `input` | M PLUS 1p | 11px | 400 | 18.15px | normal | #62645e |
+| `summary` | M PLUS 1p | 12px | 500 | 19.8px | normal | #252722 |
+| `label` | M PLUS 1p | 11px | 400 | 18.15px | normal | #62645e |
+| `.footer` | M PLUS 1p | 11px | 400 | 18.15px | normal | #62645e |
+| `.notice` | M PLUS 1p | 12px | 400 | 18.6px | normal | #252722 |
+| `.peak` | M PLUS 1p | 14px | 400 | 23.1px | normal | #252722 |
+| `.notice strong` | M PLUS 1p | 12px | 700 | 18.6px | normal | #252722 |
+| `.notice-toggle` | M PLUS 1p | 11px | 400 | 18.15px | normal | #62645e |
+
+Size changes across viewports:
+
+| Element | 1440px | 768px | 390px |
+|---|---|---|---|
+| `h1` | 40px | 30.72px | 28px |
+| `.brand` | 21px | 21px | 17px |
+| `.metric` | 92px | 61.44px | 72px |
+
+### The Daily
+
+Body: `14px/23.1px` M PLUS 1p stack, text `#252722` on `#f8f7f3`.
+
+| Element | Family | Size | Weight | Line | Tracking | Colour |
+|---|---|---|---|---|---|---|
+| `h1` | M PLUS 1p | 40px | 500 | 51.2px | -1.6px | #252722 |
+| `h2` | M PLUS 1p | 14px | 700 | 15.4px | 0.21px | #252722 |
+| `h3` | M PLUS 1p | 15.75px | 700 | 17.325px | normal | #252722 |
+| `p` | M PLUS 1p | 10px | 700 | 16.5px | 1.5px | #62645e |
+| `.brand` | M PLUS 1p | 21px | 700 | 34.65px | 0.525px | #252722 |
+| `.kicker` | M PLUS 1p | 10px | 700 | 16.5px | 1.5px | #62645e |
+| `button` | M PLUS 1p | 12px | 500 | 19.8px | normal | #252722 |
+| `input` | M PLUS 1p | 13px | 400 | 21.45px | normal | #252722 |
+| `select` | M PLUS 1p | 13px | 400 | normal | normal | #252722 |
+| `label` | M PLUS 1p | 11px | 400 | 18.15px | normal | #62645e |
+| `.footer` | M PLUS 1p | 11px | 400 | 18.15px | normal | #62645e |
+
+Size changes across viewports:
+
+| Element | 1440px | 768px | 390px |
+|---|---|---|---|
+| `h1` | 40px | 30.72px | 28px |
+| `.brand` | 21px | 21px | 17px |
+
+### Archive
+
+Body: `14px/23.1px` M PLUS 1p stack, text `#252722` on `#f8f7f3`.
+
+| Element | Family | Size | Weight | Line | Tracking | Colour |
+|---|---|---|---|---|---|---|
+| `h1` | M PLUS 1p | 40px | 500 | 51.2px | -1.6px | #252722 |
+| `h2` | M PLUS 1p | 14px | 700 | 15.4px | 0.21px | #252722 |
+| `p` | M PLUS 1p | 10px | 700 | 16.5px | 1.5px | #62645e |
+| `.brand` | M PLUS 1p | 21px | 700 | 34.65px | 0.525px | #252722 |
+| `.kicker` | M PLUS 1p | 10px | 700 | 16.5px | 1.5px | #62645e |
+| `button` | M PLUS 1p | 12px | 500 | 19.8px | normal | #252722 |
+| `input` | M PLUS 1p | 13px | 400 | 21.45px | normal | #252722 |
+| `select` | M PLUS 1p | 13px | 400 | normal | normal | #252722 |
+| `label` | M PLUS 1p | 11px | 400 | 18.15px | normal | #62645e |
+| `.footer` | M PLUS 1p | 11px | 400 | 18.15px | normal | #62645e |
+| `.notice` | M PLUS 1p | 12px | 400 | 18.6px | normal | #252722 |
+
+Size changes across viewports:
+
+| Element | 1440px | 768px | 390px |
+|---|---|---|---|
+| `h1` | 40px | 30.72px | 28px |
+| `.brand` | 21px | 21px | 17px |
+
+### Design System
+
+Body: `14px/23.1px` M PLUS 1p stack, text `#252722` on `#f8f7f3`.
+
+| Element | Family | Size | Weight | Line | Tracking | Colour |
+|---|---|---|---|---|---|---|
+| `h1` | M PLUS 1p | 40px | 500 | 51.2px | -1.6px | #252722 |
+| `h2` | M PLUS 1p | 14px | 700 | 15.4px | 0.21px | #252722 |
+| `p` | M PLUS 1p | 10px | 700 | 16.5px | 1.5px | #62645e |
+| `.brand` | M PLUS 1p | 21px | 700 | 34.65px | 0.525px | #252722 |
+| `.kicker` | M PLUS 1p | 10px | 700 | 16.5px | 1.5px | #62645e |
+| `button` | M PLUS 1p | 12px | 500 | 19.8px | normal | #252722 |
+| `input` | M PLUS 1p | 14px | 400 | 23.1px | normal | #252722 |
+| `select` | M PLUS 1p | 14px | 400 | normal | normal | #252722 |
+| `table` | M PLUS 1p | 14px | 400 | 23.1px | normal | #252722 |
+| `th` | M PLUS 1p | 14px | 700 | 23.1px | normal | #252722 |
+| `td` | M PLUS 1p | 14px | 400 | 23.1px | normal | #252722 |
+| `.badge` | M PLUS 1p | 12px | 400 | 19.8px | normal | #252722 |
+| `.state` | M PLUS 1p | 11.7px | 400 | 19.305px | normal | #252722 |
+| `summary` | M PLUS 1p | 14px | 400 | 23.1px | normal | #252722 |
+| `label` | M PLUS 1p | 14px | 400 | 23.1px | normal | #252722 |
+| `.footer` | M PLUS 1p | 11px | 400 | 18.15px | normal | #62645e |
+
+Size changes across viewports:
+
+| Element | 1440px | 768px | 390px |
+|---|---|---|---|
+| `h1` | 40px | 30.72px | 28px |
+| `.brand` | 21px | 21px | 17px |
+
 The Latin glyphs of M PLUS 1p carry the entire interface, including units, headings and controls. The local Latin subset includes weights 400, 500 and 700. See [font provenance](../../assets/fonts/mplus1p/README.md).
+
+Faces are self-hosted WOFF2 (latin subset) under `assets/fonts/`, declared in `assets/fonts/fonts.css`; licences and provenance are in each family directory and `docs/fonts.md`. No font is fetched from the network at runtime. System stacks resolve to whatever the rendering machine provides.
 
 ## Layout and composition
 
-The content area spans up to 1056px including gutters. A 720px breakpoint stacks the main readings and turns byline columns into compact rows. Spacing separates tasks while keeping each reading close to its controls. Pulse uses the shared twelve energy samples in both periods. Weekly samples have ordinal labels because the fixture provides no daily totals.
+Composition profile: `quiet` (entry `japanese-minimalism` in `assets/study-profiles.js`).
+
+Container geometry below is computed from live renders at 1440, 768, 390px. Grids report their resolved track sizes; `column` notes a grid-column span.
+
+### Pulse
+
+| Container | 1440px | 768px | 390px |
+|---|---|---|---|
+| `.wrap` | block flow | block flow | block flow |
+| `.date` | flex | flex | flex |
+| `.weather` | grid · 2 tracks · gap 42px · padding 27px 0px 34px · bottom 1px solid #d0d1c9 | grid · 2 tracks · gap 42px · padding 27px 0px 34px · bottom 1px solid #d0d1c9 | grid · 1 × 344px · gap 18px · padding 22px 0px · bottom 1px solid #d0d1c9 |
+| `.energy` | block flow | block flow | block flow |
+| `.footer` | flex · padding 18px 0px 28px · top 1px solid #252722 | flex · padding 18px 0px 28px · top 1px solid #252722 | flex · padding 18px 0px 28px · top 1px solid #252722 |
+
+No horizontal overflow at any captured width (document width tracks the viewport).
+
+### The Daily
+
+| Container | 1440px | 768px | 390px |
+|---|---|---|---|
+| `.wrap` | block flow | block flow | block flow |
+| `.date` | flex | flex | flex |
+| `.article-list` | block flow | block flow | block flow |
+| `.footer` | flex · padding 18px 0px 28px · top 1px solid #252722 | flex · padding 18px 0px 28px · top 1px solid #252722 | flex · padding 18px 0px 28px · top 1px solid #252722 |
+| `.filter` | flex | flex | flex |
+| `.actions` | flex | flex | flex |
+
+No horizontal overflow at any captured width (document width tracks the viewport).
+
+### Archive
+
+| Container | 1440px | 768px | 390px |
+|---|---|---|---|
+| `.wrap` | block flow | block flow | block flow |
+| `.date` | flex | flex | flex |
+| `.data-row` | grid · 2 tracks · gap 7.5px · padding 15px 0px · bottom 1px solid #d0d1c9 | grid · 2 tracks · gap 7.5px · padding 15px 0px · bottom 1px solid #d0d1c9 | grid · 1 × 344px · gap 7.5px · padding 15px 0px · bottom 1px solid #d0d1c9 |
+| `.footer` | flex · padding 18px 0px 28px · top 1px solid #252722 | flex · padding 18px 0px 28px · top 1px solid #252722 | flex · padding 18px 0px 28px · top 1px solid #252722 |
+| `.filter` | flex | flex | flex |
+| `.actions` | flex | flex | flex |
+
+No horizontal overflow at any captured width (document width tracks the viewport).
+
+### Design System
+
+| Container | 1440px | 768px | 390px |
+|---|---|---|---|
+| `.wrap` | block flow | block flow | block flow |
+| `.date` | flex | flex | flex |
+| `.panel` | padding 15px · top 1px solid #d0d1c9 · bottom 1px solid #d0d1c9 | padding 15px · top 1px solid #d0d1c9 · bottom 1px solid #d0d1c9 | padding 15px · top 1px solid #d0d1c9 · bottom 1px solid #d0d1c9 |
+| `.footer` | flex · padding 18px 0px 28px · top 1px solid #252722 | flex · padding 18px 0px 28px · top 1px solid #252722 | flex · padding 18px 0px 28px · top 1px solid #252722 |
+| `.component-demo` | grid · 2 tracks · gap 20px · padding 20px 0px · bottom 1px solid #d0d1c9 | grid · 2 tracks · gap 20px · padding 20px 0px · bottom 1px solid #d0d1c9 | grid · 1 × 344px · gap 10px · padding 20px 0px · bottom 1px solid #d0d1c9 |
+| `.actions` | flex | flex | flex |
+
+No horizontal overflow at any captured width (document width tracks the viewport).
 
 ## Components
 
-All specimens implement the same twelve component categories (shared markup in `componentHTML`, `assets/apps.js`):
+All twelve categories were probed on `showroom/system-japanese-minimalism.html` at 1440px (computed styles; the dialog study was opened before probing). Verify any component visually on the Design System page.
 
-- **Actions** (`button`)
-- **Form validation** (`input`)
-- **Selection** (`select`)
-- **Binary state** (`toggle`)
-- **Navigation** (`navigation`)
-- **Data table** (`table`)
-- **Notification** (`alert`)
-- **Modal dialog** (`dialog`)
-- **Progress** (`progress`)
-- **Status indicators** (`badge`)
-- **Disclosure** (`accordion`)
-- **Search** (`search`)
-
-- Per-component styling lives in `assets/specimen.css` / `assets/japanese-minimalism.css` under the `.japanese-minimalism` scope.
-- Verify any component visually on the Design System page: `showroom/system-japanese-minimalism.html`.
-
-Use the same native control contracts as the other specimens: labelled inputs, explicit pressed states, a real dialog, observable progress, sortable rows and resettable notices. The composition class `composition-quiet` describes a layout vocabulary, not a required DOM template. Canonical styling is in `assets/japanese-minimalism.css`; application composition is in `assets/apps.js`.
+| Category | Control | Resolved specification |
+|---|---|---|
+| Actions | `Action button` | M PLUS 1p 12px/500 · #252722 on #f8f7f3 · border 1px solid #d0d1c9 · padding 7.5px 10.5px |
+| Actions | `Disabled button` | M PLUS 1p 12px/500 · #252722 on #f8f7f3 · border 1px solid #d0d1c9 · padding 7.5px 10.5px · opacity 0.5 |
+| Form validation | `Text input` | M PLUS 1p 14px · #252722 on #f8f7f3 · border 1px solid #d0d1c9 · padding 7.5px 10.5px · accent-color #596d5c |
+| Selection | `Select` | M PLUS 1p 14px · #252722 on #f8f7f3 · border 1px solid #d0d1c9 · padding 7.5px 10.5px |
+| Binary state | `Checkbox` | M PLUS 1p 14px · #252722 on #f8f7f3 · accent-color #596d5c |
+| Navigation | `Nav button` | M PLUS 1p 12px/500 · #f8f7f3 on #252722 · border 1px solid #d0d1c9 · padding 7.5px 10.5px |
+| Navigation | `Pressed nav button` | M PLUS 1p 12px/500 · #f8f7f3 on #252722 · border 1px solid #d0d1c9 · padding 7.5px 10.5px |
+| Data table | `Table` | M PLUS 1p 14px · #252722 |
+| Data table | `Header cell` | M PLUS 1p 14px/700 · #252722 · padding 1px |
+| Data table | `Body cell` | M PLUS 1p 14px · #252722 · padding 1px |
+| Notification | `Alert panel` | M PLUS 1p 14px · #252722 on #f8f7f3 · border 1px solid #d0d1c9 · padding 15px |
+| Modal dialog | `Dialog (opened)` | M PLUS 1p 14px · #252722 on #f8f7f3 · border 1px solid #252722 · padding 14px |
+| Progress | `Progress bar` | M PLUS 1p 14px · #252722 · accent-color #596d5c |
+| Progress | `Range input` | M PLUS 1p 14px · #252722 on #f8f7f3 · border 1px solid #d0d1c9 · accent-color #596d5c |
+| Status indicators | `Badge` | M PLUS 1p 12px · #252722 · border 1px solid #d0d1c9 · padding 2px 6px |
+| Status indicators | `Status indicator` | M PLUS 1p 11.7px · #252722 |
+| Disclosure | `Disclosure` | M PLUS 1p 14px · #252722 |
+| Disclosure | `Summary` | M PLUS 1p 14px · #252722 |
+| Search | `Search input` | M PLUS 1p 14px · #252722 on #f8f7f3 · border 1px solid #d0d1c9 · padding 7.5px 10.5px · accent-color #596d5c |
 
 ## States and feedback
 
-- Focus outlines use vermilion with an offset from the control.
+Interaction states below were probed with a real keyboard and pointer at 1440px (Tab focus, hover, pressed and disabled controls).
+
+### Keyboard focus ring
+
+| App | Focus stop | Computed outline |
+|---|---|---|
+| Pulse | `a.skip` “Skip to content” | `#a2372a` solid 2px, offset 4px |
+| Pulse | `a.brand` “Pulse” | `#a2372a` solid 2px, offset 4px |
+| The Daily | `a.skip` “Skip to content” | `#a2372a` solid 2px, offset 4px |
+| The Daily | `a.brand` “The Daily” | `#a2372a` solid 2px, offset 4px |
+| Archive | `a.skip` “Skip to content” | `#a2372a` solid 2px, offset 4px |
+| Archive | `a.brand` “Archive” | `#a2372a` solid 2px, offset 4px |
+| Design System | `a.skip` “Skip to content” | `#a2372a` solid 2px, offset 4px |
+| Design System | `a.brand` “Design System” | `#a2372a` solid 2px, offset 4px |
+
+### Hover (first `#app button`)
+
+| App | Control | Rest | Hover |
+|---|---|---|---|
+| Pulse | `button` “°C” | bg `#252722`, text `#f8f7f3` | bg `#252722`, text `#f8f7f3` |
+| The Daily | `button` “Show saved” | bg `#f8f7f3`, text `#252722` | bg `#f8f7f3`, text `#252722` |
+| Archive | `button` “Show saved” | bg `#f8f7f3`, text `#252722` | bg `#f8f7f3`, text `#252722` |
+| Design System | `button` “Continue” | bg `#f8f7f3`, text `#252722` | bg `#f8f7f3`, text `#252722` |
+
+### Pressed (`[aria-pressed=true]`)
+
+| App | Control | Background | Text | Marker |
+|---|---|---|---|---|
+| Pulse | `button` “°C” | `#252722` | `#f8f7f3` | none |
+| Design System | `button` “Overview” | `#252722` | `#f8f7f3` | none |
+
+### Disabled controls
+
+| App | Control | Opacity | Text | Cursor |
+|---|---|---|---|---|
+| Design System | `button` “Unavailable” | 0.5 | `#252722` | not-allowed |
+
 - Required states: hover, keyboard focus, active/selected, disabled (not focusable, visibly muted) and error (textual message, never colour alone).
 - Selection/active markers must remain visible without hover and be announced by accessible names or status text.
 
 ## Colour variants (dark/light)
 
-This style defines a **single light colour scheme** (tokens above). No `prefers-color-scheme` switching is implemented in the specimens; do not add a dark/light variant without an explicit project decision. The publication shell around specimens stays monochrome and is not themed per style.
+Computed on `body` at 1440px: `light` colour scheme, background `#f8f7f3` — Pulse · The Daily · Archive · Design System.
+
+This style defines a **single colour scheme** (tokens above). No `prefers-color-scheme` switching is implemented in the specimens; do not add a dark/light variant without an explicit project decision. The publication shell around specimens stays monochrome and is not themed per style.
 
 ## Motion
 
-- Colour and border changes take 120ms when the visitor allows motion.
+Computed motion census at 1440px (elements inside `#app`):
+
+- **Pulse:** 8 of 128 elements transition, 0 animate.
+- **The Daily:** 13 of 79 elements transition, 0 animate.
+- **Archive:** 17 of 94 elements transition, 0 animate.
+- **Design System:** 15 of 142 elements transition, 0 animate.
+
+The global `@media (prefers-reduced-motion: reduce)` rule disables animation and smooth scrolling; every state change must also be observable through text or a status region, not motion alone.
 
 ## Accessibility
 
@@ -67,6 +301,7 @@ This style defines a **single light colour scheme** (tokens above). No `prefers-
 - Every input has a visible label; dynamic changes use a `role="status"` region.
 - Do not claim WCAG conformance: contrast, focus and keyboard behaviour are test requirements, not audited guarantees.
 - Respect reduced motion (see above) and keep touch targets at least 44px where the layout allows.
+- Keyboard focus rings were verified by Tab probe on every application at capture time (see States and feedback).
 
 ## Principles
 
@@ -112,10 +347,11 @@ A layout designed for a quick daily check can become frustrating during a long s
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
+- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
-Editorial assessment of the four revised specimens, 13 December 2026 (0–100).
+Subjective editorial assessments of these software interpretations (0–100), not objective measurements of the historical movement.
 
 | Dimension | Assessment |
 |---|---|

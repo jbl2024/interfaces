@@ -3,7 +3,9 @@
 **Classification:** Design tradition · 1925 · Marie Reidemeister joins the Vienna museum
 **Family:** Publishing · **Collections:** The Printed Interface, Systems of Order
 **Specimens:** `showroom/pulse-isotype.html` · `showroom/daily-isotype.html` · `showroom/archive-isotype.html` · `showroom/system-isotype.html` (all twelve component categories on one page) · `showroom/component-isotype.html?component=<category>`
-**Styles:** `assets/specimen.css` + `assets/studies.css` + `assets/refinements.css` + `assets/isotype.css`, scoped to `body.isotype`; canonical composition profile `modules` (`assets/study-profiles.js`).
+**Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.isotype`; canonical composition profile `modules` (`assets/study-profiles.js`).
+
+**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py isotype`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
@@ -11,81 +13,294 @@ Pictograms, repeated visual units and systematic presentation of quantities.
 
 A contemporary software interpretation. Repeated units make comparison possible. Numbered rows and unit-labelled blocks replace decorative data pictures.
 
-Systematic visual comparison requires a stable unit. This interpretation pairs exact readings with repeated, consistently scaled forms and numbered routes. It borrows the discipline of explanation rather than reproducing historical pictograms or implying a new dataset.
-
 ## Design tokens
 
-Single source of truth: the final `body.isotype` blocks in `assets/isotype.css`. Components must consume these variables, not hardcoded values.
+Resolved custom properties on `body.isotype`, captured from live renders at 1440px. Values are computed, after every stylesheet layer (later sheets override earlier ones). Applications with identical resolved tokens are grouped.
+
+### Pulse · The Daily · Archive · Design System
+
+Stylesheet order: `fonts.css` → `specimen.css` → `studies.css` → `refinements.css` → `isotype.css`.
 
 | Token | Value | Role |
 |---|---|---|
-| `--accent` | `#a63828` | Accent: selection, primary actions, emphasis |
 | `--bg` | `#e2dac7` | Page background |
-| `--edge` | `#a69e87` | Borders, rules, separators |
 | `--fg` | `#282b26` | Primary text and foreground |
-| `--focus` | `#365b77` | Keyboard focus ring colour |
-| `--font` | `'Trebuchet MS', Arial, sans-serif` | Body font stack |
-| `--font-display` | `Futura, 'Century Gothic', 'Trebuchet MS', Arial, sans-serif` | Display / heading font stack |
-| `--on-accent` | `#ffffff` | Text/icon colour on accent fills |
 | `--surface` | `#f3ecd9` | Panel / raised surface |
-| `--green` | `#31695b` | Pictorial quantities |
-| `--blue` | `#365b77` | Weather categories |
-| `--paper` | `#f3ecd9` | Printed plate |
+| `--edge` | `#a69e87` | Borders, rules, separators |
+| `--accent` | `#a63828` | Accent: selection, primary actions, emphasis |
+| `--on-accent` | `#ffffff` | Text/icon colour on accent fills |
+| `--focus` | `#365b77` | Keyboard focus ring colour |
+| `--font` | `'Trebuchet MS',Arial,sans-serif` | Body font stack |
+| `--font-display` | `Futura,'Century Gothic','Trebuchet MS',Arial,sans-serif` | Display / heading font stack |
+| `--blue` | `#365b77` | Style-specific token |
+| `--body` | `"Trebuchet MS",Arial,sans-serif` | Style-specific token |
+| `--grain` | `url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath fill='%237a6c4a' opacity='.18' filter='url(%23n)' d='M0 0h180v180H0z'/%3E%3C/svg%3E")` | Style-specific token |
+| `--green` | `#31695b` | Style-specific token |
+| `--ink` | `#282b26` | Style-specific token |
+| `--muted` | `#615e51` | Style-specific token |
+| `--ochre` | `#b4883f` | Style-specific token |
+| `--paper` | `#f3ecd9` | Style-specific token |
+| `--red` | `#a63828` | Style-specific token |
+| `--rule` | `#a69e87` | Style-specific token |
+| `--sans` | `Futura,"Century Gothic","Trebuchet MS",Arial,sans-serif` | Style-specific token |
+| `--teal` | `#287a83` | Style-specific token |
 
-**Palette:** `#e2dac7`, `#282b26`, `#a63828`, `#31695b`
+**Palette:** `#f3ecd9`, `#282b26`, `#31695b`, `#a63828`, `#365b77`, `#b4883f`
 
 ## Typography
 
-- **Body:** `--font` = `'Trebuchet MS', Arial, sans-serif`
-- **Display/headings:** `--font-display` = `Futura, 'Century Gothic', 'Trebuchet MS', Arial, sans-serif`
-- Base sizes: finished specimens `16px/1.55`; individual reading surfaces retain style-specific measures (see `assets/specimen.css` / `assets/studies.css` `body` rules).
-- The supplied system stacks are used without font preloads or network font requests. Futura is a local font preference, not a claim of historical typeface fidelity.
+Element rows describe the first matching element inside `#app` at the widest captured viewport; the scale table lists every element whose size changes across viewports.
+
+### Pulse
+
+Body: `15px/21.75px` Trebuchet MS stack, text `#282b26` on `#e2dac7`.
+
+| Element | Family | Size | Weight | Line | Tracking | Colour |
+|---|---|---|---|---|---|---|
+| `h1` | Futura | 63px | 500 | 63px | -3.78px | #282b26 |
+| `h2` | Futura | 22px | 600 | 25.3px | -0.99px | #282b26 |
+| `p` | Trebuchet MS | 15px | 400 | 21.75px | normal | #615e51 |
+| `.metric` | Futura | 67px | 500 | 67px | -6.03px | #282b26 |
+| `button` | Trebuchet MS | 13px | 400 | 13px | normal | #f3ecd9 |
+| `table` | Trebuchet MS | 12px | 400 | 17.4px | normal | #282b26 |
+| `th` | Trebuchet MS | 12px | 700 | 17.4px | normal | #282b26 |
+| `td` | Trebuchet MS | 12px | 400 | 17.4px | normal | #282b26 |
+| `summary` | Trebuchet MS | 12px | 400 | 17.4px | normal | #282b26 |
+| `.peak` | Trebuchet MS | 15px | 400 | 21.75px | normal | #282b26 |
+| `.seg button` | Trebuchet MS | 13px | 400 | 13px | normal | #f3ecd9 |
+
+Size changes across viewports:
+
+| Element | 1440px | 768px | 390px |
+|---|---|---|---|
+| `h1` | 63px | 38.4px | 30px |
+| `h2` | 22px | 22px | 21px |
+| `p` | 15px | 15px | 13px |
+| `.metric` | 67px | 54px | 65px |
+
+### The Daily
+
+Body: `15px/21.75px` Trebuchet MS stack, text `#282b26` on `#e2dac7`.
+
+| Element | Family | Size | Weight | Line | Tracking | Colour |
+|---|---|---|---|---|---|---|
+| `h1` | Futura | 63px | 500 | 63px | -3.78px | #282b26 |
+| `h2` | Futura | 16.5px | 700 | 19.8px | -0.495px | #282b26 |
+| `p` | Trebuchet MS | 15px | 400 | 21.75px | normal | #615e51 |
+| `.brand` | Futura | 18px | 700 | 26.1px | -0.54px | #282b26 |
+| `.kicker` | Trebuchet MS | 10.2px | 700 | 14.79px | 0.816px | #282b26 |
+| `button` | Trebuchet MS | 15px | 400 | 21.75px | normal | #282b26 |
+| `input` | Trebuchet MS | 12.75px | 400 | 18.4875px | normal | #282b26 |
+| `select` | Trebuchet MS | 12.75px | 400 | normal | normal | #282b26 |
+| `label` | Trebuchet MS | 12px | 400 | 17.4px | normal | #282b26 |
+| `.footer` | Trebuchet MS | 11.25px | 400 | 16.3125px | normal | #282b26 |
+
+Size changes across viewports:
+
+| Element | 1440px | 768px | 390px |
+|---|---|---|---|
+| `h1` | 63px | 38.4px | 30px |
+| `p` | 15px | 15px | 13px |
+
+### Archive
+
+Body: `15px/21.75px` Trebuchet MS stack, text `#282b26` on `#e2dac7`.
+
+| Element | Family | Size | Weight | Line | Tracking | Colour |
+|---|---|---|---|---|---|---|
+| `h1` | Futura | 63px | 500 | 63px | -3.78px | #282b26 |
+| `h2` | Futura | 16.5px | 700 | 19.8px | -0.495px | #282b26 |
+| `p` | Trebuchet MS | 15px | 400 | 21.75px | normal | #615e51 |
+| `.brand` | Futura | 18px | 700 | 26.1px | -0.54px | #282b26 |
+| `.kicker` | Trebuchet MS | 10.2px | 700 | 14.79px | 0.816px | #282b26 |
+| `button` | Trebuchet MS | 15px | 400 | 21.75px | normal | #282b26 |
+| `input` | Trebuchet MS | 12.75px | 400 | 18.4875px | normal | #282b26 |
+| `select` | Trebuchet MS | 12.75px | 400 | normal | normal | #282b26 |
+| `label` | Trebuchet MS | 12px | 400 | 17.4px | normal | #282b26 |
+| `.footer` | Trebuchet MS | 11.25px | 400 | 16.3125px | normal | #282b26 |
+| `.notice` | Trebuchet MS | 12.75px | 400 | 18.4875px | normal | #615e51 |
+
+Size changes across viewports:
+
+| Element | 1440px | 768px | 390px |
+|---|---|---|---|
+| `h1` | 63px | 38.4px | 30px |
+| `p` | 15px | 15px | 13px |
+
+### Design System
+
+Body: `15px/21.75px` Trebuchet MS stack, text `#282b26` on `#e2dac7`.
+
+| Element | Family | Size | Weight | Line | Tracking | Colour |
+|---|---|---|---|---|---|---|
+| `h1` | Futura | 63px | 500 | 63px | -3.78px | #282b26 |
+| `h2` | Futura | 15px | 500 | 18px | -0.375px | #282b26 |
+| `p` | Trebuchet MS | 15px | 400 | 21.75px | normal | #615e51 |
+| `button` | Trebuchet MS | 12px | 400 | 17.4px | normal | #282b26 |
+| `input` | Trebuchet MS | 13.5px | 400 | 20.25px | normal | #282b26 |
+| `select` | Trebuchet MS | 13.5px | 400 | normal | normal | #282b26 |
+| `table` | Trebuchet MS | 13.5px | 400 | 19.575px | normal | #282b26 |
+| `th` | Trebuchet MS | 13.5px | 700 | 19.575px | normal | #282b26 |
+| `td` | Trebuchet MS | 13.5px | 400 | 19.575px | normal | #282b26 |
+| `.badge` | Trebuchet MS | 12px | 400 | 17.4px | normal | #282b26 |
+| `.state` | Trebuchet MS | 12px | 400 | 17.4px | normal | #282b26 |
+| `summary` | Trebuchet MS | 12.75px | 400 | 18.4875px | normal | #282b26 |
+| `label` | Trebuchet MS | 13.5px | 400 | 20.25px | normal | #282b26 |
+| `.component-number` | Trebuchet MS | 12px | 700 | normal | -0.375px | #a63828 |
+
+Size changes across viewports:
+
+| Element | 1440px | 768px | 390px |
+|---|---|---|---|
+| `h1` | 63px | 38.4px | 30px |
+| `h2` | 15px | 15px | 14.25px |
+| `p` | 15px | 15px | 13px |
+| `.list li` | 15px | 15px | 13.5px |
+
+Faces are self-hosted WOFF2 (latin subset) under `assets/fonts/`, declared in `assets/fonts/fonts.css`; licences and provenance are in each family directory and `docs/fonts.md`. No font is fetched from the network at runtime. System stacks resolve to whatever the rendering machine provides.
 
 ## Layout and composition
 
-**Supplied-plate revision (8 December 2026):** `assets/isotype.css` is the final layer after `assets/refinements.css`. It replaces boxed modules with a continuous statistical plate, quantity legends and ruled reading registers. Shared fixture actions remain in `assets/apps.js`; the publication shell is unaffected.
+Composition profile: `modules` (entry `isotype` in `assets/study-profiles.js`).
 
-- Composition profile: `modules` (entry `isotype` in `assets/study-profiles.js`).
-- Base container: `.study .wrap` — `max-width:1180px;padding:clamp(16px,3vw,40px)` (mobile `padding:16px` under 520px).
-- Final frame: `body.quality.isotype .wrap` is a paper plate with 1220px maximum width, 32px/44px padding and a 22px outer margin. At 900px it becomes full width; at 680px it uses 18px/19px padding.
-- Pulse uses the supplied asymmetric weather/energy plate and two-column service row, collapsing at 680px. Archive uses query, register and inspector columns, with the inspector below the register at 1000px and all columns stacked at 680px. Daily uses a query/tally rail and reading column. The control register uses two columns on wide screens and a single sequence below 1000px.
-- Finishing breakpoints: 1050px, 800px and 650px in `assets/refinements.css`; reference modules reflow to two columns and then one. Original application breakpoints remain in the base stylesheets. Narrow layouts preserve native controls and complete text.
+Container geometry below is computed from live renders at 1440, 768, 390px. Grids report their resolved track sizes; `column` notes a grid-column span.
+
+### Pulse
+
+| Container | 1440px | 768px | 390px |
+|---|---|---|---|
+| `.wrap` | max 1220px · padding 32px 44px 25px | max 1220px · padding 24px 26px | max 1220px · padding 18px 19px |
+| `.mast` | flex · padding 0px 0px 11px · bottom 1px solid #282b26 | flex · padding 0px 0px 11px · bottom 1px solid #282b26 | flex · padding 0px 0px 11px · bottom 1px solid #282b26 |
+| `.weather` | padding 21px 24px 21px 0px | padding 21px 17px 21px 0px | padding 18px 0px · bottom 1px solid #a69e87 |
+| `.energy` | padding 21px 0px 21px 26px | padding 21px 0px 21px 17px | padding 18px 0px |
+| `.notice-col` | padding 20px 0px 20px 26px | padding 20px 0px 20px 17px | padding 18px 0px |
+| `.seg` | flex · top 1px solid #282b26 · bottom 1px solid #282b26 | flex · top 1px solid #282b26 · bottom 1px solid #282b26 | flex · top 1px solid #282b26 · bottom 1px solid #282b26 |
+
+No horizontal overflow at any captured width (document width tracks the viewport).
+
+### The Daily
+
+| Container | 1440px | 768px | 390px |
+|---|---|---|---|
+| `.wrap` | max 1220px · padding 32px 44px 25px | max 1220px · padding 24px 26px | max 1220px · padding 18px 19px |
+| `.mast` | flex · padding 0px 0px 11px · bottom 1px solid #282b26 | flex · padding 0px 0px 11px · bottom 1px solid #282b26 | flex · padding 0px 0px 11px · bottom 1px solid #282b26 |
+| `.bar` | flex · padding 0px 0px 12px · bottom 1px solid #a69e87 | flex · padding 0px 0px 12px · bottom 1px solid #a69e87 | flex · padding 0px 0px 12px · bottom 1px solid #a69e87 |
+| `.article-list` | block flow | block flow | block flow |
+| `.footer` | flex · padding 18px 0px 0px · top 2px solid #282b26 | flex · padding 18px 0px 0px · top 2px solid #282b26 | flex · padding 18px 0px 0px · top 2px solid #282b26 |
+| `.filter` | flex | flex | flex |
+| `.actions` | flex | flex | flex |
+
+No horizontal overflow at any captured width (document width tracks the viewport).
+
+### Archive
+
+| Container | 1440px | 768px | 390px |
+|---|---|---|---|
+| `.wrap` | max 1220px · padding 32px 44px 25px | max 1220px · padding 24px 26px | max 1220px · padding 18px 19px |
+| `.mast` | flex · padding 0px 0px 11px · bottom 1px solid #282b26 | flex · padding 0px 0px 11px · bottom 1px solid #282b26 | flex · padding 0px 0px 11px · bottom 1px solid #282b26 |
+| `.bar` | flex · padding 0px 0px 12px · bottom 1px solid #a69e87 | flex · padding 0px 0px 12px · bottom 1px solid #a69e87 | flex · padding 0px 0px 12px · bottom 1px solid #a69e87 |
+| `.data-row` | padding 20px 0px · bottom 1px solid #a69e87 | padding 20px 0px · bottom 1px solid #a69e87 | padding 20px 0px · bottom 1px solid #a69e87 |
+| `.footer` | flex · padding 18px 0px 0px · top 2px solid #282b26 | flex · padding 18px 0px 0px · top 2px solid #282b26 | flex · padding 18px 0px 0px · top 2px solid #282b26 |
+| `.filter` | flex | flex | flex |
+| `.actions` | flex | flex | flex |
+
+No horizontal overflow at any captured width (document width tracks the viewport).
+
+### Design System
+
+| Container | 1440px | 768px | 390px |
+|---|---|---|---|
+| `.wrap` | max 1220px · padding 32px 44px 25px | max 1220px · padding 24px 26px | max 1220px · padding 18px 19px |
+| `.mast` | flex · padding 0px 0px 11px · bottom 1px solid #282b26 | flex · padding 0px 0px 11px · bottom 1px solid #282b26 | flex · padding 0px 0px 11px · bottom 1px solid #282b26 |
+| `.panel` | padding 0px 0px 0px 14px | padding 0px 0px 0px 14px | padding 0px 0px 0px 14px |
+| `.component-demo` | grid · 2 tracks · gap 16px · padding 26px 0px · bottom 1px solid #a69e87 | grid · 2 tracks · gap 16px · padding 26px 0px · bottom 1px solid #a69e87 | grid · 2 tracks · gap 14px · padding 26px 0px · bottom 1px solid #a69e87 |
+| `.actions` | flex | flex | flex |
+
+No horizontal overflow at any captured width (document width tracks the viewport).
 
 ## Components
 
-All specimens implement the same twelve component categories (shared markup in `componentHTML`, `assets/apps.js`):
+All twelve categories were probed on `showroom/system-isotype.html` at 1440px (computed styles; the dialog study was opened before probing). Verify any component visually on the Design System page.
 
-- **Actions** (`button`)
-- **Form validation** (`input`)
-- **Selection** (`select`)
-- **Binary state** (`toggle`)
-- **Navigation** (`navigation`)
-- **Data table** (`table`)
-- **Notification** (`alert`)
-- **Modal dialog** (`dialog`)
-- **Progress** (`progress`)
-- **Status indicators** (`badge`)
-- **Disclosure** (`accordion`)
-- **Search** (`search`)
-
-- Per-component styling lives in `assets/specimen.css` / `assets/studies.css` under the `.isotype` scope.
-- Verify any component visually on the Design System page: `showroom/system-isotype.html`.
-
-Use the same native control contracts as the other specimens: labelled inputs, explicit pressed states, a real dialog, observable progress, sortable rows and resettable notices. The legacy composition profile does not prescribe these dedicated renderers. `isotypePulse`, `isotypeArchive`, `isotypeDaily`, `isotypeSystem` and `isotypeComponent` own the final presentation, while the shared action engine retains domain state and comparison messaging.
+| Category | Control | Resolved specification |
+|---|---|---|
+| Actions | `Action button` | Trebuchet MS 12px · #282b26 · border 1px solid #282b26 · padding 8px 12px |
+| Actions | `Disabled button` | Trebuchet MS 12px · #282b26 · border 1px solid #282b26 · padding 8px 12px · opacity 0.55 |
+| Form validation | `Text input` | Trebuchet MS 13.5px · #282b26 · border 1px solid #a69e87 · padding 8px |
+| Selection | `Select` | Trebuchet MS 13.5px · #282b26 · border 1px solid #a69e87 · padding 8px |
+| Binary state | `Checkbox` | Trebuchet MS 13.5px · #282b26 on #f3ecd9 · accent-color #a63828 |
+| Navigation | `Nav button` | Trebuchet MS 12px · #f3ecd9 on #282b26 · border 1px solid #282b26 · padding 8px 12px |
+| Navigation | `Pressed nav button` | Trebuchet MS 12px · #f3ecd9 on #282b26 · border 1px solid #282b26 · padding 8px 12px |
+| Data table | `Table` | Trebuchet MS 13.5px · #282b26 |
+| Data table | `Header cell` | Trebuchet MS 13.5px/700 · #282b26 · border bottom 1px solid #a69e87 · padding 10px 6px |
+| Data table | `Body cell` | Trebuchet MS 13.5px · #282b26 · border bottom 1px solid #a69e87 · padding 10px 6px |
+| Notification | `Alert panel` | Trebuchet MS 15px · #282b26 · border left 4px solid #a63828 · padding 0px 0px 0px 14px |
+| Modal dialog | `Dialog (opened)` | Trebuchet MS 15px · #282b26 on #f3ecd9 · border 2px solid #282b26 · padding 28px |
+| Progress | `Progress bar` | Trebuchet MS 15px · #282b26 · accent-color #31695b |
+| Progress | `Range input` | Trebuchet MS 15px · #282b26 on #f3ecd9 · border 1px solid #a69e87 · accent-color #31695b |
+| Status indicators | `Badge` | Trebuchet MS 12px · #282b26 · border 1px solid #a69e87 · padding 5px 8px |
+| Status indicators | `Status indicator` | Trebuchet MS 12px · #282b26 |
+| Disclosure | `Disclosure` | Trebuchet MS 12.75px · #282b26 · border bottom 1px solid #a69e87 · padding 12px 0px |
+| Disclosure | `Summary` | Trebuchet MS 12.75px · #282b26 |
+| Search | `Search input` | Trebuchet MS 13.5px · #282b26 · border 1px solid #a69e87 · padding 8px |
 
 ## States and feedback
 
-- Base focus rule: `:focus-visible{outline:3px solid var(--focus);outline-offset:3px}` (`assets/specimen.css`).
+Interaction states below were probed with a real keyboard and pointer at 1440px (Tab focus, hover, pressed and disabled controls).
+
+### Keyboard focus ring
+
+| App | Focus stop | Computed outline |
+|---|---|---|
+| Pulse | `button` “°C” | `#365b77` solid 2px, offset 4px |
+| Pulse | `button` “°F” | `#365b77` solid 2px, offset 4px |
+| The Daily | `input` “” | `#365b77` solid 3px, offset 4px |
+| The Daily | `select` “AllDesignCultureTechnology” | `#365b77` solid 3px, offset 4px |
+| Archive | `input` “” | `#365b77` solid 3px, offset 4px |
+| Archive | `select` “AllDesignTechnologyCulture” | `#365b77` solid 3px, offset 4px |
+| Design System | `a` “01Actions” | `#365b77` solid 2px, offset 4px |
+| Design System | `a` “02Form validation” | `#365b77` solid 2px, offset 4px |
+
+### Hover (first `#app button`)
+
+| App | Control | Rest | Hover |
+|---|---|---|---|
+| The Daily | `button` “Show saved” | bg `transparent`, text `#282b26` | bg `#f1e9cf`, text `#282b26` |
+| Archive | `button` “Show saved” | bg `transparent`, text `#282b26` | bg `#f1e9cf`, text `#282b26` |
+| Design System | `button` “Continue” | bg `transparent`, text `#282b26` | bg `#f1e9cf`, text `#282b26` |
+
+### Pressed (`[aria-pressed=true]`)
+
+| App | Control | Background | Text | Marker |
+|---|---|---|---|---|
+| Pulse | `button` “°C” | `#282b26` | `#f3ecd9` | none |
+| Design System | `button` “Overview” | `#282b26` | `#f3ecd9` | none |
+
+### Disabled controls
+
+| App | Control | Opacity | Text | Cursor |
+|---|---|---|---|---|
+| Design System | `button` “Unavailable” | 0.55 | `#282b26` | not-allowed |
+
 - Required states: hover, keyboard focus, active/selected, disabled (not focusable, visibly muted) and error (textual message, never colour alone).
 - Selection/active markers must remain visible without hover and be announced by accessible names or status text.
 
 ## Colour variants (dark/light)
 
-This style defines a **single light colour scheme** (tokens above). No `prefers-color-scheme` switching is implemented in the specimens; do not add a dark/light variant without an explicit project decision. The publication shell around specimens stays monochrome and is not themed per style.
+Computed on `body` at 1440px: `light` colour scheme, background `#e2dac7` — Pulse · The Daily · Archive · Design System.
+
+This style defines a **single colour scheme** (tokens above). No `prefers-color-scheme` switching is implemented in the specimens; do not add a dark/light variant without an explicit project decision. The publication shell around specimens stays monochrome and is not themed per style.
 
 ## Motion
 
-- No style-specific transitions or animations. The global `@media (prefers-reduced-motion: reduce)` rule disables animation and smooth scrolling; every state change must also be observable through text or a status region, not motion alone.
+Computed motion census at 1440px (elements inside `#app`):
+
+- **Pulse:** 0 of 309 elements transition, 0 animate.
+- **The Daily:** 0 of 108 elements transition, 0 animate.
+- **Archive:** 0 of 139 elements transition, 0 animate.
+- **Design System:** 0 of 216 elements transition, 0 animate.
+
+The global `@media (prefers-reduced-motion: reduce)` rule disables animation and smooth scrolling; every state change must also be observable through text or a status region, not motion alone.
 
 ## Accessibility
 
@@ -93,6 +308,7 @@ This style defines a **single light colour scheme** (tokens above). No `prefers-
 - Every input has a visible label; dynamic changes use a `role="status"` region.
 - Do not claim WCAG conformance: contrast, focus and keyboard behaviour are test requirements, not audited guarantees.
 - Respect reduced motion (see above) and keep touch targets at least 44px where the layout allows.
+- Keyboard focus rings were verified by Tab probe on every application at capture time (see States and feedback).
 
 ## Principles
 
@@ -131,6 +347,7 @@ A pictorial system is misleading when the reader cannot recover the exact value 
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
+- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 

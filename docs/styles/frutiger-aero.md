@@ -5,74 +5,299 @@
 **Specimens:** `showroom/pulse-frutiger-aero.html` · `showroom/daily-frutiger-aero.html` · `showroom/archive-frutiger-aero.html` · `showroom/system-frutiger-aero.html` (all twelve component categories on one page) · `showroom/component-frutiger-aero.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.frutiger-aero`; canonical composition profile `environment` (`assets/study-profiles.js`).
 
+**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py frutiger-aero`; without Playwright the technical chapters fall back to stylesheet scraping.
+
 ## Overview
 
 Glossy surfaces, translucency, nature imagery and optimistic technology motifs.
 
-A contemporary software interpretation of a glossy home information centre: a sky, lake and grass landscape, translucent humidity orb, blue gel switches and illustrated service icons.
-
-The environmental frame connects household readings to an imagined surrounding world. A supplied SVG landscape and glossy framing surround the weather and opaque workspace. This contemporary interpretation uses the optimistic consumer-software vocabulary without importing stock nature photography.
+A bright landscape lies behind a household display of glassy controls, water and sky. The scene links the weather outside to the services inside.
 
 ## Design tokens
 
-Canonical overrides: `assets/frutiger-aero.css`, loaded last by all five specimen entries. The supplied palette, gloss and system font stack define this edition.
+Resolved custom properties on `body.frutiger-aero`, captured from live renders at 1440px. Values are computed, after every stylesheet layer (later sheets override earlier ones). Applications with identical resolved tokens are grouped.
+
+### Pulse · The Daily · Archive · Design System
+
+Stylesheet order: `fonts.css` → `specimen.css` → `studies.css` → `refinements.css` → `frutiger-aero.css`.
 
 | Token | Value | Role |
 |---|---|---|
-| `--ink` | `#163e55` | Text |
-| `--blue` | `#147db6` | Actions and chart |
-| `--green` | `#417a16` | Peak and status |
-| `--muted` | `#426478` | Secondary labels |
-| `--line` | `#b3d2db` | Rules |
-| `--focus` | `#073e76` | Keyboard outline |
+| `--bg` | `#67c7ec` | Page background |
+| `--fg` | `#163e55` | Primary text and foreground |
+| `--surface` | `#f9ffff` | Panel / raised surface |
+| `--edge` | `#b3d2db` | Borders, rules, separators |
+| `--accent` | `#147db6` | Accent: selection, primary actions, emphasis |
+| `--on-accent` | `#fff` | Text/icon colour on accent fills |
+| `--focus` | `#073e76` | Keyboard focus ring colour |
+| `--font` | `'Segoe UI','Trebuchet MS',Arial,sans-serif` | Body font stack |
+| `--font-display` | `'Segoe UI','Trebuchet MS',Arial,sans-serif` | Display / heading font stack |
+| `--blue` | `#147db6` | Style-specific token |
+| `--green` | `#417a16` | Style-specific token |
+| `--ink` | `#163e55` | Style-specific token |
+| `--line` | `#b3d2db` | Style-specific token |
+| `--muted` | `#426478` | Style-specific token |
+
+**Palette:** `#67c7ec`, `#163e55`, `#147db6`, `#417a16`, `#f9ffff`
 
 ## Typography
 
+Element rows describe the first matching element inside `#app` at the widest captured viewport; the scale table lists every element whose size changes across viewports.
+
+### Pulse
+
+Body: `15px/normal` Segoe UI stack, text `#163e55` on `transparent`.
+
+| Element | Family | Size | Weight | Line | Tracking | Colour |
+|---|---|---|---|---|---|---|
+| `h1` | Segoe UI | 38px | 600 | 38px | -2px | #236987 |
+| `h2` | Segoe UI | 21px | 500 | normal | -0.4px | #163e55 |
+| `p` | Segoe UI | 12px | 400 | normal | normal | #426478 |
+| `.brand` | Segoe UI | 38px | 600 | 38px | -2px | #236987 |
+| `button` | Segoe UI | 13px | 600 | normal | normal | #073d59 |
+| `table` | Segoe UI | 12px | 400 | normal | normal | #163e55 |
+| `th` | Segoe UI | 12px | 700 | normal | normal | #163e55 |
+| `td` | Segoe UI | 12px | 400 | normal | normal | #163e55 |
+| `summary` | Segoe UI | 13px | 400 | normal | normal | #145e88 |
+| `.footer` | Segoe UI | 11px | 400 | normal | normal | #416778 |
+| `.notice` | Segoe UI | 13px | 400 | 19.5px | normal | #66501b |
+| `.peak` | Segoe UI | 12px | 400 | normal | normal | #365b32 |
+| `.notice strong` | Segoe UI | 13px | 700 | 19.5px | normal | #644914 |
+| `.notice-toggle` | Segoe UI | 13px | 400 | normal | normal | #145e88 |
+| `.edition` | Segoe UI | 12px | 400 | 18.6px | normal | #3e6c81 |
+
+Size changes across viewports:
+
+| Element | 1440px | 768px | 390px |
+|---|---|---|---|
+| `h1` | 38px | 38px | 32px |
+| `.brand` | 38px | 38px | 32px |
+| `.edition` | 12px | 12px | 10px |
+
+### The Daily
+
+Body: `15px/normal` Segoe UI stack, text `#163e55` on `transparent`.
+
+| Element | Family | Size | Weight | Line | Tracking | Colour |
+|---|---|---|---|---|---|---|
+| `h1` | Segoe UI | 34px | 600 | 34px | -1.3px | #236987 |
+| `h2` | Segoe UI | 20.25px | 700 | 24.3px | normal | #163e55 |
+| `p` | Segoe UI | 11px | 400 | 16.5px | 0.5px | #426478 |
+| `.brand` | Segoe UI | 34px | 600 | 34px | -1.3px | #236987 |
+| `button` | Segoe UI | 13px | 600 | normal | normal | #174a61 |
+| `input` | Segoe UI | 13px | 400 | normal | normal | #163e55 |
+| `select` | Segoe UI | 13px | 400 | normal | normal | #163e55 |
+| `label` | Segoe UI | 13px | 400 | 19.5px | normal | #163e55 |
+| `.footer` | Segoe UI | 11px | 400 | normal | normal | #416778 |
+| `.edition` | Segoe UI | 12px | 400 | 18.6px | normal | #3e6c81 |
+
+Size changes across viewports:
+
+| Element | 1440px | 768px | 390px |
+|---|---|---|---|
+| `h1` | 34px | 25px | 28px |
+| `.brand` | 34px | 25px | 28px |
+| `.edition` | 12px | 12px | 10px |
+
+### Archive
+
+Body: `15px/normal` Segoe UI stack, text `#163e55` on `transparent`.
+
+| Element | Family | Size | Weight | Line | Tracking | Colour |
+|---|---|---|---|---|---|---|
+| `h1` | Segoe UI | 34px | 600 | 34px | -1.3px | #236987 |
+| `h2` | Segoe UI | 21px | 500 | normal | -0.4px | #163e55 |
+| `p` | Segoe UI | 12px | 400 | normal | normal | #426478 |
+| `.brand` | Segoe UI | 34px | 600 | 34px | -1.3px | #236987 |
+| `.kicker` | Segoe UI | 12px | 400 | normal | normal | #426478 |
+| `button` | Segoe UI | 13px | 600 | normal | normal | #174a61 |
+| `input` | Segoe UI | 13px | 400 | normal | normal | #163e55 |
+| `select` | Segoe UI | 13px | 400 | normal | normal | #163e55 |
+| `label` | Segoe UI | 13px | 400 | 19.5px | normal | #163e55 |
+| `.footer` | Segoe UI | 11px | 400 | normal | normal | #416778 |
+| `.notice` | Segoe UI | 13px | 400 | 19.5px | normal | #66501b |
+| `.edition` | Segoe UI | 12px | 400 | 18.6px | normal | #3e6c81 |
+
+Size changes across viewports:
+
+| Element | 1440px | 768px | 390px |
+|---|---|---|---|
+| `h1` | 34px | 25px | 28px |
+| `.brand` | 34px | 25px | 28px |
+| `.edition` | 12px | 12px | 10px |
+
+### Design System
+
+Body: `15px/normal` Segoe UI stack, text `#163e55` on `transparent`.
+
+| Element | Family | Size | Weight | Line | Tracking | Colour |
+|---|---|---|---|---|---|---|
+| `h1` | Segoe UI | 34px | 600 | 34px | -1.3px | #236987 |
+| `h2` | Segoe UI | 21px | 500 | normal | -0.4px | #163e55 |
+| `p` | Segoe UI | 12px | 400 | 18px | normal | #365b32 |
+| `.brand` | Segoe UI | 34px | 600 | 34px | -1.3px | #236987 |
+| `button` | Segoe UI | 13px | 600 | normal | normal | #174a61 |
+| `input` | Segoe UI | 13px | 400 | normal | normal | #163e55 |
+| `select` | Segoe UI | 13px | 400 | normal | normal | #163e55 |
+| `table` | Segoe UI | 12px | 400 | 18px | normal | #0b3d5c |
+| `th` | Segoe UI | 12px | 700 | 18px | normal | #0b3d5c |
+| `td` | Segoe UI | 12px | 400 | 18px | normal | #0b3d5c |
+| `.badge` | Segoe UI | 12px | 400 | 18px | normal | #365b32 |
+| `.state` | Segoe UI | 12px | 400 | 18px | normal | #365b32 |
+| `summary` | Segoe UI | 15px | 400 | 22.5px | normal | #145e88 |
+| `label` | Segoe UI | 13px | 400 | 19.5px | normal | #163e55 |
+| `.footer` | Segoe UI | 11px | 400 | normal | normal | #416778 |
+| `.edition` | Segoe UI | 12px | 400 | 18.6px | normal | #3e6c81 |
+
+Size changes across viewports:
+
+| Element | 1440px | 768px | 390px |
+|---|---|---|---|
+| `h1` | 34px | 25px | 28px |
+| `.brand` | 34px | 25px | 28px |
+| `.edition` | 12px | 12px | 10px |
+
 The supplied system stack is Segoe UI, Trebuchet MS and Arial. Installed fonts determine rendering; no specimen font preloads or external font requests are needed. Large lightweight temperatures and totals contrast with compact labels and medium-weight section headings.
+
+Faces are self-hosted WOFF2 (latin subset) under `assets/fonts/`, declared in `assets/fonts/fonts.css`; licences and provenance are in each family directory and `docs/fonts.md`. No font is fetched from the network at runtime. System stacks resolve to whatever the rendering machine provides.
 
 ## Layout and composition
 
-**Supplied revision (9 December 2026):** `frutiger-aero-pulse.html` supplies the rounded glass rim, silver-blue masthead, sky/lake/grass scene, humidity orb, fluted chart bars and service icons. Dedicated renderers in `assets/apps.js` preserve independent application compositions. The neutral navigation stays outside the desktop shell.
+Composition profile: `environment` (entry `frutiger-aero` in `assets/study-profiles.js`).
 
-The main shell has a 1120px maximum width, 760px stacked workspace breakpoint and 390px compact adjustments. Pulse preserves the two weather fields at narrow widths while its lower workspace stacks. Archive uses landscape search controls and a collection/inspection workspace. The Daily uses an illustrated lead with a real story-count orb and a three-column digest that stacks. The component reference has a landscape index above two-column glossy control windows, stacking below 760px. Standalone components retain the same control-window treatment.
+Container geometry below is computed from live renders at 1440, 768, 390px. Grids report their resolved track sizes; `column` notes a grid-column span.
 
-The landscape SVG includes 4200 grass paths precomputed from the supplied seeded generator. It is a reusable local image, with no runtime grass generation. `assets/frutiger-aero/provenance.json` records its source, hash and licence limitations. The scene is decorative; fictional readings do not describe the picture. Week mode retains the canonical twelve illustrative intervals, not a seven-day aggregate.
+### Pulse
+
+| Container | 1440px | 768px | 390px |
+|---|---|---|---|
+| `.wrap` | block flow | block flow | block flow |
+| `.mast` | flex · padding 17px 25px · bottom 1px solid #9cc9d7 | flex · padding 17px 25px · bottom 1px solid #9cc9d7 | flex · padding 12px 10px · bottom 1px solid #9cc9d7 |
+| `.energy` | block flow | block flow | block flow |
+| `.chart` | block flow | block flow | block flow |
+| `.footer` | flex · padding 12px 24px · top 1px solid #b9d9df | flex · padding 12px 24px · top 1px solid #b9d9df | flex · padding 10px · top 1px solid #b9d9df |
+
+No horizontal overflow at any captured width (document width tracks the viewport).
+
+### The Daily
+
+| Container | 1440px | 768px | 390px |
+|---|---|---|---|
+| `.wrap` | block flow | block flow | block flow |
+| `.mast` | flex · padding 17px 25px · bottom 1px solid #9cc9d7 | flex · padding 17px 25px · bottom 1px solid #9cc9d7 | flex · padding 12px 10px · bottom 1px solid #9cc9d7 |
+| `.footer` | flex · padding 12px 24px · top 1px solid #b9d9df | flex · padding 12px 24px · top 1px solid #b9d9df | flex · padding 10px · top 1px solid #b9d9df |
+| `.filter` | flex | flex | flex |
+| `.actions` | flex | flex | flex |
+
+No horizontal overflow at any captured width (document width tracks the viewport).
+
+### Archive
+
+| Container | 1440px | 768px | 390px |
+|---|---|---|---|
+| `.wrap` | block flow | block flow | block flow |
+| `.mast` | flex · padding 17px 25px · bottom 1px solid #9cc9d7 | flex · padding 17px 25px · bottom 1px solid #9cc9d7 | flex · padding 12px 10px · bottom 1px solid #9cc9d7 |
+| `.data-row` | flex · padding 17px 0px · bottom 1px solid #c8dce2 | flex · padding 17px 0px · bottom 1px solid #c8dce2 | flex · padding 17px 0px · bottom 1px solid #c8dce2 |
+| `.footer` | flex · padding 12px 24px · top 1px solid #b9d9df | flex · padding 12px 24px · top 1px solid #b9d9df | flex · padding 10px · top 1px solid #b9d9df |
+| `.filter` | flex | flex | flex |
+| `.actions` | flex | flex | flex |
+
+No horizontal overflow at any captured width (document width tracks the viewport).
+
+### Design System
+
+| Container | 1440px | 768px | 390px |
+|---|---|---|---|
+| `.wrap` | block flow | block flow | block flow |
+| `.mast` | flex · padding 17px 25px · bottom 1px solid #9cc9d7 | flex · padding 17px 25px · bottom 1px solid #9cc9d7 | flex · padding 12px 10px · bottom 1px solid #9cc9d7 |
+| `.panel` | padding 12px · top 1px solid #e3c878 · bottom 1px solid #e3c878 | padding 12px · top 1px solid #e3c878 · bottom 1px solid #e3c878 | padding 12px · top 1px solid #e3c878 · bottom 1px solid #e3c878 |
+| `.footer` | flex · padding 12px 24px · top 1px solid #b9d9df | flex · padding 12px 24px · top 1px solid #b9d9df | flex · padding 10px · top 1px solid #b9d9df |
+| `.component-demo` | top 1px solid #a9cedc · bottom 1px solid #a9cedc | top 1px solid #a9cedc · bottom 1px solid #a9cedc | top 1px solid #a9cedc · bottom 1px solid #a9cedc |
+| `.actions` | flex | flex | flex |
+
+No horizontal overflow at any captured width (document width tracks the viewport).
 
 ## Components
 
-All specimens implement the same twelve component categories (shared markup in `componentHTML`, `assets/apps.js`):
+All twelve categories were probed on `showroom/system-frutiger-aero.html` at 1440px (computed styles; the dialog study was opened before probing). Verify any component visually on the Design System page.
 
-- **Actions** (`button`)
-- **Form validation** (`input`)
-- **Selection** (`select`)
-- **Binary state** (`toggle`)
-- **Navigation** (`navigation`)
-- **Data table** (`table`)
-- **Notification** (`alert`)
-- **Modal dialog** (`dialog`)
-- **Progress** (`progress`)
-- **Status indicators** (`badge`)
-- **Disclosure** (`accordion`)
-- **Search** (`search`)
-
-- Canonical component overrides live in `assets/frutiger-aero.css`, scoped to `.frutiger-aero #app`.
-- Verify any component visually on the Design System page: `showroom/system-frutiger-aero.html`.
-
-Use the same native control contracts as the other specimens: labelled inputs, explicit pressed states, a real dialog, observable progress, sortable rows and resettable notices. The composition class `composition-environment` describes a layout vocabulary, not a required DOM template. Canonical overrides are in `assets/frutiger-aero.css`; application composition is in `assets/apps.js`.
+| Category | Control | Resolved specification |
+|---|---|---|
+| Actions | `Action button` | Segoe UI 13px/600 · #174a61 · border 1px solid #8caeb9 · radius 18px · padding 6px 16px · shadow #ffffff 0px 1px 1px 0px inset, #477f99 0px 1px 3px 0px |
+| Actions | `Disabled button` | Segoe UI 13px/600 · #174a61 · border 1px solid #8caeb9 · radius 18px · padding 6px 16px · shadow #ffffff 0px 1px 1px 0px inset, #477f99 0px 1px 3px 0px · opacity 0.5 |
+| Form validation | `Text input` | Segoe UI 13px · #163e55 · border 1px solid #85b1c2 · radius 5px · padding 8px 10px · shadow #7bb4c5 0px 1px 3px 0px inset |
+| Selection | `Select` | Segoe UI 13px · #163e55 · border 1px solid #85b1c2 · radius 5px · padding 8px 10px · shadow #7bb4c5 0px 1px 3px 0px inset |
+| Binary state | `Checkbox` | Segoe UI 13px · #163e55 on #f9ffff · accent-color #147db6 |
+| Navigation | `Nav button` | Segoe UI 13px/600 · #073d59 · border 1px solid #2777a1 · radius 18px · padding 6px 16px · shadow #ffffff 0px 1px 1px 0px inset, #477f99 0px 1px 3px 0px |
+| Navigation | `Pressed nav button` | Segoe UI 13px/600 · #073d59 · border 1px solid #2777a1 · radius 18px · padding 6px 16px · shadow #ffffff 0px 1px 1px 0px inset, #477f99 0px 1px 3px 0px |
+| Data table | `Table` | Segoe UI 12px · #0b3d5c |
+| Data table | `Header cell` | Segoe UI 12px/700 · #0b3d5c · border bottom 1px solid #c8dce2 · padding 5px 7px |
+| Data table | `Body cell` | Segoe UI 12px · #0b3d5c · border bottom 1px solid #c8dce2 · padding 5px 7px |
+| Notification | `Alert panel` | Segoe UI 15px · #66501b · border 1px solid #e3c878 · radius 10px · padding 12px · shadow #ffffff 0px 1px 0px 0px inset |
+| Modal dialog | `Dialog (opened)` | Segoe UI 15px · #163e55 on #f9ffff · border 1px solid #8bc7df · radius 14px · padding 24px · shadow #166789 0px 12px 45px 0px |
+| Progress | `Progress bar` | Segoe UI 13px · #163e55 · accent-color #147db6 |
+| Progress | `Range input` | Segoe UI 13px · #163e55 on #f9ffff · border 1px solid #b3d2db · accent-color #147db6 |
+| Status indicators | `Badge` | Segoe UI 12px · #365b32 · border 1px solid #9db67a · radius 5px · padding 4px 8px |
+| Status indicators | `Status indicator` | Segoe UI 12px · #365b32 · padding 4px 0px |
+| Disclosure | `Disclosure` | Segoe UI 15px · #0b3d5c · border bottom 1px solid #b3d2db · padding 12px 0px |
+| Disclosure | `Summary` | Segoe UI 15px · #145e88 · padding 4px 0px |
+| Search | `Search input` | Segoe UI 13px · #163e55 · border 1px solid #85b1c2 · radius 5px · padding 8px 10px · shadow #7bb4c5 0px 1px 3px 0px inset |
 
 ## States and feedback
 
-- Base focus rule: `:focus-visible{outline:3px solid var(--focus);outline-offset:3px}` (`assets/specimen.css`).
+Interaction states below were probed with a real keyboard and pointer at 1440px (Tab focus, hover, pressed and disabled controls).
+
+### Keyboard focus ring
+
+| App | Focus stop | Computed outline |
+|---|---|---|
+| Pulse | `button` “°C” | `#073e76` solid 3px, offset 3px |
+| Pulse | `button` “°F” | `#073e76` solid 3px, offset 3px |
+| The Daily | `input` “” | `#073e76` solid 3px, offset 4px |
+| The Daily | `select` “AllDesignCultureTechnology” | `#073e76` solid 3px, offset 4px |
+| Archive | `input` “” | `#073e76` solid 3px, offset 4px |
+| Archive | `select` “AllDesignTechnologyCulture” | `#073e76` solid 3px, offset 4px |
+| Design System | `a` “01Actions” | `#073e76` solid 3px, offset 4px |
+| Design System | `a` “02Form validation” | `#073e76` solid 3px, offset 4px |
+
+### Hover (first `#app button`)
+
+| App | Control | Rest | Hover |
+|---|---|---|---|
+| — | — | No computed change on the probed control in any application. | — |
+
+### Pressed (`[aria-pressed=true]`)
+
+| App | Control | Background | Text | Marker |
+|---|---|---|---|---|
+| Pulse | `button` “°C” | `transparent` | `#073d59` | none |
+| Design System | `button` “Overview” | `transparent` | `#073d59` | none |
+
+### Disabled controls
+
+| App | Control | Opacity | Text | Cursor |
+|---|---|---|---|---|
+| Design System | `button` “Unavailable” | 0.5 | `#174a61` | default |
+
 - Required states: hover, keyboard focus, active/selected, disabled (not focusable, visibly muted) and error (textual message, never colour alone).
 - Selection/active markers must remain visible without hover and be announced by accessible names or status text.
 
 ## Colour variants (dark/light)
 
-This style defines a **single light colour scheme** (tokens above). No `prefers-color-scheme` switching is implemented in the specimens; do not add a dark/light variant without an explicit project decision. The publication shell around specimens stays monochrome and is not themed per style.
+Computed on `body` at 1440px: `light` colour scheme, background `transparent` — Pulse · The Daily · Archive · Design System.
+
+This style defines a **single colour scheme** (tokens above). No `prefers-color-scheme` switching is implemented in the specimens; do not add a dark/light variant without an explicit project decision. The publication shell around specimens stays monochrome and is not themed per style.
 
 ## Motion
 
-- No style-specific transitions or animations. The global `@media (prefers-reduced-motion: reduce)` rule disables animation and smooth scrolling; every state change must also be observable through text or a status region, not motion alone.
+Computed motion census at 1440px (elements inside `#app`):
+
+- **Pulse:** 0 of 243 elements transition, 0 animate.
+- **The Daily:** 0 of 61 elements transition, 0 animate.
+- **Archive:** 0 of 89 elements transition, 0 animate.
+- **Design System:** 0 of 189 elements transition, 0 animate.
+
+The global `@media (prefers-reduced-motion: reduce)` rule disables animation and smooth scrolling; every state change must also be observable through text or a status region, not motion alone.
 
 ## Accessibility
 
@@ -80,6 +305,7 @@ This style defines a **single light colour scheme** (tokens above). No `prefers-
 - Every input has a visible label; dynamic changes use a `role="status"` region.
 - Do not claim WCAG conformance: contrast, focus and keyboard behaviour are test requirements, not audited guarantees.
 - Respect reduced motion (see above) and keep touch targets at least 44px where the layout allows.
+- Keyboard focus rings were verified by Tab probe on every application at capture time (see States and feedback).
 
 ## Principles
 
@@ -118,6 +344,7 @@ Gloss and environmental imagery can overwhelm small readings if every surface de
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
+- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 

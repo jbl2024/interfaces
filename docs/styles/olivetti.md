@@ -3,7 +3,9 @@
 **Classification:** Design tradition · 1968 · Valentine typewriter design
 **Family:** Physical & industrial · **Collections:** Systems of Order
 **Specimens:** `showroom/pulse-olivetti.html` · `showroom/daily-olivetti.html` · `showroom/archive-olivetti.html` · `showroom/system-olivetti.html` (all twelve component categories on one page) · `showroom/component-olivetti.html?component=<category>`
-**Styles:** `assets/specimen.css` + `assets/studies.css` + `assets/refinements.css` + `assets/olivetti.css`, scoped to `body.olivetti`; canonical composition profile `writing` (`assets/study-profiles.js`).
+**Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.olivetti`; canonical composition profile `writing` (`assets/study-profiles.js`).
+
+**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py olivetti`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
@@ -11,84 +13,273 @@ Italian office-machine design, humanist typography and restrained industrial det
 
 A contemporary software interpretation. The office machine has a human scale. An amber moulded housing separates tactile operator keys from a cream paper report.
 
-This contemporary interpretation separates operator controls from printed output. Amber moulded surfaces hold green selection keys; cream paper carries readings, records and stories. The machine metaphor groups real tasks without simulating a printer.
-
 ## Design tokens
 
-Current instrument overrides live in `assets/olivetti.css`, loaded last; legacy defaults below remain in `assets/studies.css`. Components must consume these variables, not hardcoded values.
+Resolved custom properties on `body.olivetti`, captured from live renders at 1440px. Values are computed, after every stylesheet layer (later sheets override earlier ones). Applications with identical resolved tokens are grouped.
+
+### Pulse · The Daily · Archive · Design System
+
+Stylesheet order: `fonts.css` → `specimen.css` → `studies.css` → `refinements.css` → `olivetti.css`.
 
 | Token | Value | Role |
 |---|---|---|
-| `--accent` | `#ae2e24` | Accent: selection, primary actions, emphasis |
 | `--bg` | `#ece5d9` | Page background |
-| `--edge` | `#a8a393` | Borders, rules, separators |
-| `--fg` | `#283933` | Primary text and foreground |
-| `--focus` | `#902f20` | Keyboard focus ring colour |
-| `--font` | `'Figtree', Arial, Helvetica, sans-serif` | Body font stack |
-| `--font-mono` | `'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace` | Monospace stack |
-| `--on-accent` | `#ffffff` | Text/icon colour on accent fills |
-| `--surface` | `#faf4e9` | Panel / raised surface |
+| `--fg` | `#30291f` | Primary text and foreground |
+| `--surface` | `#f8f2e4` | Panel / raised surface |
+| `--edge` | `#b47a34` | Borders, rules, separators |
+| `--accent` | `#a63828` | Accent: selection, primary actions, emphasis |
+| `--on-accent` | `#fff8e9` | Text/icon colour on accent fills |
+| `--focus` | `#214e75` | Keyboard focus ring colour |
+| `--font` | `"Avenir Next","Century Gothic","Helvetica Neue",Arial,sans-serif` | Body font stack |
+| `--font-display` | `"Avenir Next","Century Gothic","Helvetica Neue",Arial,sans-serif` | Display / heading font stack |
+| `--font-mono` | `"Courier New",monospace` | Monospace stack |
+| `--amber` | `#e5a84e` | Style-specific token |
+| `--blue` | `#355c7c` | Style-specific token |
+| `--grain` | `url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='170' height='170'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.79' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath fill='%2377634e' opacity='.18' filter='url(%23n)' d='M0 0h170v170H0z'/%3E%3C/svg%3E")` | Style-specific token |
+| `--green` | `#416c62` | Style-specific token |
+| `--ink` | `#30291f` | Style-specific token |
+| `--mono` | `"Courier New",monospace` | Style-specific token |
+| `--muted` | `#66594a` | Style-specific token |
+| `--paper` | `#f8f2e4` | Style-specific token |
+| `--red` | `#a63828` | Style-specific token |
+| `--rubber` | `#dba052` | Style-specific token |
+| `--rule` | `#c9bdab` | Style-specific token |
+| `--sans` | `"Avenir Next","Century Gothic","Helvetica Neue",Arial,sans-serif` | Style-specific token |
 
 **Palette:** `#ece5d9`, `#283933`, `#ae2e24`, `#faf4e9`
 
 ## Typography
 
-- **Body:** `--font` = `'Figtree', Arial, Helvetica, sans-serif`
-- **Display/headings:** `--font-display` = `None`
-- **Monospace:** `'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace`
-- Base sizes: finished specimens `16px/1.55`; individual reading surfaces retain style-specific measures (see `assets/specimen.css` / `assets/studies.css` `body` rules).
-- Faces are self-hosted WOFF2 (latin subset) under `assets/fonts/`, declared in `assets/fonts/fonts.css`; licences and provenance are in each family directory and `docs/fonts.md`. No font is fetched from the network at runtime.
+Element rows describe the first matching element inside `#app` at the widest captured viewport; the scale table lists every element whose size changes across viewports.
+
+### Pulse
+
+Body: `15px/21.75px` Avenir Next stack, text `#30291f` on `transparent`.
+
+| Element | Family | Size | Weight | Line | Tracking | Colour |
+|---|---|---|---|---|---|---|
+| `h1` | Avenir Next | 63px | 800 | 56.7px | -5.355px | #30291f |
+| `h2` | Avenir Next | 11px | 700 | 16.5px | 1.1px | #30291f |
+| `p` | Avenir Next | 20px | 500 | 29px | -0.4px | #30291f |
+| `button` | Avenir Next | 15px | 650 | 18px | normal | #fff8e9 |
+| `table` | Courier New | 13px | 400 | normal | normal | #30291f |
+| `th` | Courier New | 13px | 700 | normal | normal | #30291f |
+| `td` | Courier New | 13px | 400 | normal | normal | #30291f |
+| `summary` | Avenir Next | 12px | 600 | 17.4px | normal | #5a4c3a |
+| `.notice` | Avenir Next | 12px | 400 | 17.4px | normal | #30291f |
+| `.peak` | Avenir Next | 15px | 400 | 21.75px | normal | #30291f |
+| `.chart-note` | Courier New | 11px | 400 | 14.3px | normal | #66594a |
+| `.notice strong` | Avenir Next | 12px | 700 | 17.4px | normal | #873124 |
+
+Size changes across viewports:
+
+| Element | 1440px | 768px | 390px |
+|---|---|---|---|
+| `h1` | 63px | 39px | 39px |
+
+### The Daily
+
+Body: `15px/21.75px` Avenir Next stack, text `#30291f` on `transparent`.
+
+| Element | Family | Size | Weight | Line | Tracking | Colour |
+|---|---|---|---|---|---|---|
+| `h1` | Avenir Next | 48px | 800 | 43.2px | -3.36px | #30291f |
+| `h2` | Avenir Next | 11px | 700 | 16.5px | 1.1px | #30291f |
+| `p` | Courier New | 13px | 400 | 19.5px | normal | #30291f |
+| `button` | Avenir Next | 12px | 400 | 14.4px | normal | #30291f |
+| `input` | Avenir Next | 12px | 600 | 17.4px | normal | #30291f |
+| `select` | Avenir Next | 12px | 600 | normal | normal | #30291f |
+| `label` | Avenir Next | 12px | 600 | 17.4px | normal | #30291f |
+
+Size changes across viewports:
+
+| Element | 1440px | 768px | 390px |
+|---|---|---|---|
+| `h1` | 48px | 30px | 40px |
+
+### Archive
+
+Body: `15px/21.75px` Avenir Next stack, text `#30291f` on `transparent`.
+
+| Element | Family | Size | Weight | Line | Tracking | Colour |
+|---|---|---|---|---|---|---|
+| `h1` | Avenir Next | 48px | 800 | 43.2px | -3.36px | #30291f |
+| `h2` | Avenir Next | 11px | 700 | 16.5px | 1.1px | #30291f |
+| `p` | Avenir Next | 12px | 400 | 17.4px | normal | #30291f |
+| `.kicker` | Courier New | 11px | 400 | 16.5px | normal | #30291f |
+| `button` | Avenir Next | 12px | 400 | 14.4px | normal | #30291f |
+| `input` | Avenir Next | 12px | 600 | 17.4px | normal | #30291f |
+| `select` | Avenir Next | 12px | 600 | normal | normal | #30291f |
+| `label` | Avenir Next | 12px | 600 | 17.4px | normal | #30291f |
+| `.notice` | Avenir Next | 12px | 400 | 17.4px | normal | #30291f |
+
+Size changes across viewports:
+
+| Element | 1440px | 768px | 390px |
+|---|---|---|---|
+| `h1` | 48px | 30px | 40px |
+
+### Design System
+
+Body: `15px/21.75px` Avenir Next stack, text `#30291f` on `transparent`.
+
+| Element | Family | Size | Weight | Line | Tracking | Colour |
+|---|---|---|---|---|---|---|
+| `h1` | Avenir Next | 48px | 800 | 43.2px | -3.36px | #30291f |
+| `h2` | Avenir Next | 19px | 650 | 20.9px | -0.57px | #30291f |
+| `p` | Courier New | 12px | 400 | 18px | normal | #30291f |
+| `button` | Avenir Next | 12px | 600 | 14.4px | normal | #30291f |
+| `input` | Avenir Next | 13px | 400 | 19.5px | normal | #30291f |
+| `select` | Avenir Next | 13px | 400 | normal | normal | #30291f |
+| `table` | Courier New | 12px | 400 | 18px | normal | #30291f |
+| `th` | Courier New | 12px | 700 | 18px | normal | #30291f |
+| `td` | Courier New | 12px | 400 | 18px | normal | #30291f |
+| `.badge` | Courier New | 12px | 400 | normal | normal | #30291f |
+| `.state` | Avenir Next | 11.7px | 400 | 16.965px | normal | #30291f |
+| `summary` | Avenir Next | 15px | 400 | 21.75px | normal | #30291f |
+| `label` | Avenir Next | 13px | 400 | 19.5px | normal | #30291f |
+
+Size changes across viewports:
+
+| Element | 1440px | 768px | 390px |
+|---|---|---|---|
+| `h1` | 48px | 30px | 40px |
+
+Faces are self-hosted WOFF2 (latin subset) under `assets/fonts/`, declared in `assets/fonts/fonts.css`; licences and provenance are in each family directory and `docs/fonts.md`. No font is fetched from the network at runtime. System stacks resolve to whatever the rendering machine provides.
 
 ## Layout and composition
 
-**Supplied instrument revision (8 December 2026):** `assets/olivetti.css` and dedicated renderers in `apps.js` adapt `olivetti-pulse.html` across all five entries. The amber shell, moulded operator panel, paper slot, serrated paper edge, original service symbols and textures follow the supplied implementation. System Avenir Next / Century Gothic / Helvetica Neue / Arial and Courier New replace the former font mapping; no new assets or runtime dependency are loaded. Native control actions and the twelve canonical readings remain shared. Weekly data stays explicitly illustrative rather than adopting the supplied seven-day series. Exact values derive from the same chart array. Reset closes disclosures.
+Composition profile: `writing` (entry `olivetti` in `assets/study-profiles.js`).
 
-Archive places query and inspection on the operator panel, with records on paper. The Daily reserves paper for headlines and full stories. Design System and standalone components share numbered paper modules, a working index and reset. The nearest contrast is Braun: compare the same Pulse period task to see Olivetti’s paper report and green keys against Braun’s recessed display.
+Container geometry below is computed from live renders at 1440, 768, 390px. Grids report their resolved track sizes; `column` notes a grid-column span.
 
+### Pulse
 
-**Earlier collection finishing pass (superseded by the supplied revision):** a red service rail against warm, humanist paper. The canonical finishing rules live in `assets/refinements.css`, linked after the existing specimen styles. The reference app has a working twelve-section index, numbered component headings and explicit reset. Shared fixture actions remain in `assets/apps.js`; the publication shell is unaffected.
+| Container | 1440px | 768px | 390px |
+|---|---|---|---|
+| `.wrap` | padding 38px 28px 30px | padding 24px 18px | padding 15px 10px 20px |
+| `.mast` | flex · padding 0px 0px 22px · bottom 1px solid #95682f | flex · padding 0px 0px 22px · bottom 1px solid #95682f | flex · padding 0px 0px 17px · bottom 1px solid #95682f |
+| `.weather` | padding 27px 0px 24px | padding 27px 0px 24px | padding 21px 0px |
+| `.chart` | block flow | block flow | block flow |
 
-- Composition profile: `writing` (entry `olivetti` in `assets/study-profiles.js`).
-- Base container: `.study .wrap` — `max-width:1180px;padding:clamp(16px,3vw,40px)` (mobile `padding:16px` under 520px).
-- No style-specific container override; use the base `.wrap`.
-- Composition and reference-module geometry are refined in the style’s named block in `assets/refinements.css`; keep its task hierarchy when extending it.
-- Finishing breakpoints: 1050px, 800px and 650px in `assets/refinements.css`; reference modules reflow to two columns and then one. Original application breakpoints remain in the base stylesheets. Narrow layouts preserve native controls and complete text.
+No horizontal overflow at any captured width (document width tracks the viewport).
+
+### The Daily
+
+| Container | 1440px | 768px | 390px |
+|---|---|---|---|
+| `.wrap` | padding 38px 28px 30px | padding 24px 18px | padding 15px 10px 20px |
+| `.mast` | flex · padding 0px 0px 22px · bottom 1px solid #95682f | flex · padding 0px 0px 22px · bottom 1px solid #95682f | flex · padding 0px 0px 17px · bottom 1px solid #95682f |
+| `.filter` | block flow | block flow | flex |
+| `.actions` | flex | flex | flex |
+
+No horizontal overflow at any captured width (document width tracks the viewport).
+
+### Archive
+
+| Container | 1440px | 768px | 390px |
+|---|---|---|---|
+| `.wrap` | padding 38px 28px 30px | padding 24px 18px | padding 15px 10px 20px |
+| `.mast` | flex · padding 0px 0px 22px · bottom 1px solid #95682f | flex · padding 0px 0px 22px · bottom 1px solid #95682f | flex · padding 0px 0px 17px · bottom 1px solid #95682f |
+| `.data-row` | flex · padding 19px 0px · bottom 1px solid #c9bdab | flex · padding 19px 0px · bottom 1px solid #c9bdab | flex · padding 19px 0px · bottom 1px solid #c9bdab |
+| `.filter` | block flow | block flow | flex |
+| `.actions` | flex | flex | flex |
+
+No horizontal overflow at any captured width (document width tracks the viewport).
+
+### Design System
+
+| Container | 1440px | 768px | 390px |
+|---|---|---|---|
+| `.wrap` | padding 38px 28px 30px | padding 24px 18px | padding 15px 10px 20px |
+| `.mast` | flex · padding 0px 0px 22px · bottom 1px solid #95682f | flex · padding 0px 0px 22px · bottom 1px solid #95682f | flex · padding 0px 0px 17px · bottom 1px solid #95682f |
+| `.panel` | block flow | block flow | block flow |
+| `.component-demo` | padding 0px 0px 24px · bottom 1px dashed #aa9b85 | padding 0px 0px 24px · bottom 1px dashed #aa9b85 | padding 0px 0px 24px · bottom 1px dashed #aa9b85 |
+| `.actions` | flex | flex | flex |
+
+No horizontal overflow at any captured width (document width tracks the viewport).
 
 ## Components
 
-All specimens implement the same twelve component categories (shared markup in `componentHTML`, `assets/apps.js`):
+All twelve categories were probed on `showroom/system-olivetti.html` at 1440px (computed styles; the dialog study was opened before probing). Verify any component visually on the Design System page.
 
-- **Actions** (`button`)
-- **Form validation** (`input`)
-- **Selection** (`select`)
-- **Binary state** (`toggle`)
-- **Navigation** (`navigation`)
-- **Data table** (`table`)
-- **Notification** (`alert`)
-- **Modal dialog** (`dialog`)
-- **Progress** (`progress`)
-- **Status indicators** (`badge`)
-- **Disclosure** (`accordion`)
-- **Search** (`search`)
-
-- Per-component styling lives in `assets/specimen.css` / `assets/studies.css` under the `.olivetti` scope.
-- Verify any component visually on the Design System page: `showroom/system-olivetti.html`.
-
-Use the same native control contracts as the other specimens: labelled inputs, explicit pressed states, a real dialog, observable progress, sortable rows and resettable notices. The composition class `composition-writing` describes a layout vocabulary, not a required DOM template. Canonical styling is in `assets/studies.css`; application composition is in `assets/apps.js`.
+| Category | Control | Resolved specification |
+|---|---|---|
+| Actions | `Action button` | Avenir Next 12px · #30291f · border 1px solid #a57134 · radius 25px · padding 10px 15px · shadow #99602b 0px 2px 1px 0px, #ffe2ad 0px 1px 2px 0px inset |
+| Actions | `Disabled button` | Avenir Next 12px · #30291f · border 1px solid #a57134 · radius 25px · padding 10px 15px · shadow #99602b 0px 2px 1px 0px, #ffe2ad 0px 1px 2px 0px inset · opacity 0.55 |
+| Form validation | `Text input` | Avenir Next 13px · #30291f on #f8e6c6 · border 1px solid #a57134 · radius 6px · padding 9px 10px · shadow #835725 0px 2px 3px 0px inset |
+| Selection | `Select` | Avenir Next 13px · #30291f on #f8e6c6 · border 1px solid #a57134 · radius 6px · padding 9px 10px · shadow #835725 0px 2px 3px 0px inset |
+| Binary state | `Checkbox` | Avenir Next 13px · #30291f on #f8f2e4 · accent-color #a63828 |
+| Navigation | `Nav button` | Avenir Next 12px · #fff8e9 · border 1px solid #3e5a4d · radius 25px · padding 10px 15px · shadow #99602b 0px 2px 1px 0px, #ffe2ad 0px 1px 2px 0px inset |
+| Navigation | `Pressed nav button` | Avenir Next 12px · #fff8e9 · border 1px solid #3e5a4d · radius 25px · padding 10px 15px · shadow #99602b 0px 2px 1px 0px, #ffe2ad 0px 1px 2px 0px inset |
+| Data table | `Table` | Courier New 12px · #30291f |
+| Data table | `Header cell` | Courier New 12px/700 · #30291f · border bottom 1px solid #c9bdab · padding 8px 4px |
+| Data table | `Body cell` | Courier New 12px · #30291f · border bottom 1px solid #c9bdab · padding 8px 4px |
+| Notification | `Alert panel` | Avenir Next 15px · #30291f |
+| Modal dialog | `Dialog (opened)` | Avenir Next 15px · #30291f on #f8f2e4 · border 1px solid #a57134 · radius 12px · padding 25px |
+| Progress | `Progress bar` | Avenir Next 13px · #30291f · accent-color #416c62 |
+| Progress | `Range input` | Avenir Next 13px · #30291f on #f8f2e4 · border 1px solid #b47a34 · accent-color #a63828 |
+| Status indicators | `Badge` | Courier New 12px · #30291f · border 1px solid #c9bdab · padding 5px 8px |
+| Status indicators | `Status indicator` | Avenir Next 11.7px · #30291f |
+| Disclosure | `Disclosure` | Avenir Next 15px · #30291f · border bottom 1px solid #b47a34 · padding 12px 0px |
+| Disclosure | `Summary` | Avenir Next 15px · #30291f |
+| Search | `Search input` | Avenir Next 13px · #30291f on #f8e6c6 · border 1px solid #a57134 · radius 6px · padding 9px 10px · shadow #835725 0px 2px 3px 0px inset |
 
 ## States and feedback
 
-- Base focus rule: `:focus-visible{outline:3px solid var(--focus);outline-offset:3px}` (`assets/specimen.css`).
+Interaction states below were probed with a real keyboard and pointer at 1440px (Tab focus, hover, pressed and disabled controls).
+
+### Keyboard focus ring
+
+| App | Focus stop | Computed outline |
+|---|---|---|
+| Pulse | `button.key` “°C” | `#214e75` solid 3px, offset 4px |
+| Pulse | `button.key` “°F” | `#214e75` solid 3px, offset 4px |
+| The Daily | `input` “” | `#214e75` solid 3px, offset 4px |
+| The Daily | `select` “AllDesignCultureTechnology” | `#214e75` solid 3px, offset 4px |
+| Archive | `input` “” | `#214e75` solid 3px, offset 4px |
+| Archive | `select` “AllDesignTechnologyCulture” | `#214e75` solid 3px, offset 4px |
+| Design System | `a` “01Actions” | `#214e75` solid 3px, offset 4px |
+| Design System | `a` “02Form validation” | `#214e75` solid 3px, offset 4px |
+
+### Hover (first `#app button`)
+
+| App | Control | Rest | Hover |
+|---|---|---|---|
+| — | — | No computed change on the probed control in any application. | — |
+
+### Pressed (`[aria-pressed=true]`)
+
+| App | Control | Background | Text | Marker |
+|---|---|---|---|---|
+| Pulse | `button.key` “°C” | `transparent` | `#fff8e9` | none |
+| Design System | `button` “Overview” | `transparent` | `#fff8e9` | none |
+
+### Disabled controls
+
+| App | Control | Opacity | Text | Cursor |
+|---|---|---|---|---|
+| Design System | `button` “Unavailable” | 0.55 | `#30291f` | pointer |
+
 - Required states: hover, keyboard focus, active/selected, disabled (not focusable, visibly muted) and error (textual message, never colour alone).
 - Selection/active markers must remain visible without hover and be announced by accessible names or status text.
 
 ## Colour variants (dark/light)
 
-This style defines a **single light colour scheme** (tokens above). No `prefers-color-scheme` switching is implemented in the specimens; do not add a dark/light variant without an explicit project decision. The publication shell around specimens stays monochrome and is not themed per style.
+Computed on `body` at 1440px: `light` colour scheme, background `transparent` — Pulse · The Daily · Archive · Design System.
+
+This style defines a **single colour scheme** (tokens above). No `prefers-color-scheme` switching is implemented in the specimens; do not add a dark/light variant without an explicit project decision. The publication shell around specimens stays monochrome and is not themed per style.
 
 ## Motion
 
-- No style-specific transitions or animations. The global `@media (prefers-reduced-motion: reduce)` rule disables animation and smooth scrolling; every state change must also be observable through text or a status region, not motion alone.
+Computed motion census at 1440px (elements inside `#app`):
+
+- **Pulse:** 4 of 217 elements transition, 0 animate.
+- **The Daily:** 0 of 64 elements transition, 0 animate.
+- **Archive:** 0 of 89 elements transition, 0 animate.
+- **Design System:** 0 of 178 elements transition, 0 animate.
+
+The global `@media (prefers-reduced-motion: reduce)` rule disables animation and smooth scrolling; every state change must also be observable through text or a status region, not motion alone.
 
 ## Accessibility
 
@@ -96,6 +287,7 @@ This style defines a **single light colour scheme** (tokens above). No `prefers-
 - Every input has a visible label; dynamic changes use a `role="status"` region.
 - Do not claim WCAG conformance: contrast, focus and keyboard behaviour are test requirements, not audited guarantees.
 - Respect reduced motion (see above) and keep touch targets at least 44px where the layout allows.
+- Keyboard focus rings were verified by Tab probe on every application at capture time (see States and feedback).
 
 ## Principles
 
@@ -134,6 +326,7 @@ A machine metaphor can become cumbersome when search and selection need many con
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
+- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 

@@ -5,71 +5,291 @@
 **Specimens:** `showroom/pulse-space-age.html` · `showroom/daily-space-age.html` · `showroom/archive-space-age.html` · `showroom/system-space-age.html` (all twelve component categories on one page) · `showroom/component-space-age.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.space-age`; canonical composition profile `orbital` (`assets/study-profiles.js`).
 
+**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py space-age`; without Playwright the technical chapters fall back to stylesheet scraping.
+
 ## Overview
 
 Rounded geometric enclosures, light surfaces and space-age instrumentation.
 
-Model 70 imagines a domestic console with a dial for a single reading and a dark screen for information that needs more room.
-
-Smooth instrument pods and axial composition can suggest a carefully controlled domestic future. Weather occupies the primary pod, with supporting observations beside it. The geometry belongs to the housing, not to the text's reading direction.
+The future once came in moulded plastic. Televisions resembled astronauts’ helmets, chairs became spherical rooms and Italian designers drew up plans for entire flats furnished with a handful of machines. What might a household computer have looked like in 1970? We imagined a manufacturer building one for the same living room as a Brionvega television.
 
 ## Design tokens
 
-The dedicated stylesheet in `src/styles/space-age/style.css` loads after the shared study rules.
+Resolved custom properties on `body.space-age`, captured from live renders at 1440px. Values are computed, after every stylesheet layer (later sheets override earlier ones). Applications with identical resolved tokens are grouped.
 
-## Typography
+### Pulse · The Daily · Archive · Design System
 
-The supplied Pulse design uses Century Gothic, Trebuchet MS and Arial fallbacks. Companion apps use Jost for body text and Michroma for display details.
+Stylesheet order: `fonts.css` → `specimen.css` → `studies.css` → `refinements.css` → `space-age.css`.
 
 | Token | Value | Role |
 |---|---|---|
-| `--ivory` | `#f6f2e7` | Instrument housing |
-| `--ink` | `#243a35` | Text |
-| `--orange` | `#ec6025` | Dial reference |
-| `--amber` | `#ffb975` | Readings on glass |
-| `--focus` | `#963c19` | Focus on ivory |
+| `--bg` | `#e9e4d7` | Page background |
+| `--fg` | `#243a35` | Primary text and foreground |
+| `--surface` | `#f6f2e7` | Panel / raised surface |
+| `--edge` | `#aaa798` | Borders, rules, separators |
+| `--accent` | `#ac3713` | Accent: selection, primary actions, emphasis |
+| `--on-accent` | `#ffffff` | Text/icon colour on accent fills |
+| `--focus` | `#963c19` | Keyboard focus ring colour |
+| `--font` | `'Jost', Arial, Helvetica, sans-serif` | Body font stack |
+| `--font-display` | `'Michroma', Arial, Helvetica, sans-serif` | Display / heading font stack |
+| `--amber` | `#ffb975` | Style-specific token |
+| `--glass` | `#1f302c` | Style-specific token |
+| `--green` | `#417a51` | Style-specific token |
+| `--ink` | `#243a35` | Style-specific token |
+| `--ivory` | `#f6f2e7` | Style-specific token |
+| `--muted` | `#52635b` | Style-specific token |
+| `--orange` | `#ec6025` | Style-specific token |
+| `--paper` | `#e9e4d7` | Style-specific token |
+
+**Palette:** `#f6f2e7`, `#243a35`, `#ec6025`, `#ffb975`
+
+## Typography
+
+Element rows describe the first matching element inside `#app` at the widest captured viewport; the scale table lists every element whose size changes across viewports.
+
+### Pulse
+
+Body: `16px/22.4px` Century Gothic stack, text `#243a35` on `transparent`.
+
+| Element | Family | Size | Weight | Line | Tracking | Colour |
+|---|---|---|---|---|---|---|
+| `h1` | Century Gothic | 52px | 700 | 46.8px | -5.46px | #243a35 |
+| `h2` | Arial | 11px | 700 | 15.4px | 1.65px | #41554d |
+| `h3` | Arial | 10px | 700 | 14px | 1.1px | #243a35 |
+| `p` | Michroma | 10px | 700 | 16px | 1.3px | #243a35 |
+| `.brand` | Michroma | 23.25px | 700 | 32.55px | normal | #243a35 |
+| `.index` | Arial | 11px | 400 | 15.4px | 0.88px | #66746b |
+| `button` | Arial | 12px | 700 | 14.4px | 0.48px | #fffdf1 |
+| `.peak` | Century Gothic | 16px | 400 | 22.4px | normal | #e3e7d4 |
+| `.service h3` | Arial | 10px | 700 | 14px | 1.1px | #243a35 |
+| `.service p` | Arial | 13px | 400 | 18.2px | normal | #3e5148 |
+| `.reset` | Arial | 11px | 700 | 14.3px | 0.55px | #59675d |
+| `.notice-toggle` | Arial | 11px | 700 | 14.85px | normal | #243a35 |
+
+Size changes across viewports:
+
+| Element | 1440px | 768px | 390px |
+|---|---|---|---|
+| `h1` | 52px | 45px | 37px |
+| `h3` | 10px | 10px | 9px |
+| `p` | 10px | 9px | 9px |
+| `.service h3` | 10px | 10px | 9px |
+| `.service p` | 13px | 13px | 11px |
+| `.notice-toggle` | 11px | 11px | 10px |
+
+### The Daily
+
+Body: `16px/22.4px` Century Gothic stack, text `#243a35` on `transparent`.
+
+| Element | Family | Size | Weight | Line | Tracking | Colour |
+|---|---|---|---|---|---|---|
+| `h1` | Century Gothic | 50px | 700 | 45px | -3.25px | #243a35 |
+| `h2` | Jost | 56px | 700 | 63.28px | -1.4px | #ffb975 |
+| `p` | Michroma | 10px | 700 | 16px | 1.3px | #243a35 |
+| `.brand` | Michroma | 23.25px | 700 | 34.875px | normal | #243a35 |
+| `.kicker` | Arial | 11px | 700 | 16.5px | 1.32px | #243a35 |
+| `button` | Arial | 14px | 700 | normal | normal | #243a35 |
+| `input` | Jost | 11.25px | 600 | 16.875px | normal | #243a35 |
+| `select` | Jost | 11.25px | 600 | normal | normal | #243a35 |
+| `label` | Jost | 11.25px | 600 | 16.875px | normal | #243a35 |
+| `.reset` | Arial | 11px | 700 | 14.3px | 0.55px | #59675d |
+| `.edition` | Jost | 17px | 400 | 25.5px | normal | #243a35 |
+
+Size changes across viewports:
+
+| Element | 1440px | 768px | 390px |
+|---|---|---|---|
+| `h1` | 50px | 38.4px | 28px |
+| `h2` | 56px | 32px | 32px |
+| `p` | 10px | 9px | 9px |
+
+### Archive
+
+Body: `16px/22.4px` Century Gothic stack, text `#243a35` on `transparent`.
+
+| Element | Family | Size | Weight | Line | Tracking | Colour |
+|---|---|---|---|---|---|---|
+| `h1` | Century Gothic | 50px | 700 | 45px | -3.25px | #243a35 |
+| `h2` | Jost | 25px | 700 | 28.25px | -0.625px | #243a35 |
+| `p` | Michroma | 10px | 700 | 16px | 1.3px | #243a35 |
+| `.brand` | Michroma | 23.25px | 700 | 34.875px | normal | #243a35 |
+| `.kicker` | Arial | 11px | 700 | 16.5px | 1.32px | #243a35 |
+| `button` | Arial | 14px | 700 | normal | normal | #243a35 |
+| `input` | Jost | 11.25px | 600 | 16.875px | normal | #243a35 |
+| `select` | Jost | 11.25px | 600 | normal | normal | #243a35 |
+| `label` | Jost | 11.25px | 600 | 16.875px | normal | #243a35 |
+| `.notice` | Jost | 12px | 400 | 18px | normal | #f6f2e7 |
+| `.reset` | Arial | 11px | 700 | 14.3px | 0.55px | #59675d |
+
+Size changes across viewports:
+
+| Element | 1440px | 768px | 390px |
+|---|---|---|---|
+| `h1` | 50px | 38.4px | 28px |
+| `p` | 10px | 9px | 9px |
+
+### Design System
+
+Body: `16px/22.4px` Century Gothic stack, text `#243a35` on `transparent`.
+
+| Element | Family | Size | Weight | Line | Tracking | Colour |
+|---|---|---|---|---|---|---|
+| `h1` | Century Gothic | 50px | 700 | 45px | -3.25px | #243a35 |
+| `h2` | Arial | 13px | 700 | normal | 1.3px | #41554d |
+| `p` | Michroma | 10px | 700 | 16px | 1.3px | #243a35 |
+| `.brand` | Michroma | 23.25px | 700 | 34.875px | normal | #243a35 |
+| `button` | Arial | 14px | 700 | normal | normal | #243a35 |
+| `input` | Jost | 17px | 600 | 25.5px | normal | #243a35 |
+| `select` | Jost | 17px | 600 | normal | normal | #243a35 |
+| `table` | Jost | 13.5px | 400 | 20.25px | normal | #243a35 |
+| `th` | Jost | 13.5px | 700 | 20.25px | normal | #243a35 |
+| `td` | Jost | 13.5px | 400 | 20.25px | normal | #243a35 |
+| `.badge` | Jost | 17px | 400 | 25.5px | normal | #243a35 |
+| `.state` | Jost | 11.7px | 400 | 17.55px | normal | #243a35 |
+| `summary` | Jost | 17px | 400 | 25.5px | normal | #243a35 |
+| `label` | Jost | 17px | 600 | 25.5px | normal | #243a35 |
+| `.reset` | Arial | 11px | 700 | 14.3px | 0.55px | #59675d |
+
+Size changes across viewports:
+
+| Element | 1440px | 768px | 390px |
+|---|---|---|---|
+| `h1` | 50px | 38.4px | 28px |
+| `p` | 10px | 9px | 9px |
+
+The supplied Pulse design uses Century Gothic, Trebuchet MS and Arial fallbacks. Companion apps use Jost for body text and Michroma for display details.
+
+Faces are self-hosted WOFF2 (latin subset) under `assets/fonts/`, declared in `assets/fonts/fonts.css`; licences and provenance are in each family directory and `docs/fonts.md`. No font is fetched from the network at runtime. System stacks resolve to whatever the rendering machine provides.
 
 ## Layout and composition
 
-The supplied Pulse HTML is adapted in `src/styles/space-age/renderer.js`. The 1080px housing pairs a circular weather instrument with an SVG plot generated from shared energy samples. Pressed buttons select units and period. The instrument pair stacks at 760px.
+Composition profile: `orbital` (entry `space-age` in `assets/study-profiles.js`).
 
-The Daily puts the lead story on glass beside the other stories. Archive pairs a register with a record viewer. The component index sits beside twelve numbered control trays. Companion columns stack at 850px.
+Container geometry below is computed from live renders at 1440, 768, 390px. Grids report their resolved track sizes; `column` notes a grid-column span.
+
+### Pulse
+
+| Container | 1440px | 768px | 390px |
+|---|---|---|---|
+| `.wrap` | block flow | block flow | block flow |
+| `.weather` | grid · 1 × 448.5px | grid · 1 × 297.156px | grid · 1 × 338px |
+| `.chart` | block flow | block flow | block flow |
+
+No horizontal overflow at any captured width (document width tracks the viewport).
+
+### The Daily
+
+| Container | 1440px | 768px | 390px |
+|---|---|---|---|
+| `.wrap` | block flow | block flow | block flow |
+| `.filter` | flex | flex | flex |
+| `.actions` | flex | flex | flex |
+
+No horizontal overflow at any captured width (document width tracks the viewport).
+
+### Archive
+
+| Container | 1440px | 768px | 390px |
+|---|---|---|---|
+| `.wrap` | block flow | block flow | block flow |
+| `.data-row` | flex · padding 19px 0px · top 1px solid #bcb7aa | flex · padding 19px 0px · top 1px solid #bcb7aa | flex · padding 19px 0px · top 1px solid #bcb7aa |
+| `.filter` | flex | flex | flex |
+| `.actions` | flex | flex | flex |
+
+No horizontal overflow at any captured width (document width tracks the viewport).
+
+### Design System
+
+| Container | 1440px | 768px | 390px |
+|---|---|---|---|
+| `.wrap` | block flow | block flow | block flow |
+| `.panel` | padding 15px · top 1px solid #aaa798 · bottom 1px solid #aaa798 | padding 15px · top 1px solid #aaa798 · bottom 1px solid #aaa798 | padding 15px · top 1px solid #aaa798 · bottom 1px solid #aaa798 |
+| `.component-demo` | padding 19px 0px · top 1px solid #bcb7aa | padding 19px 0px · top 1px solid #bcb7aa | padding 19px 0px · top 1px solid #bcb7aa |
+| `.actions` | flex | flex | flex |
+
+No horizontal overflow at any captured width (document width tracks the viewport).
 
 ## Components
 
-All specimens implement the same twelve component categories (shared markup in `componentHTML`, `assets/apps.js`):
+All twelve categories were probed on `showroom/system-space-age.html` at 1440px (computed styles; the dialog study was opened before probing). Verify any component visually on the Design System page.
 
-- **Actions** (`button`)
-- **Form validation** (`input`)
-- **Selection** (`select`)
-- **Binary state** (`toggle`)
-- **Navigation** (`navigation`)
-- **Data table** (`table`)
-- **Notification** (`alert`)
-- **Modal dialog** (`dialog`)
-- **Progress** (`progress`)
-- **Status indicators** (`badge`)
-- **Disclosure** (`accordion`)
-- **Search** (`search`)
-
-- Per-component styling lives in `assets/specimen.css` / `assets/space-age.css` under the `.space-age` scope.
-- Verify any component visually on the Design System page: `showroom/system-space-age.html`.
-
-Use the same native control contracts as the other specimens: labelled inputs, explicit pressed states, a real dialog, observable progress, sortable rows and resettable notices. The composition class `composition-orbital` describes a layout vocabulary, not a required DOM template. Canonical styling is in `assets/space-age.css`; application composition is in `assets/apps.js`.
+| Category | Control | Resolved specification |
+|---|---|---|
+| Actions | `Action button` | Arial 14px/700 · #243a35 · border 1px solid #aba798 · radius 50px · padding 10px 18px · shadow #918d7e 0px 2px 1px 0px |
+| Actions | `Disabled button` | Arial 14px/700 · #243a35 · border 1px solid #aba798 · radius 50px · padding 10px 18px · shadow #918d7e 0px 2px 1px 0px · opacity 0.55 |
+| Form validation | `Text input` | Jost 17px/600 · #243a35 on #fffdf6 · border 1px solid #aaa798 · radius 12px · padding 7.5px 10.5px · shadow #463f30 0px 2px 4px 0px inset |
+| Selection | `Select` | Jost 17px/600 · #243a35 on #fffdf6 · border 1px solid #aaa798 · radius 12px · padding 7.5px 10.5px · shadow #463f30 0px 2px 4px 0px inset |
+| Binary state | `Checkbox` | Jost 17px/600 · #243a35 on #f6f2e7 · accent-color #ac3713 |
+| Navigation | `Nav button` | Arial 14px/700 · #ffffff · border 1px solid #aba798 · radius 50px · padding 10px 18px · shadow #702806 0px 2px 3px 0px inset |
+| Navigation | `Pressed nav button` | Arial 14px/700 · #ffffff · border 1px solid #aba798 · radius 50px · padding 10px 18px · shadow #702806 0px 2px 3px 0px inset |
+| Data table | `Table` | Jost 13.5px · #243a35 |
+| Data table | `Header cell` | Jost 13.5px/700 · #243a35 · border bottom 1px solid #aaa798 · padding 10px 6px |
+| Data table | `Body cell` | Jost 13.5px · #243a35 · border bottom 1px solid #aaa798 · padding 10px 6px |
+| Notification | `Alert panel` | Jost 17px · #243a35 on #f6f2e7 · border 1px solid #aaa798 · padding 15px |
+| Modal dialog | `Dialog (opened)` | Jost 17px · #243a35 on #f6f2e7 · border 2px solid #aaa798 · padding 28px |
+| Progress | `Progress bar` | Jost 17px/600 · #243a35 · accent-color #ac3713 |
+| Progress | `Range input` | Jost 17px/600 · #243a35 on #fffdf6 · border 1px solid #aaa798 · radius 12px · shadow #463f30 0px 2px 4px 0px inset · accent-color #ac3713 |
+| Status indicators | `Badge` | Jost 17px · #243a35 |
+| Status indicators | `Status indicator` | Jost 11.7px · #243a35 |
+| Disclosure | `Disclosure` | Jost 17px · #243a35 |
+| Disclosure | `Summary` | Jost 17px · #243a35 |
+| Search | `Search input` | Jost 17px/600 · #243a35 on #fffdf6 · border 1px solid #aaa798 · radius 12px · padding 7.5px 10.5px · shadow #463f30 0px 2px 4px 0px inset |
 
 ## States and feedback
 
-- Base focus rule: `:focus-visible{outline:3px solid var(--focus);outline-offset:3px}` (`assets/specimen.css`).
+Interaction states below were probed with a real keyboard and pointer at 1440px (Tab focus, hover, pressed and disabled controls).
+
+### Keyboard focus ring
+
+| App | Focus stop | Computed outline |
+|---|---|---|
+| Pulse | `button` “°C” | `#1a514b` solid 2px, offset 5px |
+| Pulse | `button` “°F” | `#1a514b` solid 2px, offset 5px |
+| The Daily | `input` “” | `#963c19` solid 3px, offset 4px |
+| The Daily | `select` “AllDesignCultureTechnology” | `#963c19` solid 3px, offset 4px |
+| Archive | `input` “” | `#963c19` solid 3px, offset 4px |
+| Archive | `select` “AllDesignTechnologyCulture” | `#963c19` solid 3px, offset 4px |
+| Design System | `a` “01 Actions” | `#ffb975` solid 2px, offset 5px |
+| Design System | `a` “02 Form validation” | `#ffb975` solid 2px, offset 5px |
+
+### Hover (first `#app button`)
+
+| App | Control | Rest | Hover |
+|---|---|---|---|
+| — | — | No computed change on the probed control in any application. | — |
+
+### Pressed (`[aria-pressed=true]`)
+
+| App | Control | Background | Text | Marker |
+|---|---|---|---|---|
+| Pulse | `button` “°C” | `transparent` | `#fffdf1` | none |
+| Design System | `button` “Overview” | `transparent` | `#ffffff` | none |
+
+### Disabled controls
+
+| App | Control | Opacity | Text | Cursor |
+|---|---|---|---|---|
+| Design System | `button` “Unavailable” | 0.55 | `#243a35` | pointer |
+
 - Required states: hover, keyboard focus, active/selected, disabled (not focusable, visibly muted) and error (textual message, never colour alone).
 - Selection/active markers must remain visible without hover and be announced by accessible names or status text.
 
 ## Colour variants (dark/light)
 
-This style defines a **single light colour scheme** (tokens above). No `prefers-color-scheme` switching is implemented in the specimens; do not add a dark/light variant without an explicit project decision. The publication shell around specimens stays monochrome and is not themed per style.
+Computed on `body` at 1440px: `light` colour scheme, background `transparent` — Pulse · The Daily · Archive · Design System.
+
+This style defines a **single colour scheme** (tokens above). No `prefers-color-scheme` switching is implemented in the specimens; do not add a dark/light variant without an explicit project decision. The publication shell around specimens stays monochrome and is not themed per style.
 
 ## Motion
 
-- Switches have a short shadow transition. The global `@media (prefers-reduced-motion: reduce)` rule disables animation and smooth scrolling; every state change must also be observable through text or a status region, not motion alone.
+Computed motion census at 1440px (elements inside `#app`):
+
+- **Pulse:** 4 of 131 elements transition, 0 animate.
+- **The Daily:** 0 of 73 elements transition, 0 animate.
+- **Archive:** 0 of 100 elements transition, 0 animate.
+- **Design System:** 0 of 178 elements transition, 0 animate.
+
+The global `@media (prefers-reduced-motion: reduce)` rule disables animation and smooth scrolling; every state change must also be observable through text or a status region, not motion alone.
 
 ## Accessibility
 
@@ -77,6 +297,7 @@ This style defines a **single light colour scheme** (tokens above). No `prefers-
 - Every input has a visible label; dynamic changes use a `role="status"` region.
 - Do not claim WCAG conformance: contrast, focus and keyboard behaviour are test requirements, not audited guarantees.
 - Respect reduced motion (see above) and keep touch targets at least 44px where the layout allows.
+- Keyboard focus rings were verified by Tab probe on every application at capture time (see States and feedback).
 
 ## Principles
 
@@ -120,6 +341,7 @@ On a phone the instruments stack. The labels stay beside their controls, but com
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
+- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 

@@ -3,7 +3,9 @@
 **Classification:** Design tradition · 1976–1977 · Sniffin’ Glue
 **Family:** Publishing · **Collections:** Against the Grid
 **Specimens:** `showroom/pulse-punk-zine.html` · `showroom/daily-punk-zine.html` · `showroom/archive-punk-zine.html` · `showroom/system-punk-zine.html` (all twelve component categories on one page) · `showroom/component-punk-zine.html?component=<category>`
-**Styles:** `assets/specimen.css` + `assets/studies.css` + `assets/refinements.css` + `assets/punk-zine.css`, scoped to `body.punk-zine`; canonical composition profile `typewall` (`assets/study-profiles.js`).
+**Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.punk-zine`; canonical composition profile `typewall` (`assets/study-profiles.js`).
+
+**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py punk-zine`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
@@ -11,85 +13,267 @@ Photocopy-inspired textures, collage and deliberately irregular typography.
 
 A train delay looks like a last-minute intervention on a photocopied page. Rough strips, halftone pictures and handwritten-looking marks divide a bulletin into scraps.
 
-An assembled page can make the presence of different voices visible. Headline strips and sharply contrasting type treatments create that assembly here. Paragraphs and controls remain clean enough to read, rather than inheriting the damage of a photocopy.
-
 ## Design tokens
 
-Current overrides live in `assets/punk-zine.css`, loaded after the legacy defaults in `assets/studies.css`. Components must consume these variables, not hardcoded values.
+Resolved custom properties on `body.punk-zine`, captured from live renders at 1440px. Values are computed, after every stylesheet layer (later sheets override earlier ones). Applications with identical resolved tokens are grouped.
+
+### Pulse · The Daily · Archive · Design System
+
+Stylesheet order: `fonts.css` → `specimen.css` → `studies.css` → `refinements.css` → `punk-zine.css`.
 
 | Token | Value | Role |
 |---|---|---|
-| `--accent` | `#b52220` | Accent: selection, primary actions, emphasis |
-| `--bg` | `#333333` | Page background |
-| `--edge` | `#131313` | Borders, rules, separators |
+| `--bg` | `#333` | Page background |
 | `--fg` | `#131313` | Primary text and foreground |
-| `--focus` | `#b52220` | Keyboard focus ring colour |
-| `--font` | `var(--mono)` | Body font stack |
-| `--font-display` | `'Arial Black', Arial, sans-serif` | Display / heading font stack |
-| `--on-accent` | `#ffffff` | Text/icon colour on accent fills |
 | `--surface` | `#f3f2e9` | Panel / raised surface |
+| `--edge` | `#131313` | Borders, rules, separators |
+| `--accent` | `#b52220` | Accent: selection, primary actions, emphasis |
+| `--on-accent` | `#f3f2e9` | Text/icon colour on accent fills |
+| `--focus` | `#b52220` | Keyboard focus ring colour |
+| `--font` | `'Courier Prime','Courier New',monospace` | Body font stack |
+| `--font-display` | `'Arial Black',Arial,sans-serif` | Display / heading font stack |
+| `--ink` | `#131313` | Style-specific token |
+| `--mono` | `'Courier Prime','Courier New',monospace` | Style-specific token |
+| `--paper` | `#dfdfd8` | Style-specific token |
+| `--red` | `#b52220` | Style-specific token |
+| `--scrap` | `#f3f2e9` | Style-specific token |
+| `--stock` | `url('punk-zine/stock.png')` | Style-specific token |
+| `--wear` | `url('punk-zine/wear.png')` | Style-specific token |
 
-**Palette:** `#333333`, `#131313`, `#b52220`, `#f3f2e9`
+**Palette:** `#e7e5d7`, `#161716`, `#a11b31`, `#f8f6eb`
 
 ## Typography
 
-- **Body:** `--font` = `var(--mono)`
-- **Display/headings:** `--font-display` = `'Arial Black', Arial, sans-serif`
-- Base sizes: finished specimens `16px/1.55`; individual reading surfaces retain style-specific measures (see `assets/specimen.css` / `assets/studies.css` `body` rules).
-- The current study uses system font fallbacks matching the supplied composition. No font is fetched from the network at runtime.
+Element rows describe the first matching element inside `#app` at the widest captured viewport; the scale table lists every element whose size changes across viewports.
+
+### Pulse
+
+Body: `16px/21.6px` Courier Prime stack, text `#131313` on `#333333`.
+
+| Element | Family | Size | Weight | Line | Tracking | Colour |
+|---|---|---|---|---|---|---|
+| `h1` | Courier Prime | 16px | 700 | 13.28px | normal | #131313 |
+| `h2` | Arial Black | 86px | 1000 | 74.82px | -5.16px | #f5f4ed |
+| `p` | Courier Prime | 15px | 400 | 20.25px | normal | #131313 |
+| `button` | Courier Prime | 12px | 700 | 16.2px | normal | #131313 |
+| `table` | Courier Prime | 14px | 400 | 18.9px | normal | #131313 |
+| `th` | Courier Prime | 14px | 700 | 18.9px | normal | #131313 |
+| `td` | Courier Prime | 14px | 400 | 18.9px | normal | #131313 |
+| `summary` | Courier Prime | 12px | 700 | 16.2px | normal | #131313 |
+| `.notice` | Courier Prime | 16px | 400 | 21.6px | normal | #131313 |
+| `.notice-toggle` | Courier Prime | 12px | 700 | 16.2px | normal | #131313 |
+
+Size changes across viewports:
+
+| Element | 1440px | 768px | 390px |
+|---|---|---|---|
+| `h2` | 86px | 50.688px | 35.49px |
+| `p` | 15px | 15px | 13px |
+
+### The Daily
+
+Body: `16px/21.6px` Courier Prime stack, text `#131313` on `#333333`.
+
+| Element | Family | Size | Weight | Line | Tracking | Colour |
+|---|---|---|---|---|---|---|
+| `h1` | Courier Prime | 16px | 700 | 13.28px | normal | #131313 |
+| `h2` | Courier Prime | 13px | 700 | 14.3px | -0.52px | #131313 |
+| `p` | Courier Prime | 12px | 700 | 18px | normal | #131313 |
+| `button` | Courier Prime | 13px | 700 | 16.9px | normal | #131313 |
+| `input` | Courier Prime | 14px | 400 | normal | normal | #131313 |
+| `select` | Courier Prime | 14px | 400 | normal | normal | #131313 |
+| `label` | Courier Prime | 12px | 700 | 18px | normal | #131313 |
+
+### Archive
+
+Body: `16px/21.6px` Courier Prime stack, text `#131313` on `#333333`.
+
+| Element | Family | Size | Weight | Line | Tracking | Colour |
+|---|---|---|---|---|---|---|
+| `h1` | Courier Prime | 16px | 700 | 13.28px | normal | #131313 |
+| `h2` | Arial Black | 72px | 1000 | 69.12px | -4.32px | #f5f4ed |
+| `p` | Courier Prime | 12px | 700 | 18px | normal | #131313 |
+| `.kicker` | Courier Prime | 12px | 700 | 18px | normal | #131313 |
+| `button` | Courier Prime | 13px | 700 | 16.9px | normal | #131313 |
+| `input` | Courier Prime | 14px | 400 | normal | normal | #131313 |
+| `select` | Courier Prime | 14px | 400 | normal | normal | #131313 |
+| `label` | Courier Prime | 12px | 700 | 18px | normal | #131313 |
+| `.notice` | Courier Prime | 14px | 400 | 21px | normal | #f3f2e9 |
+
+Size changes across viewports:
+
+| Element | 1440px | 768px | 390px |
+|---|---|---|---|
+| `h2` | 72px | 43.008px | 33.15px |
+
+### Design System
+
+Body: `16px/21.6px` Courier Prime stack, text `#131313` on `#333333`.
+
+| Element | Family | Size | Weight | Line | Tracking | Colour |
+|---|---|---|---|---|---|---|
+| `h1` | Courier Prime | 16px | 700 | 13.28px | normal | #131313 |
+| `h2` | Arial Black | 30px | 900 | 29.4px | -1.5px | #f3f2e9 |
+| `p` | Courier Prime | 12px | 700 | 18px | normal | #131313 |
+| `button` | Courier Prime | 13px | 700 | 16.9px | normal | #131313 |
+| `input` | Courier Prime | 14px | 400 | normal | normal | #131313 |
+| `select` | Courier Prime | 14px | 400 | normal | normal | #131313 |
+| `table` | Courier Prime | 13px | 400 | 19.5px | normal | #131313 |
+| `th` | Courier Prime | 13px | 700 | 19.5px | normal | #131313 |
+| `td` | Courier Prime | 13px | 400 | 19.5px | normal | #131313 |
+| `.badge` | Courier Prime | 12px | 700 | normal | normal | #f3f2e9 |
+| `.state` | Courier Prime | 13px | 400 | normal | normal | #131313 |
+| `summary` | Courier Prime | 16px | 400 | 21.6px | normal | #131313 |
+| `label` | Courier Prime | 13px | 400 | 19.5px | normal | #131313 |
+
+Size changes across viewports:
+
+| Element | 1440px | 768px | 390px |
+|---|---|---|---|
+| `h2` | 30px | 30px | 29px |
+
+Faces are self-hosted WOFF2 (latin subset) under `assets/fonts/`, declared in `assets/fonts/fonts.css`; licences and provenance are in each family directory and `docs/fonts.md`. No font is fetched from the network at runtime. System stacks resolve to whatever the rendering machine provides.
 
 ## Layout and composition
 
-**Supplied revision (9 December 2026):** all five entries load `assets/punk-zine.css` last. `punkPulse()` preserves the composition of `punk-zine-pulse-v3.html`: mismatched letter cutouts, torn black headline strip, halftone rail illustration, offset red delay note, weather scrap, copied service panel and pen-circled meter peak. The supplied stock/wear/rail PNGs are extracted without pixel changes into `assets/punk-zine/`; `provenance.json` records their source, hashes and licence status. The rail fragment is labelled an illustration, not an archival photograph. The supplied rough SVG filter remains local to each specimen. No historical-reference claims or external assets are added.
+Composition profile: `typewall` (entry `punk-zine` in `assets/study-profiles.js`).
 
-Courier Prime / Courier New and Arial/Arial Black/Georgia fallbacks follow the reference; no additional fonts are loaded. Archive uses alternating pasted record strips beside an offset inspection panel. The Daily uses a cutout lead with an existing original line illustration and separate reading scrap. Design System and standalone components keep native controls on working paper scraps. The neutral navigation stays outside the textured sheet.
+Container geometry below is computed from live renders at 1440, 768, 390px. Grids report their resolved track sizes; `column` notes a grid-column span.
 
-The week view retains the canonical twelve illustrative readings rather than the supplied seven-day series. Exact values, bar heights and peak use the same array; reset closes the disclosure. Pulse redraws its chart after layout and on resize, and keeps focus on its unit/period/reset controls. The nearest contrast is Newspaper Editorial: compare the same period task to see Punk Zine’s pasted fragments and pen marks against an aligned headline/deck/data desk.
+### Pulse
 
+| Container | 1440px | 768px | 390px |
+|---|---|---|---|
+| `.wrap` | block flow | block flow | block flow |
+| `.sheet` | max 1120px · padding 22px 40px 30px | max 1120px · padding 22px 40px 30px | max 1120px · padding 14px 13px 20px |
+| `.mast` | flex | flex | block flow |
+| `.bar` | flex · padding 12px 0px · bottom 7px solid #161716 | flex · padding 12px 0px · bottom 7px solid #161716 | flex · padding 12px 0px · bottom 7px solid #161716 |
+| `.weather` | padding 8px 14px 14px | padding 8px 14px 14px | max 96% · padding 9px 12px 12px |
+| `.energy` | padding 15px 20px | padding 15px 20px | padding 12px 11px |
+| `.lead` | grid · 2 tracks | grid · 2 tracks | grid · 1 × 364px |
+| `.chart` | block flow | block flow | block flow |
 
-**Earlier collection finishing pass (superseded by the supplied revision):** pasted headings, photocopied figures and an operable document. The canonical finishing rules live in `assets/refinements.css`, linked after the existing specimen styles. The reference app has a working twelve-section index, numbered component headings and explicit reset. Shared fixture actions remain in `assets/apps.js`; the publication shell is unaffected.
+No horizontal overflow at any captured width (document width tracks the viewport).
 
-- Composition profile: `typewall` (entry `punk-zine` in `assets/study-profiles.js`).
-- Base container: `.study .wrap` — `max-width:1180px;padding:clamp(16px,3vw,40px)` (mobile `padding:16px` under 520px).
-- Style-specific container rules: `.punk-zine .study-heading h1{font-family:var(--font-display,var(--font));font-weight:900;max-width:9ch;border-bottom:16px solid #a11b31}`
-- Composition and reference-module geometry are refined in the style’s named block in `assets/refinements.css`; keep its task hierarchy when extending it.
-- Finishing breakpoints: 1050px, 800px and 650px in `assets/refinements.css`; reference modules reflow to two columns and then one. Original application breakpoints remain in the base stylesheets. Narrow layouts preserve native controls and complete text.
+### The Daily
+
+| Container | 1440px | 768px | 390px |
+|---|---|---|---|
+| `.wrap` | block flow | block flow | block flow |
+| `.sheet` | max 1120px · padding 22px 40px 30px | max 1120px · padding 22px 40px 30px | max 1120px · padding 14px 13px 20px |
+| `.mast` | flex | flex | block flow |
+| `.filter` | flex | flex | flex |
+| `.actions` | flex | flex | flex |
+
+No horizontal overflow at any captured width (document width tracks the viewport).
+
+### Archive
+
+| Container | 1440px | 768px | 390px |
+|---|---|---|---|
+| `.wrap` | block flow | block flow | block flow |
+| `.sheet` | max 1120px · padding 22px 40px 30px | max 1120px · padding 22px 40px 30px | max 1120px · padding 14px 13px 20px |
+| `.mast` | flex | flex | block flow |
+| `.data-row` | flex · padding 18px 15px | flex · padding 18px 15px | flex · padding 16px 12px |
+| `.filter` | flex | flex | flex |
+| `.actions` | flex | flex | flex |
+
+No horizontal overflow at any captured width (document width tracks the viewport).
+
+### Design System
+
+| Container | 1440px | 768px | 390px |
+|---|---|---|---|
+| `.wrap` | block flow | block flow | block flow |
+| `.sheet` | max 1120px · padding 22px 40px 30px | max 1120px · padding 22px 40px 30px | max 1120px · padding 14px 13px 20px |
+| `.mast` | flex | flex | block flow |
+| `.panel` | block flow | block flow | block flow |
+| `.component-demo` | padding 0px 0px 18px | padding 0px 0px 18px | padding 0px 0px 18px |
+| `.actions` | flex | flex | flex |
+
+No horizontal overflow at any captured width (document width tracks the viewport).
 
 ## Components
 
-All specimens implement the same twelve component categories (shared markup in `componentHTML`, `assets/apps.js`):
+All twelve categories were probed on `showroom/system-punk-zine.html` at 1440px (computed styles; the dialog study was opened before probing). Verify any component visually on the Design System page.
 
-- **Actions** (`button`)
-- **Form validation** (`input`)
-- **Selection** (`select`)
-- **Binary state** (`toggle`)
-- **Navigation** (`navigation`)
-- **Data table** (`table`)
-- **Notification** (`alert`)
-- **Modal dialog** (`dialog`)
-- **Progress** (`progress`)
-- **Status indicators** (`badge`)
-- **Disclosure** (`accordion`)
-- **Search** (`search`)
-
-- Per-component styling lives in `assets/specimen.css` / `assets/studies.css` under the `.punk-zine` scope.
-- Verify any component visually on the Design System page: `showroom/system-punk-zine.html`.
-
-Use the same native control contracts as the other specimens: labelled inputs, explicit pressed states, a real dialog, observable progress, sortable rows and resettable notices. The composition class `composition-montage` describes a layout vocabulary, not a required DOM template. Canonical styling is in `assets/studies.css`; application composition is in `assets/apps.js`.
+| Category | Control | Resolved specification |
+|---|---|---|
+| Actions | `Action button` | Courier Prime 13px/700 · #131313 on #f3f2e9 · border 2px solid #131313 · padding 7px 12px |
+| Actions | `Disabled button` | Courier Prime 13px/700 · #131313 on #f3f2e9 · border 2px solid #131313 · padding 7px 12px · opacity 0.55 |
+| Form validation | `Text input` | Courier Prime 14px · #131313 on #f9f8f2 · border 2px solid #131313 · padding 9px 10px |
+| Selection | `Select` | Courier Prime 14px · #131313 on #f9f8f2 · border 2px solid #131313 · padding 9px 10px |
+| Binary state | `Checkbox` | Courier Prime 13px · #131313 on #f3f2e9 · accent-color #b52220 |
+| Navigation | `Nav button` | Courier Prime 13px/700 · #f3f2e9 on #131313 · border 2px solid #131313 · padding 7px 12px |
+| Navigation | `Pressed nav button` | Courier Prime 13px/700 · #f3f2e9 on #131313 · border 2px solid #131313 · padding 7px 12px |
+| Data table | `Table` | Courier Prime 13px · #131313 |
+| Data table | `Header cell` | Courier Prime 13px/700 · #131313 · border bottom 1px dashed #777777 · padding 8px 4px |
+| Data table | `Body cell` | Courier Prime 13px · #131313 · border bottom 1px dashed #777777 · padding 8px 4px |
+| Notification | `Alert panel` | Courier Prime 16px · #131313 |
+| Modal dialog | `Dialog (opened)` | Courier Prime 15px · #131313 on #f3f2e9 · border 4px solid #111111 · padding 24px |
+| Progress | `Progress bar` | Courier Prime 13px · #131313 · accent-color #131313 |
+| Progress | `Range input` | Courier Prime 13px · #131313 on #f3f2e9 · border 1px solid #131313 · accent-color #b52220 |
+| Status indicators | `Badge` | Courier Prime 12px/700 · #f3f2e9 on #131313 · padding 5px 9px |
+| Status indicators | `Status indicator` | Courier Prime 13px · #131313 |
+| Disclosure | `Disclosure` | Courier Prime 16px · #131313 · border bottom 1px solid #131313 · padding 12px 0px |
+| Disclosure | `Summary` | Courier Prime 16px · #131313 |
+| Search | `Search input` | Courier Prime 14px · #131313 on #f9f8f2 · border 2px solid #131313 · padding 9px 10px |
 
 ## States and feedback
 
-- Base focus rule: `:focus-visible{outline:3px solid var(--focus);outline-offset:3px}` (`assets/specimen.css`).
+Interaction states below were probed with a real keyboard and pointer at 1440px (Tab focus, hover, pressed and disabled controls).
+
+### Keyboard focus ring
+
+| App | Focus stop | Computed outline |
+|---|---|---|
+| Pulse | `button.notice-toggle` “[ HIDE NOTICE ]” | `#b52220` solid 3px, offset 4px |
+| Pulse | `button` “°C” | `#b52220` solid 3px, offset 4px |
+| The Daily | `input` “” | `#b52220` solid 3px, offset 4px |
+| The Daily | `select` “AllDesignCultureTechnology” | `#b52220` solid 3px, offset 4px |
+| Archive | `input` “” | `#b52220` solid 3px, offset 4px |
+| Archive | `select` “AllDesignTechnologyCulture” | `#b52220` solid 3px, offset 4px |
+| Design System | `a` “01Actions” | `#b52220` solid 3px, offset 4px |
+| Design System | `a` “02Form validation” | `#b52220` solid 3px, offset 4px |
+
+### Hover (first `#app button`)
+
+| App | Control | Rest | Hover |
+|---|---|---|---|
+| — | — | No computed change on the probed control in any application. | — |
+
+### Pressed (`[aria-pressed=true]`)
+
+| App | Control | Background | Text | Marker |
+|---|---|---|---|---|
+| Pulse | `button` “°C” | `#131313` | `#f3f2e9` | none |
+| Design System | `button` “Overview” | `#131313` | `#f3f2e9` | none |
+
+### Disabled controls
+
+| App | Control | Opacity | Text | Cursor |
+|---|---|---|---|---|
+| Design System | `button` “Unavailable” | 0.55 | `#131313` | pointer |
+
 - Required states: hover, keyboard focus, active/selected, disabled (not focusable, visibly muted) and error (textual message, never colour alone).
 - Selection/active markers must remain visible without hover and be announced by accessible names or status text.
 
 ## Colour variants (dark/light)
 
-This style defines a **single light colour scheme** (tokens above). No `prefers-color-scheme` switching is implemented in the specimens; do not add a dark/light variant without an explicit project decision. The publication shell around specimens stays monochrome and is not themed per style.
+Computed on `body` at 1440px: `light` colour scheme, background `#333333` — Pulse · The Daily · Archive · Design System.
+
+This style defines a **single colour scheme** (tokens above). No `prefers-color-scheme` switching is implemented in the specimens; do not add a dark/light variant without an explicit project decision. The publication shell around specimens stays monochrome and is not themed per style.
 
 ## Motion
 
-- No style-specific transitions or animations. The global `@media (prefers-reduced-motion: reduce)` rule disables animation and smooth scrolling; every state change must also be observable through text or a status region, not motion alone.
+Computed motion census at 1440px (elements inside `#app`):
+
+- **Pulse:** 0 of 166 elements transition, 0 animate.
+- **The Daily:** 0 of 73 elements transition, 0 animate.
+- **Archive:** 0 of 99 elements transition, 0 animate.
+- **Design System:** 0 of 182 elements transition, 0 animate.
+
+The global `@media (prefers-reduced-motion: reduce)` rule disables animation and smooth scrolling; every state change must also be observable through text or a status region, not motion alone.
 
 ## Accessibility
 
@@ -97,6 +281,7 @@ This style defines a **single light colour scheme** (tokens above). No `prefers-
 - Every input has a visible label; dynamic changes use a `role="status"` region.
 - Do not claim WCAG conformance: contrast, focus and keyboard behaviour are test requirements, not audited guarantees.
 - Respect reduced motion (see above) and keep touch targets at least 44px where the layout allows.
+- Keyboard focus rings were verified by Tab probe on every application at capture time (see States and feedback).
 
 ## Principles
 
@@ -135,6 +320,7 @@ Collage can interrupt scanning unless one readable order survives underneath it.
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
+- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 

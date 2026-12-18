@@ -5,76 +5,299 @@
 **Specimens:** `showroom/pulse-constructivism.html` · `showroom/daily-constructivism.html` · `showroom/archive-constructivism.html` · `showroom/system-constructivism.html` (all twelve component categories on one page) · `showroom/component-constructivism.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.constructivism`; canonical composition profile `dispatch` (`assets/study-profiles.js`).
 
+**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py constructivism`; without Playwright the technical chapters fall back to stylesheet scraping.
+
 ## Overview
 
 Diagonal composition, bold geometric shapes and directional typography.
 
-A contemporary software interpretation of a printed domestic bulletin: a halftone rail montage, angled red transit notice, heavy condensed headings and a dark consumption register.
-
-A directional composition asks the reader to enter at a particular point. Here the system brief leads, while measurements sit in a secondary column. The news interpretation uses unequal headline weight rather than treating every story as equally important.
+Suppose you have to find a poem while an audience waits. In 1923 El Lissitzky gave a book of verse a device familiar from an address book. He cut a thumb index into the pages. You could open the book at the poem you wanted without first looking up a page number.
 
 ## Design tokens
 
-Canonical overrides: `assets/constructivism.css`, loaded last by all five specimen entries. The supplied paper, ink, red and system typography define this edition.
+Resolved custom properties on `body.constructivism`, captured from live renders at 1440px. Values are computed, after every stylesheet layer (later sheets override earlier ones). Applications with identical resolved tokens are grouped.
+
+### Pulse · The Daily · Archive · Design System
+
+Stylesheet order: `fonts.css` → `specimen.css` → `studies.css` → `refinements.css` → `constructivism.css`.
 
 | Token | Value | Role |
 |---|---|---|
-| `--paper` | `#e9dfc7` | Bulletin sheet |
-| `--ink` | `#201e1a` | Type and dark registers |
-| `--red` | `#b72b23` | Directional framing and status |
-| `--light` | `#f8efd9` | Inverse type and controls |
-| `--rule` | `#817767` | Fine separators |
-| `--focus` | `#23618b` | Dashed keyboard outline on paper |
+| `--bg` | `#c9c0ae` | Page background |
+| `--fg` | `#201e1a` | Primary text and foreground |
+| `--surface` | `#f8efd9` | Panel / raised surface |
+| `--edge` | `#817767` | Borders, rules, separators |
+| `--accent` | `#b72b23` | Accent: selection, primary actions, emphasis |
+| `--on-accent` | `#f8efd9` | Text/icon colour on accent fills |
+| `--focus` | `#23618b` | Keyboard focus ring colour |
+| `--font` | `Arial,sans-serif` | Body font stack |
+| `--font-display` | `Impact,'Arial Black','Liberation Sans Narrow',sans-serif` | Display / heading font stack |
+| `--body` | `'Arial',sans-serif` | Style-specific token |
+| `--display` | `Impact,'Arial Black','Liberation Sans Narrow',sans-serif` | Style-specific token |
+| `--ink` | `#201e1a` | Style-specific token |
+| `--light` | `#f8efd9` | Style-specific token |
+| `--paper` | `#e9dfc7` | Style-specific token |
+| `--red` | `#b72b23` | Style-specific token |
+| `--rule` | `#817767` | Style-specific token |
+
+**Palette:** `#e9dfc7`, `#201e1a`, `#b72b23`, `#f8efd9`
 
 ## Typography
 
+Element rows describe the first matching element inside `#app` at the widest captured viewport; the scale table lists every element whose size changes across viewports.
+
+### Pulse
+
+Body: `16px/23.2px` Arial stack, text `#201e1a` on `#c9c0ae`.
+
+| Element | Family | Size | Weight | Line | Tracking | Colour |
+|---|---|---|---|---|---|---|
+| `h1` | Impact | 152px | 900 | 120.08px | -9.88px | #201e1a |
+| `h2` | Impact | 75px | 900 | 66px | -1.875px | #f8efd9 |
+| `p` | Arial | 16px | 700 | 23.2px | normal | #f8efd9 |
+| `.kicker` | Arial | 12px | 900 | 17.4px | 1.56px | #f8efd9 |
+| `button` | Arial | 14px | 700 | 16.1px | normal | #201e1a |
+| `table` | Arial | 13px | 400 | 18.85px | normal | #f8efd9 |
+| `th` | Arial | 13px | 700 | 18.85px | normal | #f8efd9 |
+| `td` | Arial | 13px | 400 | 18.85px | normal | #f8efd9 |
+| `summary` | Arial | 13px | 400 | 18.85px | normal | #f8efd9 |
+| `.footer` | Arial | 10.8px | 400 | 15.66px | normal | #201e1a |
+| `.chart-note` | Arial | 12px | 400 | 17.4px | normal | #f8efd9 |
+| `.edition` | Arial | 13px | 700 | 20.15px | normal | #201e1a |
+
+Size changes across viewports:
+
+| Element | 1440px | 768px | 390px |
+|---|---|---|---|
+| `h1` | 152px | 99.84px | 54.6px |
+| `h2` | 75px | 40.704px | 39px |
+| `.edition` | 13px | 13px | 10px |
+
+### The Daily
+
+Body: `16px/23.2px` Arial stack, text `#201e1a` on `#c9c0ae`.
+
+| Element | Family | Size | Weight | Line | Tracking | Colour |
+|---|---|---|---|---|---|---|
+| `h1` | Impact | 110px | 900 | 99px | -5.5px | #201e1a |
+| `h2` | Arial | 18px | 900 | 19.8px | 0.45px | #201e1a |
+| `p` | Arial | 12px | 900 | 17.4px | 1.56px | #b72b23 |
+| `.kicker` | Arial | 12px | 900 | 17.4px | 1.56px | #b72b23 |
+| `button` | Arial | 14px | 700 | 16.1px | normal | #201e1a |
+| `input` | Arial | 14px | 400 | normal | normal | #201e1a |
+| `select` | Arial | 14px | 400 | normal | normal | #201e1a |
+| `label` | Arial | 13px | 700 | 19.5px | normal | #201e1a |
+| `.footer` | Arial | 10.8px | 400 | 15.66px | normal | #201e1a |
+| `.edition` | Arial | 13px | 700 | 20.15px | normal | #201e1a |
+
+Size changes across viewports:
+
+| Element | 1440px | 768px | 390px |
+|---|---|---|---|
+| `h1` | 110px | 65.28px | 48px |
+| `.edition` | 13px | 13px | 10px |
+
+### Archive
+
+Body: `16px/23.2px` Arial stack, text `#201e1a` on `#c9c0ae`.
+
+| Element | Family | Size | Weight | Line | Tracking | Colour |
+|---|---|---|---|---|---|---|
+| `h1` | Impact | 110px | 900 | 99px | -5.5px | #201e1a |
+| `h2` | Impact | 75px | 900 | 65.25px | -1.875px | #f8efd9 |
+| `p` | Arial | 12px | 900 | 17.4px | 1.56px | #b72b23 |
+| `.kicker` | Arial | 12px | 900 | 17.4px | 1.56px | #f8efd9 |
+| `button` | Arial | 14px | 700 | 16.1px | normal | #201e1a |
+| `input` | Arial | 14px | 400 | normal | normal | #201e1a |
+| `select` | Arial | 14px | 400 | normal | normal | #201e1a |
+| `label` | Arial | 13px | 700 | 19.5px | normal | #201e1a |
+| `.footer` | Arial | 10.8px | 400 | 15.66px | normal | #201e1a |
+| `.notice` | Arial | 14px | 400 | 20.3px | normal | #f8efd9 |
+| `.edition` | Arial | 13px | 700 | 20.15px | normal | #201e1a |
+
+Size changes across viewports:
+
+| Element | 1440px | 768px | 390px |
+|---|---|---|---|
+| `h1` | 110px | 65.28px | 48px |
+| `h2` | 75px | 46.08px | 42px |
+| `.edition` | 13px | 13px | 10px |
+
+### Design System
+
+Body: `16px/23.2px` Arial stack, text `#201e1a` on `#c9c0ae`.
+
+| Element | Family | Size | Weight | Line | Tracking | Colour |
+|---|---|---|---|---|---|---|
+| `h1` | Impact | 110px | 900 | 99px | -5.5px | #201e1a |
+| `h2` | Arial | 18px | 900 | 19.8px | 0.45px | #f8efd9 |
+| `p` | Arial | 13px | 400 | 18.85px | normal | #201e1a |
+| `button` | Arial | 14px | 700 | 16.1px | normal | #201e1a |
+| `input` | Arial | 14px | 400 | normal | normal | #201e1a |
+| `select` | Arial | 14px | 400 | normal | normal | #201e1a |
+| `table` | Arial | 13px | 400 | 18.85px | normal | #201e1a |
+| `th` | Arial | 13px | 700 | 18.85px | normal | #201e1a |
+| `td` | Arial | 13px | 400 | 18.85px | normal | #201e1a |
+| `.badge` | Arial | 12px | 400 | 17.4px | normal | #f8efd9 |
+| `.state` | Arial | 12px | 400 | 17.4px | normal | #201e1a |
+| `summary` | Arial | 16px | 400 | 23.2px | normal | #201e1a |
+| `label` | Arial | 13px | 700 | 19.5px | normal | #201e1a |
+| `.footer` | Arial | 10.8px | 400 | 15.66px | normal | #201e1a |
+| `.edition` | Arial | 13px | 700 | 20.15px | normal | #201e1a |
+
+Size changes across viewports:
+
+| Element | 1440px | 768px | 390px |
+|---|---|---|---|
+| `h1` | 110px | 65.28px | 48px |
+| `.edition` | 13px | 13px | 10px |
+
 The supplied display stack is Impact, Arial Black and Liberation Sans Narrow; the reading stack is Arial. Heavy condensed display headings contrast with upright sans-serif paragraphs, labels and buttons. Installed fonts determine rendering. No specimen font preloads or external font requests are needed.
+
+Faces are self-hosted WOFF2 (latin subset) under `assets/fonts/`, declared in `assets/fonts/fonts.css`; licences and provenance are in each family directory and `docs/fonts.md`. No font is fetched from the network at runtime. System stacks resolve to whatever the rendering machine provides.
 
 ## Layout and composition
 
-**Supplied revision (9 December 2026):** `constructivism-pulse.html` supplies the heavy masthead, rail montage, slanted red transit notice, grain and dark energy register. Dedicated renderers in `assets/apps.js` preserve independent application compositions; the neutral navigation stays outside the printed sheet.
+Composition profile: `dispatch` (entry `constructivism` in `assets/study-profiles.js`).
 
-The sheet has an 1180px maximum width, 850px intermediate breakpoint and 620px stacked layout. Pulse leads with the transit bulletin and puts weather/services beside the energy register. At narrow widths, weather, energy and services follow in that order. Archive uses a red search brief, paper collection and dark inspection column. The Daily uses an angled lead and dark dispatch column. The component reference has a red numbered index and two-column ruled studies that stack below 620px. Standalone components use the same frame and controls.
+Container geometry below is computed from live renders at 1440, 768, 390px. Grids report their resolved track sizes; `column` notes a grid-column span.
 
-The rail montage is extracted without drawing changes to `assets/constructivism/rail.svg`, with the SVG namespace added for standalone loading. `assets/constructivism/provenance.json` records its source, hash and licence limitations. It is an illustration, not an archival photograph. Week mode retains the canonical twelve illustrative readings, not a seven-day aggregate.
+### Pulse
 
-Contrast scenario: compare Pulse with Swiss and the transit notice visible. This version leads with the disruption montage and red bulletin; Swiss distributes the same weather, energy and service fixture through its typographic grid. This is a comparison of these implementations, not a claim of historical influence.
+| Container | 1440px | 768px | 390px |
+|---|---|---|---|
+| `.wrap` | block flow | block flow | block flow |
+| `.sheet` | max 1180px · padding 30px 38px 24px | max 1180px · padding 24px | max 1180px · padding 16px 14px |
+| `.mast` | grid · 2 tracks · gap 12px · padding 10px 0px 15px · top 11px solid #b72b23 · bottom 5px solid #201e1a | grid · 2 tracks · gap 12px · padding 10px 0px 15px · top 11px solid #b72b23 · bottom 5px solid #201e1a | grid · 2 tracks · gap 12px · padding 10px 0px 15px · top 8px solid #b72b23 · bottom 5px solid #201e1a |
+| `.weather` | padding 0px 0px 19px · bottom 3px solid #201e1a | padding 0px 0px 19px · bottom 3px solid #201e1a | padding 0px 0px 19px · bottom 3px solid #201e1a |
+| `.energy` | padding 20px 24px 16px | padding 18px | padding 16px |
+| `.lead` | grid · 2 tracks · bottom 5px solid #201e1a | grid · 2 tracks · bottom 5px solid #201e1a | grid · 1 × 362px · bottom 5px solid #201e1a |
+| `.footer` | flex · padding 12px 0px 0px · top 5px solid #201e1a | flex · padding 12px 0px 0px · top 5px solid #201e1a | flex · padding 12px 0px 0px · top 5px solid #201e1a |
+
+No horizontal overflow at any captured width (document width tracks the viewport).
+
+### The Daily
+
+| Container | 1440px | 768px | 390px |
+|---|---|---|---|
+| `.wrap` | block flow | block flow | block flow |
+| `.sheet` | max 1180px · padding 30px 38px 24px | max 1180px · padding 24px | max 1180px · padding 16px 14px |
+| `.mast` | grid · 2 tracks · gap 12px · padding 10px 0px 15px · top 11px solid #b72b23 · bottom 5px solid #201e1a | grid · 2 tracks · gap 12px · padding 10px 0px 15px · top 11px solid #b72b23 · bottom 5px solid #201e1a | grid · 1 × 362px · gap 12px · padding 10px 0px 15px · top 8px solid #b72b23 · bottom 5px solid #201e1a |
+| `.footer` | flex · padding 12px 0px 0px · top 5px solid #201e1a | flex · padding 12px 0px 0px · top 5px solid #201e1a | flex · padding 12px 0px 0px · top 5px solid #201e1a |
+| `.filter` | flex | flex | grid · 2 × 175px · gap 12px |
+| `.actions` | flex | flex | flex |
+
+No horizontal overflow at any captured width (document width tracks the viewport).
+
+### Archive
+
+| Container | 1440px | 768px | 390px |
+|---|---|---|---|
+| `.wrap` | block flow | block flow | block flow |
+| `.sheet` | max 1180px · padding 30px 38px 24px | max 1180px · padding 24px | max 1180px · padding 16px 14px |
+| `.mast` | grid · 2 tracks · gap 12px · padding 10px 0px 15px · top 11px solid #b72b23 · bottom 5px solid #201e1a | grid · 2 tracks · gap 12px · padding 10px 0px 15px · top 11px solid #b72b23 · bottom 5px solid #201e1a | grid · 1 × 362px · gap 12px · padding 10px 0px 15px · top 8px solid #b72b23 · bottom 5px solid #201e1a |
+| `.data-row` | flex · padding 18px 0px · bottom 1px solid #817767 | flex · padding 18px 0px · bottom 1px solid #817767 | flex · padding 18px 0px · bottom 1px solid #817767 |
+| `.footer` | flex · padding 12px 0px 0px · top 5px solid #201e1a | flex · padding 12px 0px 0px · top 5px solid #201e1a | flex · padding 12px 0px 0px · top 5px solid #201e1a |
+| `.filter` | flex | flex | grid · 2 × 175px · gap 12px |
+| `.actions` | flex | flex | flex |
+
+No horizontal overflow at any captured width (document width tracks the viewport).
+
+### Design System
+
+| Container | 1440px | 768px | 390px |
+|---|---|---|---|
+| `.wrap` | block flow | block flow | block flow |
+| `.sheet` | max 1180px · padding 30px 38px 24px | max 1180px · padding 24px | max 1180px · padding 16px 14px |
+| `.mast` | grid · 2 tracks · gap 12px · padding 10px 0px 15px · top 11px solid #b72b23 · bottom 5px solid #201e1a | grid · 2 tracks · gap 12px · padding 10px 0px 15px · top 11px solid #b72b23 · bottom 5px solid #201e1a | grid · 1 × 362px · gap 12px · padding 10px 0px 15px · top 8px solid #b72b23 · bottom 5px solid #201e1a |
+| `.panel` | padding 14px · top 3px solid #b72b23 · bottom 3px solid #b72b23 | padding 14px · top 3px solid #b72b23 · bottom 3px solid #b72b23 | padding 14px · top 3px solid #b72b23 · bottom 3px solid #b72b23 |
+| `.footer` | flex · padding 12px 0px 0px · top 5px solid #201e1a | flex · padding 12px 0px 0px · top 5px solid #201e1a | flex · padding 12px 0px 0px · top 5px solid #201e1a |
+| `.component-demo` | block flow | block flow | block flow |
+| `.actions` | flex | flex | flex |
+
+No horizontal overflow at any captured width (document width tracks the viewport).
 
 ## Components
 
-All specimens implement the same twelve component categories (shared markup in `componentHTML`, `assets/apps.js`):
+All twelve categories were probed on `showroom/system-constructivism.html` at 1440px (computed styles; the dialog study was opened before probing). Verify any component visually on the Design System page.
 
-- **Actions** (`button`)
-- **Form validation** (`input`)
-- **Selection** (`select`)
-- **Binary state** (`toggle`)
-- **Navigation** (`navigation`)
-- **Data table** (`table`)
-- **Notification** (`alert`)
-- **Modal dialog** (`dialog`)
-- **Progress** (`progress`)
-- **Status indicators** (`badge`)
-- **Disclosure** (`accordion`)
-- **Search** (`search`)
-
-- Canonical component overrides live in `assets/constructivism.css`, scoped to `.constructivism #app`.
-- Verify any component visually on the Design System page: `showroom/system-constructivism.html`.
-
-Use the same native control contracts as the other specimens: labelled inputs, explicit pressed states, a real dialog, observable progress, sortable rows and resettable notices. The composition class `composition-dispatch` describes a layout vocabulary, not a required DOM template. Canonical overrides are in `assets/constructivism.css`; application composition is in `assets/apps.js`.
+| Category | Control | Resolved specification |
+|---|---|---|
+| Actions | `Action button` | Arial 14px/700 · #201e1a · border 2px solid #201e1a · padding 10px 15px |
+| Actions | `Disabled button` | Arial 14px/700 · #201e1a · border 2px solid #201e1a · padding 10px 15px · opacity 0.55 |
+| Form validation | `Text input` | Arial 14px · #201e1a on #f8efd9 · border 2px solid #201e1a · padding 8px |
+| Selection | `Select` | Arial 14px · #201e1a on #f8efd9 · border 2px solid #201e1a · padding 8px |
+| Binary state | `Checkbox` | Arial 13px/700 · #201e1a on #f8efd9 · accent-color #b72b23 |
+| Navigation | `Nav button` | Arial 14px/700 · #f8efd9 on #201e1a · border 2px solid #201e1a · padding 10px 15px |
+| Navigation | `Pressed nav button` | Arial 14px/700 · #f8efd9 on #201e1a · border 2px solid #201e1a · padding 10px 15px |
+| Data table | `Table` | Arial 13px · #201e1a |
+| Data table | `Header cell` | Arial 13px/700 · #201e1a · border bottom 1px solid #777064 · padding 5px |
+| Data table | `Body cell` | Arial 13px · #201e1a · border bottom 1px solid #777064 · padding 5px |
+| Notification | `Alert panel` | Arial 16px · #201e1a on #f8efd9 · border 3px solid #b72b23 · padding 14px |
+| Modal dialog | `Dialog (opened)` | Arial 16px · #201e1a on #e9dfc7 · border top 12px solid #b72b23, bottom 5px solid #201e1a, left 5px solid #201e1a, right 5px solid #201e1a · padding 24px |
+| Progress | `Progress bar` | Arial 13px/700 · #201e1a · accent-color #b72b23 |
+| Progress | `Range input` | Arial 13px/700 · #201e1a on #f8efd9 · border 1px solid #817767 · accent-color #b72b23 |
+| Status indicators | `Badge` | Arial 12px · #f8efd9 on #201e1a · padding 5px 8px |
+| Status indicators | `Status indicator` | Arial 12px · #201e1a · padding 5px 0px |
+| Disclosure | `Disclosure` | Arial 16px · #201e1a · border bottom 1px solid #817767 · padding 12px 0px |
+| Disclosure | `Summary` | Arial 16px · #201e1a |
+| Search | `Search input` | Arial 14px · #201e1a on #f8efd9 · border 2px solid #201e1a · padding 8px |
 
 ## States and feedback
 
-- Base focus rule: `:focus-visible{outline:3px solid var(--focus);outline-offset:3px}` (`assets/specimen.css`).
+Interaction states below were probed with a real keyboard and pointer at 1440px (Tab focus, hover, pressed and disabled controls).
+
+### Keyboard focus ring
+
+| App | Focus stop | Computed outline |
+|---|---|---|
+| Pulse | `button` “Hide travel notice” | `#23618b` dashed 3px, offset 4px |
+| Pulse | `button` “°C” | `#23618b` dashed 3px, offset 4px |
+| The Daily | `input` “” | `#23618b` solid 3px, offset 4px |
+| The Daily | `select` “AllDesignCultureTechnology” | `#23618b` solid 3px, offset 4px |
+| Archive | `input` “” | `#23618b` solid 3px, offset 4px |
+| Archive | `select` “AllDesignTechnologyCulture” | `#23618b` solid 3px, offset 4px |
+| Design System | `a` “01Actions” | `#f8b5a3` dashed 3px, offset 4px |
+| Design System | `a` “02Form validation” | `#f8b5a3` dashed 3px, offset 4px |
+
+### Hover (first `#app button`)
+
+| App | Control | Rest | Hover |
+|---|---|---|---|
+| — | — | No computed change on the probed control in any application. | — |
+
+### Pressed (`[aria-pressed=true]`)
+
+| App | Control | Background | Text | Marker |
+|---|---|---|---|---|
+| Pulse | `button` “°C” | `#201e1a` | `#f8efd9` | none |
+| Design System | `button` “Overview” | `#201e1a` | `#f8efd9` | none |
+
+### Disabled controls
+
+| App | Control | Opacity | Text | Cursor |
+|---|---|---|---|---|
+| Design System | `button` “Unavailable” | 0.55 | `#201e1a` | pointer |
+
 - Required states: hover, keyboard focus, active/selected, disabled (not focusable, visibly muted) and error (textual message, never colour alone).
 - Selection/active markers must remain visible without hover and be announced by accessible names or status text.
 
 ## Colour variants (dark/light)
 
-This style defines a **single light colour scheme** (tokens above). No `prefers-color-scheme` switching is implemented in the specimens; do not add a dark/light variant without an explicit project decision. The publication shell around specimens stays monochrome and is not themed per style.
+Computed on `body` at 1440px: `light` colour scheme, background `#c9c0ae` — Pulse · The Daily · Archive · Design System.
+
+This style defines a **single colour scheme** (tokens above). No `prefers-color-scheme` switching is implemented in the specimens; do not add a dark/light variant without an explicit project decision. The publication shell around specimens stays monochrome and is not themed per style.
 
 ## Motion
 
-- No style-specific transitions or animations. The global `@media (prefers-reduced-motion: reduce)` rule disables animation and smooth scrolling; every state change must also be observable through text or a status region, not motion alone.
+Computed motion census at 1440px (elements inside `#app`):
+
+- **Pulse:** 0 of 184 elements transition, 0 animate.
+- **The Daily:** 0 of 59 elements transition, 0 animate.
+- **Archive:** 0 of 85 elements transition, 0 animate.
+- **Design System:** 0 of 156 elements transition, 0 animate.
+
+The global `@media (prefers-reduced-motion: reduce)` rule disables animation and smooth scrolling; every state change must also be observable through text or a status region, not motion alone.
 
 ## Accessibility
 
@@ -82,6 +305,7 @@ This style defines a **single light colour scheme** (tokens above). No `prefers-
 - Every input has a visible label; dynamic changes use a `role="status"` region.
 - Do not claim WCAG conformance: contrast, focus and keyboard behaviour are test requirements, not audited guarantees.
 - Respect reduced motion (see above) and keep touch targets at least 44px where the layout allows.
+- Keyboard focus rings were verified by Tab probe on every application at capture time (see States and feedback).
 
 ## Principles
 
@@ -120,6 +344,7 @@ Directional emphasis becomes noise when several elements compete to be the entry
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
+- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 

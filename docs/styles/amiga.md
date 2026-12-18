@@ -3,77 +3,302 @@
 **Classification:** Interface paradigm · 1988 · Workbench 1.3
 **Family:** Digital archaeology · **Collections:** Forgotten Computers
 **Specimens:** `showroom/pulse-amiga.html` · `showroom/daily-amiga.html` · `showroom/archive-amiga.html` · `showroom/system-amiga.html` (all twelve component categories on one page) · `showroom/component-amiga.html?component=<category>`
-**Styles:** Shared specimen sheets and `assets/amiga.css`, scoped to `body.amiga`; canonical composition profile `workbench` (`assets/study-profiles.js`).
+**Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.amiga`; canonical composition profile `workbench` (`assets/study-profiles.js`).
+
+**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py amiga`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-Desktop shortcuts across the top lead to separate windows on a blue screen. White stripes identify title bars, and orange picks out the selected setting or peak reading.
+Striped title bars divide a blue desktop into working windows, with orange highlights for selection.
+
+Open Archive and select a title in the Collection drawer. The list stays in place while the Information window fills with the record’s details. Select another title and only the contents of that window change. This is the organising idea behind our Amiga Workbench study. Each part of a task has a place of its own.
 
 ## Design tokens
 
-Edit the `.amiga` block in `src/shared/css/studies.0080-canonical-material-and-typography-definitions.css` and regenerate `assets/studies.css`. Keep the inline SVG icons in `src/styles/amiga/renderer.js` in step with the palette.
+Resolved custom properties on `body.amiga`, captured from live renders at 1440px. Values are computed, after every stylesheet layer (later sheets override earlier ones). Applications with identical resolved tokens are grouped.
+
+### Pulse · The Daily · Archive · Design System
+
+Stylesheet order: `fonts.css` → `specimen.css` → `studies.css` → `refinements.css` → `amiga.css`.
 
 | Token | Value | Role |
 |---|---|---|
-| `--accent` | `#ff8800` | Accent: selection, primary actions, emphasis |
 | `--bg` | `#0055aa` | Page background |
-| `--edge` | `#ffffff` | Borders, rules, separators |
 | `--fg` | `#ffffff` | Primary text and foreground |
+| `--surface` | `#ffffff` | Panel / raised surface |
+| `--edge` | `#ffffff` | Borders, rules, separators |
+| `--accent` | `#ff8800` | Accent: selection, primary actions, emphasis |
+| `--on-accent` | `#000000` | Text/icon colour on accent fills |
 | `--focus` | `#ff8800` | Keyboard focus ring colour |
 | `--font` | `'Courier New',monospace` | Body font stack |
 | `--font-display` | `'Courier New',monospace` | Display / heading font stack |
 | `--font-mono` | `'Courier New',monospace` | Monospace stack |
-| `--on-accent` | `#000000` | Text/icon colour on accent fills |
-| `--surface` | `#ffffff` | Panel / raised surface |
 
 **Palette:** `#0055aa`, `#ffffff`, `#000000`, `#ff8800`
 
 ## Typography
 
-- **Body:** `--font` = `'Courier New',monospace`
-- **Display/headings:** `--font-display` = `'Courier New',monospace`
-- **Monospace:** `'Courier New',monospace`
+Element rows describe the first matching element inside `#app` at the widest captured viewport; the scale table lists every element whose size changes across viewports.
+
+### Pulse
+
+Body: `17px/24.65px` Courier New stack, text `#ffffff` on `#0055aa`.
+
+| Element | Family | Size | Weight | Line | Tracking | Colour |
+|---|---|---|---|---|---|---|
+| `h1` | Courier New | 26px | 700 | 28.6px | -0.7px | #ffffff |
+| `h2` | Courier New | 16px | 700 | 19.2px | normal | #0055aa |
+| `p` | Courier New | 14px | 500 | 20.3px | normal | #ffffff |
+| `button` | Courier New | 17px | 700 | 22.1px | normal | #0055aa |
+| `table` | Courier New | 13px | 500 | 18.85px | normal | #ffffff |
+| `th` | Courier New | 13px | 700 | 18.85px | normal | #ffffff |
+| `td` | Courier New | 13px | 500 | 18.85px | normal | #ffffff |
+| `summary` | Courier New | 13px | 500 | 18.85px | normal | #ffffff |
+| `.footer` | Courier New | 13px | 500 | 18.85px | normal | #ffffff |
+| `.notice` | Courier New | 14px | 500 | 20.3px | normal | #ffffff |
+| `.peak` | Courier New | 17px | 500 | 24.65px | normal | #ffffff |
+| `.notice strong` | Courier New | 14px | 700 | 20.3px | normal | #ff8800 |
+
+Size changes across viewports:
+
+| Element | 1440px | 768px | 390px |
+|---|---|---|---|
+| `h1` | 26px | 26px | 22px |
+| `h2` | 16px | 16px | 15px |
+| `p` | 14px | 14px | 11px |
+| `button` | 17px | 17px | 15px |
+| `.footer` | 13px | 13px | 12px |
+| `.peak` | 17px | 17px | 15px |
+
+### The Daily
+
+Body: `17px/24.65px` Courier New stack, text `#ffffff` on `#0055aa`.
+
+| Element | Family | Size | Weight | Line | Tracking | Colour |
+|---|---|---|---|---|---|---|
+| `h1` | Courier New | 26px | 700 | 28.6px | -0.7px | #ffffff |
+| `h2` | Courier New | 16px | 700 | 19.2px | normal | #0055aa |
+| `p` | Courier New | 14px | 500 | 20.3px | normal | #ffffff |
+| `.kicker` | Courier New | 10.2px | 700 | 14.79px | 0.816px | #ffffff |
+| `button` | Courier New | 17px | 500 | 24.65px | normal | #ffffff |
+| `input` | Courier New | 11.25px | 500 | 16.3125px | normal | #0055aa |
+| `select` | Courier New | 11.25px | 500 | normal | normal | #0055aa |
+| `label` | Courier New | 11.25px | 500 | 16.3125px | normal | #ffffff |
+| `.footer` | Courier New | 13px | 500 | 18.85px | normal | #ffffff |
+
+Size changes across viewports:
+
+| Element | 1440px | 768px | 390px |
+|---|---|---|---|
+| `h1` | 26px | 26px | 22px |
+| `h2` | 16px | 16px | 15px |
+| `p` | 14px | 14px | 11px |
+| `button` | 17px | 17px | 15px |
+| `.footer` | 13px | 13px | 12px |
+
+### Archive
+
+Body: `17px/24.65px` Courier New stack, text `#ffffff` on `#0055aa`.
+
+| Element | Family | Size | Weight | Line | Tracking | Colour |
+|---|---|---|---|---|---|---|
+| `h1` | Courier New | 26px | 700 | 28.6px | -0.7px | #ffffff |
+| `h2` | Courier New | 16px | 700 | 19.2px | normal | #0055aa |
+| `p` | Courier New | 14px | 500 | 20.3px | normal | #ffffff |
+| `.kicker` | Courier New | 10.2px | 700 | 14.79px | 0.816px | #ffffff |
+| `button` | Courier New | 17px | 500 | 24.65px | normal | #ffffff |
+| `input` | Courier New | 11.25px | 500 | 16.3125px | normal | #0055aa |
+| `select` | Courier New | 11.25px | 500 | normal | normal | #0055aa |
+| `label` | Courier New | 11.25px | 500 | 16.3125px | normal | #ffffff |
+| `.footer` | Courier New | 13px | 500 | 18.85px | normal | #ffffff |
+| `.notice` | Courier New | 14px | 500 | 20.3px | normal | #ffffff |
+
+Size changes across viewports:
+
+| Element | 1440px | 768px | 390px |
+|---|---|---|---|
+| `h1` | 26px | 26px | 22px |
+| `h2` | 16px | 16px | 15px |
+| `p` | 14px | 14px | 11px |
+| `button` | 17px | 17px | 15px |
+| `.footer` | 13px | 13px | 12px |
+| `.data-row` | 17px | 17px | 15px |
+
+### Design System
+
+Body: `17px/24.65px` Courier New stack, text `#ffffff` on `#0055aa`.
+
+| Element | Family | Size | Weight | Line | Tracking | Colour |
+|---|---|---|---|---|---|---|
+| `h1` | Courier New | 26px | 700 | 28.6px | -0.7px | #ffffff |
+| `h2` | Courier New | 16px | 700 | 19.2px | normal | #0055aa |
+| `p` | Courier New | 14px | 500 | 20.3px | normal | #ffffff |
+| `button` | Courier New | 17px | 500 | 24.65px | normal | #ffffff |
+| `input` | Courier New | 17px | 500 | 25.5px | normal | #ffffff |
+| `select` | Courier New | 17px | 500 | normal | normal | #0055aa |
+| `table` | Courier New | 13.5px | 500 | 19.575px | normal | #ffffff |
+| `th` | Courier New | 13.5px | 700 | 19.575px | normal | #ffffff |
+| `td` | Courier New | 13.5px | 500 | 19.575px | normal | #ffffff |
+| `.badge` | Courier New | 17px | 500 | 24.65px | normal | #ffffff |
+| `.state` | Courier New | 11.7px | 500 | 16.965px | normal | #ffffff |
+| `summary` | Courier New | 17px | 500 | 24.65px | normal | #ffffff |
+| `label` | Courier New | 17px | 500 | 25.5px | normal | #ffffff |
+| `.footer` | Courier New | 13px | 500 | 18.85px | normal | #ffffff |
+
+Size changes across viewports:
+
+| Element | 1440px | 768px | 390px |
+|---|---|---|---|
+| `h1` | 26px | 26px | 22px |
+| `h2` | 16px | 16px | 15px |
+| `p` | 14px | 14px | 11px |
+| `button` | 17px | 17px | 15px |
+| `input` | 17px | 17px | 15px |
+| `select` | 17px | 17px | 15px |
+| `.badge` | 17px | 17px | 15px |
+| `summary` | 17px | 17px | 15px |
+| `label` | 17px | 17px | 15px |
+| `.footer` | 13px | 13px | 12px |
+| `.list li` | 17px | 17px | 15px |
 
 The dedicated `body.amiga` rule uses 17px with 1.45 line height, dropping to 15px at 650px. Courier New is a local substitute for the original Topaz. No webfont is bundled for this style.
 
+Faces are self-hosted WOFF2 (latin subset) under `assets/fonts/`, declared in `assets/fonts/fonts.css`; licences and provenance are in each family directory and `docs/fonts.md`. No font is fetched from the network at runtime. System stacks resolve to whatever the rendering machine provides.
+
 ## Layout and composition
 
-The dedicated renderer and stylesheet live in `src/styles/amiga/`. Inside `.desk-grid`, the icon row appears above the workspace. Each application stacks its windows in one column. The Design System alone nests a three-column grid of examples, falling to two at 950px and one at 650px.
+Composition profile: `workbench` (entry `amiga` in `assets/study-profiles.js`).
+
+Container geometry below is computed from live renders at 1440, 768, 390px. Grids report their resolved track sizes; `column` notes a grid-column span.
+
+### Pulse
+
+| Container | 1440px | 768px | 390px |
+|---|---|---|---|
+| `.wrap` | block flow | block flow | block flow |
+| `.footer` | flex · padding 12px 0px 0px · top 2px solid #ffffff | flex · padding 12px 0px 0px · top 2px solid #ffffff | flex · padding 12px 0px 0px · top 2px solid #ffffff |
+
+No horizontal overflow at any captured width (document width tracks the viewport).
+
+### The Daily
+
+| Container | 1440px | 768px | 390px |
+|---|---|---|---|
+| `.wrap` | block flow | block flow | block flow |
+| `.article-list` | block flow | block flow | block flow |
+| `.footer` | flex · padding 12px 0px 0px · top 2px solid #ffffff | flex · padding 12px 0px 0px · top 2px solid #ffffff | flex · padding 12px 0px 0px · top 2px solid #ffffff |
+| `.filter` | flex | flex | flex |
+| `.actions` | flex | flex | flex |
+
+No horizontal overflow at any captured width (document width tracks the viewport).
+
+### Archive
+
+| Container | 1440px | 768px | 390px |
+|---|---|---|---|
+| `.wrap` | block flow | block flow | block flow |
+| `.data-row` | grid · 2 tracks · gap 16px · padding 16px 0px · bottom 1px solid #ffffff | grid · 2 tracks · gap 16px · padding 16px 0px · bottom 1px solid #ffffff | grid · 1 × 332px · gap 16px · padding 22px 0px · bottom 1px solid #ffffff |
+| `.footer` | flex · padding 12px 0px 0px · top 2px solid #ffffff | flex · padding 12px 0px 0px · top 2px solid #ffffff | flex · padding 12px 0px 0px · top 2px solid #ffffff |
+| `.filter` | flex | flex | flex |
+| `.actions` | flex | flex | flex |
+
+No horizontal overflow at any captured width (document width tracks the viewport).
+
+### Design System
+
+| Container | 1440px | 768px | 390px |
+|---|---|---|---|
+| `.wrap` | block flow | block flow | block flow |
+| `.panel` | padding 15px · top 1px solid #ffffff · bottom 1px solid #ffffff | padding 15px · top 1px solid #ffffff · bottom 1px solid #ffffff | padding 15px · top 1px solid #ffffff · bottom 1px solid #ffffff |
+| `.footer` | flex · padding 12px 0px 0px · top 2px solid #ffffff | flex · padding 12px 0px 0px · top 2px solid #ffffff | flex · padding 12px 0px 0px · top 2px solid #ffffff |
+| `.system-grid` | grid · 3 tracks · gap 20px | grid · 2 × 336px · gap 20px | grid · 1 × 332px · gap 20px |
+| `.component-demo` | block flow | block flow | block flow |
+| `.reference-index` | flex · padding 18px · top 2px solid #111111 · bottom 2px solid #111111 | flex · padding 18px · top 2px solid #111111 · bottom 2px solid #111111 | flex · padding 16px 0px · top 2px solid #111111 · bottom 2px solid #111111 |
+| `.actions` | flex | flex | flex |
+
+No horizontal overflow at any captured width (document width tracks the viewport).
 
 ## Components
 
-All specimens implement the same twelve component categories (shared markup in `componentHTML`, `assets/apps.js`):
+All twelve categories were probed on `showroom/system-amiga.html` at 1440px (computed styles; the dialog study was opened before probing). Verify any component visually on the Design System page.
 
-- **Actions** (`button`)
-- **Form validation** (`input`)
-- **Selection** (`select`)
-- **Binary state** (`toggle`)
-- **Navigation** (`navigation`)
-- **Data table** (`table`)
-- **Notification** (`alert`)
-- **Modal dialog** (`dialog`)
-- **Progress** (`progress`)
-- **Status indicators** (`badge`)
-- **Disclosure** (`accordion`)
-- **Search** (`search`)
-
-- Per-component styling lives in `src/styles/amiga/style.css` under the `.amiga` scope.
-- Verify any component visually on the Design System page: `showroom/system-amiga.html`.
-
+| Category | Control | Resolved specification |
+|---|---|---|
+| Actions | `Action button` | Courier New 17px/500 · #ffffff on #0055aa · border 2px solid #ffffff · padding 5px 12px |
+| Actions | `Disabled button` | Courier New 17px/500 · #ffffff on #0055aa · border 2px solid #ffffff · padding 5px 12px · opacity 0.55 |
+| Form validation | `Text input` | Courier New 17px/500 · #ffffff on #ffffff · border 1px solid #ffffff · padding 7.5px 10.5px |
+| Selection | `Select` | Courier New 17px/500 · #0055aa on #ffffff · border 1px solid #0055aa · padding 7.5px 10.5px |
+| Binary state | `Checkbox` | Courier New 17px/500 · #ffffff on #ffffff · accent-color #ff8800 |
+| Navigation | `Nav button` | Courier New 17px/500 · #000000 on #ff8800 · border 2px solid #ff8800 · padding 5px 12px |
+| Navigation | `Pressed nav button` | Courier New 17px/500 · #000000 on #ff8800 · border 2px solid #ff8800 · padding 5px 12px |
+| Data table | `Table` | Courier New 13.5px/500 · #ffffff |
+| Data table | `Header cell` | Courier New 13.5px/700 · #ffffff · border bottom 1px solid #ffffff · padding 10px 6px |
+| Data table | `Body cell` | Courier New 13.5px/500 · #ffffff · border bottom 1px solid #ffffff · padding 10px 6px |
+| Notification | `Alert panel` | Courier New 17px/500 · #ffffff on #ffffff · border 1px solid #ffffff · padding 15px |
+| Modal dialog | `Dialog (opened)` | Courier New 17px/500 · #ffffff on #ffffff · border 2px solid #ffffff · padding 28px |
+| Progress | `Progress bar` | Courier New 17px/500 · #ffffff · accent-color #ff8800 |
+| Progress | `Range input` | Courier New 17px/500 · #ffffff on #ffffff · border 1px solid #ffffff · accent-color #ff8800 |
+| Status indicators | `Badge` | Courier New 17px/500 · #ffffff |
+| Status indicators | `Status indicator` | Courier New 11.7px/500 · #ffffff |
+| Disclosure | `Disclosure` | Courier New 17px/500 · #ffffff |
+| Disclosure | `Summary` | Courier New 17px/500 · #ffffff |
+| Search | `Search input` | Courier New 17px/500 · #0055aa on #ffffff · border 1px solid #0055aa · padding 7.5px 10.5px |
 
 ## States and feedback
 
-- Base focus rule: `:focus-visible{outline:3px solid var(--focus);outline-offset:3px}` (`assets/specimen.css`).
+Interaction states below were probed with a real keyboard and pointer at 1440px (Tab focus, hover, pressed and disabled controls).
+
+### Keyboard focus ring
+
+| App | Focus stop | Computed outline |
+|---|---|---|
+| Pulse | `button.toggle` “°C” | `#ff8800` dashed 2px, offset 3px |
+| Pulse | `button.toggle` “°F” | `#ff8800` dashed 2px, offset 3px |
+| The Daily | `input` “” | `#ff8800` solid 3px, offset 4px |
+| The Daily | `select` “AllDesignCultureTechnology” | `#ff8800` solid 3px, offset 4px |
+| Archive | `input` “” | `#ff8800` solid 3px, offset 4px |
+| Archive | `select` “AllDesignTechnologyCulture” | `#ff8800` solid 3px, offset 4px |
+| Design System | `a` “01 Actions” | `#ff8800` dashed 2px, offset 4px |
+| Design System | `a` “02 Form validation” | `#ff8800` dashed 2px, offset 4px |
+
+### Hover (first `#app button`)
+
+| App | Control | Rest | Hover |
+|---|---|---|---|
+| — | — | No computed change on the probed control in any application. | — |
+
+### Pressed (`[aria-pressed=true]`)
+
+| App | Control | Background | Text | Marker |
+|---|---|---|---|---|
+| Pulse | `button.toggle` “°C” | `#ffffff` | `#0055aa` | none |
+| Design System | `button` “Overview” | `#ff8800` | `#000000` | none |
+
+### Disabled controls
+
+| App | Control | Opacity | Text | Cursor |
+|---|---|---|---|---|
+| Design System | `button` “Unavailable” | 0.55 | `#ffffff` | not-allowed |
+
 - Required states: hover, keyboard focus, active/selected, disabled (not focusable, visibly muted) and error (textual message, never colour alone).
 - Selection/active markers must remain visible without hover and be announced by accessible names or status text.
 
 ## Colour variants (dark/light)
 
-This style defines a **single dark colour scheme** (tokens above). No `prefers-color-scheme` switching is implemented in the specimens; do not add a dark/light variant without an explicit project decision. The publication shell around specimens stays monochrome and is not themed per style.
+Computed on `body` at 1440px: `light` colour scheme, background `#0055aa` — Pulse · The Daily · Archive · Design System.
+
+This style defines a **single colour scheme** (tokens above). No `prefers-color-scheme` switching is implemented in the specimens; do not add a dark/light variant without an explicit project decision. The publication shell around specimens stays monochrome and is not themed per style.
 
 ## Motion
 
-- No style-specific transitions or animations. The global `@media (prefers-reduced-motion: reduce)` rule disables animation and smooth scrolling; every state change must also be observable through text or a status region, not motion alone.
+Computed motion census at 1440px (elements inside `#app`):
+
+- **Pulse:** 0 of 202 elements transition, 0 animate.
+- **The Daily:** 0 of 106 elements transition, 0 animate.
+- **Archive:** 0 of 151 elements transition, 0 animate.
+- **Design System:** 0 of 325 elements transition, 0 animate.
+
+The global `@media (prefers-reduced-motion: reduce)` rule disables animation and smooth scrolling; every state change must also be observable through text or a status region, not motion alone.
 
 ## Accessibility
 
@@ -81,6 +306,7 @@ This style defines a **single dark colour scheme** (tokens above). No `prefers-c
 - Every input has a visible label; dynamic changes use a `role="status"` region.
 - Do not claim WCAG conformance: contrast, focus and keyboard behaviour are test requirements, not audited guarantees.
 - Respect reduced motion (see above) and keep touch targets at least 44px where the layout allows.
+- Keyboard focus rings were verified by Tab probe on every application at capture time (see States and feedback).
 
 ## Principles
 
@@ -119,6 +345,7 @@ A small palette has to support focus, selection and warning without merging thei
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
+- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 

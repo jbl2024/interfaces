@@ -1,58 +1,307 @@
 # Nosedive-inspired Pastel
 
 **Classification:** Fiction-inspired interpretation · 2016 · Black Mirror, Nosedive
-**Family:** Speculative futurism · **Collection:** Futures That Never Happened
-**Specimens:** `showroom/pulse-nosedive.html` · `showroom/daily-nosedive.html` · `showroom/archive-nosedive.html` · `showroom/system-nosedive.html` · `showroom/component-nosedive.html?component=<category>`
-**Styles:** `assets/nosedive.css`, isolated to `body.nosedive`, after the base specimen styles. No publication styles are themed.
+**Family:** Speculative futurism · **Collections:** Futures That Never Happened
+**Specimens:** `showroom/pulse-nosedive.html` · `showroom/daily-nosedive.html` · `showroom/archive-nosedive.html` · `showroom/system-nosedive.html` (all twelve component categories on one page) · `showroom/component-nosedive.html?component=<category>`
+**Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.nosedive`; canonical composition profile `nosedive` (`assets/study-profiles.js`).
+
+**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py nosedive`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-An original interpretation of the soft, pristine pastel world of Black Mirror’s “Nosedive”: a continuous peach-to-lilac field, fine rose rules and clear plum text.
+A peach-to-lilac screen, fine typography and clear personal-information layouts.
 
-This is an original browser interpretation, not an official product or reproduction of the programme. The shared fixtures describe Northbank weather, household energy, stories and records. A fixed 4.267 household-profile rating is explicitly fictional and decorative, adapted from the user’s supplied screen study. It never affects readings or actions and is not an added rating service.
+An original interpretation of the soft, pristine pastel world of Black Mirror’s “Nosedive”: a continuous peach-to-lilac field, fine rose rules and clear plum text.
 
 ## Design tokens
 
+Resolved custom properties on `body.nosedive`, captured from live renders at 1440px. Values are computed, after every stylesheet layer (later sheets override earlier ones). Applications with identical resolved tokens are grouped.
+
+### Pulse · The Daily · Archive · Design System
+
+Stylesheet order: `fonts.css` → `specimen.css` → `studies.css` → `nosedive.css`.
+
 | Token | Value | Role |
 |---|---|---|
-| `--bg` | `#edddd9` | Warm pastel surround |
-| `--fg` | `#57424e` | Plum reading ink |
-| `--surface` | `#fff8f4` | Warm-white reading surfaces |
-| `--accent` | `#975d78` | Active controls and chart peak |
-| `--on-accent` | `#fff8f4` | Active-control text |
-| `--edge` | `#b18a9a65` | Fine boundaries |
-| `--focus` | `#774663` | Keyboard outline |
-| Screen | `#f3d0c6` → `#f0d7d9` → `#e9d8e2` | Continuous peach / pink / lilac field |
+| `--bg` | `#edddd9` | Page background |
+| `--fg` | `#57424e` | Primary text and foreground |
+| `--surface` | `#fff8f4` | Panel / raised surface |
+| `--edge` | `#b18a9a65` | Borders, rules, separators |
+| `--accent` | `#975d78` | Accent: selection, primary actions, emphasis |
+| `--on-accent` | `#fffaf7` | Text/icon colour on accent fills |
+| `--focus` | `#774663` | Keyboard focus ring colour |
+| `--font` | `"Helvetica Neue","Clear Sans",Arial,sans-serif` | Body font stack |
+| `--font-display` | `"Helvetica Neue","Clear Sans",Arial,sans-serif` | Display / heading font stack |
+| `--font-mono` | `ui-monospace,monospace` | Monospace stack |
+| `--blue` | `#dcebf0` | Style-specific token |
+| `--ink` | `#57424e` | Style-specific token |
+| `--light` | `"Helvetica Neue","Clear Sans Thin","Lato Light",Arial,sans-serif` | Style-specific token |
+| `--mint` | `#e1ece4` | Style-specific token |
+| `--muted` | `#735d68` | Style-specific token |
+| `--paper` | `#fff8f4` | Style-specific token |
+| `--peach` | `#f1c6b8` | Style-specific token |
+| `--pink` | `#edc9cf` | Style-specific token |
+| `--rule` | `#b18a9a65` | Style-specific token |
+| `--star` | `#ac638c` | Style-specific token |
+| `--strong` | `#997386` | Style-specific token |
+
+**Palette:** `#f6e5e8`, `#51484d`, `#935767`, `#fffaf7`, `#dcebf0`, `#e1ece4`, `#f3d9d0`
 
 ## Typography
 
+Element rows describe the first matching element inside `#app` at the widest captured viewport; the scale table lists every element whose size changes across viewports.
+
+### Pulse
+
+Body: `15px/22.5px` Helvetica Neue stack, text `#57424e` on `transparent`.
+
+| Element | Family | Size | Weight | Line | Tracking | Colour |
+|---|---|---|---|---|---|---|
+| `h1` | Helvetica Neue | 36px | 200 | 37.44px | -1.44px | #57424e |
+| `h2` | Helvetica Neue | 11px | 500 | 16.5px | 1.65px | #735d68 |
+| `p` | Helvetica Neue | 13px | 400 | 19.5px | normal | #735d68 |
+| `.brand` | Helvetica Neue | 11px | 400 | 16.5px | 2.42px | #735d68 |
+| `.kicker` | Helvetica Neue | 9.6px | 600 | 15.36px | 0.96px | #735d68 |
+| `button` | Helvetica Neue | 12px | 600 | 18px | normal | #72465c |
+| `table` | Helvetica Neue | 12px | 400 | 18px | normal | #735d68 |
+| `th` | Helvetica Neue | 12px | 700 | 18px | normal | #735d68 |
+| `td` | Helvetica Neue | 12px | 400 | 18px | normal | #735d68 |
+| `summary` | Helvetica Neue | 12px | 400 | 18px | normal | #754d61 |
+| `.footer` | Helvetica Neue | 11px | 400 | 16.5px | normal | #735d68 |
+| `.summary strong` | Helvetica Neue | 58px | 200 | 55.1px | -3.77px | #57424e |
+| `.peak` | Helvetica Neue | 15px | 400 | 22.5px | normal | #735d68 |
+| `.chart-note` | Helvetica Neue | 11px | 400 | 16.5px | normal | #735d68 |
+
+Size changes across viewports:
+
+| Element | 1440px | 768px | 390px |
+|---|---|---|---|
+| `h1` | 36px | 36px | 27px |
+| `p` | 13px | 13px | 11px |
+| `.summary strong` | 58px | 58px | 50px |
+
+### The Daily
+
+Body: `15px/22.5px` Helvetica Neue stack, text `#57424e` on `transparent`.
+
+| Element | Family | Size | Weight | Line | Tracking | Colour |
+|---|---|---|---|---|---|---|
+| `h1` | Helvetica Neue | 36px | 200 | 38.88px | -1.44px | #57424e |
+| `h2` | Helvetica Neue | 32px | 200 | 35.84px | -1.6px | #57424e |
+| `p` | Helvetica Neue | 9.45px | 500 | 17.01px | 0.6615px | #6b5963 |
+| `.kicker` | Helvetica Neue | 9.6px | 600 | 15.36px | 0.96px | #735d68 |
+| `button` | Helvetica Neue | 12px | 400 | 18px | normal | #754d61 |
+| `input` | Helvetica Neue | 12.75px | 500 | 17.85px | normal | #57424e |
+| `select` | Helvetica Neue | 12.75px | 500 | normal | normal | #57424e |
+| `label` | Helvetica Neue | 10.8px | 500 | 16.2px | normal | #57424e |
+| `.footer` | Helvetica Neue | 11px | 400 | 16.5px | normal | #735d68 |
+
+Size changes across viewports:
+
+| Element | 1440px | 768px | 390px |
+|---|---|---|---|
+| `h2` | 32px | 32px | 28px |
+| `p` | 9.45px | 9.45px | 8.7px |
+
+### Archive
+
+Body: `15px/22.5px` Helvetica Neue stack, text `#57424e` on `transparent`.
+
+| Element | Family | Size | Weight | Line | Tracking | Colour |
+|---|---|---|---|---|---|---|
+| `h1` | Helvetica Neue | 36px | 200 | 38.88px | -1.44px | #57424e |
+| `h2` | Helvetica Neue | 15px | 400 | 21px | -0.225px | #57424e |
+| `p` | Helvetica Neue | 9.45px | 500 | 17.01px | 0.6615px | #6b5963 |
+| `.kicker` | Helvetica Neue | 9.6px | 600 | 15.36px | 0.96px | #735d68 |
+| `button` | Helvetica Neue | 12px | 400 | 18px | normal | #754d61 |
+| `input` | Helvetica Neue | 12.75px | 500 | 17.85px | normal | #57424e |
+| `select` | Helvetica Neue | 12.75px | 500 | normal | normal | #57424e |
+| `label` | Helvetica Neue | 10.8px | 500 | 16.2px | normal | #57424e |
+| `.footer` | Helvetica Neue | 11px | 400 | 16.5px | normal | #735d68 |
+| `.notice` | Helvetica Neue | 12px | 400 | 18.6px | normal | #57424e |
+
+Size changes across viewports:
+
+| Element | 1440px | 768px | 390px |
+|---|---|---|---|
+| `p` | 9.45px | 9.45px | 8.7px |
+
+### Design System
+
+Body: `15px/22.5px` Helvetica Neue stack, text `#57424e` on `transparent`.
+
+| Element | Family | Size | Weight | Line | Tracking | Colour |
+|---|---|---|---|---|---|---|
+| `h1` | Helvetica Neue | 36px | 200 | 38.88px | -1.44px | #57424e |
+| `h2` | Helvetica Neue | 12px | 400 | 16.8px | 0.48px | #57424e |
+| `p` | Helvetica Neue | 9.6px | 600 | 15.36px | 0.96px | #735d68 |
+| `.kicker` | Helvetica Neue | 9.6px | 600 | 15.36px | 0.96px | #735d68 |
+| `button` | Helvetica Neue | 12px | 400 | 18px | normal | #754d61 |
+| `input` | Helvetica Neue | 12.75px | 500 | 17.85px | normal | #57424e |
+| `select` | Helvetica Neue | 12.75px | 500 | normal | normal | #57424e |
+| `table` | Helvetica Neue | 12.75px | 400 | 19.125px | normal | #57424e |
+| `th` | Helvetica Neue | 12.75px | 700 | 19.125px | normal | #57424e |
+| `td` | Helvetica Neue | 12.75px | 400 | 19.125px | normal | #57424e |
+| `.badge` | Helvetica Neue | 10.8px | 400 | 16.2px | normal | #57424e |
+| `.state` | Helvetica Neue | 12px | 400 | 18px | normal | #57424e |
+| `summary` | Helvetica Neue | 12.75px | 400 | 19.125px | normal | #57424e |
+| `label` | Helvetica Neue | 12px | 400 | 18px | normal | #57424e |
+| `.component-number` | Helvetica Neue | 9.45px | 400 | 13.23px | 0.48px | #855e73 |
+
 The user’s screen study uses Helvetica Neue with Clear Sans and Arial fallbacks. Use the installed system stack, without downloading fonts or claiming episode fidelity. Body: 15px/1.5; display and numeric readings use weight 200 and tight spacing, with smaller raised units. No new font assets or network requests are introduced.
+
+Faces are self-hosted WOFF2 (latin subset) under `assets/fonts/`, declared in `assets/fonts/fonts.css`; licences and provenance are in each family directory and `docs/fonts.md`. No font is fetched from the network at runtime. System stacks resolve to whatever the rendering machine provides.
 
 ## Layout and composition
 
-Pulse follows the supplied study: outlined avatar and fixed fictional profile rating, section links, then weather and services at left with energy at right. The Daily uses an author-led edition: a broad lead with a narrow author rail above three ruled stories. Archive has a query rail, reading list and separate inspection sheet. The Design System has a real twelve-section index and two columns of native component studies. These are independent task layouts, not one repeated dashboard.
+Composition profile: `nosedive` (entry `nosedive` in `assets/study-profiles.js`).
 
-Maximum framed container width 1070px with a 10px warm-white rim. The continuous peach-to-lilac field, fine SVG grain and restrained frame shadow are deliberate exceptions justified by the supplied screen reference. At 1000px Archive becomes two columns with the inspector below the results. At 740px Pulse reflows to one column; the other applications use a 700px single-column breakpoint and the reference index keeps two readable columns. No text follows a circular path or clips into a mask.
+Container geometry below is computed from live renders at 1440, 768, 390px. Grids report their resolved track sizes; `column` notes a grid-column span.
+
+### Pulse
+
+| Container | 1440px | 768px | 390px |
+|---|---|---|---|
+| `.wrap` | max 1070px · padding 32px 38px 24px · top 10px solid #fff9f5 · bottom 10px solid #fff9f5 | max 1070px · padding 32px 38px 24px · top 10px solid #fff9f5 · bottom 10px solid #fff9f5 | max 1070px · padding 22px 20px 16px · top 7px solid #fff9f5 · bottom 7px solid #fff9f5 |
+| `.date` | block flow | block flow | none |
+| `.energy` | flex | flex | flex |
+| `.panel` | flex | flex | flex |
+| `.chart` | block flow | block flow | block flow |
+| `.footer` | flex · padding 13px 0px 0px · top 1px solid #b18a9a | flex · padding 13px 0px 0px · top 1px solid #b18a9a | flex · padding 13px 0px 0px · top 1px solid #b18a9a |
+| `.actions` | flex | flex | flex |
+| `.summary` | block flow | block flow | block flow |
+
+No horizontal overflow at any captured width (document width tracks the viewport).
+
+### The Daily
+
+| Container | 1440px | 768px | 390px |
+|---|---|---|---|
+| `.wrap` | max 1070px · padding 32px 38px 24px · top 10px solid #fff9f5 · bottom 10px solid #fff9f5 | max 1070px · padding 32px 38px 24px · top 10px solid #fff9f5 · bottom 10px solid #fff9f5 | max 1070px · padding 22px 20px 16px · top 7px solid #fff9f5 · bottom 7px solid #fff9f5 |
+| `.article-list` | grid · 3 tracks · gap 30px | grid · 3 × 189.328px · gap 30px | block flow |
+| `.footer` | flex · padding 13px 0px 0px · top 1px solid #b18a9a | flex · padding 13px 0px 0px · top 1px solid #b18a9a | flex · padding 13px 0px 0px · top 1px solid #b18a9a |
+| `.filter` | flex | flex | block flow |
+| `.actions` | flex | flex | flex |
+
+No horizontal overflow at any captured width (document width tracks the viewport).
+
+### Archive
+
+| Container | 1440px | 768px | 390px |
+|---|---|---|---|
+| `.wrap` | max 1070px · padding 32px 38px 24px · top 10px solid #fff9f5 · bottom 10px solid #fff9f5 | max 1070px · padding 32px 38px 24px · top 10px solid #fff9f5 · bottom 10px solid #fff9f5 | max 1070px · padding 22px 20px 16px · top 7px solid #fff9f5 · bottom 7px solid #fff9f5 |
+| `.data-row` | grid · 2 tracks · gap 16px · padding 25px 0px · bottom 1px solid #b18a9a | grid · 2 tracks · gap 16px · padding 25px 0px · bottom 1px solid #b18a9a | grid · 2 tracks · gap 16px · padding 25px 0px · bottom 1px solid #b18a9a |
+| `.footer` | flex · padding 13px 0px 0px · top 1px solid #b18a9a | flex · padding 13px 0px 0px · top 1px solid #b18a9a | flex · padding 13px 0px 0px · top 1px solid #b18a9a |
+| `.filter` | block flow | block flow | block flow |
+| `.actions` | flex | flex | flex |
+
+No horizontal overflow at any captured width (document width tracks the viewport).
+
+### Design System
+
+| Container | 1440px | 768px | 390px |
+|---|---|---|---|
+| `.wrap` | max 1070px · padding 32px 38px 24px · top 10px solid #fff9f5 · bottom 10px solid #fff9f5 | max 1070px · padding 32px 38px 24px · top 10px solid #fff9f5 · bottom 10px solid #fff9f5 | max 1070px · padding 22px 20px 16px · top 7px solid #fff9f5 · bottom 7px solid #fff9f5 |
+| `.panel` | top 1px solid #b18a9a · bottom 1px solid #b18a9a | top 1px solid #b18a9a · bottom 1px solid #b18a9a | top 1px solid #b18a9a · bottom 1px solid #b18a9a |
+| `.system-grid` | grid · 2 × 472px · gap 30px | grid · 2 × 299px · gap 30px | grid · 1 × 316px · gap 30px |
+| `.component-demo` | padding 24px 0px | padding 24px 0px | padding 24px 0px |
+| `.reference-index` | grid · 4 × 230px · gap 18px · padding 23px 0px · bottom 1px solid #b18a9a | grid · 3 × 197.328px · gap 18px · padding 23px 0px · bottom 1px solid #b18a9a | grid · 2 × 150px · gap 16px · padding 23px 0px · bottom 1px solid #b18a9a |
+| `.actions` | flex | flex | flex |
+
+No horizontal overflow at any captured width (document width tracks the viewport).
 
 ## Components
 
-All twelve shared categories are implemented: actions, validation, selection, binary state, navigation, table, notification, modal, progress, status, disclosure and search. Native inputs have visible labels. Underlined text keys use a rose selected rule; translucent fields have visible boundaries. The same `assets/nosedive.css` controls both application and standalone component specimens. Saving and reset use the existing shared action contract.
+All twelve categories were probed on `showroom/system-nosedive.html` at 1440px (computed styles; the dialog study was opened before probing). Verify any component visually on the Design System page.
+
+| Category | Control | Resolved specification |
+|---|---|---|
+| Actions | `Action button` | Helvetica Neue 12px · #754d61 · border bottom 1px solid #b18a9a · padding 8px 12px |
+| Actions | `Disabled button` | Helvetica Neue 12px · #754d61 · border bottom 1px solid #b18a9a · padding 8px 12px · opacity 0.6 |
+| Form validation | `Text input` | Helvetica Neue 12.75px/500 · #57424e on #fff8f3 · border 1px solid #ad879b · radius 2px · padding 11px 13px |
+| Selection | `Select` | Helvetica Neue 12.75px/500 · #57424e on #fff8f3 · border 1px solid #ad879b · radius 2px · padding 11px 13px |
+| Binary state | `Checkbox` | Helvetica Neue 12.75px/500 · #57424e on #fff8f4 · accent-color #975d78 |
+| Navigation | `Nav button` | Helvetica Neue 12px/600 · #72465c · border bottom 2px solid #a16680 · padding 8px 12px |
+| Navigation | `Pressed nav button` | Helvetica Neue 12px/600 · #72465c · border bottom 2px solid #a16680 · padding 8px 12px |
+| Data table | `Table` | Helvetica Neue 12.75px · #57424e |
+| Data table | `Header cell` | Helvetica Neue 12.75px/700 · #57424e · border bottom 1px solid #b18a9a · padding 12px 8px |
+| Data table | `Body cell` | Helvetica Neue 12.75px · #57424e · border bottom 1px solid #b18a9a · padding 12px 8px |
+| Notification | `Alert panel` | Helvetica Neue 15px · #57424e on #fff8f3 · border 1px solid #b18a9a · radius 2px |
+| Modal dialog | `Dialog (opened)` | Helvetica Neue 15px · #57424e on #fff8f4 · border 1px solid #aa8793 · radius 20px · padding 30px |
+| Progress | `Progress bar` | Helvetica Neue 12px · #57424e · accent-color #975d78 |
+| Progress | `Range input` | Helvetica Neue 12.75px/500 · #57424e on #fff8f4 · border 1px solid #b18a9a · accent-color #975d78 |
+| Status indicators | `Badge` | Helvetica Neue 10.8px · #57424e on #fff8f3 · border 1px solid #b18a9a · radius 2px · padding 5px 12px |
+| Status indicators | `Status indicator` | Helvetica Neue 12px · #57424e |
+| Disclosure | `Disclosure` | Helvetica Neue 12.75px · #57424e · border bottom 1px solid #c9b0b8 · padding 14px 0px |
+| Disclosure | `Summary` | Helvetica Neue 12.75px · #57424e |
+| Search | `Search input` | Helvetica Neue 12.75px/500 · #57424e on #fff8f3 · border 1px solid #ad879b · radius 2px · padding 11px 13px |
 
 ## States and feedback
 
-Keep textual status and native pressed states. Hover adds a restrained translucent fill; no animated gloss or glow. Disabled keys are visibly muted. Error feedback uses native form validation. A 3px dark-plum outline with 5px offset identifies keyboard focus. Dialogs use native focus containment, Escape and focus return.
+Interaction states below were probed with a real keyboard and pointer at 1440px (Tab focus, hover, pressed and disabled controls).
+
+### Keyboard focus ring
+
+| App | Focus stop | Computed outline |
+|---|---|---|
+| Pulse | `a.brand` “PULSE” | `#774663` solid 2px, offset 4px |
+| Pulse | `a` “Weather” | `#774663` solid 2px, offset 4px |
+| The Daily | `a.nosedive-brand` “n.The DailyNosedive-inspired study” | `#774663` solid 2px, offset 4px |
+| The Daily | `input` “” | `#774663` solid 3px, offset 5px |
+| Archive | `a.nosedive-brand` “n.ArchiveNosedive-inspired study” | `#774663` solid 2px, offset 4px |
+| Archive | `input` “” | `#774663` solid 3px, offset 5px |
+| Design System | `a` “01 Actions” | `#774663` solid 2px, offset 4px |
+| Design System | `a` “02 Form validation” | `#774663` solid 2px, offset 4px |
+
+### Hover (first `#app button`)
+
+| App | Control | Rest | Hover |
+|---|---|---|---|
+| Pulse | `button` “°C” | bg `transparent`, text `#72465c` | bg `#804657`, text `#fffaf7` |
+| The Daily | `button` “Show saved” | bg `transparent`, text `#754d61` | bg `#fff8f3`, text `#4d2a3e` |
+| Archive | `button` “Show saved” | bg `transparent`, text `#754d61` | bg `#fff8f3`, text `#4d2a3e` |
+| Design System | `button` “Continue” | bg `transparent`, text `#754d61` | bg `#fff8f3`, text `#4d2a3e` |
+
+### Pressed (`[aria-pressed=true]`)
+
+| App | Control | Background | Text | Marker |
+|---|---|---|---|---|
+| Pulse | `button` “°C” | `#804657` | `#fffaf7` | none |
+| Design System | `button` “Overview” | `transparent` | `#72465c` | none |
+
+### Disabled controls
+
+| App | Control | Opacity | Text | Cursor |
+|---|---|---|---|---|
+| Design System | `button` “Unavailable” | 0.6 | `#754d61` | default |
+
+- Required states: hover, keyboard focus, active/selected, disabled (not focusable, visibly muted) and error (textual message, never colour alone).
+- Selection/active markers must remain visible without hover and be announced by accessible names or status text.
 
 ## Colour variants (dark/light)
 
-One fixed light scheme. Pastels form one continuous screen rather than distinct coloured task cards; reading text stays dark. The publication remains neutral. Do not add a dark variant or let laboratory experiments overwrite canonical assets.
+Computed on `body` at 1440px: `light` colour scheme, background `transparent` — Pulse · The Daily · Archive · Design System.
+
+This style defines a **single colour scheme** (tokens above). No `prefers-color-scheme` switching is implemented in the specimens; do not add a dark/light variant without an explicit project decision. The publication shell around specimens stays monochrome and is not themed per style.
 
 ## Motion
 
-Only short control-colour transitions. No entrance animation, star effects, sound or simulated screen glitches. `prefers-reduced-motion` disables transitions and animation.
+Computed motion census at 1440px (elements inside `#app`):
+
+- **Pulse:** 6 of 196 elements transition, 0 animate.
+- **The Daily:** 10 of 66 elements transition, 0 animate.
+- **Archive:** 14 of 81 elements transition, 0 animate.
+- **Design System:** 12 of 153 elements transition, 0 animate.
+
+The global `@media (prefers-reduced-motion: reduce)` rule disables animation and smooth scrolling; every state change must also be observable through text or a status region, not motion alone.
 
 ## Accessibility
 
-Native elements, explicit names, visible focus and status regions support the shared tasks. Reading surfaces use dark ink. Do not claim compliance from appearance; browser, keyboard, contrast and narrow-frame checks must be executed and recorded. Decorative cloud geometry and author initials are hidden from assistive technology; the actual weather and full author names remain text.
+- All controls are native elements, keyboard-operable, with visible focus (`--focus` ring).
+- Every input has a visible label; dynamic changes use a `role="status"` region.
+- Do not claim WCAG conformance: contrast, focus and keyboard behaviour are test requirements, not audited guarantees.
+- Respect reduced motion (see above) and keep touch targets at least 44px where the layout allows.
+- Keyboard focus rings were verified by Tab probe on every application at capture time (see States and feedback).
 
 ## Principles
 
@@ -80,6 +329,8 @@ Pulse places weather and services in a left column beside energy, below a fictio
 
 Nearest contrast: **Soft UI**. Compare Pulse in the initial travel-notice state using `laboratory.html?app=pulse&left=nosedive&right=soft-ui&scenario=morning`. Nosedive uses one luminous screen with hairline divisions; Soft UI uses neutral relief around its control surface. Both keep the same delay, units and reset actions. Corporate Dystopian is a second contrast in tone and administrative hierarchy.
 
+The Design System page (`showroom/system-nosedive.html`) renders all twelve component categories together in this style; use it as the component-level reference.
+
 ## Limitations
 
 Pastels need dark reading text and visible boundaries. Large circles must yield to text on small screens. The fixed fictional profile rating follows the user’s reference; no social-rating system is added to the shared task contract.
@@ -93,10 +344,11 @@ The profile, stars and thin-line service/weather illustrations are adapted from 
 - No overflow at 390px, 768px and 1440px; reading and selected states remain clear.
 - Native keyboard activation, dialog Escape/focus return and labelled form controls remain available.
 - Capture previews and inspect narrow/wide screenshots before recording acceptance. Verification is in `docs/testing.md`.
+- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
-Provisional single-assessor judgements of the original software interpretation. These are not measurements of the programme or claims of precision; values are not a ranking and unknown is never zero.
+Subjective editorial assessments of these software interpretations (0–100), not objective measurements of the historical movement.
 
 | Dimension | Assessment |
 |---|---|

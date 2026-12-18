@@ -5,6 +5,8 @@
 **Specimens:** `showroom/pulse-cartographic.html` · `showroom/daily-cartographic.html` · `showroom/archive-cartographic.html` · `showroom/system-cartographic.html` (all twelve component categories on one page) · `showroom/component-cartographic.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.cartographic`; canonical composition profile `map` (`assets/study-profiles.js`).
 
+**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py cartographic`; without Playwright the technical chapters fall back to stylesheet scraping.
+
 ## Overview
 
 Legends, layered information, spatial hierarchy and map-inspired visual conventions.
@@ -13,75 +15,279 @@ A blue line may follow a river. A brown line can join points at the same height,
 
 ## Design tokens
 
-Single source of truth: the custom-property block `.cartographic` in `assets/studies.css`. Components must consume these variables, not hardcoded values.
+Resolved custom properties on `body.cartographic`, captured from live renders at 1440px. Values are computed, after every stylesheet layer (later sheets override earlier ones). Applications with identical resolved tokens are grouped.
+
+### Pulse · The Daily · Archive · Design System
+
+Stylesheet order: `fonts.css` → `specimen.css` → `studies.css` → `refinements.css`.
 
 | Token | Value | Role |
 |---|---|---|
-| `--accent` | `#2f7191` | Accent: selection, primary actions, emphasis |
 | `--bg` | `#f0ead8` | Page background |
-| `--edge` | `#b9b29a` | Borders, rules, separators |
 | `--fg` | `#303e42` | Primary text and foreground |
+| `--surface` | `#f8f4dc` | Panel / raised surface |
+| `--edge` | `#b9b29a` | Borders, rules, separators |
+| `--accent` | `#2f7191` | Accent: selection, primary actions, emphasis |
+| `--on-accent` | `#ffffff` | Text/icon colour on accent fills |
 | `--focus` | `#b86b3d` | Keyboard focus ring colour |
 | `--font` | `'Public Sans', Arial, Helvetica, sans-serif` | Body font stack |
 | `--font-display` | `'IBM Plex Sans Condensed', Arial, Helvetica, sans-serif` | Display / heading font stack |
 | `--land` | `#b86b3d` | Style-specific token |
-| `--on-accent` | `#ffffff` | Text/icon colour on accent fills |
-| `--surface` | `#f8f4dc` | Panel / raised surface |
 
 **Palette:** `#f0ead8`, `#303e42`, `#2f7191`, `#b86b3d`
 
 ## Typography
 
-- **Body:** `--font` = `'Public Sans', Arial, Helvetica, sans-serif`
-- **Display/headings:** `--font-display` = `'IBM Plex Sans Condensed', Arial, Helvetica, sans-serif`
-- Base sizes: finished specimens `16px/1.55`; individual reading surfaces retain style-specific measures (see `assets/specimen.css` / `assets/studies.css` `body` rules).
-- Faces are self-hosted WOFF2 (latin subset) under `assets/fonts/`, declared in `assets/fonts/fonts.css`; licences and provenance are in each family directory and `docs/fonts.md`. No font is fetched from the network at runtime.
+Element rows describe the first matching element inside `#app` at the widest captured viewport; the scale table lists every element whose size changes across viewports.
+
+### Pulse
+
+Body: `16px/24.8px` Public Sans stack, text `#303e42` on `#f0ead8`.
+
+| Element | Family | Size | Weight | Line | Tracking | Colour |
+|---|---|---|---|---|---|---|
+| `h1` | IBM Plex Sans Condensed | 67.5px | 500 | 70.2px | -2.7px | #303e42 |
+| `h2` | IBM Plex Sans Condensed | 11.7px | 700 | 17.55px | 0.936px | #303e42 |
+| `p` | Public Sans | 10.2px | 700 | 15.81px | 0.816px | #303e42 |
+| `.brand` | IBM Plex Sans Condensed | 23.25px | 700 | 36.0375px | -1.395px | #303e42 |
+| `.kicker` | Public Sans | 10.2px | 700 | 15.81px | 0.816px | #303e42 |
+| `.metric` | IBM Plex Sans Condensed | 99px | 700 | 89.1px | -7.92px | #303e42 |
+| `button` | Public Sans | 16px | 600 | 24.8px | normal | #ffffff |
+| `.state` | Public Sans | 11.7px | 400 | 18.135px | normal | #303e42 |
+| `.footer` | Public Sans | 10.8px | 400 | 16.74px | normal | #303e42 |
+| `.notice` | Public Sans | 12px | 400 | 18.6px | normal | #303e42 |
+| `.summary strong` | IBM Plex Sans Condensed | 22.5px | 700 | 34.875px | normal | #303e42 |
+| `.peak` | Public Sans | 16px | 400 | 24.8px | normal | #303e42 |
+
+Size changes across viewports:
+
+| Element | 1440px | 768px | 390px |
+|---|---|---|---|
+| `h1` | 67.5px | 42px | 37.5px |
+| `.metric` | 99px | 69.12px | 51px |
+
+### The Daily
+
+Body: `16px/24.8px` Public Sans stack, text `#303e42` on `#f0ead8`.
+
+| Element | Family | Size | Weight | Line | Tracking | Colour |
+|---|---|---|---|---|---|---|
+| `h1` | IBM Plex Sans Condensed | 67.5px | 500 | 70.2px | -2.7px | #303e42 |
+| `h2` | IBM Plex Sans Condensed | 51px | 700 | 58.65px | normal | #303e42 |
+| `p` | Public Sans | 10.2px | 700 | 15.81px | 0.816px | #303e42 |
+| `.brand` | IBM Plex Sans Condensed | 23.25px | 700 | 36.0375px | -1.395px | #303e42 |
+| `.kicker` | Public Sans | 10.2px | 700 | 15.81px | 0.816px | #303e42 |
+| `button` | Public Sans | 16px | 600 | 24.8px | normal | #303e42 |
+| `input` | Public Sans | 11.25px | 400 | 17.4375px | normal | #303e42 |
+| `select` | Public Sans | 11.25px | 400 | normal | normal | #303e42 |
+| `label` | Public Sans | 11.25px | 400 | 17.4375px | normal | #303e42 |
+| `.footer` | Public Sans | 10.8px | 400 | 16.74px | normal | #303e42 |
+
+Size changes across viewports:
+
+| Element | 1440px | 768px | 390px |
+|---|---|---|---|
+| `h1` | 67.5px | 42px | 37.5px |
+| `h2` | 51px | 34.56px | 30px |
+
+### Archive
+
+Body: `16px/24.8px` Public Sans stack, text `#303e42` on `#f0ead8`.
+
+| Element | Family | Size | Weight | Line | Tracking | Colour |
+|---|---|---|---|---|---|---|
+| `h1` | IBM Plex Sans Condensed | 67.5px | 500 | 70.2px | -2.7px | #303e42 |
+| `h2` | IBM Plex Sans Condensed | 11.7px | 700 | 17.55px | 0.936px | #303e42 |
+| `p` | Public Sans | 10.2px | 700 | 15.81px | 0.816px | #303e42 |
+| `.brand` | IBM Plex Sans Condensed | 23.25px | 700 | 36.0375px | -1.395px | #303e42 |
+| `.kicker` | Public Sans | 10.2px | 700 | 15.81px | 0.816px | #303e42 |
+| `button` | Public Sans | 16px | 600 | 24.8px | normal | #303e42 |
+| `input` | Public Sans | 11.25px | 400 | 17.4375px | normal | #303e42 |
+| `select` | Public Sans | 11.25px | 400 | normal | normal | #303e42 |
+| `label` | Public Sans | 11.25px | 400 | 17.4375px | normal | #303e42 |
+| `.footer` | Public Sans | 10.8px | 400 | 16.74px | normal | #303e42 |
+| `.notice` | Public Sans | 12px | 400 | 18.6px | normal | #303e42 |
+
+Size changes across viewports:
+
+| Element | 1440px | 768px | 390px |
+|---|---|---|---|
+| `h1` | 67.5px | 42px | 37.5px |
+
+### Design System
+
+Body: `16px/24.8px` Public Sans stack, text `#303e42` on `#f0ead8`.
+
+| Element | Family | Size | Weight | Line | Tracking | Colour |
+|---|---|---|---|---|---|---|
+| `h1` | IBM Plex Sans Condensed | 72px | 700 | 73.44px | -2.88px | #303e42 |
+| `h2` | IBM Plex Sans Condensed | 13.5px | 700 | 17.55px | 0.54px | #303e42 |
+| `p` | Public Sans | 10.2px | 700 | 15.81px | 0.816px | #303e42 |
+| `.kicker` | Public Sans | 10.2px | 700 | 15.81px | 0.816px | #303e42 |
+| `button` | Public Sans | 16px | 600 | 24.8px | normal | #303e42 |
+| `input` | Public Sans | 16px | 400 | 24px | normal | #303e42 |
+| `select` | Public Sans | 16px | 400 | normal | normal | #303e42 |
+| `table` | Public Sans | 13.5px | 400 | 20.925px | normal | #303e42 |
+| `th` | Public Sans | 13.5px | 700 | 20.925px | normal | #303e42 |
+| `td` | Public Sans | 13.5px | 400 | 20.925px | normal | #303e42 |
+| `.badge` | Public Sans | 16px | 400 | 24.8px | normal | #303e42 |
+| `.state` | Public Sans | 11.7px | 400 | 18.135px | normal | #303e42 |
+| `summary` | Public Sans | 16px | 400 | 24.8px | normal | #303e42 |
+| `label` | Public Sans | 16px | 400 | 24px | normal | #303e42 |
+| `.component-number` | monospace | 10.5px | 400 | normal | 0.54px | #303e42 |
+
+Size changes across viewports:
+
+| Element | 1440px | 768px | 390px |
+|---|---|---|---|
+| `h1` | 72px | 53.76px | 39px |
+| `p` | 10.2px | 10.2px | 12.75px |
+| `.kicker` | 10.2px | 10.2px | 12.75px |
+
+Faces are self-hosted WOFF2 (latin subset) under `assets/fonts/`, declared in `assets/fonts/fonts.css`; licences and provenance are in each family directory and `docs/fonts.md`. No font is fetched from the network at runtime. System stacks resolve to whatever the rendering machine provides.
 
 ## Layout and composition
 
-**Collection finishing pass (8 December 2026):** a labelled field extends from Pulse to documents and controls. The canonical finishing rules live in `assets/refinements.css`, linked after the existing specimen styles. The reference app has a working twelve-section index, numbered component headings and explicit reset. Shared fixture actions remain in `assets/apps.js`; the publication shell is unaffected.
+Composition profile: `map` (entry `cartographic` in `assets/study-profiles.js`).
 
-- Composition profile: `map` (entry `cartographic` in `assets/study-profiles.js`).
-- Base container: `.study .wrap` — `max-width:1180px;padding:clamp(16px,3vw,40px)` (mobile `padding:16px` under 520px).
-- The Cartographic refinement sets a 1260px maximum width with 32px padding before narrow overrides.
-- Composition and reference-module geometry are refined in the style’s named block in `assets/refinements.css`; keep its task hierarchy when extending it.
-- Finishing breakpoints: 1050px, 800px and 650px in `assets/refinements.css`; reference modules reflow to two columns and then one. Original application breakpoints remain in the base stylesheets. Narrow layouts preserve native controls and complete text.
+Container geometry below is computed from live renders at 1440, 768, 390px. Grids report their resolved track sizes; `column` notes a grid-column span.
+
+### Pulse
+
+| Container | 1440px | 768px | 390px |
+|---|---|---|---|
+| `.wrap` | max 1260px · padding 32px | max 1260px · padding 32px | max 100% · padding 20px 16px |
+| `.bar` | flex · padding 12px 0px · top 6px double #303e42 · bottom 1px solid #b9b29a | flex · padding 12px 0px · top 6px double #303e42 · bottom 1px solid #b9b29a | flex · padding 12px 0px · top 6px double #303e42 · bottom 1px solid #b9b29a |
+| `.energy` | block flow | block flow | block flow |
+| `.panel` | block flow | block flow | block flow |
+| `.digest` | block flow | block flow | block flow |
+| `.chart` | block flow | block flow | block flow |
+| `.footer` | flex · padding 9px 0px 0px · top 1px solid #b9b29a | flex · padding 9px 0px 0px · top 1px solid #b9b29a | flex · padding 9px 0px 0px · top 1px solid #b9b29a |
+| `.actions` | flex | flex | flex |
+| `.summary` | flex | flex | flex |
+
+No horizontal overflow at any captured width (document width tracks the viewport).
+
+### The Daily
+
+| Container | 1440px | 768px | 390px |
+|---|---|---|---|
+| `.wrap` | max 1260px · padding 32px | max 1260px · padding 32px | max 100% · padding 20px 16px |
+| `.bar` | flex · padding 12px 0px · top 6px double #303e42 · bottom 1px solid #b9b29a | flex · padding 12px 0px · top 6px double #303e42 · bottom 1px solid #b9b29a | flex · padding 12px 0px · top 6px double #303e42 · bottom 1px solid #b9b29a |
+| `.article-list` | grid · 2 tracks · gap 28px | grid · 2 tracks · gap 28px | block flow |
+| `.footer` | flex · padding 9px 0px 0px · top 1px solid #b9b29a | flex · padding 9px 0px 0px · top 1px solid #b9b29a | flex · padding 9px 0px 0px · top 1px solid #b9b29a |
+| `.filter` | flex | flex | flex |
+| `.actions` | flex | flex | flex |
+
+No horizontal overflow at any captured width (document width tracks the viewport).
+
+### Archive
+
+| Container | 1440px | 768px | 390px |
+|---|---|---|---|
+| `.wrap` | max 1260px · padding 32px | max 1260px · padding 32px | max 100% · padding 20px 16px |
+| `.bar` | flex · padding 12px 0px · top 6px double #303e42 · bottom 1px solid #b9b29a | flex · padding 12px 0px · top 6px double #303e42 · bottom 1px solid #b9b29a | flex · padding 12px 0px · top 6px double #303e42 · bottom 1px solid #b9b29a |
+| `.data-row` | padding 16px · top 1px solid #b9b29a · bottom 1px solid #b9b29a | padding 16px · top 1px solid #b9b29a · bottom 1px solid #b9b29a | padding 16px · top 1px solid #b9b29a · bottom 1px solid #b9b29a |
+| `.footer` | flex · padding 9px 0px 0px · top 1px solid #b9b29a | flex · padding 9px 0px 0px · top 1px solid #b9b29a | flex · padding 9px 0px 0px · top 1px solid #b9b29a |
+| `.filter` | flex | flex | flex |
+| `.actions` | flex | flex | flex |
+
+No horizontal overflow at any captured width (document width tracks the viewport).
+
+### Design System
+
+| Container | 1440px | 768px | 390px |
+|---|---|---|---|
+| `.wrap` | max 1260px · padding 32px | max 1260px · padding 32px | max 100% · padding 20px 16px |
+| `.panel` | padding 15px · top 1px solid #b9b29a · bottom 1px solid #b9b29a | padding 15px · top 1px solid #b9b29a · bottom 1px solid #b9b29a | padding 15px · top 1px solid #b9b29a · bottom 1px solid #b9b29a |
+| `.system-grid` | grid · 3 tracks · gap 24px · padding 28px · top 1px solid #b9b29a · bottom 1px solid #b9b29a | grid · 2 × 311px · gap 24px · padding 28px · top 1px solid #b9b29a · bottom 1px solid #b9b29a | grid · 1 × 357px · gap 28px · padding 28px 0px · top 1px solid #b9b29a · bottom 1px solid #b9b29a |
+| `.component-demo` | padding 24px · top 5px solid #2f7191 · bottom 1px solid #b9b29a | padding 24px 22px · top 5px solid #2f7191 · bottom 1px solid #b9b29a | padding 22px · top 5px solid #2f7191 · bottom 1px solid #b9b29a |
+| `.reference-index` | flex · padding 18px · top 1px solid #b9b29a · bottom 1px solid #b9b29a | flex · padding 18px · top 1px solid #b9b29a · bottom 1px solid #b9b29a | grid · 2 × 170px · gap 16px · padding 16px 0px · top 1px solid #b9b29a · bottom 1px solid #b9b29a |
+| `.actions` | flex | flex | flex |
+
+No horizontal overflow at any captured width (document width tracks the viewport).
 
 ## Components
 
-All specimens implement the same twelve component categories (shared markup in `componentHTML`, `assets/apps.js`):
+All twelve categories were probed on `showroom/system-cartographic.html` at 1440px (computed styles; the dialog study was opened before probing). Verify any component visually on the Design System page.
 
-- **Actions** (`button`)
-- **Form validation** (`input`)
-- **Selection** (`select`)
-- **Binary state** (`toggle`)
-- **Navigation** (`navigation`)
-- **Data table** (`table`)
-- **Notification** (`alert`)
-- **Modal dialog** (`dialog`)
-- **Progress** (`progress`)
-- **Status indicators** (`badge`)
-- **Disclosure** (`accordion`)
-- **Search** (`search`)
-
-- Per-component styling lives in `assets/specimen.css` / `assets/studies.css` under the `.cartographic` scope.
-- Verify any component visually on the Design System page: `showroom/system-cartographic.html`.
-
-Use the same native control contracts as the other specimens: labelled inputs, explicit pressed states, a real dialog, observable progress, sortable rows and resettable notices. The composition class `composition-map` describes a layout vocabulary, not a required DOM template. Canonical styling is in `assets/studies.css`; application composition is in `assets/apps.js`.
+| Category | Control | Resolved specification |
+|---|---|---|
+| Actions | `Action button` | Public Sans 16px/600 · #303e42 on #f8f4dc · border 1px solid #303e42 · radius 4px · padding 7.5px 15px |
+| Actions | `Disabled button` | Public Sans 16px/600 · #303e42 on #f8f4dc · border 1px solid #303e42 · radius 4px · padding 7.5px 15px · opacity 0.55 |
+| Form validation | `Text input` | Public Sans 16px · #303e42 on #f8f4dc · border 1px solid #b9b29a · padding 7.5px 10.5px |
+| Selection | `Select` | Public Sans 16px · #303e42 on #f8f4dc · border 1px solid #b9b29a · padding 7.5px 10.5px |
+| Binary state | `Checkbox` | Public Sans 16px · #303e42 on #f8f4dc · accent-color #2f7191 |
+| Navigation | `Nav button` | Public Sans 16px/600 · #ffffff on #2f7191 · border 1px solid #2f7191 · radius 4px · padding 7.5px 15px |
+| Navigation | `Pressed nav button` | Public Sans 16px/600 · #ffffff on #2f7191 · border 1px solid #2f7191 · radius 4px · padding 7.5px 15px |
+| Data table | `Table` | Public Sans 13.5px · #303e42 |
+| Data table | `Header cell` | Public Sans 13.5px/700 · #303e42 · border bottom 1px solid #b9b29a · padding 10px 6px |
+| Data table | `Body cell` | Public Sans 13.5px · #303e42 · border bottom 1px solid #b9b29a · padding 10px 6px |
+| Notification | `Alert panel` | Public Sans 16px · #303e42 on #f8f4dc · border 1px solid #b9b29a · padding 15px |
+| Modal dialog | `Dialog (opened)` | Public Sans 16px · #303e42 on #f8f4dc · border 2px solid #b9b29a · padding 28px |
+| Progress | `Progress bar` | Public Sans 16px · #303e42 · accent-color #2f7191 |
+| Progress | `Range input` | Public Sans 16px · #303e42 on #f8f4dc · border 1px solid #b9b29a · accent-color #2f7191 |
+| Status indicators | `Badge` | Public Sans 16px · #303e42 · border 1px solid #b9b29a · padding 4.5px 9px |
+| Status indicators | `Status indicator` | Public Sans 11.7px · #303e42 |
+| Disclosure | `Disclosure` | Public Sans 16px · #303e42 · border bottom 1px solid #b9b29a · padding 12px 0px |
+| Disclosure | `Summary` | Public Sans 16px · #303e42 |
+| Search | `Search input` | Public Sans 16px · #303e42 on #f8f4dc · border 1px solid #b9b29a · padding 7.5px 10.5px |
 
 ## States and feedback
 
-- Base focus rule: `:focus-visible{outline:3px solid var(--focus);outline-offset:3px}` (`assets/specimen.css`).
+Interaction states below were probed with a real keyboard and pointer at 1440px (Tab focus, hover, pressed and disabled controls).
+
+### Keyboard focus ring
+
+| App | Focus stop | Computed outline |
+|---|---|---|
+| Pulse | `a` “01 Weather” | `#b86b3d` solid 3px, offset 4px |
+| Pulse | `a` “02 Energy” | `#b86b3d` solid 3px, offset 4px |
+| The Daily | `input` “” | `#b86b3d` solid 3px, offset 4px |
+| The Daily | `select` “AllDesignCultureTechnology” | `#b86b3d` solid 3px, offset 4px |
+| Archive | `input` “” | `#b86b3d` solid 3px, offset 4px |
+| Archive | `select` “AllDesignTechnologyCulture” | `#b86b3d` solid 3px, offset 4px |
+| Design System | `a` “01 Actions” | `#b86b3d` solid 3px, offset 4px |
+| Design System | `a` “02 Form validation” | `#b86b3d` solid 3px, offset 4px |
+
+### Hover (first `#app button`)
+
+| App | Control | Rest | Hover |
+|---|---|---|---|
+| — | — | No computed change on the probed control in any application. | — |
+
+### Pressed (`[aria-pressed=true]`)
+
+| App | Control | Background | Text | Marker |
+|---|---|---|---|---|
+| Pulse | `button` “°C” | `#2f7191` | `#ffffff` | none |
+| Design System | `button` “Overview” | `#2f7191` | `#ffffff` | none |
+
+### Disabled controls
+
+| App | Control | Opacity | Text | Cursor |
+|---|---|---|---|---|
+| Design System | `button` “Unavailable” | 0.55 | `#303e42` | not-allowed |
+
 - Required states: hover, keyboard focus, active/selected, disabled (not focusable, visibly muted) and error (textual message, never colour alone).
 - Selection/active markers must remain visible without hover and be announced by accessible names or status text.
 
 ## Colour variants (dark/light)
 
-This style defines a **single light colour scheme** (tokens above). No `prefers-color-scheme` switching is implemented in the specimens; do not add a dark/light variant without an explicit project decision. The publication shell around specimens stays monochrome and is not themed per style.
+Computed on `body` at 1440px: `light` colour scheme, background `#f0ead8` — Pulse · The Daily · Archive · Design System.
+
+This style defines a **single colour scheme** (tokens above). No `prefers-color-scheme` switching is implemented in the specimens; do not add a dark/light variant without an explicit project decision. The publication shell around specimens stays monochrome and is not themed per style.
 
 ## Motion
 
-- No style-specific transitions or animations. The global `@media (prefers-reduced-motion: reduce)` rule disables animation and smooth scrolling; every state change must also be observable through text or a status region, not motion alone.
+Computed motion census at 1440px (elements inside `#app`):
+
+- **Pulse:** 0 of 100 elements transition, 0 animate.
+- **The Daily:** 0 of 53 elements transition, 0 animate.
+- **Archive:** 0 of 81 elements transition, 0 animate.
+- **Design System:** 0 of 153 elements transition, 0 animate.
+
+The global `@media (prefers-reduced-motion: reduce)` rule disables animation and smooth scrolling; every state change must also be observable through text or a status region, not motion alone.
 
 ## Accessibility
 
@@ -89,6 +295,7 @@ This style defines a **single light colour scheme** (tokens above). No `prefers-
 - Every input has a visible label; dynamic changes use a `role="status"` region.
 - Do not claim WCAG conformance: contrast, focus and keyboard behaviour are test requirements, not audited guarantees.
 - Respect reduced motion (see above) and keep touch targets at least 44px where the layout allows.
+- Keyboard focus rings were verified by Tab probe on every application at capture time (see States and feedback).
 
 ## Principles
 
@@ -116,6 +323,8 @@ Pulse assigns blue to weather, ochre to energy and grey to systems. Archive reus
 
 The Daily drops the key altogether. A small outlined number identifies each story in the current list. Filtering changes that sequence, so the headline remains the reliable way to recognise a particular article. The Design System lays its demonstrations over a common grid, with an index for finding a control by name.
 
+The Design System page (`showroom/system-cartographic.html`) renders all twelve component categories together in this style; use it as the component-level reference.
+
 ## Limitations
 
 The tints help a reader return to the inspector after scanning the collection. Proximity between two records means very little, however. A search can move them closer together without changing anything about their subjects. Neither distance nor direction expresses a relationship in this collection.
@@ -127,6 +336,7 @@ The tints help a reader return to the inspector after scanning the collection. P
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
+- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
