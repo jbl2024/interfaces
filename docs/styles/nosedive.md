@@ -212,7 +212,7 @@ All twelve categories were probed on `showroom/system-nosedive.html` at 1440px (
 
 | Category | Control | Resolved specification |
 |---|---|---|
-| Actions | `Action button` | Helvetica Neue 12px · #734b5f on rgba(255, 248, 243, 0.016) · border bottom 1px solid rgba(177, 138, 154, 0.396) · padding 8px 12px |
+| Actions | `Action button` | Helvetica Neue 12px · #754d61 · border bottom 1px solid rgba(177, 138, 154, 0.396) · padding 8px 12px |
 | Actions | `Disabled button` | Helvetica Neue 12px · #754d61 · border bottom 1px solid rgba(177, 138, 154, 0.396) · padding 8px 12px · opacity 0.6 |
 | Form validation | `Text input` | Helvetica Neue 12.75px/500 · #57424e on rgba(255, 248, 243, 0.3) · border 1px solid rgba(173, 135, 155, 0.5) · radius 2px · padding 11px 13px |
 | Selection | `Select` | Helvetica Neue 12.75px/500 · #57424e on rgba(255, 248, 243, 0.3) · border 1px solid rgba(173, 135, 155, 0.5) · radius 2px · padding 11px 13px |
@@ -262,7 +262,7 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 
 | App | Control | Resolved pressed state |
 |---|---|---|
-| Pulse | `button` “°C” | bg `#804657`, text `#fffaf7`, `::after` text marker "" |
+| Pulse | `button` “°C” | bg `transparent`, text `#72465c`, `::after` text marker "" |
 | Pulse | `button` “Today” | bg `transparent`, text `#72465c`, marker none |
 | Design System | `button` “Overview” | bg `transparent`, text `#72465c`, marker none |
 

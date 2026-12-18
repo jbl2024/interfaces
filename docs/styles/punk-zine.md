@@ -223,7 +223,7 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 
 | App | Focus stop | Computed outline |
 |---|---|---|
-| Pulse | `button.notice-toggle` “[ HIDE NOTICE ]” | `#131313` dashed 1px, offset 2px |
+| Pulse | `button.notice-toggle` “[ HIDE NOTICE ]” | `#b52220` solid 3px, offset 4px |
 | Pulse | `button` “°C” | `#b52220` solid 3px, offset 4px |
 | The Daily | `input` “” | `#b52220` solid 3px, offset 4px |
 | The Daily | `select` “AllDesignCultureTechnology” | `#b52220` solid 3px, offset 4px |

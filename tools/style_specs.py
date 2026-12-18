@@ -260,6 +260,24 @@ DISABLED_JS = r"""
 }
 """
 
+SETTLE_JS = '() => document.getAnimations().length === 0'
+
+
+def settle(page, timeout=1500):
+    """Wait until no CSS transitions or animations are running.
+
+    Computed-style reads taken while a transition runs return interpolated
+    values, which made probes non-deterministic (a fixed sleep races with
+    whatever transition duration the style uses). Waiting for
+    document.getAnimations() to empty reads the settled value instead.
+    Fault-tolerant: styles with infinite animations hit the timeout and the
+    capture proceeds rather than blocking forever.
+    """
+    try:
+        page.wait_for_function(SETTLE_JS, timeout=timeout)
+    except Exception:
+        pass
+
 
 def _probe_props(root_sel):
     return {'textProps': TEXT_PROPS, 'boxProps': BOX_PROPS,
@@ -309,6 +327,7 @@ def capture(root, sid, apps, chrome, widths=WIDTHS, log=print):
         page.locator(root_info['sel'] + ' h1').first.wait_for(timeout=10000)
         page.evaluate('document.fonts.ready')
         page.wait_for_timeout(250)
+        settle(page)
         return page, root_info
 
     with sync_playwright() as pw:
@@ -360,8 +379,12 @@ def capture(root, sid, apps, chrome, widths=WIDTHS, log=print):
                         if btn.count():
                             states['hover'] = btn.evaluate(HOVER_JS)
                             btn.hover(timeout=5000)
-                            page.wait_for_timeout(150)
+                            settle(page)
                             states['hoverAfter'] = btn.evaluate(HOVER_JS)
+                            # Park the mouse in a neutral corner so later
+                            # probes read rest values, not hover leftovers.
+                            page.mouse.move(2, 2)
+                            settle(page)
                     except Exception as exc:
                         states['hoverError'] = str(exc).splitlines()[0][:120]
                     for key, js in (('pressed', PRESSED_JS), ('disabled', DISABLED_JS)):
@@ -373,6 +396,7 @@ def capture(root, sid, apps, chrome, widths=WIDTHS, log=print):
                         focus = []
                         for _ in range(40):
                             page.keyboard.press('Tab')
+                            settle(page)
                             info = page.evaluate(FOCUS_JS, root_sel)
                             if info and info['inApp']:
                                 focus.append(info)
@@ -388,7 +412,7 @@ def capture(root, sid, apps, chrome, widths=WIDTHS, log=print):
                             opener = page.locator(root_sel + ' #component-dialog [data-demo=open]')
                             if opener.count():
                                 opener.click(timeout=5000)
-                                page.wait_for_timeout(150)
+                                settle(page)
                             probes = [list(p) for p in CATEGORY_PROBES]
                             result['categories'] = page.evaluate(
                                 CATEGORY_JS, {'probes': probes, 'props': STATE_PROPS,

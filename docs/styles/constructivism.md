@@ -247,7 +247,7 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 
 | App | Focus stop | Computed outline |
 |---|---|---|
-| Pulse | `button` “Hide travel notice” | `#f8efd9` dashed 3px, offset 4px |
+| Pulse | `button` “Hide travel notice” | `#23618b` dashed 3px, offset 4px |
 | Pulse | `button` “°C” | `#23618b` dashed 3px, offset 4px |
 | The Daily | `input` “” | `#23618b` solid 3px, offset 4px |
 | The Daily | `select` “AllDesignCultureTechnology” | `#23618b` solid 3px, offset 4px |

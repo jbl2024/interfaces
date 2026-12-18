@@ -240,7 +240,7 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 
 | App | Control | Resolved pressed state |
 |---|---|---|
-| Pulse | `button` “°C” | bg `transparent`, text `#322b20`, shadow rgba(70, 60, 43, 0.533) 0px 2px 4px 0px inset, #f2e7cb 0px 1px 0px 0px, image linear-gradient(rgb(248, 240, 221), rgb(233, 223, 196) 12%, rgb(216…, `::before` text marker "" |
+| Pulse | `button` “°C” | bg `transparent`, text `#322b20`, shadow rgba(70, 60, 43, 0.533) 0px 2px 4px 0px inset, #f2e7cb 0px 1px 0px 0px, image linear-gradient(rgb(126, 112, 85), rgb(169, 155, 124) 25%, rgb(162,…, `::before` text marker "" |
 | Pulse | `button` “Today” | bg `transparent`, text `#322b20`, shadow rgba(70, 60, 43, 0.533) 0px 2px 4px 0px inset, #f2e7cb 0px 1px 0px 0px, image linear-gradient(rgb(126, 112, 85), rgb(169, 155, 124) 25%, rgb(162,…, `::before` text marker "" |
 | Pulse | `button` “Hide travel notice” | bg `transparent`, text `#322b20`, shadow rgba(70, 60, 43, 0.533) 0px 2px 4px 0px inset, #f2e7cb 0px 1px 0px 0px, image linear-gradient(rgb(126, 112, 85), rgb(169, 155, 124) 25%, rgb(162,…, `::before` text marker "" |
 | Design System | `button` “Overview” | bg `transparent`, text `#322b20`, shadow rgba(70, 60, 43, 0.533) 0px 2px 4px 0px inset, #f2e7cb 0px 1px 0px 0px, image linear-gradient(rgb(126, 112, 85), rgb(169, 155, 124) 25%, rgb(162,…, marker none |
