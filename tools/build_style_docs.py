@@ -439,6 +439,15 @@ def _hover_cell(h):
     image = h.get('image') or ''
     if image and image != 'none':
         parts.append('image ' + (image if len(image) <= 70 else image[:67] + '…'))
+    outline = h.get('outline') or ''
+    if h.get('outlineStyle') not in (None, '', 'none'):
+        parts.append(f'outline {_hex_all(outline)}')
+    decoration = h.get('decoration') or ''
+    if decoration and decoration != 'none':
+        parts.append(f'decoration {decoration}')
+    transform = h.get('transform') or ''
+    if transform and transform != 'none':
+        parts.append(f'transform {transform}')
     return ', '.join(parts)
 
 
@@ -473,7 +482,8 @@ def spec_states(specs, apps):
 
         def sig(h):
             return (h.get('bg'), h.get('color'), h.get('border'),
-                    h.get('shadow'), h.get('image'))
+                    h.get('shadow'), h.get('image'), h.get('outline'),
+                    h.get('decoration'), h.get('transform'))
         if sig(before) == sig(after):
             continue
         any_hover = True

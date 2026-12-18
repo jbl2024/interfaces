@@ -221,7 +221,10 @@ HOVER_JS = r"""
   return {cls: (el.className || '').toString().slice(0, 40),
           text: (el.textContent || '').trim().slice(0, 30),
           bg: s.backgroundColor, color: s.color, border: s.borderTopColor,
-          shadow: s.boxShadow, image: s.backgroundImage};
+          shadow: s.boxShadow, image: s.backgroundImage,
+          outline: [s.outlineColor, s.outlineStyle, s.outlineWidth, s.outlineOffset].join(' '),
+          outlineStyle: s.outlineStyle,
+          decoration: s.textDecorationLine, transform: s.transform};
 }
 """
 
@@ -256,6 +259,23 @@ DISABLED_JS = r"""
 def _probe_props(root_sel):
     return {'textProps': TEXT_PROPS, 'boxProps': BOX_PROPS,
             'textSel': TEXT_SEL, 'layoutSel': LAYOUT_SEL, 'rootSel': root_sel}
+
+
+def _sanitize(obj, root):
+    """Strip the capture machine's absolute file:// root from captured strings.
+
+    Computed background-image values resolve relative urls to absolute
+    file:// URLs; committing those would leak local paths and make guides
+    machine-dependent. Root-relative urls stay portable.
+    """
+    prefix = 'file://' + str(root)
+    if isinstance(obj, str):
+        return obj.replace(prefix, '') if prefix in obj else obj
+    if isinstance(obj, dict):
+        return {k: _sanitize(v, root) for k, v in obj.items()}
+    if isinstance(obj, list):
+        return [_sanitize(v, root) for v in obj]
+    return obj
 
 
 def capture(root, sid, apps, chrome, widths=WIDTHS, log=print):
@@ -329,20 +349,8 @@ def capture(root, sid, apps, chrome, widths=WIDTHS, log=print):
                     root_sel = root_info['sel']
                     states = {}
                     try:
-                        focus = []
-                        for _ in range(40):
-                            page.keyboard.press('Tab')
-                            info = page.evaluate(FOCUS_JS, root_sel)
-                            if info and info['inApp']:
-                                focus.append(info)
-                                if len(focus) >= 3:
-                                    break
-                        states['focus'] = focus
-                    except Exception as exc:
-                        states['focusError'] = str(exc).splitlines()[0][:120]
-                    try:
-                        # Evaluate on the same element Playwright hovers, so the
-                        # before/after pair cannot describe two different buttons.
+                        # Hover first: the Tab loop below leaves focus behind,
+                        # which would contaminate "rest" computed values.
                         btn = page.locator(root_sel + ' button:visible').first
                         if btn.count():
                             states['hover'] = btn.evaluate(HOVER_JS)
@@ -356,6 +364,18 @@ def capture(root, sid, apps, chrome, widths=WIDTHS, log=print):
                             states[key] = page.evaluate(js, root_sel)
                         except Exception as exc:
                             states[key + 'Error'] = str(exc).splitlines()[0][:120]
+                    try:
+                        focus = []
+                        for _ in range(40):
+                            page.keyboard.press('Tab')
+                            info = page.evaluate(FOCUS_JS, root_sel)
+                            if info and info['inApp']:
+                                focus.append(info)
+                                if len(focus) >= 3:
+                                    break
+                        states['focus'] = focus
+                    except Exception as exc:
+                        states['focusError'] = str(exc).splitlines()[0][:120]
                     result['states'][app] = states
                     if app == 'system':
                         try:
@@ -379,7 +399,7 @@ def capture(root, sid, apps, chrome, widths=WIDTHS, log=print):
                         page.close()
         finally:
             browser.close()
-    return result
+    return _sanitize(result, root)
 
 
 if __name__ == '__main__':
