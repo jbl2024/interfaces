@@ -1,4 +1,4 @@
-A contemporary software interpretation. Treat the workspace as a collection. A cool grey object field, teal borders and warm selection distinguish records.
+A contemporary software interpretation. Treat the workspace as a collection. A teal desktop holds grey beveled windows with violet gradient title bars, and records sit on the desktop as distinct objects.
 
 ## Origins & context {#origins-context-1}
 
@@ -12,7 +12,7 @@ Treat the workspace as a collection. Object metaphors support opening and saving
 
 ## Visual grammar {#visual-grammar-3}
 
-A cool grey object field, teal borders and warm selection distinguish records.
+A teal desktop holds grey beveled windows with violet gradient title bars, and records sit on the desktop as distinct objects.
 
 ## Interaction grammar {#interaction-grammar-4}
 

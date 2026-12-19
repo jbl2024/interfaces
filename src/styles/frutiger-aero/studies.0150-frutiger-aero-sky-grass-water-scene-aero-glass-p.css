@@ -47,11 +47,6 @@
 .windows95 button,.windows95 select{border:2px outset white;background:#c0c0c0;color:black}
 .windows95 .study-heading,.windows95 .footer{color:white}
 .amiga .footer{color:white}
-.os2 .bar{background:linear-gradient(90deg,#16465f,#507e91);color:white;border:3px outset #c4d2d3;padding:10px}
-.os2 .document-sheets>.study-section{border:3px outset #e8eee8}
-.os2 .object-field .data-row{border:2px outset #eff4ef;background:#d3d9d4}
-.os2 button{border:2px outset #eaf0ea;background:#d3d9d4}
-.os2 .study-heading,.os2 .footer{color:#fff}
 .aqua .bar{background:repeating-linear-gradient(0deg,#fafbfc 0 2px,#e6ebf0 2px 4px);border:1px solid #8d9bac;padding:14px;border-radius:8px 8px 0 0}
 .aqua button{border-radius:20px;background:linear-gradient(#f8ffff,#92bee7 48%,#5697d1 50%,#c2e6ff);border:1px solid #527da8;color:#122c46;box-shadow:inset 0 1px white}
 .aqua .desktop-window,.aqua .command-window{border:1px solid #7d8fa1;border-radius:7px;box-shadow:0 5px 10px #253c5333}

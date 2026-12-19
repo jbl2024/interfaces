@@ -399,16 +399,33 @@
 .amiga .component-demo{background:#fff;color:#111;border:2px solid #111;padding:22px;box-shadow:3px 3px #0e2b55}
 .amiga .component-demo>h2{font-family:var(--font-display,var(--font));font-size:1.2rem;border-bottom:2px solid #111;padding-bottom:12px}
 .amiga .reference-index{background:#fff;color:#111;border:2px solid #111;padding:18px}
-/* 29 — OS/2: object field, teal frames and a warm selection plane. */
-.os2 .document-sheets>.study-section,.os2 .record-browser,.os2 .record-inspector,.os2 .command-window,.os2 .desktop-window{background:#d3d9d4;color:#172a36;border:3px outset #edf2eb;padding:24px}
-.os2 .study-heading{color:#fff;max-width:none;border-bottom:1px solid #c5d5d4;padding-bottom:28px}
-.os2 .study-heading h1{font-size:clamp(2.5rem,5vw,4rem);font-weight:600;letter-spacing:-.04em}
-.os2 .document-sheets>.study-section .section-title{border-bottom:2px solid #174d69;padding-bottom:12px}
+/* 29 — OS/2 Warp 3: teal desktop, grey WPS windows with single-pixel bevels and black frames, violet gradient title bars, beveled pushbuttons. Colours sampled from the Warp 3 reference capture (#007e7e desktop, #c8c8c8 windows, #3e007e/#7f58a1 title gradient, #cbcbcb LaunchPad). Rules refiled here from the misfiled frutiger-aero studies.0150 fragment. */
+.os2 .bar{background:linear-gradient(90deg,#7f58a1,#3e007e 30%,#310066);color:#fff;border:1px solid #111;box-shadow:inset 1px 1px 0 #9a76b8,inset -1px -1px 0 #1d0040;padding:10px 14px}
+.os2 .bar .brand{color:#fff;font-weight:700;letter-spacing:0}
+.os2 .bar .kicker{color:#d2b9e3}
+.os2 .study-heading h1,.os2 .reference-mast h1{color:#fff;font-size:clamp(1.4rem,2.6vw,2rem);font-weight:700;letter-spacing:0;line-height:1.15}
+.os2 .study-heading .kicker{color:#d2b9e3}
+.os2 .study-heading>p:last-child{color:#e6dff0}
+.os2 .document-sheets>.study-section,.os2 .record-browser,.os2 .record-inspector,.os2 .command-window,.os2 .desktop-window{background:#c8c8c8;color:#111;border:1px solid #111;box-shadow:inset 1px 1px 0 #e4e4e4,inset -1px -1px 0 #767676,2px 2px 0 rgba(0,0,0,.25);padding:24px}
+.os2 .document-sheets>.study-section .section-title{background:linear-gradient(90deg,#7f58a1,#3e007e 30%,#310066);color:#fff;border-bottom:1px solid #111;padding:6px 10px;margin:-24px -24px 18px;font-size:.8rem}
 .os2 .system-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
-.os2 .component-demo{background:#d3d9d4;color:#172a36;border:3px outset #edf2eb;padding:22px;box-shadow:3px 4px #344f58}
-.os2 .component-demo>h2{background:#174d69;color:white;padding:9px 12px;margin:-18px -18px 0}
-.os2 .reference-mast{color:white;border-color:#d3d9d4}
-.os2 .reference-index{background:#d3d9d4;color:#172a36;border:3px outset #edf2eb;padding:18px}
+.os2 .component-demo{background:#c8c8c8;color:#111;border:1px solid #111;box-shadow:inset 1px 1px 0 #e4e4e4,inset -1px -1px 0 #767676,2px 2px 0 rgba(0,0,0,.25);padding:22px}
+.os2 .component-demo>h2{background:linear-gradient(90deg,#7f58a1,#3e007e 30%,#310066);color:#fff;padding:6px 10px;margin:-22px -22px 16px;font-size:.8rem;font-weight:700;border-bottom:1px solid #111}
+.os2 .reference-index{background:#c8c8c8;color:#111;border:1px solid #111;box-shadow:inset 1px 1px 0 #e4e4e4,inset -1px -1px 0 #767676;padding:18px}
+.os2 button{background:#c8c8c8;color:#111;border:1px solid #111;box-shadow:inset 1px 1px 0 #fff,inset -1px -1px 0 #767676;padding:.45rem .8rem;min-height:34px;font-size:.85rem;border-radius:0}
+.os2 button:hover:not(:disabled){filter:brightness(1.06)}
+.os2 button:active:not(:disabled),.os2 button[aria-pressed=true]{background:#b8b8b8;color:#111;border-color:#3e007e;box-shadow:inset 1px 1px 0 #767676,inset -1px -1px 0 #fff}
+.os2 button:disabled{color:#767676;text-shadow:1px 1px 0 #fff;cursor:not-allowed}
+.os2 input:not([type=checkbox]):not([type=radio]):not([type=range]),.os2 select{background:#fcfcfc;color:#111;border:1px solid #111;box-shadow:inset 1px 1px 0 #767676,inset -1px -1px 0 #fff;border-radius:0}
+.os2 .study-contents{gap:8px}
+.os2 .study-contents a{display:block;background:#c8c8c8;color:#111;border:1px solid #111;box-shadow:inset 1px 1px 0 #fff,inset -1px -1px 0 #767676;padding:7px 10px;text-decoration:none;font-weight:700;font-size:.8rem}
+.os2 .study-contents a:hover{filter:brightness(1.06)}
+.os2 .metric{font-size:clamp(2.2rem,4vw,3.2rem);color:#111;letter-spacing:-.02em}
+.os2 h2{font-size:1.3rem}
+.os2 .object-field .data-row{background:#c8c8c8;border:1px solid #111;box-shadow:inset 1px 1px 0 #e4e4e4,inset -1px -1px 0 #767676,2px 2px 0 rgba(0,0,0,.25);padding:16px}
+.os2 .data-row{border-bottom-color:#8a8a8a}
+.os2 .article-list h2 button,.os2 .text-button{background:none;border:0;box-shadow:none;min-height:0;padding:0;color:#111;font-weight:700}
+.os2 .text-button:hover{text-decoration:underline}
 /* 30 — Aqua: pinstriped framing around white content wells, gel only on controls. */
 .aqua .wrap{max-width:1240px;padding:32px}
 .aqua .study-heading{background:repeating-linear-gradient(#fafbfc 0 2px,#e6ebf0 2px 4px);border:1px solid #8d9bac;border-radius:12px 12px 0 0;padding:28px;max-width:none}
@@ -1267,14 +1284,14 @@
 .cassette .article-list h2 button{color:#d4e4b7;background:none;border:0;box-shadow:none;padding:0}
 .nextstep .query-section,.unix-workstation .query-section{background:var(--surface);color:var(--fg);border:3px outset #ddd;padding:24px}
 .nextstep .system-specimen>.small,.unix-workstation .system-specimen>.small,.windows95 .system-specimen>.small{color:#fff}
-.os2 .study-heading,.os2 .reference-mast{background:#d3d9d4;color:#172a36;border:3px outset #edf2eb;padding:26px}
-.os2 .query-section,.os2 .daily-document-layout~p{background:#d3d9d4;color:#172a36;border:3px outset #edf2eb;padding:24px}
-.os2 .study-contents{background:#d3d9d4;color:#172a36;border:3px outset #edf2eb;padding:18px}
-.os2 .collection-section>.section-title,.os2 .collection-section>.kicker,.os2 .record-section>.section-title{background:#d3d9d4;color:#172a36;padding:10px 12px}
-.os2[data-app=daily] .filter{background:#d3d9d4;padding:18px;border:3px outset #edf2eb}
-.os2[data-app=daily] .actions+.kicker{background:#d3d9d4;padding:10px 12px;color:#172a36}
-.os2 .footer{background:#d3d9d4;color:#172a36;padding:18px;border:3px outset #edf2eb}
-.os2 .system-specimen>.small{background:#d3d9d4;color:#172a36;padding:12px}
+.os2 .study-heading,.os2 .reference-mast{background:linear-gradient(90deg,#7f58a1,#3e007e 30%,#310066);color:#fff;border:1px solid #111;box-shadow:inset 1px 1px 0 #9a76b8,inset -1px -1px 0 #1d0040;padding:26px}
+.os2 .query-section,.os2 .daily-document-layout~p{background:#c8c8c8;color:#111;border:1px solid #111;box-shadow:inset 1px 1px 0 #e4e4e4,inset -1px -1px 0 #767676;padding:24px}
+.os2 .study-contents{background:#cbcbcb;color:#111;border:1px solid #111;box-shadow:inset 1px 1px 0 #e4e4e4,inset -1px -1px 0 #767676;padding:12px}
+.os2 .collection-section>.section-title,.os2 .collection-section>.kicker,.os2 .record-section>.section-title{background:linear-gradient(90deg,#7f58a1,#3e007e 30%,#310066);color:#fff;padding:6px 10px;border-bottom:1px solid #111}
+.os2[data-app=daily] .filter{background:#c8c8c8;padding:18px;border:1px solid #111;box-shadow:inset 1px 1px 0 #e4e4e4,inset -1px -1px 0 #767676}
+.os2[data-app=daily] .actions+.kicker{background:#c8c8c8;padding:10px 12px;color:#111;border:1px solid #111}
+.os2 .footer{background:#c8c8c8;color:#111;padding:18px;border:1px solid #111;box-shadow:inset 1px 1px 0 #e4e4e4,inset -1px -1px 0 #767676}
+.os2 .system-specimen>.small{background:#c8c8c8;color:#111;padding:12px;border:1px solid #111}
 .mechanical-digitalism .component-body .panel{background:#efe4c5;color:#2d382e;border-color:#a6ad94}
 .borland .system-specimen>.small{color:#fff5be}
 .xerox-star .query-section>.section-title{margin-left:0;margin-right:0}
@@ -1289,7 +1306,8 @@
  .retro .system-specimen.telematic-terminal{border-width:5px;padding:20px 12px}
  .os2 .study-heading{padding:22px}
 }
-.os2 .record-section{background:#d3d9d4;color:#172a36;border:3px outset #edf2eb;padding:24px}
+.os2 .record-section{background:#c8c8c8;color:#111;border:1px solid #111;box-shadow:inset 1px 1px 0 #e4e4e4,inset -1px -1px 0 #767676;padding:24px}
+.os2 .article-list h2,.os2 .article-list article:first-child h2{font-size:clamp(1.05rem,2vw,1.35rem);line-height:1.25}
 .instrumentation .weather-gauge{width:100%;max-width:310px;position:relative;margin:20px auto}
 .instrumentation .weather-gauge svg{width:100%;height:auto;display:block;border-radius:50%;background:#697463;padding:5px;box-shadow:0 3px 4px #18251a66,inset 0 1px #e2e8cc}
 .instrumentation .gauge-rim{fill:#4c5749;stroke:#273a2c;stroke-width:2}
