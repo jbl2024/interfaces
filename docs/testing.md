@@ -788,3 +788,5 @@ Fixed the non-deterministic probe reading recorded above. Root cause: computed-s
 ### Isotype preview height
 
 In local Chrome, scroll to the live Pulse frame on `styles/isotype.html`. At 1280px wide the frame previously grew by 22px per resize. After containing the sheet margins, three samples 350ms apart stayed at 1048px on desktop and 1531px at 390px wide. Screenshots showed no horizontal clipping.
+
+Using Enter on “Reading the pictograms” in the same Chrome check, the embedded viewport grew from 1046 to 1149px on desktop and from 1529 to 1719px on mobile. Closing restored both original heights.

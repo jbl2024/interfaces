@@ -34,6 +34,15 @@ function isotypeSystem(){return `${isotypeSymbols()}${isotypeHeading('Control re
 
 registerStyle("isotype",{component:()=>{{const i=Math.max(0,componentOrder.findIndex(([c])=>c===category)),[c,label]=componentOrder[i];return `${isotypeSymbols()}${isotypeHeading(label,'A working component / fictional data','04')}<div class="specimen isotype-single">${isotypeComponent(c,label,i)}<footer class="foot"><button type="button" data-demo="reset">Reset component</button><a href="../specimens.html?style=isotype&amp;component=${encodeURIComponent(c)}" target="_top">Exit specimen ↗</a></footer></div>`;}},pulse:()=>{return isotypePulse();},system:()=>{return isotypeSystem();}});
 
+styles.isotype.setup=()=>{
+  if(app!=='pulse'||parent===window)return;
+  root.addEventListener('toggle',event=>{
+    if(!event.target.matches('details'))return;
+    // The viewport stays tall after collapse. Measure the sheet and its margins.
+    const margins=getComputedStyle(root);
+    reportHeight(root.offsetHeight+parseFloat(margins.marginTop)+parseFloat(margins.marginBottom));
+  },true);
+};
 styles.isotype.onDemoRange=(t,sc)=>{const units=sc.querySelector('.isotype-progress-units');if(units)units.innerHTML=isotypeProgressUnits(Number(t.value));};
 styles.isotype.daily=ctx=>{const entries=ctx.items.map((d,i)=>`<article id="story-${d[0]}">${['bauhaus','constructivism','memphis','olivetti','arts-crafts','luxury-editorial','letterpress','corporate-memphis'].includes(style)?folioIllustration(d[0]):''}<p class="story-number">${String(i+1).padStart(2,'0')}</p><p class="kicker">${d[1]} / ${d[3]}</p><h2><button data-action="select" data-value="${d[0]}">${d[2]}</button></h2><p>${d[4]}</p>${btn(saved(d[0])?'Saved ✓':'Save story','save',d[0],saved(d[0]))}</article>`).join('')||'<p class="notice">No matching stories.</p>';const list=`<div class="article-list">${entries}</div>`;const nav=contents(ctx.items.map(d=>['story-'+d[0],d[2]]));const count=`<p class="kicker" role="status">${ctx.items.length} stories / ${state.saved.length} saved</p>`;let body='';return bar('The Daily','FICTIONAL EDITION / 01')+isotypeDaily(ctx.items,ctx.detail,ctx.f)+footer();};
 styles.isotype.archive=ctx=>{const index=section('collection','Collection / 06 fictional fixtures',ctx.count+ctx.rows,'collection-section');let inspected=ctx.detail;const record=section('record','Record inspector',inspected,'record-section');const controls=section('query','Search and selection',ctx.f,'query-section');const nav=contents([['query','Query'],['collection','Collection'],['record','Record']]);let body='';return bar('Archive','COLLECTION / 06 RECORDS')+isotypeArchive(ctx.rows,ctx.detail,ctx.f,ctx.count,ctx.items)+footer();};
