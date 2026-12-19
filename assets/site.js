@@ -26,6 +26,23 @@ const setURL = (pairs, replace = false) => {
 };
 const retVal = () => R ? R.sanitizeReturn(P().get('return')) : null;
 
+/* Return context is stamped onto a link only when the visitor actually uses
+   it (pointer, keyboard or assistive click), never at load: crawlers and link
+   extractors see clean canonical URLs, while every real navigation — left
+   click, middle click, Enter, context-menu open — keeps its validated browsing
+   context. The clean href is cached on first use; retBase is evaluated at
+   event time so the context always matches the current URL state. */
+function armReturnContext(root, selector, retBase) {
+  if (!R || !root) return;
+  const decorate = e => {
+    const a = e.target.closest ? e.target.closest(selector) : null;
+    if (!a || !root.contains(a)) return;
+    if (!a.dataset.cleanHref) a.dataset.cleanHref = a.getAttribute('href').split('?')[0];
+    a.href = R.withReturn(a.dataset.cleanHref, retBase());
+  };
+  for (const type of ['pointerdown', 'keydown', 'click']) root.addEventListener(type, decorate, true);
+}
+
 /* ---------- Collection (styles.html) ---------- */
 if ($('style-grid')) {
   let collBooted = false;
@@ -63,7 +80,6 @@ if ($('style-grid')) {
     if (writeURL) setURL(pairs, replace || !collBooted);
     advancedSummary();
     syncPresetButtons();
-    decorateCollectionLinks();
     applySort();
   }
   function advancedSummary() {
@@ -73,13 +89,6 @@ if ($('style-grid')) {
     const active = advanced.filter(id => $(id) && $(id).value !== defaults[id]).length;
     sum.textContent = active ? `Advanced filters (${active} active)` : 'Advanced filters';
     if (active) det.open = true;
-  }
-  function decorateCollectionLinks() {
-    if (!R) return;
-    const ret = 'styles.html' + location.search;
-    document.querySelectorAll('#style-grid a[href^="styles/"]').forEach(a => {
-      a.href = R.withReturn(a.getAttribute('href').split('?')[0], ret);
-    });
   }
   function applySort() {
     const sel = $('style-sort'); if (!sel) return;
@@ -127,12 +136,14 @@ if ($('style-grid')) {
   });
   window.addEventListener('popstate', () => { readParams(); filter({ writeURL: false }); });
   readParams(); filter(); collBooted = true;
+  armReturnContext($('style-grid'), 'a[href^="styles/"]', () => 'styles.html' + location.search);
 }
 
 /* ---------- Showroom (showroom.html): contact sheet + live stage ---------- */
 if ($('show-frame')) {
   let f = $('show-frame'), actionLog = [], showBooted = false;
   const sheets = [...document.querySelectorAll('[data-app-section]')];
+  sheets.forEach(sec => armReturnContext(sec, '.sheet-thumb', () => 'showroom.html' + location.search));
   const tabs = [...document.querySelectorAll('[data-app-tab]')];
   const rail = $('rail-track');
   const viewBtns = [...document.querySelectorAll('[data-view]')];
@@ -163,18 +174,6 @@ if ($('show-frame')) {
     });
     const sc = $('sheet-count'); if (sc) sc.textContent = `${n} of ${cards.length} styles`;
     const empty = $('sheet-empty'); if (empty) empty.hidden = n !== 0;
-    decorateCards(a);
-  }
-  function decorateCards(app) {
-    if (!R) return;
-    const ret = 'showroom.html' + location.search;
-    sheets.forEach(sec => {
-      const a = sec.dataset.appSection;
-      sec.querySelectorAll('.sheet-card').forEach(c => {
-        const thumb = c.querySelector('.sheet-thumb');
-        if (thumb) thumb.href = R.withReturn(`showroom/${a}-${c.dataset.style}.html`, ret);
-      });
-    });
   }
   function buildRail() {
     if (!rail) return;

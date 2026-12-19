@@ -89,11 +89,15 @@ def main():
         assert 'pulse-isotype.html' in page.url, page.url
 
         # Journey B — return context: filtered showroom -> specimen -> Exit restores filter.
+        # Links stay clean at load (crawlers see canonical URLs); the return
+        # context is stamped onto the href only when the visitor uses the link.
         page.goto(base + '/showroom.html?app=archive&collection=Forgotten+Computers')
         assert '18 of 85 styles' in page.locator('#sheet-count').inner_text()
         first = page.locator('[data-app-section="archive"] .sheet-card:not([hidden]) .sheet-thumb').first
         href = first.get_attribute('href')
-        assert 'return=' in href, href
+        assert 'return=' not in href, href
+        first.hover()
+        assert 'return=' not in first.get_attribute('href'), 'hover alone must not decorate'
         first.click()
         page.wait_for_url('**/showroom/archive-*.html**')
         assert 'return=' in page.url, page.url
@@ -148,6 +152,7 @@ def main():
         assert page.locator('#search-results article').count() > 0
         page.goto(base + '/styles.html?q=swiss')
         card = page.locator('#style-grid article:not([hidden]) a').first
+        assert 'return=' not in card.get_attribute('href'), 'monograph links stay clean at load'
         card.click()
         page.wait_for_url('**/styles/swiss.html**')
         assert '/styles/swiss.html' in page.url and 'return=' in page.url, page.url

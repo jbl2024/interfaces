@@ -98,3 +98,34 @@ class MetadataTests(unittest.TestCase):
             '<head><title>Test</title></head>', 'index.html', description='A & B </script><script>')
         self.assertEqual(html.count('</script>'), 1)
         self.assertEqual(Head(html).tags['description'], ['A & B </script><script>'])
+
+    def test_canonicals_and_sitemap_are_query_free(self):
+        """Canonical URLs are absolute, self-referencing and carry no query
+        string; sitemap entries match them exactly and never list a
+        parameterized variant."""
+        xml = ElementTree.fromstring(self.outputs['sitemap.xml'])
+        locs = [node.text for node in xml.findall('.//{*}loc')]
+        canonicals = []
+        for route, tags in self.pages.items():
+            with self.subTest(route=route):
+                for url in tags.get('canonical', []):
+                    self.assertTrue(url.startswith(BASE), url)
+                    self.assertNotIn('?', url, url)
+                    canonicals.append(url)
+        for loc in locs:
+            self.assertTrue(loc.startswith(BASE), loc)
+            self.assertNotIn('?', loc, loc)
+        indexable = [u for route, tags in self.pages.items() for u in tags.get('canonical', [])
+                     if 'noindex' not in tags.get('robots', [''])[0]]
+        self.assertCountEqual(locs, indexable)
+
+    def test_static_links_carry_no_navigation_params(self):
+        """Crawlable static hrefs stay clean: return/embed contexts are stamped
+        by script only on user intent (assets/site.js armReturnContext), so
+        source HTML must not contain parameterized navigation links."""
+        pat = re.compile(r'href="[^"]*(?:return=|embed=)[^"]*"')
+        roots = [build_site.ROOT, build_site.ROOT / 'showroom', build_site.ROOT / 'templates']
+        for root in roots:
+            for path in sorted(root.glob('*.html*')):
+                with self.subTest(path=str(path.relative_to(build_site.ROOT))):
+                    self.assertIsNone(pat.search(path.read_text()))
