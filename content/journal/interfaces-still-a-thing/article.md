@@ -101,7 +101,7 @@ I don't know. And I rather like the idea that I don't know.
 
 In the meantime, I still need to add BeOS to the collection.
 
-## References and further reading
+## References & further reading
 
 - Nassim Nicholas Taleb, [*Learning to Expect the Unexpected*](https://www.edge.org/conversation/nassim_nicholas_taleb-learning-to-expect-the-unexpected). Hindsight makes an outcome look predictable once we know it happened. Try explaining why the PC was bound to win using only what you knew in 1985.
 - Philippe Silberzahn, [*Assessing the Potential of ChatGPT: Lessons from the History of Innovation*](https://philippesilberzahneng.com/2022/12/20/assessing-the-potential-of-chatgpt-seven-lessons-from-the-history-of-innovation/) (2022). A landline never ran out of battery. How much did that advantage matter once you could take your phone with you?
