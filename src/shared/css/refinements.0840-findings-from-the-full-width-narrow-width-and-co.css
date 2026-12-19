@@ -7,14 +7,14 @@
 .cassette .article-list h2 button{color:#d4e4b7;background:none;border:0;box-shadow:none;padding:0}
 .nextstep .query-section,.unix-workstation .query-section{background:var(--surface);color:var(--fg);border:3px outset #ddd;padding:24px}
 .nextstep .system-specimen>.small,.unix-workstation .system-specimen>.small,.windows95 .system-specimen>.small{color:#fff}
-.os2 .study-heading,.os2 .reference-mast{background:linear-gradient(90deg,#7f58a1,#3e007e 30%,#310066);color:#fff;border:1px solid #111;box-shadow:inset 1px 1px 0 #9a76b8,inset -1px -1px 0 #1d0040;padding:26px}
-.os2 .query-section,.os2 .daily-document-layout~p{background:#c8c8c8;color:#111;border:1px solid #111;box-shadow:inset 1px 1px 0 #e4e4e4,inset -1px -1px 0 #767676;padding:24px}
-.os2 .study-contents{background:#cbcbcb;color:#111;border:1px solid #111;box-shadow:inset 1px 1px 0 #e4e4e4,inset -1px -1px 0 #767676;padding:12px}
-.os2 .collection-section>.section-title,.os2 .collection-section>.kicker,.os2 .record-section>.section-title{background:linear-gradient(90deg,#7f58a1,#3e007e 30%,#310066);color:#fff;padding:6px 10px;border-bottom:1px solid #111}
-.os2[data-app=daily] .filter{background:#c8c8c8;padding:18px;border:1px solid #111;box-shadow:inset 1px 1px 0 #e4e4e4,inset -1px -1px 0 #767676}
-.os2[data-app=daily] .actions+.kicker{background:#c8c8c8;padding:10px 12px;color:#111;border:1px solid #111}
-.os2 .footer{background:#c8c8c8;color:#111;padding:18px;border:1px solid #111;box-shadow:inset 1px 1px 0 #e4e4e4,inset -1px -1px 0 #767676}
-.os2 .system-specimen>.small{background:#c8c8c8;color:#111;padding:12px;border:1px solid #111}
+.os2 .study-heading,.os2 .reference-mast{background:linear-gradient(90deg,#705691,#512d78 44%,#422860);color:#fff;border:1px solid #352443;box-shadow:inset 1px 1px #a18bb5,inset -1px -1px #332145;padding:26px}
+.os2 .query-section,.os2 .daily-document-layout~p{background:#c0c0c0;color:#151619;border:1px solid #222127;box-shadow:inset 2px 2px #f8f8f8,inset -2px -2px #66666b,3px 3px 0 #064d50;padding:24px}
+.os2 .study-contents{background:#c0c0c0;color:#151619;border:1px solid #222127;box-shadow:inset 2px 2px #f8f8f8,inset -2px -2px #66666b,2px 2px 0 #064d50;padding:10px}
+.os2 .collection-section>.section-title,.os2 .collection-section>.kicker,.os2 .record-section>.section-title{background:linear-gradient(90deg,#705691,#512d78 44%,#422860);color:#fff;padding:5px 10px;border:1px solid #352443}
+.os2[data-app=daily] .filter{background:#c0c0c0;padding:18px;border:1px solid #222127;box-shadow:inset 2px 2px #f8f8f8,inset -2px -2px #66666b}
+.os2[data-app=daily] .actions+.kicker{background:#c0c0c0;padding:10px 12px;color:#151619;border:1px solid #222127}
+.os2 .footer{background:#c0c0c0;color:#151619;padding:6px 8px;border:1px solid #222127;box-shadow:inset 2px 2px #f8f8f8,inset -2px -2px #66666b}
+.os2 .system-specimen>.small{background:#c0c0c0;color:#151619;padding:12px;border:1px solid #222127}
 .mechanical-digitalism .component-body .panel{background:#efe4c5;color:#2d382e;border-color:#a6ad94}
 .borland .system-specimen>.small{color:#fff5be}
 .xerox-star .query-section>.section-title{margin-left:0;margin-right:0}
@@ -29,7 +29,7 @@
  .retro .system-specimen.telematic-terminal{border-width:5px;padding:20px 12px}
  .os2 .study-heading{padding:22px}
 }
-.os2 .record-section{background:#c8c8c8;color:#111;border:1px solid #111;box-shadow:inset 1px 1px 0 #e4e4e4,inset -1px -1px 0 #767676;padding:24px}
+.os2 .record-section{background:#c0c0c0;color:#151619;border:1px solid #222127;box-shadow:inset 2px 2px #f8f8f8,inset -2px -2px #66666b,3px 3px 0 #064d50;padding:24px}
 .os2 .article-list h2,.os2 .article-list article:first-child h2{font-size:clamp(1.05rem,2vw,1.35rem);line-height:1.25}
 .instrumentation .weather-gauge{width:100%;max-width:310px;position:relative;margin:20px auto}
 .instrumentation .weather-gauge svg{width:100%;height:auto;display:block;border-radius:50%;background:#697463;padding:5px;box-shadow:0 3px 4px #18251a66,inset 0 1px #e2e8cc}

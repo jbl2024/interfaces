@@ -11,7 +11,7 @@
 
 Object-oriented desktop conventions, folders and structured workplace views.
 
-A contemporary software interpretation. Treat the workspace as a collection. A cool grey object field, teal borders and warm selection distinguish records.
+A contemporary software interpretation. Treat the workspace as a collection. A teal desktop holds grey beveled windows with violet gradient title bars, warm yellow selection marks the active object, and records sit on the desktop as distinct objects.
 
 ## Design tokens
 
@@ -23,17 +23,21 @@ Stylesheet order: `fonts.css` → `specimen.css` → `studies.css` → `refineme
 
 | Token | Value | Role |
 |---|---|---|
-| `--bg` | `#007e7e` | Page background |
-| `--fg` | `#111111` | Primary text and foreground |
-| `--surface` | `#c8c8c8` | Panel / raised surface |
-| `--edge` | `#111111` | Borders, rules, separators |
-| `--accent` | `#3e007e` | Accent: selection, primary actions, emphasis |
+| `--bg` | `#087d80` | Page background |
+| `--fg` | `#151619` | Primary text and foreground |
+| `--surface` | `#c0c0c0` | Panel / raised surface |
+| `--edge` | `#222127` | Borders, rules, separators |
+| `--accent` | `#512d78` | Accent: selection, primary actions, emphasis |
 | `--on-accent` | `#ffffff` | Text/icon colour on accent fills |
-| `--focus` | `#e5c779` | Keyboard focus ring colour |
+| `--focus` | `#211038` | Keyboard focus ring colour |
 | `--font` | `'Arimo', Arial, Helvetica, sans-serif` | Body font stack |
 | `--font-display` | `'IBM Plex Sans', Arial, Helvetica, sans-serif` | Display / heading font stack |
+| `--lit` | `#f8f8f8` | Style-specific token |
+| `--paper` | `#f4f4ef` | Style-specific token |
+| `--selection` | `#f4dc83` | Style-specific token |
+| `--shadow` | `#66666b` | Style-specific token |
 
-**Palette:** `#627d85`, `#172a36`, `#174d69`, `#d3d9d4`
+**Palette:** `#087d80`, `#c0c0c0`, `#512d78`, `#f4dc83`
 
 ## Typography
 
@@ -41,22 +45,22 @@ Element rows describe the first matching element inside the specimen root (`#app
 
 ### Pulse
 
-Body: `16px/24.8px` Arimo stack, text `#111111` on `#007e7e`.
+Body: `16px/24.8px` Arimo stack, text `#151619` on `#087d80`.
 
 | Element | Family | Size | Weight | Line | Tracking | Colour |
 |---|---|---|---|---|---|---|
 | `h1` | IBM Plex Sans | 30px | 700 | 34.5px | normal | #ffffff |
 | `h2` | Arimo | 12px | 700 | 18px | 0.84px | #ffffff |
-| `p` | Arimo | 10.2px | 700 | 15.81px | 0.816px | #d2b9e3 |
+| `p` | Arimo | 10.2px | 700 | 15.81px | 0.816px | #f0eafa |
 | `.brand` | IBM Plex Sans | 23.25px | 700 | 36.0375px | normal | #ffffff |
-| `.kicker` | Arimo | 10.2px | 700 | 15.81px | 0.816px | #d2b9e3 |
-| `.metric` | IBM Plex Sans | 48px | 700 | 43.2px | -0.96px | #111111 |
-| `button` | Arimo | 12.75px | 400 | 19.7625px | normal | #111111 |
-| `.state` | Arimo | 11.7px | 400 | 18.135px | normal | #111111 |
-| `.footer` | Arimo | 10.8px | 400 | 16.74px | normal | #111111 |
-| `.notice` | Arimo | 12px | 400 | 18.6px | normal | #111111 |
-| `.summary strong` | IBM Plex Sans | 22.5px | 700 | 34.875px | normal | #111111 |
-| `.peak` | Arimo | 16px | 400 | 24.8px | normal | #111111 |
+| `.kicker` | Arimo | 10.2px | 700 | 15.81px | 0.816px | #f0eafa |
+| `.metric` | IBM Plex Sans | 48px | 700 | 43.2px | -0.96px | #151619 |
+| `button` | Arimo | 13.05px | 400 | 20.2275px | normal | #151619 |
+| `.state` | Arimo | 11.7px | 400 | 18.135px | normal | #151619 |
+| `.footer` | Arimo | 10.8px | 400 | 16.74px | normal | #151619 |
+| `.notice` | Arimo | 12px | 400 | 18.6px | normal | #151619 |
+| `.summary strong` | IBM Plex Sans | 22.5px | 700 | 34.875px | normal | #151619 |
+| `.peak` | Arimo | 16px | 400 | 24.8px | normal | #151619 |
 
 Size changes across viewports:
 
@@ -67,20 +71,20 @@ Size changes across viewports:
 
 ### The Daily
 
-Body: `16px/24.8px` Arimo stack, text `#111111` on `#007e7e`.
+Body: `16px/24.8px` Arimo stack, text `#151619` on `#087d80`.
 
 | Element | Family | Size | Weight | Line | Tracking | Colour |
 |---|---|---|---|---|---|---|
 | `h1` | IBM Plex Sans | 30px | 700 | 34.5px | normal | #ffffff |
-| `h2` | IBM Plex Sans | 20.25px | 700 | 25.3125px | normal | #111111 |
-| `p` | Arimo | 10.2px | 700 | 15.81px | 0.816px | #d2b9e3 |
+| `h2` | IBM Plex Sans | 20.25px | 700 | 25.3125px | normal | #151619 |
+| `p` | Arimo | 10.2px | 700 | 15.81px | 0.816px | #f0eafa |
 | `.brand` | IBM Plex Sans | 23.25px | 700 | 36.0375px | normal | #ffffff |
-| `.kicker` | Arimo | 10.2px | 700 | 15.81px | 0.816px | #d2b9e3 |
-| `button` | Arimo | 12.75px | 400 | 19.7625px | normal | #111111 |
-| `input` | Arimo | 11.25px | 400 | 17.4375px | normal | #111111 |
-| `select` | Arimo | 11.25px | 400 | normal | normal | #111111 |
-| `label` | Arimo | 11.25px | 400 | 17.4375px | normal | #111111 |
-| `.footer` | Arimo | 10.8px | 400 | 16.74px | normal | #111111 |
+| `.kicker` | Arimo | 10.2px | 700 | 15.81px | 0.816px | #f0eafa |
+| `button` | Arimo | 13.05px | 400 | 20.2275px | normal | #151619 |
+| `input` | Arimo | 11.25px | 400 | 17.4375px | normal | #151619 |
+| `select` | Arimo | 11.25px | 400 | normal | normal | #151619 |
+| `label` | Arimo | 11.25px | 400 | 17.4375px | normal | #151619 |
+| `.footer` | Arimo | 10.8px | 400 | 16.74px | normal | #151619 |
 
 Size changes across viewports:
 
@@ -91,21 +95,21 @@ Size changes across viewports:
 
 ### Archive
 
-Body: `16px/24.8px` Arimo stack, text `#111111` on `#007e7e`.
+Body: `16px/24.8px` Arimo stack, text `#151619` on `#087d80`.
 
 | Element | Family | Size | Weight | Line | Tracking | Colour |
 |---|---|---|---|---|---|---|
 | `h1` | IBM Plex Sans | 30px | 700 | 34.5px | normal | #ffffff |
-| `h2` | Arimo | 10.8px | 700 | 16.2px | 0.756px | #111111 |
-| `p` | Arimo | 10.2px | 700 | 15.81px | 0.816px | #d2b9e3 |
+| `h2` | Arimo | 10.8px | 700 | 16.2px | 0.756px | #151619 |
+| `p` | Arimo | 10.2px | 700 | 15.81px | 0.816px | #f0eafa |
 | `.brand` | IBM Plex Sans | 23.25px | 700 | 36.0375px | normal | #ffffff |
-| `.kicker` | Arimo | 10.2px | 700 | 15.81px | 0.816px | #d2b9e3 |
-| `button` | Arimo | 12.75px | 400 | 19.7625px | normal | #111111 |
-| `input` | Arimo | 11.25px | 400 | 17.4375px | normal | #111111 |
-| `select` | Arimo | 11.25px | 400 | normal | normal | #111111 |
-| `label` | Arimo | 11.25px | 400 | 17.4375px | normal | #111111 |
-| `.footer` | Arimo | 10.8px | 400 | 16.74px | normal | #111111 |
-| `.notice` | Arimo | 12px | 400 | 18.6px | normal | #111111 |
+| `.kicker` | Arimo | 10.2px | 700 | 15.81px | 0.816px | #f0eafa |
+| `button` | Arimo | 13.05px | 400 | 20.2275px | normal | #151619 |
+| `input` | Arimo | 11.25px | 400 | 17.4375px | normal | #151619 |
+| `select` | Arimo | 11.25px | 400 | normal | normal | #151619 |
+| `label` | Arimo | 11.25px | 400 | 17.4375px | normal | #151619 |
+| `.footer` | Arimo | 10.8px | 400 | 16.74px | normal | #151619 |
+| `.notice` | Arimo | 12px | 400 | 18.6px | normal | #151619 |
 
 Size changes across viewports:
 
@@ -115,7 +119,7 @@ Size changes across viewports:
 
 ### Design System
 
-Body: `16px/24.8px` Arimo stack, text `#111111` on `#007e7e`.
+Body: `16px/24.8px` Arimo stack, text `#151619` on `#087d80`.
 
 | Element | Family | Size | Weight | Line | Tracking | Colour |
 |---|---|---|---|---|---|---|
@@ -123,16 +127,16 @@ Body: `16px/24.8px` Arimo stack, text `#111111` on `#007e7e`.
 | `h2` | IBM Plex Sans | 12px | 700 | 15.6px | 0.96px | #ffffff |
 | `p` | Arimo | 10.2px | 700 | 15.81px | 0.816px | #ffffff |
 | `.kicker` | Arimo | 10.2px | 700 | 15.81px | 0.816px | #ffffff |
-| `button` | Arimo | 12.75px | 400 | 19.7625px | normal | #111111 |
-| `input` | Arimo | 16px | 400 | 24px | normal | #111111 |
-| `select` | Arimo | 16px | 400 | normal | normal | #111111 |
-| `table` | Arimo | 13.5px | 400 | 20.925px | normal | #111111 |
-| `th` | Arimo | 13.5px | 700 | 20.925px | normal | #111111 |
-| `td` | Arimo | 13.5px | 400 | 20.925px | normal | #111111 |
-| `.badge` | Arimo | 16px | 400 | 24.8px | normal | #111111 |
-| `.state` | Arimo | 11.7px | 400 | 18.135px | normal | #111111 |
-| `summary` | Arimo | 16px | 400 | 24.8px | normal | #111111 |
-| `label` | Arimo | 16px | 400 | 24px | normal | #111111 |
+| `button` | Arimo | 13.05px | 400 | 20.2275px | normal | #151619 |
+| `input` | Arimo | 16px | 400 | 24px | normal | #151619 |
+| `select` | Arimo | 16px | 400 | normal | normal | #151619 |
+| `table` | Arimo | 13.5px | 400 | 20.925px | normal | #151619 |
+| `th` | Arimo | 13.5px | 700 | 20.925px | normal | #151619 |
+| `td` | Arimo | 13.5px | 400 | 20.925px | normal | #151619 |
+| `.badge` | Arimo | 16px | 400 | 24.8px | normal | #151619 |
+| `.state` | Arimo | 11.7px | 400 | 18.135px | normal | #151619 |
+| `summary` | Arimo | 16px | 400 | 24.8px | normal | #151619 |
+| `label` | Arimo | 16px | 400 | 24px | normal | #151619 |
 | `.component-number` | monospace | 10.5px | 400 | normal | 0.96px | #ffffff |
 
 Size changes across viewports:
@@ -155,12 +159,12 @@ Container geometry below is computed from live renders at 1440, 768, 390px. Grid
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.bar` | flex · padding 10px 14px · top 1px solid #111111 · bottom 1px solid #111111 | flex · padding 10px 14px · top 1px solid #111111 · bottom 1px solid #111111 | flex · padding 10px 14px · top 1px solid #111111 · bottom 1px solid #111111 |
+| `.bar` | flex · padding 6px 10px · top 1px solid #352443 · bottom 1px solid #352443 | flex · padding 6px 10px · top 1px solid #352443 · bottom 1px solid #352443 | flex · padding 6px 10px · top 1px solid #352443 · bottom 1px solid #352443 |
 | `.energy` | block flow | block flow | block flow |
 | `.panel` | block flow | block flow | block flow |
 | `.digest` | block flow | block flow | block flow |
-| `.chart` | block flow | block flow | block flow |
-| `.footer` | flex · padding 18px · top 1px solid #111111 · bottom 1px solid #111111 | flex · padding 18px · top 1px solid #111111 · bottom 1px solid #111111 | flex · padding 18px · top 1px solid #111111 · bottom 1px solid #111111 |
+| `.chart` | padding 8px · top 1px solid #797979 · bottom 1px solid #797979 | padding 8px · top 1px solid #797979 · bottom 1px solid #797979 | padding 8px · top 1px solid #797979 · bottom 1px solid #797979 |
+| `.footer` | flex · padding 6px 8px · top 1px solid #222127 · bottom 1px solid #222127 | flex · padding 6px 8px · top 1px solid #222127 · bottom 1px solid #222127 | flex · padding 6px 8px · top 1px solid #222127 · bottom 1px solid #222127 |
 | `.actions` | flex | flex | flex |
 | `.summary` | flex | flex | flex |
 
@@ -170,10 +174,10 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.bar` | flex · padding 10px 14px · top 1px solid #111111 · bottom 1px solid #111111 | flex · padding 10px 14px · top 1px solid #111111 · bottom 1px solid #111111 | flex · padding 10px 14px · top 1px solid #111111 · bottom 1px solid #111111 |
+| `.bar` | flex · padding 6px 10px · top 1px solid #352443 · bottom 1px solid #352443 | flex · padding 6px 10px · top 1px solid #352443 · bottom 1px solid #352443 | flex · padding 6px 10px · top 1px solid #352443 · bottom 1px solid #352443 |
 | `.article-list` | grid · 2 × 538px · gap 24px | grid · 2 × 348.969px · gap 24px | block flow |
-| `.footer` | flex · padding 18px · top 1px solid #111111 · bottom 1px solid #111111 | flex · padding 18px · top 1px solid #111111 · bottom 1px solid #111111 | flex · padding 18px · top 1px solid #111111 · bottom 1px solid #111111 |
-| `.filter` | flex · padding 18px · top 1px solid #111111 · bottom 1px solid #111111 | flex · padding 18px · top 1px solid #111111 · bottom 1px solid #111111 | flex · padding 18px · top 1px solid #111111 · bottom 1px solid #111111 |
+| `.footer` | flex · padding 6px 8px · top 1px solid #222127 · bottom 1px solid #222127 | flex · padding 6px 8px · top 1px solid #222127 · bottom 1px solid #222127 | flex · padding 6px 8px · top 1px solid #222127 · bottom 1px solid #222127 |
+| `.filter` | flex · padding 18px · top 1px solid #222127 · bottom 1px solid #222127 | flex · padding 18px · top 1px solid #222127 · bottom 1px solid #222127 | flex · padding 18px · top 1px solid #222127 · bottom 1px solid #222127 |
 | `.actions` | flex | flex | flex |
 
 No horizontal overflow at any captured width (document width tracks the viewport).
@@ -182,9 +186,9 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.bar` | flex · padding 10px 14px · top 1px solid #111111 · bottom 1px solid #111111 | flex · padding 10px 14px · top 1px solid #111111 · bottom 1px solid #111111 | flex · padding 10px 14px · top 1px solid #111111 · bottom 1px solid #111111 |
-| `.data-row` | padding 16px · top 1px solid #111111 · bottom 1px solid #111111 | padding 16px · top 1px solid #111111 · bottom 1px solid #111111 | padding 16px · top 1px solid #111111 · bottom 1px solid #111111 |
-| `.footer` | flex · padding 18px · top 1px solid #111111 · bottom 1px solid #111111 | flex · padding 18px · top 1px solid #111111 · bottom 1px solid #111111 | flex · padding 18px · top 1px solid #111111 · bottom 1px solid #111111 |
+| `.bar` | flex · padding 6px 10px · top 1px solid #352443 · bottom 1px solid #352443 | flex · padding 6px 10px · top 1px solid #352443 · bottom 1px solid #352443 | flex · padding 6px 10px · top 1px solid #352443 · bottom 1px solid #352443 |
+| `.data-row` | padding 16px · top 1px solid #222127 · bottom 1px solid #222127 | padding 16px · top 1px solid #222127 · bottom 1px solid #222127 | padding 16px · top 1px solid #222127 · bottom 1px solid #222127 |
+| `.footer` | flex · padding 6px 8px · top 1px solid #222127 · bottom 1px solid #222127 | flex · padding 6px 8px · top 1px solid #222127 · bottom 1px solid #222127 | flex · padding 6px 8px · top 1px solid #222127 · bottom 1px solid #222127 |
 | `.filter` | flex | flex | flex |
 | `.actions` | flex | flex | flex |
 
@@ -194,10 +198,10 @@ No horizontal overflow at any captured width (document width tracks the viewport
 
 | Container | 1440px | 768px | 390px |
 |---|---|---|---|
-| `.panel` | padding 15px · top 1px solid #111111 · bottom 1px solid #111111 | padding 15px · top 1px solid #111111 · bottom 1px solid #111111 | padding 15px · top 1px solid #111111 · bottom 1px solid #111111 |
+| `.panel` | padding 15px · top 1px solid #222127 · bottom 1px solid #222127 | padding 15px · top 1px solid #222127 · bottom 1px solid #222127 | padding 15px · top 1px solid #222127 · bottom 1px solid #222127 |
 | `.system-grid` | grid · 3 tracks · gap 24px | grid · 2 × 348.969px · gap 24px | grid · 1 × 358px · gap 28px |
-| `.component-demo` | padding 22px · top 1px solid #111111 · bottom 1px solid #111111 | padding 22px · top 1px solid #111111 · bottom 1px solid #111111 | padding 22px · top 1px solid #111111 · bottom 1px solid #111111 |
-| `.reference-index` | flex · padding 18px · top 1px solid #111111 · bottom 1px solid #111111 | flex · padding 18px · top 1px solid #111111 · bottom 1px solid #111111 | grid · 2 × 170px · gap 16px · padding 16px 0px · top 1px solid #111111 · bottom 1px solid #111111 |
+| `.component-demo` | padding 22px · top 1px solid #222127 · bottom 1px solid #222127 | padding 22px · top 1px solid #222127 · bottom 1px solid #222127 | padding 22px · top 1px solid #222127 · bottom 1px solid #222127 |
+| `.reference-index` | flex · padding 18px · top 1px solid #222127 · bottom 1px solid #222127 | flex · padding 18px · top 1px solid #222127 · bottom 1px solid #222127 | grid · 2 × 170px · gap 16px · padding 16px 0px · top 1px solid #222127 · bottom 1px solid #222127 |
 | `.actions` | flex | flex | flex |
 
 No horizontal overflow at any captured width (document width tracks the viewport).
@@ -208,25 +212,25 @@ All twelve categories were probed on `showroom/system-os2.html` at 1440px (compu
 
 | Category | Control | Resolved specification |
 |---|---|---|
-| Actions | `Action button` | Arimo 12.75px · #111111 on #c8c8c8 · border 1px solid #111111 · padding 6.75px 12px · shadow #ffffff 1px 1px 0px 0px inset, #767676 -1px -1px 0px 0px inset |
-| Actions | `Disabled button` | Arimo 12.75px · #767676 on #c8c8c8 · border 1px solid #111111 · padding 6.75px 12px · shadow #ffffff 1px 1px 0px 0px inset, #767676 -1px -1px 0px 0px inset · opacity 0.55 |
-| Form validation | `Text input` | Arimo 16px · #111111 on #fcfcfc · border 1px solid #111111 · padding 7.5px 10.5px · shadow #767676 1px 1px 0px 0px inset, #ffffff -1px -1px 0px 0px inset |
-| Selection | `Select` | Arimo 16px · #111111 on #fcfcfc · border 1px solid #111111 · padding 7.5px 10.5px · shadow #767676 1px 1px 0px 0px inset, #ffffff -1px -1px 0px 0px inset |
-| Binary state | `Checkbox` | Arimo 16px · #111111 on #c8c8c8 · accent-color #3e007e |
-| Navigation | `Nav button` | Arimo 12.75px · #111111 on #b8b8b8 · border 1px solid #3e007e · padding 6.75px 12px · shadow #767676 1px 1px 0px 0px inset, #ffffff -1px -1px 0px 0px inset |
-| Navigation | `Pressed nav button` | Arimo 12.75px · #111111 on #b8b8b8 · border 1px solid #3e007e · padding 6.75px 12px · shadow #767676 1px 1px 0px 0px inset, #ffffff -1px -1px 0px 0px inset |
-| Data table | `Table` | Arimo 13.5px · #111111 |
-| Data table | `Header cell` | Arimo 13.5px/700 · #111111 · border bottom 1px solid #111111 · padding 10px 6px |
-| Data table | `Body cell` | Arimo 13.5px · #111111 · border bottom 1px solid #111111 · padding 10px 6px |
-| Notification | `Alert panel` | Arimo 16px · #111111 on #c8c8c8 · border 1px solid #111111 · padding 15px |
-| Modal dialog | `Dialog (opened)` | Arimo 16px · #111111 on #c8c8c8 · border 2px solid #111111 · padding 28px |
-| Progress | `Progress bar` | Arimo 16px · #111111 · accent-color #3e007e |
-| Progress | `Range input` | Arimo 16px · #111111 on #c8c8c8 · border 1px solid #111111 · accent-color #3e007e |
-| Status indicators | `Badge` | Arimo 16px · #111111 · border 1px solid #111111 · padding 4.5px 9px |
-| Status indicators | `Status indicator` | Arimo 11.7px · #111111 |
-| Disclosure | `Disclosure` | Arimo 16px · #111111 · border bottom 1px solid #111111 · padding 12px 0px |
-| Disclosure | `Summary` | Arimo 16px · #111111 |
-| Search | `Search input` | Arimo 16px · #111111 on #fcfcfc · border 1px solid #111111 · padding 7.5px 10.5px · shadow #767676 1px 1px 0px 0px inset, #ffffff -1px -1px 0px 0px inset |
+| Actions | `Action button` | Arimo 13.05px · #151619 on #c0c0c0 · border 1px solid #343438 · padding 4px 15px · shadow #f8f8f8 2px 2px 0px 0px inset, #66666b -2px -2px 0px 0px inset |
+| Actions | `Disabled button` | Arimo 13.05px · #767676 on #c0c0c0 · border 1px solid #343438 · padding 4px 15px · shadow #f8f8f8 2px 2px 0px 0px inset, #66666b -2px -2px 0px 0px inset · opacity 0.55 |
+| Form validation | `Text input` | Arimo 16px · #151619 on #f4f4ef · border 1px solid #777777 · padding 7.5px 10.5px · shadow #66666b 1px 1px 0px 0px inset, #f8f8f8 -1px -1px 0px 0px inset |
+| Selection | `Select` | Arimo 16px · #151619 on #f4f4ef · border 1px solid #777777 · padding 7.5px 10.5px · shadow #66666b 1px 1px 0px 0px inset, #f8f8f8 -1px -1px 0px 0px inset |
+| Binary state | `Checkbox` | Arimo 16px · #151619 on #f4f4ef · border 1px solid #343438 · padding 7.5px 10.5px · shadow #999999 1px 1px 0px 0px inset, #ffffff -1px -1px 0px 0px inset · accent-color #512d78 |
+| Navigation | `Nav button` | Arimo 13.05px · #151619 on #f4dc83 · border 1px solid #806b3c · padding 4px 15px · shadow #66666b 1px 1px 0px 0px inset, #f8f8f8 -1px -1px 0px 0px inset |
+| Navigation | `Pressed nav button` | Arimo 13.05px · #151619 on #f4dc83 · border 1px solid #806b3c · padding 4px 15px · shadow #66666b 1px 1px 0px 0px inset, #f8f8f8 -1px -1px 0px 0px inset |
+| Data table | `Table` | Arimo 13.5px · #151619 |
+| Data table | `Header cell` | Arimo 13.5px/700 · #151619 · border bottom 1px solid #222127 · padding 10px 6px |
+| Data table | `Body cell` | Arimo 13.5px · #151619 · border bottom 1px solid #222127 · padding 10px 6px |
+| Notification | `Alert panel` | Arimo 16px · #151619 on #c0c0c0 · border 1px solid #222127 · padding 15px |
+| Modal dialog | `Dialog (opened)` | Arimo 16px · #151619 on #c0c0c0 · border 2px solid #222127 · padding 28px |
+| Progress | `Progress bar` | Arimo 16px · #151619 · accent-color #512d78 |
+| Progress | `Range input` | Arimo 16px · #151619 on #c0c0c0 · border 1px solid #222127 · accent-color #512d78 |
+| Status indicators | `Badge` | Arimo 16px · #151619 · border 1px solid #222127 · padding 4.5px 9px |
+| Status indicators | `Status indicator` | Arimo 11.7px · #151619 |
+| Disclosure | `Disclosure` | Arimo 16px · #151619 · border bottom 1px solid #222127 · padding 12px 0px |
+| Disclosure | `Summary` | Arimo 16px · #151619 |
+| Search | `Search input` | Arimo 16px · #151619 on #f4f4ef · border 1px solid #777777 · padding 7.5px 10.5px · shadow #66666b 1px 1px 0px 0px inset, #f8f8f8 -1px -1px 0px 0px inset |
 
 ## States and feedback
 
@@ -236,31 +240,31 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 
 | App | Focus stop | Computed outline |
 |---|---|---|
-| Pulse | `a` “01 Weather” | `#e5c779` solid 3px, offset 4px |
-| Pulse | `a` “02 Energy” | `#e5c779` solid 3px, offset 4px |
-| The Daily | `input` “” | `#e5c779` solid 3px, offset 4px |
-| The Daily | `select` “AllDesignCultureTechnology” | `#e5c779` solid 3px, offset 4px |
-| Archive | `input` “” | `#e5c779` solid 3px, offset 4px |
-| Archive | `select` “AllDesignTechnologyCulture” | `#e5c779` solid 3px, offset 4px |
-| Design System | `a` “01 Actions” | `#e5c779` solid 3px, offset 4px |
-| Design System | `a` “02 Form validation” | `#e5c779` solid 3px, offset 4px |
+| Pulse | `a` “01 Weather” | `#211038` solid 3px, offset 4px |
+| Pulse | `a` “02 Energy” | `#211038` solid 3px, offset 4px |
+| The Daily | `input` “” | `#211038` solid 3px, offset 4px |
+| The Daily | `select` “AllDesignCultureTechnology” | `#211038` solid 3px, offset 4px |
+| Archive | `input` “” | `#211038` solid 3px, offset 4px |
+| Archive | `select` “AllDesignTechnologyCulture” | `#211038` solid 3px, offset 4px |
+| Design System | `a` “01 Actions” | `#211038` solid 3px, offset 4px |
+| Design System | `a` “02 Form validation” | `#211038` solid 3px, offset 4px |
 
 ### Hover (first visible `#app button`)
 
 | App | Control | Rest | Hover |
 |---|---|---|---|
-| Pulse | `button` “°C” | bg `#b8b8b8`, text `#111111`, shadow #767676 1px 1px 0px 0px inset, #ffffff -1px -1px 0px 0px inset | bg `#b8b8b8`, text `#111111`, shadow #767676 1px 1px 0px 0px inset, #ffffff -1px -1px 0px 0px inset, filter brightness(1.06) |
-| The Daily | `button` “Show saved” | bg `#c8c8c8`, text `#111111`, shadow #ffffff 1px 1px 0px 0px inset, #767676 -1px -1px 0px 0px inset | bg `#c8c8c8`, text `#111111`, shadow #ffffff 1px 1px 0px 0px inset, #767676 -1px -1px 0px 0px inset, filter brightness(1.06) |
-| Archive | `button` “Show saved” | bg `#c8c8c8`, text `#111111`, shadow #ffffff 1px 1px 0px 0px inset, #767676 -1px -1px 0px 0px inset | bg `#c8c8c8`, text `#111111`, shadow #ffffff 1px 1px 0px 0px inset, #767676 -1px -1px 0px 0px inset, filter brightness(1.06) |
-| Design System | `button` “Continue” | bg `#c8c8c8`, text `#111111`, shadow #ffffff 1px 1px 0px 0px inset, #767676 -1px -1px 0px 0px inset | bg `#c8c8c8`, text `#111111`, shadow #ffffff 1px 1px 0px 0px inset, #767676 -1px -1px 0px 0px inset, filter brightness(1.06) |
+| Pulse | `button` “°C” | bg `#f4dc83`, text `#151619`, shadow #66666b 1px 1px 0px 0px inset, #f8f8f8 -1px -1px 0px 0px inset | bg `#d3d3d3`, text `#151619`, shadow #66666b 1px 1px 0px 0px inset, #f8f8f8 -1px -1px 0px 0px inset, filter brightness(0.93) |
+| The Daily | `button` “Show saved” | bg `#c0c0c0`, text `#151619`, shadow #f8f8f8 2px 2px 0px 0px inset, #66666b -2px -2px 0px 0px inset | bg `#d3d3d3`, text `#151619`, shadow #f8f8f8 2px 2px 0px 0px inset, #66666b -2px -2px 0px 0px inset, filter brightness(0.93) |
+| Archive | `button` “Show saved” | bg `#c0c0c0`, text `#151619`, shadow #f8f8f8 2px 2px 0px 0px inset, #66666b -2px -2px 0px 0px inset | bg `#d3d3d3`, text `#151619`, shadow #f8f8f8 2px 2px 0px 0px inset, #66666b -2px -2px 0px 0px inset, filter brightness(0.93) |
+| Design System | `button` “Continue” | bg `#c0c0c0`, text `#151619`, shadow #f8f8f8 2px 2px 0px 0px inset, #66666b -2px -2px 0px 0px inset | bg `#d3d3d3`, text `#151619`, shadow #f8f8f8 2px 2px 0px 0px inset, #66666b -2px -2px 0px 0px inset, filter brightness(0.93) |
 
 ### Pressed (`[aria-pressed=true]`)
 
 | App | Control | Resolved pressed state |
 |---|---|---|
-| Pulse | `button` “°C” | bg `#b8b8b8`, text `#111111`, shadow #767676 1px 1px 0px 0px inset, #ffffff -1px -1px 0px 0px inset, marker none |
-| Pulse | `button` “Today” | bg `#b8b8b8`, text `#111111`, shadow #767676 1px 1px 0px 0px inset, #ffffff -1px -1px 0px 0px inset, marker none |
-| Design System | `button` “Overview” | bg `#b8b8b8`, text `#111111`, shadow #767676 1px 1px 0px 0px inset, #ffffff -1px -1px 0px 0px inset, marker none |
+| Pulse | `button` “°C” | bg `#f4dc83`, text `#151619`, shadow #66666b 1px 1px 0px 0px inset, #f8f8f8 -1px -1px 0px 0px inset, marker none |
+| Pulse | `button` “Today” | bg `#f4dc83`, text `#151619`, shadow #66666b 1px 1px 0px 0px inset, #f8f8f8 -1px -1px 0px 0px inset, marker none |
+| Design System | `button` “Overview” | bg `#f4dc83`, text `#151619`, shadow #66666b 1px 1px 0px 0px inset, #f8f8f8 -1px -1px 0px 0px inset, marker none |
 
 ### Disabled controls
 
@@ -273,7 +277,7 @@ Interaction states below were probed with a real keyboard and pointer at 1440px 
 
 ## Colour variants (dark/light)
 
-Computed on `body` at 1440px: `color-scheme: normal`, background `#007e7e` (dark background) — Pulse · The Daily · Archive · Design System.
+Computed on `body` at 1440px: `color-scheme: normal`, background `#087d80` (dark background) — Pulse · The Daily · Archive · Design System.
 
 This style defines a **single colour scheme** (tokens above). No `prefers-color-scheme` switching is implemented in the specimens; do not add a dark/light variant without an explicit project decision. The publication shell around specimens stays monochrome and is not themed per style.
 
@@ -344,10 +348,10 @@ Subjective editorial assessments of these software interpretations (0–100), no
 | Structural rigidity | 85 |
 | Ornamentation | 20 |
 | Information density | 60 |
-| Physical materiality | 60 |
+| Physical materiality | 75 |
 | Visual expressiveness | 35 |
 | Geometric abstraction | 75 |
-| Chromatic richness | 5 |
+| Chromatic richness | 70 |
 
 ## Sources
 
