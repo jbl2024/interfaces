@@ -40,7 +40,7 @@ class JournalPublicationTests(unittest.TestCase):
         for entry in ENTRIES:
             self.assertEqual(src.count(f'href="{entry["url"]}"'), 1)
             if entry.get('thumbnail'):
-                self.assertIn(f'src="{entry["thumbnail"]}"', src)
+                self.assertRegex(src, rf'src="{re.escape(entry["thumbnail"])}" alt="[^"]+"')
         self.assertEqual(src.count('class="journal-entry"'), len(ENTRIES))
         if len(ENTRIES) <= 12:
             self.assertNotIn('journal-pagination', src)

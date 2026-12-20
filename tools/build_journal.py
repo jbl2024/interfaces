@@ -155,7 +155,8 @@ def index_entry(entry, eager):
     if entry.get('thumbnail'):
         width, height = entry['dimensions']
         loading = 'eager' if eager else 'lazy'
-        image = (f'<img src="{entry["thumbnail"]}" alt="" width="{width}" '
+        image = (f'<img src="{entry["thumbnail"]}" alt="{escape(entry["heroAlt"], quote=True)}" '
+                 f'width="{width}" '
                  f'height="{height}" loading="{loading}">')
     return f'''<article class="journal-entry">
   <a href="{entry['url']}" aria-labelledby="essay-{entry['slug']}">
@@ -276,7 +277,8 @@ def generate(root, template, *, feed_bodies=None):
         if item['alias_url']:
             outputs[item['alias_url']] = item['alias']
         entries.append(item['entry'])
-    index_entries = [dict(item['entry'], dimensions=item['dimensions']) for item in pages]
+    index_entries = [dict(item['entry'], dimensions=item['dimensions'],
+                          heroAlt=item['props'].get('heroAlt')) for item in pages]
     outputs.update(index_pages((root / 'journal.html').read_text(), index_entries))
     home = root / 'index.html'
     src = home.read_text()
