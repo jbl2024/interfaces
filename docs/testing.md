@@ -245,21 +245,21 @@ Implemented the review's P0 tier plus its §12 AGENTS.md rules:
 - Archive now has a patterned query spine, staggered trays and a blue inspection stand; Design System and standalone components share task-specific object renderers.
 - Local Chrome checks passed in direct-file mode and HTTP under `/nested/`: archive query, empty result, category, sort, save, inspect/close, reset, all twelve component interactions, keyboard Enter/Space/ArrowRight/Escape, focus return and bidirectional Archive comparison with Corporate Memphis. All twelve standalone component routes fit at 390px.
 - Archive and Design System have one H1 and no horizontal overflow at 390/768/1440px. Narrow/wide screenshots reviewed and static previews refreshed. axe reports zero violations in their checked desktop initial states in both hosting modes; this is not an accessibility compliance claim.
-- Seven repository tests, JS syntax and whitespace checks passed. Evidence: `memphis-objects-verification-2026-12-08.json`. Cross-browser and screen-reader testing remain unverified.
+- Seven repository tests, JS syntax and whitespace checks passed. Cross-browser and screen-reader testing remain unverified.
 
 ### Isotype supplied statistical plate (8 December 2026)
 
 - Adapted the supplied printed plate and original silhouettes across Pulse, Daily, Archive, Design System and standalone components. Pulse retains both canonical twelve-reading arrays; pictorial groups and exact values were checked against raw fixtures. Archive and story tallies reflect filtered results. Progress shows a live ten-position pictorial scale alongside the native control and exact value.
 - Local Chrome checks passed in direct-file mode and HTTP under `/nested/`: Pulse units, range, notice and reset; Archive search, empty result, category, sort, save, inspect/close and reset; all twelve component interactions and reset; keyboard Enter/Space/ArrowRight/Escape and focus return; bidirectional Pulse comparison with Swiss and Archive comparison with Corporate Memphis.
 - All four apps have one H1 and no horizontal overflow at 390/768/1440px. All twelve standalone component routes fit at 390px. Narrow/wide screenshots reviewed and four previews refreshed. axe reports zero violations for all four initial desktop application states in both hosting modes; no compliance claim is made. Seven repository tests, JS syntax and whitespace checks passed.
-- Evidence: `isotype-objects-verification-2026-12-08.json`. Cross-browser and screen-reader testing remain unverified.
+- Cross-browser and screen-reader testing remain unverified.
 
 ### Corporate Dystopian supplied workstation (8 December 2026)
 
 - Adapted the supplied ivory housing, navy recessed display, original department seal and tactile operator deck across Pulse, Daily, Archive, Design System and standalone components. The twelve-reading chart and exact matrix retain both canonical energy samples; the supplied seven-day series was not substituted.
 - Local Chrome checks passed in direct-file mode and HTTP under `/nested/`: Pulse units, range, notice and reset; Archive search, empty result, category, sort, save, inspect/close and reset; all twelve component interactions and reset; keyboard Enter/Space/ArrowRight/Escape and focus return. Pulse comparisons with Swiss and Archive comparisons with Corporate Memphis passed in both directions. The showroom iframe height remained stable during the measured idle interval.
 - All four apps have one H1 and no horizontal overflow at 390/768/1440px. All twelve standalone component routes fit at 390px. Narrow/wide screenshots reviewed and four previews refreshed. axe reports zero violations for all four initial desktop application states in both hosting modes; no compliance claim is made. Seven repository tests, JS syntax, local reference and whitespace checks passed.
-- Evidence: `corporate-dystopian-objects-verification-2026-12-08.json`. Cross-browser and screen-reader testing remain unverified.
+- Cross-browser and screen-reader testing remain unverified.
 
 ### UX implementation guide (8 December 2026, docs/interfaces-ux-implementation-guide.md)
 
