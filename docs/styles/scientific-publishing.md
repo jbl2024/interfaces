@@ -5,13 +5,13 @@
 **Specimens:** `showroom/pulse-scientific-publishing.html` · `showroom/daily-scientific-publishing.html` · `showroom/archive-scientific-publishing.html` · `showroom/system-scientific-publishing.html` (all twelve component categories on one page) · `showroom/component-scientific-publishing.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.scientific-publishing`; canonical composition profile `laboratory` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py scientific-publishing`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py scientific-publishing`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-Structured figures, captions, units, observations and research-oriented typography.
+Why a higher electricity reading makes a shorter bar.
 
-A contemporary software interpretation. Separate observations from interpretation. Labelled figures, units and a narrow annotation rail create an evidence-oriented page.
+The blue bar gets shorter. The reading goes up. Switch from Today to Week on Pulse and watch the top number on the vertical axis.
 
 ## Design tokens
 
@@ -298,33 +298,36 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-Separate observations from interpretation. The fixture is a demonstration, not experimental evidence or a scientific finding.
+Read the vertical scale and both horizontal endpoints after each change of period. Distinguish the sum for the sample from an individual bar.
 
 ## Visual grammar
 
-Labelled figures, units and a narrow annotation rail create an evidence-oriented page.
+Fine rules enclose the plot with its unit and separate it from the observations to the right. Blue picks out the peak among grey bars.
 
 ## Interaction
 
-The fixture is a demonstration, not experimental evidence or a scientific finding. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Choose Week and compare the sixth bar with the tenth in Today. The upper limit rises from 0.6 to 1.0 kWh per interval.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Label figures and distinguish supplied observations from interpretation. | Turn a fictional fixture into a scientific conclusion. |
-| The fixture is a demonstration, not experimental evidence or a scientific finding. | Override native reading or focus behaviour for a decorative effect. |
-| Keep supplied fixtures and the complete task contract. | Present this software translation as a historical reconstruction or an emulation. |
+| Put the unit inside the chart boundary. | Let a cropped chart lose its units. |
+| Give the duration of a sampling interval. | Read energy per interval as power. |
+| Keep figure references stable as values change. | Refer to a study by its current percentage. |
 
 ## Application translations
 
-Pulse treats energy as a labelled figure with observations beside it. Archive uses a collection register and inspection column. The Daily separates edition context from the reading column.
+- **Pulse** — The peak changes from interval ten to interval six and the vertical scale changes with it.
+- **The Daily** — The author’s name appears in the small line above each headline.
+- **Archive** — Author and year appear together below the title and again in the inspector.
+- **Design System** — The index points to 09 Progress whatever value the slider shows.
 
 The Design System page (`showroom/system-scientific-publishing.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-Precision of presentation must not imply precision or validity of the underlying sample.
+The Week view does not specify the interval duration. A peak in kWh per interval cannot establish the average power over that interval on its own.
 
 ## Implementation acceptance
 
@@ -333,7 +336,7 @@ Precision of presentation must not imply precision or validity of the underlying
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
-- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -351,7 +354,9 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
-- [Royal Society — 350 Years of Publishing at the Royal Society, 1665–2015 (PDF)](https://royalsociety.org/-/media/journals/publishing/publishing-350-exhibition-catalogue.pdf)
-- [Wikipedia — Scientific literature (reference context)](https://en.wikipedia.org/wiki/Scientific_literature)
+- [Royal Society, Images from the archive, interview with Louisiane Ferlier](https://royalsociety.org/blog/2017/02/images-from-the-archive)
+- [PLOS One, Figures, captions and in-text citations](https://journals.plos.org/plosone/s/figures)
+- [Office for National Statistics, Axes and gridlines](https://service-manual.ons.gov.uk/data-visualisation/guidance/axes-and-gridlines)
+- [Royal Society, Philosophical Transactions, 350 Years of Publishing at the Royal Society, 1665–2015 (PDF)](https://royalsociety.org/-/media/journals/publishing/publishing-350-exhibition-catalogue.pdf)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

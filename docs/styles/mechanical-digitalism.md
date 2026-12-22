@@ -5,13 +5,13 @@
 **Specimens:** `showroom/pulse-mechanical-digitalism.html` · `showroom/daily-mechanical-digitalism.html` · `showroom/archive-mechanical-digitalism.html` · `showroom/system-mechanical-digitalism.html` (all twelve component categories on one page) · `showroom/component-mechanical-digitalism.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.mechanical-digitalism`; canonical composition profile `workstation` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py mechanical-digitalism`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py mechanical-digitalism`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-Original study applying instrument-like controls and readouts to digital tasks.
+A slider and a gauge share a scale on a cream instrument panel.
 
-An original Interfaces study. Software as a precision instrument. A machined dark enclosure separates labelled key banks from cream measurement wells.
+To enter 149 on a Curta calculator, start with the 9. Pull the first knob all the way down, set the next two to 4 and 1, then read the number back from left to right. There is still time to catch a mistake. You haven’t turned the handle yet.
 
 ## Design tokens
 
@@ -298,33 +298,36 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-Software as a precision instrument. Never draw a knob that suggests dragging when no such action exists.
+Keep the setting and its effect within one glance. Try changing the value by the smallest possible amount.
 
 ## Visual grammar
 
-A machined dark enclosure separates labelled key banks from cream measurement wells.
+Inset cream surfaces carry the readings. The slider has a round thumb, the indicator below it a square end.
 
 ## Interaction
 
-Never draw a knob that suggests dragging when no such action exists. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Move the Completion slider with the right arrow. The indicator and the percentage should both follow without a separate confirmation.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Make the division between keys and measurements unambiguous. | Add mechanical controls whose apparent actions are unavailable. |
-| Never draw a knob that suggests dragging when no such action exists. | Override native reading or focus behaviour for a decorative effect. |
-| Keep supplied fixtures and the complete task contract. | Present this software translation as a historical reconstruction or an emulation. |
+| Give the slider a visible grip. | Put a handle on a read-only gauge. |
+| Print the exact value below the scale. | Expect a one-point change to show up clearly on a short track. |
+| Check the faintest bar against the panel. | Judge the chart by the contrast of its peak alone. |
 
 ## Application translations
 
-Pulse separates an instrument readout from a measurement and status bank. Archive places query keys beside a recessed results well. The Daily separates selection controls from its reading display.
+- **Pulse** — The amber key below the temperature follows the selected unit.
+- **The Daily** — A dark column of controls faces a cream sheet of headlines.
+- **Archive** — Bevelled titles open a second window on the same panel.
+- **Design System** — In 09 Progress the upper track sets the value shown on the lower one.
 
 The Design System page (`showroom/system-mechanical-digitalism.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-A precision-machine appearance must not imply capabilities beyond the shared fixtures.
+The pale bars on Pulse almost disappear against the cream background. The amber peak alone gives a poor account of a day’s consumption.
 
 ## Implementation acceptance
 
@@ -333,7 +336,7 @@ A precision-machine appearance must not imply capabilities beyond the shared fix
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
-- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -351,8 +354,9 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
-- [Science Museum Group — Curta Type 2 cylindrical calculator, 1959](https://collection.sciencemuseumgroup.org.uk/objects/co8406386/curta-type-2-cylindrical-calculator)
-- [Computer History Museum — Curta Calculator](https://www.computerhistory.org/revolution/calculators/1/49/206)
-- [Wikipedia — Control panel (engineering) (reference context)](https://en.wikipedia.org/wiki/Control_panel_(engineering))
+- [Your CURTA Calculator, §5, “The setting knobs”, p. 7 (PDF)](https://vcalc.net/Documents/Your-CURTA-Calculator.pdf)
+- [Science Museum Group, Curta Type 2 cylindrical calculator, 1959](https://collection.sciencemuseumgroup.org.uk/objects/co8406386/curta-type-2-cylindrical-calculator)
+- [Computer History Museum, Curta Calculator](https://www.computerhistory.org/revolution/calculators/1/49/206)
+- [MDN, HTML range input, step](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/range)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

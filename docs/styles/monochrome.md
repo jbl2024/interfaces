@@ -5,13 +5,13 @@
 **Specimens:** `showroom/pulse-monochrome.html` · `showroom/daily-monochrome.html` · `showroom/archive-monochrome.html` · `showroom/system-monochrome.html` (all twelve component categories on one page) · `showroom/component-monochrome.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.monochrome`; canonical composition profile `register` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py monochrome`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py monochrome`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-Hierarchy established through type, contrast and spacing rather than hue.
+Two dark rectangles mark a book’s identity and its saved state.
 
-A contemporary software interpretation. Hierarchy must survive without colour. Black rules, white space and strong typographic contrast separate categories and states.
+Save The domestic machine in Archive. You now have a dark rectangle at each end of the entry. Only one of them tells you anything has changed.
 
 ## Design tokens
 
@@ -298,33 +298,36 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-Hierarchy must survive without colour. Use explicit words and shapes for status rather than greys alone.
+Compare the saved and unsaved rows from a distance, then read the button at normal size. The fill and the label do different jobs.
 
 ## Visual grammar
 
-Black rules, white space and strong typographic contrast separate categories and states.
+Keep the small letter tab fixed above the title. Give the button at the far edge enough room for both the past tense and the tick.
 
 ## Interaction
 
-Use explicit words and shapes for status rather than greys alone. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Save a book without opening it. Then open the underlined title and check that the saved mark is still visible.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Use weight, shape and explicit words to distinguish state. | Use subtle grey differences as the only state signal. |
-| Use explicit words and shapes for status rather than greys alone. | Override native reading or focus behaviour for a decorative effect. |
-| Keep supplied fixtures and the complete task contract. | Present this software translation as a historical reconstruction or an emulation. |
+| Pair the change of fill with a word or mark. | Leave the reader to interpret a grey patch. |
+| Keep the Save buttons aligned. | Hide a change of state inside a long summary. |
+| Print the status beside the symbol. | Assume a diamond means a delay to every reader. |
 
 ## Application translations
 
-Pulse separates a status register from two reading columns. Archive maintains a list beside a selected record slip. The Daily separates edition information from story text.
+- **Pulse** — A white diamond picks out the transit delay on a black field.
+- **The Daily** — The save button shares its left edge with the headline and summary.
+- **Archive** — The letter tab stays black when Save turns charcoal and gains a tick.
+- **Design System** — A square and a diamond accompany Operational and Delayed.
 
 The Design System page (`showroom/system-monochrome.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-Monochrome is not automatically high contrast; intermediate tones still need review.
+Shapes need a key or a word. Text and background contrast still require measurement in a black and white design.
 
 ## Implementation acceptance
 
@@ -333,7 +336,7 @@ Monochrome is not automatically high contrast; intermediate tones still need rev
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
-- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -351,7 +354,8 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
-- [W3C Web Accessibility Initiative — Understanding Use of Color](https://www.w3.org/WAI/WCAG22/Understanding/use-of-color)
-- [Wikipedia — Information design (reference context)](https://en.wikipedia.org/wiki/Information_design)
+- [Merl K. Miller and Mary A. Myers, Presenting the Macintosh, 1984, pp. 43–44, fig. 3.25 (PDF)](https://vintageapple.org/macbooks/pdf/Presenting_the_Macintosh_1984.pdf)
+- [W3C, Understanding WCAG 2.2, Use of Color](https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html)
+- [W3C, Understanding WCAG 2.2, Contrast (Minimum)](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

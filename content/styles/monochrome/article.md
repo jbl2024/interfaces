@@ -1,32 +1,32 @@
-A contemporary software interpretation. Hierarchy must survive without colour. Black rules, white space and strong typographic contrast separate categories and states.
+Save **The domestic machine** in [Archive](../showroom/archive-monochrome.html). You now have a dark rectangle at each end of the entry. Only one of them tells you anything has changed.
 
 ## Origins & context {#origins-context-1}
 
-The W3C’s [guidance on the use of colour](https://www.w3.org/WAI/WCAG22/Understanding/use-of-color) asks whether a reader can recover the same information through another visual cue. Removing hue altogether makes that question unusually easy to ask. What changes on the page when a record joins a saved collection?
+In their 1984 book [Presenting the Macintosh](https://vintageapple.org/macbooks/pdf/Presenting_the_Macintosh_1984.pdf#page=50), Merl K. Miller and Mary A. Myers pause over a tick in the View menu. It sits beside “by Icon”. Even with the menu open over the window, you can tell how the files underneath are being shown.
 
-Our monochrome study uses the weight of a rule, the space around a group and the wording of a control to do different jobs. A dark headline establishes rank. A saved state needs its own indication because the headline is just as important before the record is saved.
+That tick has a useful property for a designer working in black and white. It takes up very little space and leaves the lettering of the command alone.
 
 ## Philosophy {#philosophy-2}
 
-Hierarchy must survive without colour. Use explicit words and shapes for status rather than greys alone.
+Imagine printing two copies of the catalogue, one before you saved the book and one afterwards. How far down the page would you have to read to spot the difference? A column of dark marks is quick to scan. To find out what one means, you have to get closer.
 
 ## Visual grammar {#visual-grammar-3}
 
-Black rules, white space and strong typographic contrast separate categories and states.
+On the left, a white B sits in a small black tab. Every title has a letter in the same position. On the right, a tall white button with a fine black outline occupies most of the height of the entry.
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Use explicit words and shapes for status rather than greys alone.
+Compare **The domestic machine** with **Reading the archive** just above it. Both titles keep the same heavy type, underline and thin frame. Over on the right, one button now reads **Saved** in white on charcoal. There is just room for a tick after the d. To open the record you still have to press the title.
+
+In [The Daily](../showroom/daily-monochrome.html) the save button sits below the summary. The next button lines up with it, but so do the byline, the headline and the first word of every summary. Try scanning down that margin for a tick.
 
 ## Digital translation {#digital-translation-5}
 
-[Pulse](../showroom/pulse-monochrome.html) separates a status register from two reading columns. [Archive](../showroom/archive-monochrome.html) maintains a list beside a selected record slip. [The Daily](../showroom/daily-monochrome.html) separates edition information from story text.
-
-The [Design System](../showroom/system-monochrome.html) badges put the distinction between Draft and Published to a simple test. Which cue reaches you first, the outline or the word?
+[Pulse](../showroom/pulse-monochrome.html) gives the whole systems report a black ground. A white diamond beside Transit picks one line out of the three. Look again at **10 Status indicators** in the [Design System](../showroom/system-monochrome.html). On white paper the diamond has a dark outline. A solid square accompanies Operational.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
-Monochrome is not automatically high contrast; intermediate tones still need review.
+Without the words, which shape would you take to mean a delay? The W3C’s guidance on [use of colour](https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html) gives examples of carrying information in shape or text. Whether you can read the words against their ground is a [separate contrast question](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html). A monochrome palette leaves both decisions to the designer.
 
 ## Do & do not {#practice-guidance}
 
@@ -39,7 +39,8 @@ Monochrome is not automatically high contrast; intermediate tones still need rev
 
 ## References & further reading {#references-amp-further-reading-10}
 
-- [W3C Web Accessibility Initiative — Understanding Use of Color](https://www.w3.org/WAI/WCAG22/Understanding/use-of-color)
-- [Wikipedia — Information design (reference context)](https://en.wikipedia.org/wiki/Information_design)
+- [Merl K. Miller and Mary A. Myers, Presenting the Macintosh, 1984, pp. 43–44, fig. 3.25 (PDF)](https://vintageapple.org/macbooks/pdf/Presenting_the_Macintosh_1984.pdf)
+- [W3C, Understanding WCAG 2.2, Use of Color](https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html)
+- [W3C, Understanding WCAG 2.2, Contrast (Minimum)](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html)
 
-<p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>
+<p class="note">The Macintosh menu is a historical example. The catalogue and status symbols are contemporary studies. The WCAG links explain the two criteria discussed here.</p>

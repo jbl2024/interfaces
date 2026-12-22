@@ -1,13 +1,13 @@
 {
   "id": "monochrome",
-  "cardDescription": "Type, spacing and contrast establish hierarchy.",
+  "cardDescription": "White letters on black tabs and a tick on a charcoal button.",
   "name": "Monochrome UI",
   "pageTitle": "Monochrome UI Design — Contrast, Spacing and Type",
   "family": "Digital-native",
   "kind": "Contemporary aesthetic",
   "era": "Single-colour display systems",
   "date": null,
-  "tag": "Hierarchy established through type, contrast and spacing rather than hue",
+  "tag": "Two dark rectangles mark a book’s identity and its saved state",
   "colors": [
     "#f5f5ee",
     "#171717",
@@ -35,19 +35,25 @@
   },
   "guidance": [
     [
-      "Use weight, shape and explicit words to distinguish state.",
-      "Use subtle grey differences as the only state signal."
+      "Pair the change of fill with a word or mark.",
+      "Leave the reader to interpret a grey patch."
     ],
     [
-      "Use explicit words and shapes for status rather than greys alone.",
-      "Override native reading or focus behaviour for a decorative effect."
+      "Keep the Save buttons aligned.",
+      "Hide a change of state inside a long summary."
     ],
     [
-      "Distinguish documented history from this site’s contemporary interpretation.",
-      "Present this software translation as a historical reconstruction or an emulation."
+      "Print the status beside the symbol.",
+      "Assume a diamond means a delay to every reader."
     ]
   ],
   "published": "2026-12-08",
-  "revision": "2026-12-14",
-  "aliases": "grayscale black white no hue"
+  "revision": "2026-12-22",
+  "aliases": "grayscale black white no hue",
+  "searchDescriptions": {
+    "pulse": "A white diamond picks out the transit delay on a black field.",
+    "daily": "The save button shares its left edge with the headline and summary.",
+    "archive": "The letter tab stays black when Save turns charcoal and gains a tick.",
+    "system": "A square and a diamond accompany Operational and Delayed."
+  }
 }

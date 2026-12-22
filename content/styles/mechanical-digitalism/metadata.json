@@ -1,13 +1,13 @@
 {
   "id": "mechanical-digitalism",
-  "cardDescription": "Instrument-like controls and mechanical readouts.",
+  "cardDescription": "Bevelled keys, amber settings and paired scales.",
   "name": "Mechanical Digitalism",
   "pageTitle": "Mechanical Digitalism — Instrument Controls on Screen",
   "family": "Original Studies",
   "kind": "Original study",
   "era": "Original Interfaces study",
   "date": null,
-  "tag": "Original study applying instrument-like controls and readouts to digital tasks",
+  "tag": "A slider and a gauge share a scale on a cream instrument panel",
   "colors": [
     "#3b4240",
     "#efe4c5",
@@ -35,19 +35,25 @@
   },
   "guidance": [
     [
-      "Make the division between keys and measurements unambiguous.",
-      "Add mechanical controls whose apparent actions are unavailable."
+      "Give the slider a visible grip.",
+      "Put a handle on a read-only gauge."
     ],
     [
-      "Never draw a knob that suggests dragging when no such action exists.",
-      "Override native reading or focus behaviour for a decorative effect."
+      "Print the exact value below the scale.",
+      "Expect a one-point change to show up clearly on a short track."
     ],
     [
-      "Distinguish documented history from this site’s contemporary interpretation.",
-      "Present this software translation as a historical reconstruction or an emulation."
+      "Check the faintest bar against the panel.",
+      "Judge the chart by the contrast of its peak alone."
     ]
   ],
   "published": "2026-12-08",
-  "revision": "2026-12-14",
-  "aliases": "mechanical machine precision repeatable operations"
+  "revision": "2026-12-22",
+  "aliases": "mechanical machine precision repeatable operations",
+  "searchDescriptions": {
+    "pulse": "The amber key below the temperature follows the selected unit.",
+    "daily": "A dark column of controls faces a cream sheet of headlines.",
+    "archive": "Bevelled titles open a second window on the same panel.",
+    "system": "In 09 Progress the upper track sets the value shown on the lower one."
+  }
 }

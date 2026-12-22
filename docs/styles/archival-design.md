@@ -5,13 +5,13 @@
 **Specimens:** `showroom/pulse-archival-design.html` · `showroom/daily-archival-design.html` · `showroom/archive-archival-design.html` · `showroom/system-archival-design.html` (all twelve component categories on one page) · `showroom/component-archival-design.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.archival-design`; canonical composition profile `register` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py archival-design`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py archival-design`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-Catalogue records, index numbers, provenance and documentary annotations.
+What a catalogue slip repeats when it leaves the list.
 
-A contemporary software interpretation. Keep the record and its context together. Accession-like fixture identifiers, cream slips and a separate inspection column reveal context.
+Orville Wright gave the four flights of 17 December 1903 about six pages of his pocket diary. In the Library of Congress inventory the whole year gets one line.
 
 ## Design tokens
 
@@ -298,33 +298,36 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-Keep the record and its context together. Do not invent provenance, acquisition dates or institutional stamps.
+Read the inspector in isolation. Keep enough of the original entry to identify the work when the list is out of sight.
 
 ## Visual grammar
 
-Accession-like fixture identifiers, cream slips and a separate inspection column reveal context.
+Use the boxed letter, serif title and smaller line of particulars in that order. The inspector enlarges the particulars and adds a description.
 
 ## Interaction
 
-Do not invent provenance, acquisition dates or institutional stamps. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Open An atlas of signs. Check the letter, title, author and year against the original slip, then close the record without disturbing the list.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Keep supplied identifiers and metadata beside the selected record. | Invent acquisition dates, provenance chains or official stamps. |
-| Do not invent provenance, acquisition dates or institutional stamps. | Override native reading or focus behaviour for a decorative effect. |
-| Keep supplied fixtures and the complete task contract. | Present this software translation as a historical reconstruction or an emulation. |
+| Repeat the author and date in the inspector. | Assume the first slip is still in view. |
+| Label the count of filtered results. | Change the size of the edition when filtering stories. |
+| Use the same letter on both slips. | Invent a shelf location for a fictional item. |
 
 ## Application translations
 
-Pulse separates a status register from two reading columns. Archive maintains a list beside a selected record slip. The Daily separates edition information from story text.
+- **Pulse** — The transit entry remains in the register when the longer notice closes.
+- **The Daily** — The edition note accounts for all four stories even when only one matches.
+- **Archive** — A framed F identifies An atlas of signs on the list. The inspector repeats the letter alongside the record label.
+- **Design System** — A line of text below the checkbox confirms the notification setting.
 
 The Design System page (`showroom/system-archival-design.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-Paper styling can imply authority; the fictional nature of the collection must remain visible.
+On a narrow screen all six slips precede the inspector. The letter alone means little to a reader arriving at the description.
 
 ## Implementation acceptance
 
@@ -333,7 +336,7 @@ Paper styling can imply authority; the fictional nature of the collection must r
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
-- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -351,7 +354,8 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
-- [Library of Congress — Navigating Finding Aids](https://guides.loc.gov/finding-aids/navigating)
-- [Wikipedia — Archival science (reference context)](https://en.wikipedia.org/wiki/Archival_science)
+- [Library of Congress, Wright Papers, First Flight](https://www.loc.gov/collections/wilbur-and-orville-wright-papers/articles-and-essays/collection-highlights/first-flight/)
+- [Library of Congress, Wilbur and Orville Wright, A Register of Their Papers, 2002, Container List, Box 1 (PDF)](https://tile.loc.gov/storage-services/service/mss/eadxmlmss/eadpdfmss/uploaded_pdf/ead_pdf_batch_05_december_2005/1998/ms998012.pdf)
+- [Library of Congress, Navigating Finding Aids](https://guides.loc.gov/finding-aids/navigating)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

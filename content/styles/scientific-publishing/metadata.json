@@ -1,13 +1,13 @@
 {
   "id": "scientific-publishing",
-  "cardDescription": "Structured figures, captions and explicit measurement units.",
+  "cardDescription": "Numbered figures, labelled axes and a chart that changes scale.",
   "name": "Scientific Publishing",
   "pageTitle": "Scientific Publishing on Screen — Figures, Units and Captions",
   "family": "Publishing",
   "kind": "Design tradition",
   "era": "1665 · Philosophical Transactions",
   "date": 1665,
-  "tag": "Structured figures, captions, units, observations and research-oriented typography",
+  "tag": "Why a higher electricity reading makes a shorter bar",
   "colors": [
     "#f8f9f2",
     "#243542",
@@ -35,19 +35,25 @@
   },
   "guidance": [
     [
-      "Label figures and distinguish supplied observations from interpretation.",
-      "Turn a fictional fixture into a scientific conclusion."
+      "Put the unit inside the chart boundary.",
+      "Let a cropped chart lose its units."
     ],
     [
-      "The fixture is a demonstration, not experimental evidence or a scientific finding.",
-      "Override native reading or focus behaviour for a decorative effect."
+      "Give the duration of a sampling interval.",
+      "Read energy per interval as power."
     ],
     [
-      "Distinguish documented history from this site’s contemporary interpretation.",
-      "Present this software translation as a historical reconstruction or an emulation."
+      "Keep figure references stable as values change.",
+      "Refer to a study by its current percentage."
     ]
   ],
   "published": "2026-12-08",
-  "revision": "2026-12-14",
-  "aliases": "paper figure chart axes units journal"
+  "revision": "2026-12-22",
+  "aliases": "paper figure chart axes units journal",
+  "searchDescriptions": {
+    "pulse": "The peak changes from interval ten to interval six and the vertical scale changes with it.",
+    "daily": "The author’s name appears in the small line above each headline.",
+    "archive": "Author and year appear together below the title and again in the inspector.",
+    "system": "The index points to 09 Progress whatever value the slider shows."
+  }
 }

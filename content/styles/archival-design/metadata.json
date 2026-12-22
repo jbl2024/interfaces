@@ -1,13 +1,13 @@
 {
   "id": "archival-design",
-  "cardDescription": "Catalogue records, index numbers and documentary annotations.",
+  "cardDescription": "Boxed letters and a second copy of the title on a reading slip.",
   "name": "Archival Design",
   "pageTitle": "Archival Design — Catalogue Layouts and Document Indexes",
   "family": "Publishing",
   "kind": "Design tradition",
   "era": "Finding aids and catalogue records",
   "date": null,
-  "tag": "Catalogue records, index numbers, provenance and documentary annotations",
+  "tag": "What a catalogue slip repeats when it leaves the list",
   "colors": [
     "#e3d8bf",
     "#3a3025",
@@ -35,19 +35,25 @@
   },
   "guidance": [
     [
-      "Keep supplied identifiers and metadata beside the selected record.",
-      "Invent acquisition dates, provenance chains or official stamps."
+      "Repeat the author and date in the inspector.",
+      "Assume the first slip is still in view."
     ],
     [
-      "Do not invent provenance, acquisition dates or institutional stamps.",
-      "Override native reading or focus behaviour for a decorative effect."
+      "Label the count of filtered results.",
+      "Change the size of the edition when filtering stories."
     ],
     [
-      "Distinguish documented history from this site’s contemporary interpretation.",
-      "Present this software translation as a historical reconstruction or an emulation."
+      "Use the same letter on both slips.",
+      "Invent a shelf location for a fictional item."
     ]
   ],
   "published": "2026-12-08",
-  "revision": "2026-12-14",
-  "aliases": "catalogue accession archives records paper"
+  "revision": "2026-12-22",
+  "aliases": "catalogue accession archives records paper",
+  "searchDescriptions": {
+    "pulse": "The transit entry remains in the register when the longer notice closes.",
+    "daily": "The edition note accounts for all four stories even when only one matches.",
+    "archive": "A framed F identifies An atlas of signs on the list. The inspector repeats the letter alongside the record label.",
+    "system": "A line of text below the checkbox confirms the notification setting."
+  }
 }

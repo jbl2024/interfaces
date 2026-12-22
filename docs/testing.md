@@ -844,3 +844,11 @@ Direct HTTP requests returned 200 for 76 source URLs. Eleven returned 403 to the
 The Henry Ford’s Pretzel clock entry gives different dates in its summary and object fields. The article retains the maker and design attribution and omits the disputed year. The Vienna chart counts children without specifying repeat attendance. The Yamauchi site describes a possible future for the family. The Bento example comes from a promotional video for the Mac.
 
 Chrome checks at 390 and 1440px covered all 195 local links in the article columns, contents anchors and keyboard navigation without JavaScript. Repeated the specimen exercises with scripting enabled. All 43 comparison links synchronised a change at 1440px. All 88 unit tests passed.
+
+### Mechanical Digitalism, Archival Design, Archival Computing, Monochrome UI and Scientific Publishing — 22 December 2026
+
+Matched the 17 inline sources to the bibliographies and guides. Checked the Curta exercise on printed page 7, Box 1 in the Wright register, figure 3.25 and the accompanying text in Presenting the Macintosh, the Royal Society account of issue 5 and the linked sections of the web guides. Thirteen direct requests returned 200. The Science Museum Group record, the Library of Congress First Flight essay and both Royal Society sources returned 403 to the automated client. The cited material was readable through web search.
+
+In Chrome at 390 and 1440px, checked the five articles without JavaScript, the contents anchors, 45 local links, keyboard focus and horizontal fit. With scripting enabled, inspected screenshots of the 20 specimens at both widths and tested controls and resets. All ten comparison links synchronised a change at 1440px. All 88 unit tests and the five-style inline smoke run passed.
+
+The progress slider advanced from 45% to 46%. The inspector for F followed the list on a phone. Sorting by year cleared the inspector and moved saved record A to the last row. Saving B changed the button without opening the record. In the electricity chart the peak rose from 0.52 to 0.76 kWh while the bar grew shorter. Week gives no interval duration. On the Mechanical Digitalism panel the non-peak bars remain difficult to distinguish from the background.

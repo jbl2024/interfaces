@@ -5,13 +5,13 @@
 **Specimens:** `showroom/pulse-archival-computing.html` · `showroom/daily-archival-computing.html` · `showroom/archive-archival-computing.html` · `showroom/system-archival-computing.html` (all twelve component categories on one page) · `showroom/component-archival-computing.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.archival-computing`; canonical composition profile `register` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py archival-computing`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py archival-computing`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-Original study organised around records, metadata and their contextual relationships.
+A saved record moves from first to last when the catalogue changes order.
 
-An original Interfaces study. Information carries its context into the interface. A fixture identifier column connects a persistent list to an adjacent reading slip.
+On 16 January 1894 a Pension Office clerk finished sorting a widow’s pension file, fastened the papers together and left a note for the next person. The clerk hoped to spare a colleague the “annoyance and drudgery” of doing the job again.
 
 ## Design tokens
 
@@ -298,33 +298,36 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-Information carries its context into the interface. Represent only supplied metadata, never invented provenance links.
+Use a change of order to test which labels belong to a work and which describe its place in a particular list.
 
 ## Visual grammar
 
-A fixture identifier column connects a persistent list to an adjacent reading slip.
+The thick edge on each record aligns the letters above the underlined titles. A finer rule divides the list from the inspector.
 
 ## Interaction
 
-Represent only supplied metadata, never invented provenance links. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Save A, sort by year and check the last row. The inspector clears. Show saved brings the book back to the top.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Keep the selected item and its supplied context together. | Invent provenance relations to make the archive look richer. |
-| Represent only supplied metadata, never invented provenance links. | Override native reading or focus behaviour for a decorative effect. |
-| Keep supplied fixtures and the complete task contract. | Present this software translation as a historical reconstruction or an emulation. |
+| Attach the saved mark to the record. | Store a row number in the reading list. |
+| State which order the table is in. | Expect the arrow for the next sort to explain the present one. |
+| Distinguish a story’s position from its title. | Cite a filtered result by its position alone. |
 
 ## Application translations
 
-Pulse separates a status register from two reading columns. Archive maintains a list beside a selected record slip. The Daily separates edition information from story text.
+- **Pulse** — Systems heads the page with the section number 03.
+- **The Daily** — The home computer story changes from 03 to 01 in the Technology selection.
+- **Archive** — A language of grids keeps the letter A when a sort by year puts it last.
+- **Design System** — In 06 Data table a sentence reports the current order below the sort button.
 
 The Design System page (`showroom/system-archival-computing.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-Sparse metadata should remain sparse rather than being embellished into false authority.
+The saved list retains the book but drops its neighbours. Neither sort documents how the collection was assembled.
 
 ## Implementation acceptance
 
@@ -333,7 +336,7 @@ Sparse metadata should remain sparse rather than being embellished into false au
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
-- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -351,7 +354,8 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
-- [Society of American Archivists — Dictionary of Archives Terminology, original order](https://dictionary.archivists.org/entry/original-order.html)
-- [Wikipedia — Archival science (reference context)](https://en.wikipedia.org/wiki/Archival_science)
+- [US National Archives, Logical Order, A Pension Office Clerk’s Lament, Prologue, Summer 2013](https://www.archives.gov/publications/prologue/2013/summer/poh-logical-order)
+- [Society of American Archivists, Dictionary of Archives Terminology, “original order”](https://dictionary.archivists.org/entry/original-order.html)
+- [John F. Kennedy Presidential Library and Museum, Walter Sheridan Personal Papers, Series 1](https://jfk.blogs.archives.gov/2025/08/12/collection-opening-walter-sheridan-personal-papers/)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

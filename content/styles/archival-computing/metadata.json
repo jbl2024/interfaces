@@ -1,13 +1,13 @@
 {
   "id": "archival-computing",
-  "cardDescription": "Records and metadata organised in context.",
+  "cardDescription": "Lettered records keep their identity through a change of sort.",
   "name": "Archival Computing",
   "pageTitle": "Archival Computing — A Record-Based Interface",
   "family": "Original Studies",
   "kind": "Original study",
   "era": "Original Interfaces study",
   "date": null,
-  "tag": "Original study organised around records, metadata and their contextual relationships",
+  "tag": "A saved record moves from first to last when the catalogue changes order",
   "colors": [
     "#e9e2cd",
     "#373d32",
@@ -35,19 +35,25 @@
   },
   "guidance": [
     [
-      "Keep the selected item and its supplied context together.",
-      "Invent provenance relations to make the archive look richer."
+      "Attach the saved mark to the record.",
+      "Store a row number in the reading list."
     ],
     [
-      "Represent only supplied metadata, never invented provenance links.",
-      "Override native reading or focus behaviour for a decorative effect."
+      "State which order the table is in.",
+      "Expect the arrow for the next sort to explain the present one."
     ],
     [
-      "Distinguish documented history from this site’s contemporary interpretation.",
-      "Present this software translation as a historical reconstruction or an emulation."
+      "Distinguish a story’s position from its title.",
+      "Cite a filtered result by its position alone."
     ]
   ],
   "published": "2026-12-08",
-  "revision": "2026-12-14",
-  "aliases": "provenance metadata linked data relationships"
+  "revision": "2026-12-22",
+  "aliases": "provenance metadata linked data relationships",
+  "searchDescriptions": {
+    "pulse": "Systems heads the page with the section number 03.",
+    "daily": "The home computer story changes from 03 to 01 in the Technology selection.",
+    "archive": "A language of grids keeps the letter A when a sort by year puts it last.",
+    "system": "In 06 Data table a sentence reports the current order below the sort button."
+  }
 }
