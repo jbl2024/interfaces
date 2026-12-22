@@ -1,28 +1,36 @@
-An original Interfaces interpretation of French domestic télématique: a warm terminal housing, a character-led service screen and physical function keys. It connects 1970s technological optimism with later Minitel and videotex references, without claiming a documented historical movement.
+On the [cover of the 1983 brochure for *L’annuaire électronique*](https://minitel.cquest.org/musee/minitel/1983.04%20PlaquettePresentationAnnuaireElectronique.pdf#page=1), a Minitel shares a wooden counter with the telephone. Upturned cups with red stripes fill the shelf above. There’s barely room for the keyboard, which sticks out over the edge.
 
 ## Origins & context {#origins-context-1}
 
-Watch how a user moves between services in the [1985 Minitel demonstration](https://www.youtube.com/watch?v=7u-Q0kJqEVg) from the Forum des images. The keys have names, and the screen gives those names a purpose on each page. This study carries that service-oriented logic into the three fictional applications. Its mix of 1970s industrial optimism and later videotex references is deliberately speculative, not a reconstruction of a particular terminal or service.
+The [French postal and telephone service](https://minitel.cquest.org/musee/minitel/1983.04%20PlaquettePresentationAnnuaireElectronique.pdf#page=2) tested its electronic directory in Saint-Malo in 1980. Under the scheme, a telephone subscription covered the terminal just as it had covered the book.
+
+Florent Deloison coined the name [GiscardPunk](https://florentdeloison.fr/en/projets/giscardpunk/) in 2013. In his alternative history of France, Valéry Giscard d’Estaing wins the 1981 election and the country goes on refining the Minitel and the orange TGV. In [Deloison’s 1988](https://giscardpunk.florentdeloison.fr/#1988), France Télécom has a portable Minitel small enough to fit in a rucksack.
 
 ## Philosophy {#philosophy-2}
 
-The terminal is a shared information appliance. The screen should explain what service is available, how its contents are organised and how to return. Physical warmth belongs to the housing; information belongs to the character grid.
+Our imaginary successor to the Minitel, the TD–79, stays on the counter. You could already [look up train times on Minitel](https://www.computerhistory.org/timeline/networking-the-web/). Suppose you know the timetable by heart and all you want to check on your way out is whether the train is running late.
 
 ## Visual grammar {#visual-grammar-3}
 
-Use an ivory enclosure around a deep olive-black screen. Numbered contents, mosaic-like separators, enlarged terminal headings and inverse-video selection establish hierarchy. Keep a near-character-grid rhythm without forcing a fixed 40-column viewport that clips modern text.
+Stand back from [Pulse](../showroom/pulse-retro.html) until the lettering on the olive panel becomes hard to read. You can still pick out one orange lamp below two green ones. Once you know the bottom lamp belongs to the railway, you need only come closer to see how late the train is.
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Contents links jump to real service sections; Guide opens native instructions. Labelled keys change units, reporting period, filters and saved state, while Reset restores fixtures. Avoid fake dial-up states, service numbers, blinking cursors or nonfunctional replicas of Minitel keys.
+Press **Notice** and the sentence beneath the lamps disappears. The line beside the orange lamp still reads “15 min delay”.
+
+In **07 Notification** of the [Design System](../showroom/system-retro.html), the delay gets a single mention. Press **Dismiss** and the button that remains says **Restore notice**. A second reader would have to press it to find out which service was affected.
 
 ## Digital translation {#digital-translation-5}
 
-[Pulse](../showroom/pulse-retro.html) pairs an amber energy register with a separate seven-segment weather display and a working unit knob. [Archive](../showroom/archive-retro.html) pairs an amber record directory with olive query and inspection modules. [The Daily](../showroom/daily-retro.html) puts its bulletin on the amber display beside selection and saved-story information. [Design System](../showroom/system-retro.html) pairs twelve numbered working studies with a contents panel.
+The [Philips Minitel 1 manual](https://minitel.cquest.org/musee/minitel/documentation-utilisateurs/Minitel%201%20Philips.pdf#page=4) gives **Retour** two possible destinations, the previous item or the previous page. On the TD–79 the label depends on what went out of view.
+
+Open *A smaller kind of home computer* in [The Daily](../showroom/daily-retro.html). The story replaces the headlines, so the button at the foot of the article reads **Back to edition**.
+
+In [Archive](../showroom/archive-retro.html), select *The domestic machine*. Its description opens beside the directory. You can go straight on to *The screen as instrument* without touching **Close record**.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
-The appliance metaphor makes service boundaries and return paths explicit. A terminal face can lose readability when used too small, so the display uses generous text sizes and reflows on narrow screens. This is not a Minitel emulator or a pixel-accurate character ROM reproduction.
+On a phone the two titles are still neighbours in the directory. A search box, two menus and a button now stand between *The screen as instrument* and its description.
 
 ## Do & do not {#practice-guidance}
 
@@ -30,27 +38,25 @@ The appliance metaphor makes service boundaries and return paths explicit. A ter
 
 ## Typography & provenance {#typography-amp-provenance-9}
 
-The screen uses [VT323 by Peter Hull](https://github.com/google/fonts/tree/main/ofl/vt323), bundled locally under the SIL Open Font License 1.1. The face is based on DEC VT320 glyphs; it supplies a terminal character without claiming to reproduce a Minitel character ROM. The publication keeps its own typography.
+The [original graphic plate](../assets/retro.svg) uses [Peter Hull’s VT323](https://github.com/google/fonts/tree/main/ofl/vt323). Hull [drew the letters from the glyphs of a DEC VT320](https://raw.githubusercontent.com/google/fonts/main/ofl/vt323/DESCRIPTION.en_us.html), a terminal he used at college. The interactive registers use Courier New with a monospace fallback. Pulse draws the temperature digit by digit from seven segments.
 
-[Font provenance](../assets/fonts/vt323/README.md) · [Included licence](../assets/fonts/vt323/OFL.txt)
+[Font provenance](../assets/fonts/vt323/README.md) · [SIL Open Font Licence 1.1](../assets/fonts/vt323/OFL.txt)
 
 ## Related languages {#related-languages-10}
 
-- [Cassette Futurism](cassette.html) — [compare the function keys and unit controls](../laboratory.html?app=pulse&left=retro&right=cassette).
-- [Early Web / Hypertext](early-web.html) — [follow a query into a document](../laboratory.html?app=archive&left=retro&right=early-web).
-
-<p class="note">No dedicated English Wikipedia article was found for this original speculative interpretation; Retrofuturism provides broader context.</p>
+- [Cassette Futurism](cassette.html) — [hide the travel notice and look for the delay](../laboratory.html?app=pulse&left=retro&right=cassette).
+- [Early Web / Hypertext](early-web.html) — [open the same record and see where the directory goes](../laboratory.html?app=archive&left=retro&right=early-web).
 
 ## References & further reading {#references-amp-further-reading-11}
 
-- [Computer History Museum — 1980s · French Minitel services](https://www.computerhistory.org/timeline/networking-the-web/)
-- [Wikipedia — Minitel](https://en.wikipedia.org/wiki/Minitel)
-- [Wikipedia — Videotex character set](https://en.wikipedia.org/wiki/Videotex_character_set)
-- [Forum des images — How to use a Minitel? (1985 documentary excerpt)](https://www.youtube.com/watch?v=7u-Q0kJqEVg)
-- [Centre Pompidou — Design français 1960–1990](https://cataloguedesexpositions.centrepompidou.fr/Design_Fran%C3%A7ais_1960-1990)
-- [Centre Pompidou — Unbuilt proposals from the 1970s](https://www.centrepompidou.fr/en/pompidou-plus/magazine/article/flying-saucer-giant-egg-the-centre-pompidous-you-never-got-to-see)
-- [Design Museum — Dieter Rams](https://designmuseum.org/designers/dieter-rams)
-- [Wikipedia — Retrofuturism (related context; not a Giscardpunk history)](https://en.wikipedia.org/wiki/Retrofuturism)
-- [Peter Hull / Google Fonts — VT323 source and licence](https://github.com/google/fonts/tree/main/ofl/vt323)
+- [Florent Deloison — GiscardPunk, project statement (2013)](https://florentdeloison.fr/en/projets/giscardpunk/)
+- [Florent Deloison — Le GiscardPunk expliqué aux générations X, Y et Z, fictional chronology](https://giscardpunk.florentdeloison.fr/)
+- [Ministère des PTT, Direction générale des télécommunications — L’annuaire électronique, April 1983, pp. 1–2 (PDF)](https://minitel.cquest.org/musee/minitel/1983.04%20PlaquettePresentationAnnuaireElectronique.pdf)
+- [Computer History Museum — Minitel Goes Public, Timeline of Computer History](https://www.computerhistory.org/timeline/networking-the-web/)
+- [France Télécom — Minitel 1 Philips, Mode d’emploi, p. 4 (PDF)](https://minitel.cquest.org/musee/minitel/documentation-utilisateurs/Minitel%201%20Philips.pdf)
+- [Peter Hull — Notes on drawing VT323 from DEC VT320 glyphs](https://raw.githubusercontent.com/google/fonts/main/ofl/vt323/DESCRIPTION.en_us.html)
+- [Google Fonts — VT323 source files and licence](https://github.com/google/fonts/tree/main/ofl/vt323)
 
-<p class="note">The graphic plates and software implementations are original contemporary interpretations, not historical reproductions.</p>
+The [Journal essay on Giscardpunk](../journal/2026-12-09-giscardpunk.html) follows the money behind a Minitel session and asks who stood to gain if you stayed connected.
+
+<p class="note">Interfaces designed the fictional TD–79 and its four interactive specimens.</p>

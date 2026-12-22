@@ -16,7 +16,7 @@ Interfaces is the exhibition space, not the exhibition. It should resemble a con
 | Utility | Arial, Helvetica, sans-serif |
 | Technical | ui-monospace, Menlo, monospace |
 
-System fonts are an intentional offline choice for the publication, with two exceptions: journal essays set article text in the self-hosted Source Serif 4 (SIL OFL 1.1, `assets/fonts/sourceserif4/`), and Giscardpunk’s display uses locally bundled VT323 under SIL OFL 1.1, isolated in its specimen stylesheet; it is a terminal interpretation rather than an exact Minitel face. A future self-hosted type system may adopt Newsreader, Inter and IBM Plex Mono with verified redistribution terms. Use type hierarchy rather than a proliferation of card containers. Titles use fluid scale; article copy stays within a comfortable measure. Navigation uses compact uppercase labels and a double rule. Use spacing and fine rules to establish groups. Do not use cards where alignment suffices.
+System fonts are an intentional offline choice for the publication, with two exceptions: journal essays set article text in the self-hosted Source Serif 4 (SIL OFL 1.1, `assets/fonts/sourceserif4/`), and the Giscardpunk graphic plate embeds VT323 under SIL OFL 1.1. A future self-hosted type system may adopt Newsreader, Inter and IBM Plex Mono with verified redistribution terms. Use type hierarchy rather than a proliferation of card containers. Titles use fluid scale; article copy stays within a comfortable measure. Navigation uses compact uppercase labels and a double rule. Use spacing and fine rules to establish groups. Do not use cards where alignment suffices.
 
 ## 2. Layout and navigation
 
@@ -102,7 +102,7 @@ Borland / Turbo Vision uses squared character-style frames, a persistent command
 
 ## 14. Giscardpunk telematics revision
 
-Giscardpunk now interprets domestic télématique rather than a generic instrument dashboard. Use the dedicated `assets/retro.css`: a warm terminal housing surrounds a character-led service screen, numbered contents, mosaic-like separators and readable inverse selection. The original analogue dial is removed. Function keys correspond to real actions; Contents is a section link and Guide is a native disclosure. No simulated telephone connection, paid service number or animation is introduced.
+The TD–79 is an Interfaces interpretation of domestic télématique in Florent Deloison’s fictional France. The final specimen stylesheet, `assets/giscardpunk.css`, sets the amber register in Courier New with a monospace fallback. Pulse gives the temperature its own seven-segment display and unit knob. The Notice key hides the travel message while the service panel continues to show the delay. In Design System, Contents links to each study and Guide is a short instruction panel.
 
 VT323 is embedded locally, with original TTF bytes, SIL OFL 1.1, source metadata and a recorded hash. Keep the font isolated from the publication and the other styles. Its provenance must not be described as a Minitel character ROM.
 

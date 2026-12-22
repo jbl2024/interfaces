@@ -5,13 +5,13 @@
 **Specimens:** `showroom/pulse-retro.html` · `showroom/daily-retro.html` · `showroom/archive-retro.html` · `showroom/system-retro.html` (all twelve component categories on one page) · `showroom/component-retro.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css` + `assets/retro.css`, scoped to `body.retro`; canonical composition profile `base specimen layout` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py retro`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py retro`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-French domestic telematics: numbered services, character displays and function keys.
+A domestic terminal for the France imagined by Florent Deloison.
 
-An original Interfaces interpretation of French domestic télématique: a warm terminal housing, a character-led service screen and physical function keys. It connects 1970s technological optimism with later Minitel and videotex references, without claiming a documented historical movement.
+On the cover of the 1983 brochure for L’annuaire électronique, a Minitel shares a wooden counter with the telephone. Upturned cups with red stripes fill the shelf above. There’s barely room for the keyboard, which sticks out over the edge.
 
 ## Design tokens
 
@@ -154,7 +154,7 @@ Size changes across viewports:
 | `h1` | 43px | 34px | 26px |
 | `.list li` | 14px | 14px | 13px |
 
-The terminal display uses VT323 by Peter Hull / The VT323 Project Authors, under SIL OFL 1.1. It is based on DEC VT320 glyphs, not the Minitel ROM. Font bytes are embedded in `assets/retro.css` and the graphic plate for reliable direct-file use. Original font, licence, source metadata, retrieval date and SHA-256 are in `assets/fonts/vt323/`. The housing uses restrained system sans-serif lettering. No other specimen or publication typography changes.
+The interactive registers use Courier New with a monospace fallback in `assets/giscardpunk.css`. The original SVG plate uses Peter Hull’s VT323, based on DEC VT320 glyphs. The plate and `assets/retro.css` embed the font under SIL OFL 1.1. See `assets/fonts/vt323/` for the licence and provenance.
 
 Faces are self-hosted WOFF2 (latin subset) under `assets/fonts/`, declared in `assets/fonts/fonts.css`; licences and provenance are in each family directory and `docs/fonts.md`. No font is fetched from the network at runtime. System stacks resolve to whatever the rendering machine provides.
 
@@ -303,33 +303,33 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-The terminal is a shared information appliance. The screen should explain what service is available, how its contents are organised and how to return. Physical warmth belongs to the housing; information belongs to the character grid.
+The TD–79 is a fictional domestic terminal designed for Interfaces. Florent Deloison’s GiscardPunk project dates from 2013. The 1980s reference period describes the Minitel services that informed the controls.
 
 ## Visual grammar
 
-Use an ivory enclosure around a deep olive-black screen. Numbered contents, mosaic-like separators, enlarged terminal headings and inverse-video selection establish hierarchy. Keep a near-character-grid rhythm without forcing a fixed 40-column viewport that clips modern text.
+Set the register in amber monospace type inside the dark bezel. Use sans-serif lettering for the housing and olive side panels. Pair each service lamp with a written status. Reserve seven-segment figures for the temperature.
 
 ## Interaction
 
-Contents links jump to real service sections; Guide opens native instructions. Labelled keys change units, reporting period, filters and saved state, while Reset restores fixtures. Avoid fake dial-up states, service numbers, blinking cursors or nonfunctional replicas of Minitel keys.
+On Pulse, Notice toggles the explanatory sentence. Keep the rail delay and warning lamp visible in both states. In the standalone notification example, Dismiss hides the whole message and Restore notice brings it back. In The Daily, Back to edition restores the headlines. In Archive, Close record clears the inspector while keeping the directory in place.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Build hierarchy from service codes, numbered contents and character-led type. | Present Giscardpunk as a historically certified movement or this font as a Minitel ROM face. |
-| Keep display fields distinct from the physical-feeling function keys. | Draw fake connection progress, telephone charges or inactive function keys. |
-| Use a locally bundled, licensed typeface and preserve readable fallbacks. | Force a historical screen resolution, scanlines or tiny fixed-width text. |
+| Keep the rail delay visible when the reader dismisses the notice. | Turn the lamp green when the message closes. |
+| Name the destination when a button brings back the headlines. | Label every way out “Back”. |
+| Keep the selected title with its description when panels stack. | Make readers scroll back to the directory to identify a record. |
 
 ## Application translations
 
-Pulse pairs an amber energy register with a separate seven-segment weather display and a working unit knob. Archive pairs an amber record directory with olive query and inspection modules. The Daily puts its bulletin on the amber display beside selection and saved-story information. Design System pairs twelve numbered working studies with a contents panel.
+Pulse keeps the weather and service status beside the energy register. The Daily reuses the register for the full article. Archive keeps the results in the register and the selected record in a separate panel. In Design System, the contents link to twelve examples and the Guide panel explains how to reset them.
 
 The Design System page (`showroom/system-retro.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-The appliance metaphor makes service boundaries and return paths explicit. A terminal face can lose readability when used too small, so the display uses generous text sizes and reflows on narrow screens. This is not a Minitel emulator or a pixel-accurate character ROM reproduction.
+On narrow screens the search form separates the directory from the selected record. Repeat the title and catalogue identifier in the inspector so the reader can identify the entry after scrolling.
 
 ## Implementation acceptance
 
@@ -338,7 +338,7 @@ The appliance metaphor makes service boundaries and return paths explicit. A ter
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
-- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -356,11 +356,10 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
-- [Wikipedia — Minitel](https://en.wikipedia.org/wiki/Minitel)
-- [Wikipedia — Videotex character set](https://en.wikipedia.org/wiki/Videotex_character_set)
-- [Forum des images — How to use a Minitel? (1985 documentary excerpt)](https://www.youtube.com/watch?v=7u-Q0kJqEVg)
-- [Centre Pompidou — Design français 1960–1990](https://cataloguedesexpositions.centrepompidou.fr/Design_Fran%C3%A7ais_1960-1990)
-- [Centre Pompidou — Unbuilt proposals from the 1970s](https://www.centrepompidou.fr/en/pompidou-plus/magazine/article/flying-saucer-giant-egg-the-centre-pompidous-you-never-got-to-see)
-- [Design Museum — Dieter Rams](https://designmuseum.org/designers/dieter-rams)
-- [Wikipedia — Retrofuturism (related context; not a Giscardpunk history)](https://en.wikipedia.org/wiki/Retrofuturism)
-- [Peter Hull / Google Fonts — VT323 source and licence](https://github.com/google/fonts/tree/main/ofl/vt323)
+- [Florent Deloison — GiscardPunk, project statement (2013)](https://florentdeloison.fr/en/projets/giscardpunk/)
+- [Florent Deloison — Le GiscardPunk expliqué aux générations X, Y et Z, fictional chronology](https://giscardpunk.florentdeloison.fr/)
+- [Ministère des PTT, Direction générale des télécommunications — L’annuaire électronique, April 1983, pp. 1–2 (PDF)](https://minitel.cquest.org/musee/minitel/1983.04%20PlaquettePresentationAnnuaireElectronique.pdf)
+- [Computer History Museum — Minitel Goes Public, Timeline of Computer History](https://www.computerhistory.org/timeline/networking-the-web/)
+- [France Télécom — Minitel 1 Philips, Mode d’emploi, p. 4 (PDF)](https://minitel.cquest.org/musee/minitel/documentation-utilisateurs/Minitel%201%20Philips.pdf)
+- [Peter Hull — Notes on drawing VT323 from DEC VT320 glyphs](https://raw.githubusercontent.com/google/fonts/main/ofl/vt323/DESCRIPTION.en_us.html)
+- [Google Fonts — VT323 source files and licence](https://github.com/google/fonts/tree/main/ofl/vt323)

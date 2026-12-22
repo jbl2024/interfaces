@@ -20,7 +20,7 @@ are covered by the unicode-range. Licenses, upstream URLs, font versions and fil
 | Newspaper Editorial | Newsreader, Source Sans 3 | Source Sans 3 | Newsreader | — |
 | Neo-Brutalism | Space Grotesk, Archivo Black | Space Grotesk | Archivo Black | — |
 | Skeuomorphism | Lora, IBM Plex Sans | IBM Plex Sans | Lora | — |
-| Giscardpunk | VT323, Barlow Condensed | Barlow Condensed | VT323 | — |
+| Giscardpunk | VT323, Barlow Condensed | System (Helvetica Neue, Arial) | Same as body | Courier New (registers) |
 | Terminal UI | IBM Plex Mono, Share Tech Mono | IBM Plex Mono | Share Tech Mono | IBM Plex Mono |
 | Bauhaus | Jost, Barlow | Barlow | Jost | — |
 | Constructivism | Oswald, PT Sans | PT Sans | Oswald | — |

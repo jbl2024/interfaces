@@ -7,7 +7,7 @@
   "kind": "Speculative interpretation",
   "era": "1980s · French Minitel services",
   "date": 1980,
-  "tag": "French domestic telematics: numbered services, character displays and function keys",
+  "tag": "A domestic terminal for the France imagined by Florent Deloison",
   "colors": [
     "#d4c6a9",
     "#303229",
@@ -38,25 +38,25 @@
     "VT323"
   ],
   "fonts": {
-    "body": "Barlow Condensed",
-    "display": "VT323",
-    "mono": null
+    "body": null,
+    "display": null,
+    "mono": "Courier New"
   },
   "guidance": [
     [
-      "Build hierarchy from service codes, numbered contents and character-led type.",
-      "Present Giscardpunk as a historically certified movement or this font as a Minitel ROM face."
+      "Keep the rail delay visible when the reader dismisses the notice.",
+      "Turn the lamp green when the message closes."
     ],
     [
-      "Keep display fields distinct from the physical-feeling function keys.",
-      "Draw fake connection progress, telephone charges or inactive function keys."
+      "Name the destination when a button brings back the headlines.",
+      "Label every way out “Back”."
     ],
     [
-      "Use a locally bundled, licensed typeface and preserve readable fallbacks.",
-      "Force a historical screen resolution, scanlines or tiny fixed-width text."
+      "Keep the selected title with its description when panels stack.",
+      "Make readers scroll back to the directory to identify a record."
     ]
   ],
   "published": "2026-12-08",
-  "revision": "2026-12-08",
-  "aliases": "Minitel télématique videotex VT323 France service screen"
+  "revision": "2026-12-22",
+  "aliases": "Minitel télématique videotex VT323 France service screen Florent Deloison Giscard d’Estaing TD–79"
 }

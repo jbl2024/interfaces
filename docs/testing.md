@@ -794,3 +794,9 @@ Using Enter on “Reading the pictograms” in the same Chrome check, the embedd
 ### Giscardpunk Pulse weather display
 
 Chrome at 390 and 1280 px: inspected screenshots of 12 °C and 54 °F, switched units with Enter and checked document width. No horizontal overflow. Comparison synchronisation was not retested.
+
+### Giscardpunk monograph — 22 December 2026
+
+Checked the seven external sources, including the 1988 entry in Deloison’s fictional chronology, pages 1–2 of the PTT brochure and page 4 of the Philips manual. The article links to sources eight times. The two PTT links open different pages of the same brochure.
+
+At 390 and 1440px in Chrome, reviewed captures of the article and all four specimens. With JavaScript off, checked section targets, local article links, Tab between the first two citations and page width. With scripting on, verified keyboard focus, the rail delay after hiding Notice, Back to edition, Close record and Escape returning focus to Open dialog. Also dismissed and restored the rail notice in 07 Notification and switched directly from The domestic machine to The screen as instrument in Archive. At 390px the search form separates the last title from its description. Both fit in the 844px viewport after selection. At 1440px verified synchronised notice dismissal with Cassette Futurism and record selection with Early Web. The targeted retro smoke suite passed, including all twelve component studies. Other browser engines and a full accessibility audit were outside this check.
