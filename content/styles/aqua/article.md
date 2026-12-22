@@ -1,30 +1,32 @@
-A contemporary software interpretation. Controls sit above the document. Pinstriped framing and glossy blue buttons surround a clean white content well.
+A film was playing in a window when Apple demonstrated Aqua in January 2000. Someone minimised the window in slow motion. [The film kept playing](https://archive.arstechnica.com/reviews/1q00/macos-x-gui/macos-x-gui-6.html) as the picture stretched and slipped into the Dock.
 
 ## Origins & context {#origins-context-1}
 
-Apple [presented Aqua in San Francisco](https://www.apple.com/newsroom/2000/01/05Apple-Unveils-Mac-OS-X/) in January 2000, more than a year before the scheduled [March 2001 retail release](https://www.apple.com/newsroom/2001/03/07Mac-OS-X-Gold-Master-Released-To-Manufacturing/) of Mac OS X. Its demonstration put applications, documents and even web addresses together in the Dock. That organisational idea is easy to miss if one remembers the interface mainly for the reflections on its buttons.
+At [the unveiling of Mac OS X](https://www.apple.com/newsroom/2000/01/05Apple-Unveils-Mac-OS-X/) in San Francisco, Apple proposed keeping applications, documents and even web addresses together in a strip at the foot of the screen. In [the announcement of the March 2001 release](https://www.apple.com/newsroom/2001/03/07Mac-OS-X-Gold-Master-Released-To-Manufacturing/), Apple made a small but useful distinction. It listed both “documents” and “document windows”.
 
-The distinction matters here. Pulse confines its work to one window. The tab strip changes the reporting period inside it, while the window controls let the reader set the entire instrument aside. We have kept the visual distinction between a control that seems to project towards the reader and a sheet that recedes behind it. The specimen leaves application switching to the browser.
+There’s a difference between keeping a newspaper and keeping it open at page nine.
 
 ## Philosophy {#philosophy-2}
 
-Controls sit above the document. Apply the glossy treatment to controls, not long text.
+In [his review of Mac OS X 10.0](https://archive.arstechnica.com/reviews/01q2/macos-x-final/macos-x-12.html), John Siracusa missed a trick of the old Mac. You could roll a window up to its title bar, look behind it and still see exactly where you had left it. Sending the window to the Dock gave you more desk space. You had to look elsewhere for the handle to pull it back.
 
 ## Visual grammar {#visual-grammar-3}
 
-Pinstriped framing and glossy blue buttons surround a clean white content well.
+Open “A new life for the public library” in [The Daily](../showroom/daily-aqua.html). The story occupies a white sheet. Against the pinstripes above it, three coloured buttons cluster at the left of the title bar. At the far end of the article, below the last paragraph, there’s another way out.
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Apply the glossy treatment to controls, not long text.
+Try the yellow button first. The sheet and its pinstriped frame disappear together. A button on the blue desktop reads **Open The Daily**. Press it and you’re back inside the library story. Now try **Back to edition**. The window stays put and the other three headlines return.
 
 ## Digital translation {#digital-translation-5}
 
-[Pulse](../showroom/pulse-aqua.html) uses a pinstriped household window with a weather group, tabbed energy pane and service register on a blue desktop. In [Archive](../showroom/archive-aqua.html), search runs across the width of the window above two recessed wells. Pick a title on the left to inspect its record on the right. [The Daily](../showroom/daily-aqua.html) moves the filters into a narrow palette beside a white reading sheet. Zoom gives the sheet more room. Minimise it and reopen it to return to the same selection. In the [Design System](../showroom/system-aqua.html) the window holds a set of small control panels that rearrange as its width changes.
+In [Archive](../showroom/archive-aqua.html), **Close record** clears the inspector. The titles remain within reach. In [Pulse](../showroom/pulse-aqua.html), choose **Week** and put the window away. When you bring it back, the blue tab still marks the weekly sample.
+
+The smallest window in the [Design System](../showroom/system-aqua.html) belongs to **08 Modal dialog**. Press Escape while it’s open. The focus outline returns to **Open dialog**, exactly where you left it.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
-Gradients do not replace explicit focus and pressed states.
+Open the library story once more and try the red button. Our specimen says “closed” where the yellow one said “minimized”. Open the paper again and the same article comes back in both cases. We’ve given the reader two ways to put down a paper and only one place to pick it up.
 
 ## Do & do not {#practice-guidance}
 
@@ -37,8 +39,9 @@ Gradients do not replace explicit focus and pressed states.
 
 ## References & further reading {#references-amp-further-reading-10}
 
-- [Apple — Mac OS X unveiling, January 2000](https://www.apple.com/newsroom/2000/01/05Apple-Unveils-Mac-OS-X/)
-- [Apple — Mac OS X manufacturing announcement, March 2001](https://www.apple.com/newsroom/2001/03/07Mac-OS-X-Gold-Master-Released-To-Manufacturing/)
-- [Wikipedia — Aqua (user interface) (reference context)](https://en.wikipedia.org/wiki/Aqua_(user_interface))
+- [Apple — Apple Unveils Mac OS X, 5 January 2000](https://www.apple.com/newsroom/2000/01/05Apple-Unveils-Mac-OS-X/)
+- [John Siracusa, Ars Technica — Mac OS X Update, Quartz & Aqua, p. 6, January 2000](https://archive.arstechnica.com/reviews/1q00/macos-x-gui/macos-x-gui-6.html)
+- [Apple — Mac OS X Gold Master Released to Manufacturing, 7 March 2001](https://www.apple.com/newsroom/2001/03/07Mac-OS-X-Gold-Master-Released-To-Manufacturing/)
+- [John Siracusa, Ars Technica — Mac OS X 10.0, p. 12, March 2001](https://archive.arstechnica.com/reviews/01q2/macos-x-final/macos-x-12.html)
 
-<p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>
+<p class="note">Each specimen has one application window. Interfaces drew the desktop and controls for this study.</p>

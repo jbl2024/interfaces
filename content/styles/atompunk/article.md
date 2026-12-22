@@ -1,30 +1,34 @@
-A chrome rim encloses a teal appliance with an analogue weather dial and a row of service lamps. This is our imagined household console for 1957.
+Cover the figures on a clock and you can still tell the time. Try it on the thermometer in [Pulse](../showroom/pulse-atompunk.html). The needle points a little to the right of noon. Would you go out in a coat?
 
 ## Origins & context {#origins-context-1}
 
-In 1949 the British Council of Industrial Design invited manufacturers to turn structures revealed by X-ray crystallography into patterns for the 1951 Festival of Britain. [Cooper Hewitt](https://www.cooperhewitt.org/2019/03/05/new-designs-for-the-atomic-age/) describes the experiment in its account of postwar decoration. Scientific images could travel a long way from the laboratory before reaching a wall at home.
+The [Pretzel clock at The Henry Ford](https://www.thehenryford.org/collections/explore/artifact/257021) has loops of wire where you might expect to find numbers. The Howard Miller Clock Company made it in Michigan in 1955. The museum attributes the design to George Nelson.
 
-Consider the [Pretzel clock](https://www.thehenryford.org/collections/explore/artifact/257021) in The Henry Ford’s collection. Made in 1955 and attributed to George Nelson, it uses looped wire rays in place of numerals. Our fictional console allows itself a similar flourish around the housing. The thermometer inside needs a marked scale. A reader can guess the hour from a familiar angle more easily than a temperature.
+A few years earlier, British manufacturers had been [invited to make patterns from X-ray studies of crystals](https://www.cooperhewitt.org/2019/03/05/new-designs-for-the-atomic-age/) for the 1951 Festival of Britain. Visitors to the cinema at the Exhibition of Science could see [Robert Sevant’s Insulin 8.25](https://collection.sciencemuseumgroup.org.uk/objects/co8084443/festival-pattern-group-wallpaper-1951) in the foyer. Dorothy Hodgkin supplied the crystallography. The wallpaper came in pink, yellow and black.
 
 ## Philosophy {#philosophy-2}
 
-Atomic optimism meets everyday controls. Use atomic motifs as framing, never fabricated scientific data.
+For our version of Atompunk we imagined an appliance dealer in 1957 trying to sell a family a household information service. A little atom on the case might help sell the idea. Then comes the demonstration. The dealer has two scales to show them and only one needle.
 
 ## Visual grammar {#visual-grammar-3}
 
-Cream instrument pods, small orbit marks and orange functional accents recall retro-science.
+The cream dial runs from −10 to 30. The mark for ten degrees sits at the top of the arch. The red needle is two fine divisions further along. Below the hub, a second reading gives the answer in much larger type. It’s 12°C.
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Use atomic motifs as framing, never fabricated scientific data.
+Press **°F**. Keep an eye on the needle while you do it. The 10 at the top becomes 50. The figure below the hub changes to 53.6°F and the needle holds still.
+
+Count the spaces between 50 and 68. There are ten of them. Each little step is now worth [1.8 degrees Fahrenheit](https://www.nist.gov/pml/owm/si-units-temperature).
 
 ## Digital translation {#digital-translation-5}
 
-[Pulse](../showroom/pulse-atompunk.html) sets the thermometer beside an energy register and a bank of service lamps. [The Daily](../showroom/daily-atompunk.html) opens with a full-width lead above two columns. [Archive](../showroom/archive-atompunk.html) sets the collection beside an inset inspector. The [Design System](../showroom/system-atompunk.html) fits the controls into twelve modules within the same enamel case.
+The dealer has three more models on the shelf. In [The Daily](../showroom/daily-atompunk.html), “A smaller kind of home computer” is story 03. Choose **Technology** and it becomes 01. The number tells you where the story sits in the running order.
+
+In [Archive](../showroom/archive-atompunk.html), “The domestic machine” keeps the letter B wherever it comes in the list. Look in the top right corner of the [Design System](../showroom/system-atompunk.html). S-57 identifies the whole appliance. The little 05 inside the case directs you to the navigation keys.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
-Familiar fictional imagery can imply capabilities the application does not have.
+Start at 50 and count two marks to the right. It would be easy to report 52°F. The figure beneath the needle earns its place on the dial the moment you change units.
 
 ## Do & do not {#practice-guidance}
 
@@ -37,8 +41,9 @@ Familiar fictional imagery can imply capabilities the application does not have.
 
 ## References & further reading {#references-amp-further-reading-10}
 
-- [Cooper Hewitt, Smithsonian Design Museum — New Designs for the Atomic Age](https://www.cooperhewitt.org/2019/03/05/new-designs-for-the-atomic-age/)
-- [The Henry Ford — Pretzel wall clock, attributed to George Nelson](https://www.thehenryford.org/collections/explore/artifact/257021)
-- [Wikipedia — Retrofuturism (reference context)](https://en.wikipedia.org/wiki/Retrofuturism)
+- [Cooper Hewitt, Smithsonian Design Museum — New Designs for the Atomic Age, 2019](https://www.cooperhewitt.org/2019/03/05/new-designs-for-the-atomic-age/)
+- [Science Museum Group — Robert Sevant, Insulin 8.25 wallpaper, 1951](https://collection.sciencemuseumgroup.org.uk/objects/co8084443/festival-pattern-group-wallpaper-1951)
+- [The Henry Ford — Pretzel wall clock, attributed to George Nelson, made in 1955](https://www.thehenryford.org/collections/explore/artifact/257021)
+- [National Institute of Standards and Technology — SI Units, Temperature](https://www.nist.gov/pml/owm/si-units-temperature)
 
-<p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>
+<p class="note">Interfaces invented the 1957 appliance range and its model numbers. The readings are fictional.</p>

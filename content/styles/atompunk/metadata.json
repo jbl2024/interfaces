@@ -1,13 +1,13 @@
 {
   "id": "atompunk",
-  "cardDescription": "Enamel panels, analogue dials and mechanical readouts.",
+  "cardDescription": "A needle, a drum counter and three service lamps.",
   "name": "Atompunk",
   "pageTitle": "Atompunk UI — Atomic Age Dials and Instrument Panels",
   "family": "Speculative futurism",
   "kind": "Speculative interpretation",
   "era": "1951 · Festival of Britain crystal patterns",
   "date": 1951,
-  "tag": "Atomic-age industrial forms, analogue instrumentation and mid-century futurism",
+  "tag": "A household console for 1957 with two scales on a single dial",
   "colors": [
     "#153a38",
     "#f1e5c7",
@@ -37,19 +37,25 @@
   },
   "guidance": [
     [
-      "Use retro-scientific geometry around reliable labelled readings.",
-      "Invent radiation, reactor or scientific measurements for atmosphere."
+      "Keep the needle fixed when converting the reading.",
+      "Animate a rise in temperature when the unit changes."
     ],
     [
-      "Use atomic motifs as framing, never fabricated scientific data.",
-      "Override native reading or focus behaviour for a decorative effect."
+      "Print the exact temperature beneath the hub.",
+      "Expect readers to estimate tenths from the dial."
     ],
     [
-      "Distinguish documented history from this site’s contemporary interpretation.",
-      "Present this software translation as a historical reconstruction or an emulation."
+      "Keep a record’s letter beside its title.",
+      "Renumber a catalogue record when the list is sorted."
     ]
   ],
   "published": "2026-12-08",
-  "revision": "2026-12-14",
-  "aliases": "atomic 1950s enamel diner Fallout-inspired"
+  "revision": "2026-12-22",
+  "aliases": "atomic 1950s enamel diner Fallout-inspired",
+  "searchDescriptions": {
+    "pulse": "Switch to Fahrenheit to see the scale change around a stationary needle.",
+    "daily": "The receiver numbers stories in the order they appear in the filtered edition.",
+    "archive": "Pick a title to see its letter repeated in the record inspector.",
+    "system": "The S-57 case holds twelve groups of controls."
+  }
 }

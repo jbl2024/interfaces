@@ -1,13 +1,13 @@
 {
   "id": "punk-zine",
-  "cardDescription": "Photocopied textures, torn paper and cutout headlines.",
+  "cardDescription": "Cut-out type, a halftone train and a handwritten delay.",
   "name": "Punk Zine",
   "pageTitle": "Punk Zine Design — Collage and Photocopy Texture on Screen",
   "family": "Publishing",
   "kind": "Design tradition",
   "era": "1976–1977 · Sniffin’ Glue",
   "date": 1976,
-  "tag": "Photocopy-inspired textures, collage and deliberately irregular typography",
+  "tag": "A photocopied rail bulletin with a delay scrawled in red",
   "colors": [
     "#e7e5d7",
     "#161716",
@@ -35,19 +35,25 @@
   },
   "guidance": [
     [
-      "Use contrasting headline materials to distinguish voices.",
-      "Distress letterforms until the text becomes difficult to read."
+      "Keep the service report legible after dismissal.",
+      "Remove the delay from the register with the red note."
     ],
     [
-      "Keep the reading surface clean and the tab order predictable.",
-      "Override native reading or focus behaviour for a decorative effect."
+      "Attach the saved mark to the catalogue entry.",
+      "Use the colour of an alternating strip to indicate selection."
     ],
     [
-      "Distinguish documented history from this site’s contemporary interpretation.",
-      "Present this software translation as a historical reconstruction or an emulation."
+      "Keep the words of a headline together in reading order.",
+      "Make a keyboard user follow each letter separately."
     ]
   ],
   "published": "2026-12-08",
-  "revision": "2026-12-14",
-  "aliases": "DIY photocopier cut paste xerox collage"
+  "revision": "2026-12-22",
+  "aliases": "DIY photocopier cut paste xerox collage",
+  "searchDescriptions": {
+    "pulse": "Hide the red note and check the delay in the black service report.",
+    "daily": "A computer story takes over the lead strip when Technology is selected.",
+    "archive": "Search for a title and watch its clipping change colour as it moves up the pile.",
+    "system": "The seventh scrap has separate controls to dismiss and restore a rail notice."
+  }
 }

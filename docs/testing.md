@@ -808,3 +808,13 @@ Read the 21 sources cited by the five monographs. The 25 links in the prose incl
 In Chrome at 390 and 1440px, checked all five articles without JavaScript, followed local targets, checked the contents anchors and tabbed between links. Reviewed screenshots of the articles and the twenty specimens. With scripting enabled, checked keyboard focus, changed the meter period, hid the newspaper lead, typed and corrected a catalogue query, converted the temperature and compared the two pictogram keys. Checked the filtered editions, selected records and the component examples. At 1440px all eleven comparison links loaded the requested pair and synchronised an action from left to right. The Her comparison with Nosedive now opens with the delay visible.
 
 The five targeted browser smoke tests and all 88 unit tests passed. The guide captures at 390, 768 and 1440px reported no horizontal overflow or page errors. Other browser engines and a full accessibility audit were outside this check.
+
+### Atompunk, Apple Aqua, Punk Zine, Solarpunk and Neo-Brutalism — 22 December 2026
+
+Checked the twenty external sources against the passages they support. Each monograph has four inline citations and four matching bibliography entries. A second HTTP check returned 200 for eighteen links. The Science Museum Group and MoMA returned 403 to that check. Both collection records were readable through web search.
+
+At 390 and 1440px in Chrome, checked the five articles without scripting, including their contents links, local destinations, keyboard navigation and page width. Reviewed captures of the articles and twenty specimens. Switched temperature scales without moving the Atompunk needle, reopened the Aqua library story after both window actions, followed the saved atlas between dark and light rows, inspected the weekly meter table and emptied the filtered newspaper. Checked the five component examples with the keyboard. At 1440px all ten comparison links synchronised an action from left to right.
+
+The supplied Atompunk console reports 23.62 kWh over seven days. The shared weekly sample reports 5.18 kWh across twelve illustrative intervals. The Atompunk comparisons used temperature. This editorial revision leaves both datasets unchanged.
+
+All 88 unit tests and the targeted browser smoke suite passed. Guide captures at 390, 768 and 1440px reported no horizontal overflow or page errors. Other browser engines and a full accessibility audit were outside this check.

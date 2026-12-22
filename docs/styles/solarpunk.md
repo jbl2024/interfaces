@@ -5,13 +5,13 @@
 **Specimens:** `showroom/pulse-solarpunk.html` · `showroom/daily-solarpunk.html` · `showroom/archive-solarpunk.html` · `showroom/system-solarpunk.html` (all twelve component categories on one page) · `showroom/component-solarpunk.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.solarpunk`; canonical composition profile `environment` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py solarpunk`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py solarpunk`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-Organic forms, ecological themes, natural colours and environmental information.
+An illustrated neighbourhood almanac with one household meter.
 
-A contemporary software interpretation of a neighbourhood almanac: cream paper, green serif headings, a leafy seal and an illustrated ecological district.
+It’s raining in Northbank. On either side of the glasshouse, solar panels tilt towards the light. One household has used 3.24 kWh of electricity today. How much of it came from those roofs?
 
 ## Design tokens
 
@@ -318,33 +318,36 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-A local ecology of information. Do not present the fictional energy sample as measured environmental impact.
+Give the district a place on the page and the readings a stated scope. A rooftop in the picture cannot tell us how a particular household bought or generated its electricity.
 
 ## Visual grammar
 
-A double ruled paper frame holds a leafy masthead, arched district illustration, teal hatched readings and clay service notices.
+Set the district inside a shallow arch. The double rule frames both the illustration and the green chart. Pick out the highest reading in clay and repeat its value in the caption.
 
 ## Interaction
 
-Do not present the fictional energy sample as measured environmental impact. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Change the total, peak, interval labels and table together. Keep the district illustration fixed. Both the chart and its table describe consumption.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Make relationships visible without hiding exact units. | Present the energy fixture as evidence of environmental impact. |
-| Do not present the fictional energy sample as measured environmental impact. | Override native reading or focus behaviour for a decorative effect. |
-| Keep supplied fixtures and the complete task contract. | Present this software translation as a historical reconstruction or an emulation. |
+| Caption the district as an illustration. | Present the panels as a source of measured output. |
+| Give the evening peak a start and end time. | Assign a clock time to the sixth interval of the weekly sample. |
+| Keep the meter table beside the chart. | Estimate a reading from the height of a hatched bar. |
 
 ## Application translations
 
-Pulse pairs weather with an imagined district and a consumption register. Archive uses a ruled collection with an inspection column. The Daily pairs edition controls with the district illustration above lead and digest stories. Design System is a numbered field guide to twelve working component studies.
+- **Pulse** — The caption changes from a two-hour peak to a numbered interval in the weekly sample.
+- **The Daily** — The picture of Northbank stays above the edition even when a search finds no stories.
+- **Archive** — Choose a title in the register to read the notes in the neighbourhood reading room.
+- **Design System** — Fine rules and numbered study headings divide the field guide into twelve examples.
 
 The Design System page (`showroom/system-solarpunk.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-The illustration needs room to breathe; narrow screens stack the almanac while keeping exact readings and controls available.
+The weekly sample contains twelve illustrative intervals. It gives no dates for a peak. Neither period includes solar generation or electricity exports.
 
 ## Implementation acceptance
 
@@ -353,7 +356,7 @@ The illustration needs room to breathe; narrow screens stack the almanac while k
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
-- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -371,8 +374,9 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
-- [World Weaver Press — Solarpunk, edited by Gerson Lodi-Ribeiro](https://www.world-weaver-press.com/store/p3/Solarpunk%3A_Ecological_and_Fantastical_Stories_in_a_Sustainable_World.html)
-- [MIT Press — Climate Imagination, a comparison in climate fiction](https://mitpress.mit.edu/9780262553667/climate-imagination/)
-- [Wikipedia — Solarpunk (reference context)](https://en.wikipedia.org/wiki/Solarpunk)
+- [World Weaver Press — Solarpunk, edited by Gerson Lodi-Ribeiro, translated by Fábio Fernandes, 2018](https://www.world-weaver-press.com/store/p3/Solarpunk%3A_Ecological_and_Fantastical_Stories_in_a_Sustainable_World.html)
+- [Editora Draco — Solarpunk, Histórias ecológicas e fantásticas em um mundo sustentável](https://editoradraco.com/produto/solarpunk-historias-ecologicas-e-fantasticas-em-um-mundo-sustentavel/)
+- [Low-tech Magazine — About the Solar Powered Website](https://solar.lowtechmagazine.com/about/the-solar-website/)
+- [Kris De Decker, Marie Otsuka and Roel Roscam Abbing — How to Build a Low-tech Website? (2018)](https://solar.lowtechmagazine.com/2018/09/how-to-build-a-low-tech-website/)
 
 The supplied SVG and CSS are recorded in `assets/solarpunk/provenance.json`; no external fonts or historical screen assets are required. References supply context.

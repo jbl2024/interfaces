@@ -1,13 +1,13 @@
 {
   "id": "brutal",
-  "cardDescription": "Heavy outlines, hard shadows and high contrast.",
+  "cardDescription": "Black outlines and hard shadows on yellow and lilac.",
   "name": "Neo-Brutalism",
   "pageTitle": "Neo-Brutalism in Web Design — Bold Type and Heavy Outlines",
   "family": "Digital-native",
   "kind": "Contemporary aesthetic",
   "era": "2023 · Neubrutalism in web design",
   "date": 2023,
-  "tag": "Heavy outlines, high-contrast colour, bold typography and hard-edged shadows",
+  "tag": "Large type for the whole edition and small print for the selection",
   "colors": [
     "#f5de78",
     "#151515",
@@ -34,24 +34,25 @@
   },
   "guidance": [
     [
-      "Give the primary action unmistakable weight.",
-      "Equate brutalism with broken usability."
+      "Distinguish the edition size from the current result count.",
+      "Leave the reader to count a long list by hand."
     ],
     [
-      "Reserve the loudest colour for a clear purpose.",
-      "Apply a heavy shadow to every line of text."
+      "Keep the title close to its illustration.",
+      "Make the whole picture look like a button when only the title opens the story."
     ],
     [
-      "Keep borders, shadows and pressed states consistent.",
-      "Use low contrast pastel combinations without checking readability."
+      "Check the focus outline against the black border.",
+      "Use a permanent shadow as the only sign of keyboard focus."
     ]
   ],
   "published": "2026-12-08",
-  "revision": "2026-12-08",
+  "revision": "2026-12-22",
   "aliases": "neobrutalism borders offset shadows loud",
   "searchDescriptions": {
-    "pulse": "A personal information dashboard. Make the interface unmistakable.",
-    "daily": "An independent fictional newspaper. Make the interface unmistakable.",
-    "archive": "A searchable digital library. Make the interface unmistakable."
+    "pulse": "The temperature takes up most of a lilac panel. The unit keys sit inside its lower edge.",
+    "daily": "Filter by Technology to move the computer illustration into the lead position.",
+    "archive": "The result count sits below the search field in the same heavy frame.",
+    "system": "Compare a single step on the progress slider with the thickness of the frame around it."
   }
 }

@@ -5,13 +5,13 @@
 **Specimens:** `showroom/pulse-aqua.html` · `showroom/daily-aqua.html` · `showroom/archive-aqua.html` · `showroom/system-aqua.html` (all twelve component categories on one page) · `showroom/component-aqua.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.aqua`; canonical composition profile `inspector` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py aqua`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py aqua`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-Glossy controls, layered translucent surfaces and early Mac OS X styling.
+A newspaper you can put down halfway through a story.
 
-A contemporary software interpretation. Controls sit above the document. Pinstriped framing and glossy blue buttons surround a clean white content well.
+A film was playing in a window when Apple demonstrated Aqua in January 2000. Someone minimised the window in slow motion. The film kept playing as the picture stretched and slipped into the Dock.
 
 ## Design tokens
 
@@ -286,33 +286,36 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-Controls sit above the document. Apply the glossy treatment to controls, not long text.
+The reader can put away a window without giving up a place in a document. Give the window and the document separate controls.
 
 ## Visual grammar
 
-Pinstriped framing and glossy blue buttons surround a clean white content well.
+Set the three coloured buttons against the pinstriped title bar. Keep long passages on white paper and reserve gloss for the controls around them.
 
 ## Interaction
 
-Apply the glossy treatment to controls, not long text. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+The red and yellow buttons hide the window. Move focus to Open on the desktop, then to Zoom on return. Back to edition clears the story selection.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Use gloss to distinguish a manipulable control from a document. | Apply shiny material treatment to every paragraph container. |
-| Apply the glossy treatment to controls, not long text. | Override native reading or focus behaviour for a decorative effect. |
-| Keep supplied fixtures and the complete task contract. | Present this software translation as a historical reconstruction or an emulation. |
+| Keep the selected story when minimising the window. | Return to the list when the reader reopens the paper. |
+| Keep Back to edition beside the article. | Make readers use a window button to leave a story. |
+| Move focus to the button that reopens the window. | Leave keyboard focus inside a hidden sheet. |
 
 ## Application translations
 
-Pulse uses a pinstriped household window with a weather group, tabbed energy pane and service register on a blue desktop. Archive separates document objects from inspection. The Daily places selection in a command area beside a reading window.
+- **Pulse** — Choose a period with the blue tabs and put the whole meter away with the yellow window button.
+- **The Daily** — The library story stays open when the reader minimises and reopens the paper.
+- **Archive** — Close record clears the white inspector and leaves the catalogue in view.
+- **Design System** — Open the dialog and use Escape to return to the button that launched it.
 
 The Design System page (`showroom/system-aqua.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-Gradients do not replace explicit focus and pressed states.
+The closed and minimised states have different messages but the same return path. These specimens have one window each and no Dock.
 
 ## Implementation acceptance
 
@@ -321,7 +324,7 @@ Gradients do not replace explicit focus and pressed states.
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
-- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -339,6 +342,9 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
-- [Wikipedia — Aqua (user interface) (reference context)](https://en.wikipedia.org/wiki/Aqua_(user_interface))
+- [Apple — Apple Unveils Mac OS X, 5 January 2000](https://www.apple.com/newsroom/2000/01/05Apple-Unveils-Mac-OS-X/)
+- [John Siracusa, Ars Technica — Mac OS X Update, Quartz & Aqua, p. 6, January 2000](https://archive.arstechnica.com/reviews/1q00/macos-x-gui/macos-x-gui-6.html)
+- [Apple — Mac OS X Gold Master Released to Manufacturing, 7 March 2001](https://www.apple.com/newsroom/2001/03/07Mac-OS-X-Gold-Master-Released-To-Manufacturing/)
+- [John Siracusa, Ars Technica — Mac OS X 10.0, p. 12, March 2001](https://archive.arstechnica.com/reviews/01q2/macos-x-final/macos-x-12.html)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

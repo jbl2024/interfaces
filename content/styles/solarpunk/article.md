@@ -1,30 +1,34 @@
-A contemporary software interpretation of a neighbourhood almanac: cream paper, green serif headings, a leafy seal and an illustrated ecological district.
+It’s raining in Northbank. On either side of the glasshouse, solar panels tilt towards the light. One household has used 3.24 kWh of electricity today. How much of it came from those roofs?
 
 ## Origins & context {#origins-context-1}
 
-For the [anthology Solarpunk](https://www.world-weaver-press.com/store/p3/Solarpunk%3A_Ecological_and_Fantastical_Stories_in_a_Sustainable_World.html), Brazilian editor Gerson Lodi-Ribeiro asked writers to consider what changes for people when the sources of energy change. Fábio Fernandes translated the collection from Portuguese. Its contributors came from Brazil and Portugal. A related publishing project, [Climate Imagination](https://mitpress.mit.edu/9780262553667/climate-imagination/) from MIT Press, brings fiction, essays and images together around the prospects of particular communities.
+In [Gerson Lodi-Ribeiro’s Brazilian anthology Solarpunk](https://editoradraco.com/produto/solarpunk-historias-ecologicas-e-fantasticas-em-um-mundo-sustentavel/), nine writers from Brazil and Portugal imagined life with different sources of energy. One possibility was a ship driven by the pressure of sunlight. Another was a human being capable of photosynthesis. Fábio Fernandes translated the collection for [the English edition published in 2018](https://www.world-weaver-press.com/store/p3/Solarpunk%3A_Ecological_and_Fantastical_Stories_in_a_Sustainable_World.html).
 
-The small district in our almanac gives the electricity graph some neighbours. Weather, consumption and transport appear within walking distance of one another on the page. The picture invites a reader to connect those observations. The fictional readings cannot tell us whether the district is sustainable.
+That September the editors of Low-tech Magazine gave their readers a practical reason to take an interest in the weather. Their website [sometimes goes offline](https://solar.lowtechmagazine.com/about/the-solar-website/) when the weather in Barcelona is bad?
 
 ## Philosophy {#philosophy-2}
 
-A local ecology of information. Do not present the fictional energy sample as measured environmental impact.
+In [the magazine’s account of the design](https://solar.lowtechmagazine.com/2018/09/how-to-build-a-low-tech-website/), the height of the background colour on the page tells you how much charge remains in the battery powering the server. If the colour sinks low enough, you might want to save a copy of the article before settling down to read it.
 
 ## Visual grammar {#visual-grammar-3}
 
-A double ruled paper frame holds a leafy masthead, arched district illustration, teal hatched readings and clay service notices.
+Our [Pulse almanac](../showroom/pulse-solarpunk.html) puts a yellow sun in the arch above the rooftops. It stays there through the rain. The weather report sits outside the picture, in green type on cream paper.
+
+Further down the page, one clay-coloured bar interrupts a run of hatched green ones. Between six and eight in the evening, the household used 0.52 kWh, more than in any other two-hour slot on the chart.
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Do not present the fictional energy sample as measured environmental impact.
+Switch to **Week**. The tallest bar moves to the left. The caption now gives you 0.76 kWh and a position in a list, “Interval 6”. Open **Read the meter values**. You have twelve sample readings and no way of putting that peak on a particular evening.
 
 ## Digital translation {#digital-translation-5}
 
-[Pulse](../showroom/pulse-solarpunk.html) pairs weather with an imagined district and a consumption register. [Archive](../showroom/archive-solarpunk.html) uses a ruled collection with an inspection column. [The Daily](../showroom/daily-solarpunk.html) pairs edition controls with the district illustration above lead and digest stories. [Design System](../showroom/system-solarpunk.html) is a numbered field guide to twelve working component studies.
+Try a search in [The Daily](../showroom/daily-solarpunk.html) that leaves you with no stories. The district is still there above the empty edition. It belongs to the paper much as the town’s name does.
+
+[Archive](../showroom/archive-solarpunk.html) gives the space over to a reading room. Choose a title and its notes appear under **03 / Reading room**. The [Design System](../showroom/system-solarpunk.html) keeps the almanac’s fine rules and numbers even for a single checkbox in **04 Binary state**.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
-The illustration needs room to breathe; narrow screens stack the almanac while keeping exact readings and controls available.
+“Consumption only · no generation data.” The small print beneath the graph settles the question about the roofs as far as this almanac can. Even a second meter telling us how much the panels produced would leave us wondering where the electricity went.
 
 ## Do & do not {#practice-guidance}
 
@@ -37,8 +41,9 @@ The illustration needs room to breathe; narrow screens stack the almanac while k
 
 ## References & further reading {#references-amp-further-reading-10}
 
-- [World Weaver Press — Solarpunk, edited by Gerson Lodi-Ribeiro](https://www.world-weaver-press.com/store/p3/Solarpunk%3A_Ecological_and_Fantastical_Stories_in_a_Sustainable_World.html)
-- [MIT Press — Climate Imagination, a comparison in climate fiction](https://mitpress.mit.edu/9780262553667/climate-imagination/)
-- [Wikipedia — Solarpunk (reference context)](https://en.wikipedia.org/wiki/Solarpunk)
+- [World Weaver Press — Solarpunk, edited by Gerson Lodi-Ribeiro, translated by Fábio Fernandes, 2018](https://www.world-weaver-press.com/store/p3/Solarpunk%3A_Ecological_and_Fantastical_Stories_in_a_Sustainable_World.html)
+- [Editora Draco — Solarpunk, Histórias ecológicas e fantásticas em um mundo sustentável](https://editoradraco.com/produto/solarpunk-historias-ecologicas-e-fantasticas-em-um-mundo-sustentavel/)
+- [Low-tech Magazine — About the Solar Powered Website](https://solar.lowtechmagazine.com/about/the-solar-website/)
+- [Kris De Decker, Marie Otsuka and Roel Roscam Abbing — How to Build a Low-tech Website? (2018)](https://solar.lowtechmagazine.com/2018/09/how-to-build-a-low-tech-website/)
 
-<p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>
+<p class="note">Northbank and its readings are fictional. The solar-powered website is a separate project we chose for comparison.</p>

@@ -5,13 +5,13 @@
 **Specimens:** `showroom/pulse-atompunk.html` · `showroom/daily-atompunk.html` · `showroom/archive-atompunk.html` · `showroom/system-atompunk.html` (all twelve component categories on one page) · `showroom/component-atompunk.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.atompunk`; canonical composition profile `orbital` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py atompunk`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py atompunk`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-Atomic-age industrial forms, analogue instrumentation and mid-century futurism.
+A household console for 1957 with two scales on a single dial.
 
-A chrome rim encloses a teal appliance with an analogue weather dial and a row of service lamps. This is our imagined household console for 1957.
+Cover the figures on a clock and you can still tell the time. Try it on the thermometer in Pulse. The needle points a little to the right of noon. Would you go out in a coat?
 
 ## Design tokens
 
@@ -315,33 +315,36 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-Atomic optimism meets everyday controls. Use atomic motifs as framing, never fabricated scientific data.
+The atom identifies the appliance range. A tick on the thermometer represents an interval the reader can count.
 
 ## Visual grammar
 
-A fictional 1957 appliance console: chrome bezel, teal enamel shell, analogue dial, drum counter, lamps and bakelite keys.
+Frame a cream scale in teal enamel and chrome. Set the exact temperature below the needle and the consumption figure on a dark drum counter.
 
 ## Interaction
 
-Use atomic motifs as framing, never fabricated scientific data. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+The unit keys relabel five major ticks and the reading beneath the hub. Keep 32°F in the same position as 0°C.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Use retro-scientific geometry around reliable labelled readings. | Invent radiation, reactor or scientific measurements for atmosphere. |
-| Use atomic motifs as framing, never fabricated scientific data. | Override native reading or focus behaviour for a decorative effect. |
-| Keep supplied fixtures and the complete task contract. | Present this software translation as a historical reconstruction or an emulation. |
+| Keep the needle fixed when converting the reading. | Animate a rise in temperature when the unit changes. |
+| Print the exact temperature beneath the hub. | Expect readers to estimate tenths from the dial. |
+| Keep a record’s letter beside its title. | Renumber a catalogue record when the list is sorted. |
 
 ## Application translations
 
-Pulse supplies the material reference: chrome surround, teal enamel, cream face, atomic mark and tactile keys. The Daily translates it into an edition receiver with a selection bank and paper reading area. Archive uses separate collection and record inspection compartments. The Design System and single-component page use the same enclosure, fields, keys and textual status lamps. Shared fixtures, reset actions and laboratory messaging remain in `assets/apps.js`.
+- **Pulse** — Switch to Fahrenheit to see the scale change around a stationary needle.
+- **The Daily** — The receiver numbers stories in the order they appear in the filtered edition.
+- **Archive** — Pick a title to see its letter repeated in the record inspector.
+- **Design System** — The S-57 case holds twelve groups of controls.
 
 The Design System page (`showroom/system-atompunk.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-Familiar fictional imagery can imply capabilities the application does not have.
+One gap on the Fahrenheit dial stands for 1.8 degrees. The supplied console also has its own seven-day electricity series. Use the temperature for comparisons with other instruments.
 
 ## Implementation acceptance
 
@@ -350,7 +353,7 @@ Familiar fictional imagery can imply capabilities the application does not have.
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
-- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -368,8 +371,9 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
-- [Cooper Hewitt, Smithsonian Design Museum — New Designs for the Atomic Age](https://www.cooperhewitt.org/2019/03/05/new-designs-for-the-atomic-age/)
-- [The Henry Ford — Pretzel wall clock, attributed to George Nelson](https://www.thehenryford.org/collections/explore/artifact/257021)
-- [Wikipedia — Retrofuturism (reference context)](https://en.wikipedia.org/wiki/Retrofuturism)
+- [Cooper Hewitt, Smithsonian Design Museum — New Designs for the Atomic Age, 2019](https://www.cooperhewitt.org/2019/03/05/new-designs-for-the-atomic-age/)
+- [Science Museum Group — Robert Sevant, Insulin 8.25 wallpaper, 1951](https://collection.sciencemuseumgroup.org.uk/objects/co8084443/festival-pattern-group-wallpaper-1951)
+- [The Henry Ford — Pretzel wall clock, attributed to George Nelson, made in 1955](https://www.thehenryford.org/collections/explore/artifact/257021)
+- [National Institute of Standards and Technology — SI Units, Temperature](https://www.nist.gov/pml/owm/si-units-temperature)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

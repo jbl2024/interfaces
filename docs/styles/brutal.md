@@ -5,13 +5,13 @@
 **Specimens:** `showroom/pulse-brutal.html` · `showroom/daily-brutal.html` · `showroom/archive-brutal.html` · `showroom/system-brutal.html` (all twelve component categories on one page) · `showroom/component-brutal.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.brutal`; canonical composition profile `base specimen layout` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py brutal`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py brutal`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-Heavy outlines, high-contrast colour, bold typography and hard-edged shadows.
+Large type for the whole edition and small print for the selection.
 
-A contemporary web aesthetic that uses assertive borders, strong type, abrupt colour contrast and deliberately visible controls. Unlike deliberately raw web brutalism, this interpretation is designed to be playful and usable.
+“Four stories. One edition.” The Daily makes a small promise in a very large purple box. Choose Technology and see how many stories you can find.
 
 ## Design tokens
 
@@ -302,33 +302,36 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-The interface should have presence. Expose boundaries and affordances rather than hiding them behind subtle surfaces. Visual intensity must still be edited: a page in which everything shouts offers no hierarchy.
+Give the changing information enough space to compete with the headings. The number of records found is often more useful than the size of the collection.
 
 ## Visual grammar
 
-Use thick dark outlines, a limited high-contrast palette, bold grotesque typography, flat fills and hard offset shadows. Combine large graphic blocks with smaller factual labels. Use an irregular yet legible composition.
+Set the largest words in Archivo Black. Black borders divide the yellow page into lilac and cream areas. Offset shadows sit below and to the right of the panels.
 
 ## Interaction
 
-Buttons depress into their offset shadows when activated. Selection has a distinct fill and text indication. Focus needs its own outline; do not rely on bright colours alone. Keep motion quick and spatially consistent.
+Keep the title and Save button separately reachable. A filter can move an illustration from a half-width slot into the full-width lead. Check both sizes.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Give the primary action unmistakable weight. | Equate brutalism with broken usability. |
-| Reserve the loudest colour for a clear purpose. | Apply a heavy shadow to every line of text. |
-| Keep borders, shadows and pressed states consistent. | Use low contrast pastel combinations without checking readability. |
+| Distinguish the edition size from the current result count. | Leave the reader to count a long list by hand. |
+| Keep the title close to its illustration. | Make the whole picture look like a button when only the title opens the story. |
+| Check the focus outline against the black border. | Use a permanent shadow as the only sign of keyboard focus. |
 
 ## Application translations
 
-Pulse frames the lead metric like a poster and puts system alerts in an explicit block. Archive favours chunky catalogue entries and a highly visible search field. The Daily gives the lead story a bold graphic enclosure.
+- **Pulse** — The temperature takes up most of a lilac panel. The unit keys sit inside its lower edge.
+- **The Daily** — Filter by Technology to move the computer illustration into the lead position.
+- **Archive** — The result count sits below the search field in the same heavy frame.
+- **Design System** — Compare a single step on the progress slider with the thickness of the frame around it.
 
 The Design System page (`showroom/system-brutal.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-This is an original contemporary interpretation for a fictional collection, not a historical reconstruction or emulator; see the monograph for scope caveats.
+The newspaper masthead reports the size of the complete edition even when the selection is empty. The catalogue has a separate count that updates as the reader types.
 
 ## Implementation acceptance
 
@@ -337,7 +340,7 @@ This is an original contemporary interpretation for a fictional collection, not 
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
-- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -355,6 +358,7 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
-- [Nielsen Norman Group — Neobrutalism](https://www.nngroup.com/articles/neobrutalism/)
-- [Nielsen Norman Group — Brutalism and Antidesign](https://www.nngroup.com/articles/brutalism-antidesign/)
-- [Wikipedia — Brutalist architecture (architectural background; not the web aesthetic)](https://en.wikipedia.org/wiki/Brutalist_architecture)
+- [Eric Chung, LogRocket — 2023 · Neubrutalism in web design](https://blog.logrocket.com/ux-design/neubrutalism-web-design/)
+- [Kate Moran, Nielsen Norman Group — Brutalism and Antidesign, 2017](https://www.nngroup.com/articles/brutalism-antidesign/)
+- [Hayat Sheikh, Nielsen Norman Group — Neobrutalism, Definition and Best Practices, 2025](https://www.nngroup.com/articles/neobrutalism/)
+- [Tori Hinn, Figma — Bringing new life to Figma’s brand, 2019](https://www.figma.com/blog/bringing-new-life-to-figmas-brand/)

@@ -5,13 +5,13 @@
 **Specimens:** `showroom/pulse-punk-zine.html` · `showroom/daily-punk-zine.html` · `showroom/archive-punk-zine.html` · `showroom/system-punk-zine.html` (all twelve component categories on one page) · `showroom/component-punk-zine.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.punk-zine`; canonical composition profile `typewall` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py punk-zine`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py punk-zine`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-Photocopy-inspired textures, collage and deliberately irregular typography.
+A photocopied rail bulletin with a delay scrawled in red.
 
-A train delay looks like a last-minute intervention on a photocopied page. Rough strips, halftone pictures and handwritten-looking marks divide a bulletin into scraps.
+Mark Perry had a children’s typewriter. For headlines he had a felt-tip pen. When he made a mistake, he crossed it out. Everyone who got a copy of the fanzine got a copy of the correction too.
 
 ## Design tokens
 
@@ -285,33 +285,36 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-The page is an assembly of voices. Keep the reading surface clean and the tab order predictable.
+Decide which parts of the sheet are fixed and which can be lifted off. The bulletin headline stays in place when the reader removes the annotation.
 
 ## Visual grammar
 
-Rough-edged headline strips, photocopy-like rules and type contrasts interrupt the page.
+Keep the cut-out letters in the masthead. The halftone train sits below a reversed headline. A red number crosses the pale paper beside it.
 
 ## Interaction
 
-Keep the reading surface clean and the tab order predictable. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+The notice control replaces the delay with a short message and an option to show it again. In the catalogue, filter and sort the clippings without changing which titles are saved.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Use contrasting headline materials to distinguish voices. | Distress letterforms until the text becomes difficult to read. |
-| Keep the reading surface clean and the tab order predictable. | Override native reading or focus behaviour for a decorative effect. |
-| Keep supplied fixtures and the complete task contract. | Present this software translation as a historical reconstruction or an emulation. |
+| Keep the service report legible after dismissal. | Remove the delay from the register with the red note. |
+| Attach the saved mark to the catalogue entry. | Use the colour of an alternating strip to indicate selection. |
+| Keep the words of a headline together in reading order. | Make a keyboard user follow each letter separately. |
 
 ## Application translations
 
-Pulse leads with a halftone rail collage and a red delay annotation above weather, service and meter scraps. Archive stacks alternating record clippings beside a copied inspection panel. The Daily pastes a lead headline over an illustrated fragment and reading scrap. Design System uses a cuttings index and twelve working scraps.
+- **Pulse** — Hide the red note and check the delay in the black service report.
+- **The Daily** — A computer story takes over the lead strip when Technology is selected.
+- **Archive** — Search for a title and watch its clipping change colour as it moves up the pile.
+- **Design System** — The seventh scrap has separate controls to dismiss and restore a rail notice.
 
 The Design System page (`showroom/system-punk-zine.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-Collage can interrupt scanning unless one readable order survives underneath it.
+The dark strips belong to even rows. A title can change from dark to pale when a search shortens the list. Only the button beside it reports whether it is saved.
 
 ## Implementation acceptance
 
@@ -320,7 +323,7 @@ Collage can interrupt scanning unless one readable order survives underneath it.
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
-- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -338,8 +341,9 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
+- [Liverpool John Moores University — 1976–1977 · Sniffin’ Glue, ED/3/44](https://archives.ljmu.ac.uk/Record.aspx?id=ED%2F3%2F44&src=CalmView.Catalog)
+- [Daniel Dylan Wray, The Guardian — How we made punk fanzine Sniffin’ Glue, 2019](https://www.theguardian.com/music/2019/dec/10/how-we-made-sniffin-glue-punk-fanzine)
+- [MoMA — Jamie Reid, Sophie Richmond, Vivienne Westwood and Ray Stevenson, Anarchy in the UK no. 1, 1977](https://www.moma.org/collection/works/156127)
 - [Museum of Youth Culture — Punk and Anarchy in the UK](https://www.museumofyouthculture.com/punk/)
-- [Duke University Libraries — Zine Collections, Dwayne Dixon collection](https://guides.library.duke.edu/zines/collections)
-- [Wikipedia — Zine (reference context)](https://en.wikipedia.org/wiki/Zine)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

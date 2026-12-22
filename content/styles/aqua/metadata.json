@@ -1,13 +1,13 @@
 {
   "id": "aqua",
-  "cardDescription": "Glossy blue controls and translucent window surfaces.",
+  "cardDescription": "Pinstriped window frames and a white reading sheet.",
   "name": "Apple Aqua",
   "pageTitle": "Apple Aqua UI — Glossy Controls in Early Mac OS X",
   "family": "Digital archaeology",
   "kind": "Interface paradigm",
   "era": "2001 · Mac OS X release with Aqua",
   "date": 2001,
-  "tag": "Glossy controls, layered translucent surfaces and early Mac OS X styling",
+  "tag": "A newspaper you can put down halfway through a story",
   "colors": [
     "#3569ae",
     "#202020",
@@ -35,19 +35,25 @@
   },
   "guidance": [
     [
-      "Use gloss to distinguish a manipulable control from a document.",
-      "Apply shiny material treatment to every paragraph container."
+      "Keep the selected story when minimising the window.",
+      "Return to the list when the reader reopens the paper."
     ],
     [
-      "Apply the glossy treatment to controls, not long text.",
-      "Override native reading or focus behaviour for a decorative effect."
+      "Keep Back to edition beside the article.",
+      "Make readers use a window button to leave a story."
     ],
     [
-      "Distinguish documented history from this site’s contemporary interpretation.",
-      "Present this software translation as a historical reconstruction or an emulation."
+      "Move focus to the button that reopens the window.",
+      "Leave keyboard focus inside a hidden sheet."
     ]
   ],
   "published": "2026-12-08",
-  "revision": "2026-12-14",
-  "aliases": "Mac OS X pinstripes brushed metal candy buttons"
+  "revision": "2026-12-22",
+  "aliases": "Mac OS X pinstripes brushed metal candy buttons",
+  "searchDescriptions": {
+    "pulse": "Choose a period with the blue tabs and put the whole meter away with the yellow window button.",
+    "daily": "The library story stays open when the reader minimises and reopens the paper.",
+    "archive": "Close record clears the white inspector and leaves the catalogue in view.",
+    "system": "Open the dialog and use Escape to return to the button that launched it."
+  }
 }
