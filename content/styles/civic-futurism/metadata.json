@@ -1,13 +1,13 @@
 {
   "id": "civic-futurism",
-  "cardDescription": "Public-information layouts for speculative civic technology.",
+  "cardDescription": "A full-width transit report above a chart and an oversized temperature.",
   "name": "Civic Futurism",
   "pageTitle": "Civic Futurism — Designing Public Information Displays",
   "family": "Original Studies",
   "kind": "Original study",
   "era": "Original Interfaces study",
   "date": null,
-  "tag": "Original study applying public-information design to speculative civic technology",
+  "tag": "A red dot marks a delay across the room",
   "colors": [
     "#eaf3ed",
     "#16394b",
@@ -35,19 +35,25 @@
   },
   "guidance": [
     [
-      "Offer a direct textual route to every information group.",
-      "Invent routes or service data to decorate the public-information metaphor."
+      "Keep the delay in words beside the dot.",
+      "Expect colour alone to explain a disruption."
     ],
     [
-      "Do not invent transit routes or imply real civic-service data.",
-      "Override native reading or focus behaviour for a decorative effect."
+      "Give the notice a way back.",
+      "Hide the service status along with its details."
     ],
     [
-      "Distinguish documented history from this site’s contemporary interpretation.",
-      "Present this software translation as a historical reconstruction or an emulation."
+      "Use a recognisable label for each destination.",
+      "Give directions that depend on a second column."
     ]
   ],
   "published": "2026-12-08",
-  "revision": "2026-12-14",
-  "aliases": "public transport civic city information"
+  "revision": "2026-12-22",
+  "aliases": "public transport civic city information",
+  "searchDescriptions": {
+    "pulse": "The red transit dot remains visible after the fifteen-minute notice closes.",
+    "daily": "The exhibition story sits below the lead on a wide page and fourth on a phone.",
+    "archive": "Search for signs to isolate the blue F above An atlas of signs.",
+    "system": "A blue fill follows the selected button in 05 Navigation."
+  }
 }

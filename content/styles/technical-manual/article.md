@@ -1,32 +1,32 @@
-A contemporary software interpretation. Find the procedure, then the detail. Numbered sections, a contents rail and cross-reference rules organise every operation.
+You can start at 02. On the [Pulse reference page](../showroom/pulse-technical-manual.html), choose Energy and leave Weather unread. Try the same shortcut on page 7 of the instax mini 12 instructions and you’ll have trouble taking a photograph.
 
 ## Origins & context {#origins-context-1}
 
-A numbered list can make two quite different promises. [Google’s technical writing guide](https://developers.google.com/style/procedures) uses numbered steps for a procedure, where each action helps accomplish a task. A section number in a reference manual lets a reader skip directly to a subject.
+In [Fujifilm’s camera manual](https://www.instax.com/mini_12/assets/pdf/manual_wwen.pdf#page=7) the first drawing uses a curved arrow to show which way to turn the ring round the lens. The barrel extends and a little lamp blinks while the flash charges. By step 2 the photographer has the camera up to her eye. Between the two pictures there is a wait. The shutter button won’t work while the lamp is blinking.
 
-The numbers in Pulse serve the second purpose. A reader looking for the energy readings need never visit the weather section. Archive comes closer to a procedure as the reader moves from query to index to record, but the contents links still allow a return to any stage.
+That interval is part of the instruction. A writer following [Google’s guide to procedures](https://developers.google.com/style/procedures) would use a numbered sequence to take the reader through a task like this one. There is a reason for putting 1 before 2.
 
 ## Philosophy {#philosophy-2}
 
-Find the procedure, then the detail. Instructions describe real controls; no procedural theatre or fabricated specifications.
+Once you have a photograph protruding from the camera, the only thing you want to know is when to pull. I’d skip straight to step 3. Fujifilm tells you to wait until the sound of the film coming out stops.
 
 ## Visual grammar {#visual-grammar-3}
 
-Numbered sections, a contents rail and cross-reference rules organise every operation.
+On a wide display the contents of Pulse occupy a small box in the left margin. The numbers line up in a narrow column, with a short underlined word beside each. Across the gutter a grey strip repeats the number and subject at the head of the section.
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Instructions describe real controls; no procedural theatre or fabricated specifications.
+Follow **02 Energy**, choose **Week**, then go back once in the browser. The address loses its [fragment](https://developer.mozilla.org/en-US/docs/Web/URI/Reference/Fragment), the part ending in #energy. The chart keeps the week’s sample of 5.18 kWh. To get the day back, press **Today**.
 
 ## Digital translation {#digital-translation-5}
 
-[Pulse](../showroom/pulse-technical-manual.html) is a numbered reference document with a linked contents rail. [Archive](../showroom/archive-technical-manual.html) proceeds from query to index to record. [The Daily](../showroom/daily-technical-manual.html) places a contents-and-controls margin beside the text.
+In [Archive](../showroom/archive-technical-manual.html) go straight to **03 Record**. The inspector asks you to select a title. Follow **02 Collection**, open **The domestic machine** and return to 03. Now there is something to read. You can skip the search at 01.
 
-Find the disclosure in the [Design System](../showroom/system-technical-manual.html). Open it and check whether the next numbered section is still easy to locate.
+[The Daily](../showroom/daily-technical-manual.html) revises its own contents. Filter the edition to Technology and the third headline becomes the first. In the [Design System](../showroom/system-technical-manual.html), opening **Design principles** under **11 Disclosure** leaves **12 Search** with its original number.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
-Numbering helps only when the sequence and labels stay consistent across screens.
+Tell someone to look up “section 03” in the paper and you may have to explain how to clear a filter first. I’d give them the headline.
 
 ## Do & do not {#practice-guidance}
 
@@ -39,7 +39,8 @@ Numbering helps only when the sequence and labels stay consistent across screens
 
 ## References & further reading {#references-amp-further-reading-10}
 
-- [Google developer documentation style guide — Procedures](https://developers.google.com/style/procedures)
-- [Wikipedia — Technical writing (reference context)](https://en.wikipedia.org/wiki/Technical_writing)
+- [Fujifilm, instax mini 12, User’s Guide, Taking Pictures, p. 7 (PDF)](https://www.instax.com/mini_12/assets/pdf/manual_wwen.pdf)
+- [Google developer documentation style guide, Procedures](https://developers.google.com/style/procedures)
+- [MDN, URI fragment](https://developer.mozilla.org/en-US/docs/Web/URI/Reference/Fragment)
 
-<p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>
+<p class="note">The camera sequence comes from the instax mini 12 manual. The numbered sections on this site refer to the current contents of each specimen.</p>

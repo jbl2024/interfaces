@@ -1,13 +1,13 @@
 {
   "id": "technical-romanticism",
-  "cardDescription": "Engineering annotations and technical drawing conventions.",
+  "cardDescription": "Fine double rules surround a chart on warm paper.",
   "name": "Technical Romanticism",
   "pageTitle": "Technical Romanticism — Engineering Drawings in UI Design",
   "family": "Original Studies",
   "kind": "Original study",
   "era": "Original Interfaces study",
   "date": null,
-  "tag": "Original study using engineering annotations and technical drawing as visual references",
+  "tag": "Three small entries in the margin open onto a page of drawings",
   "colors": [
     "#ebead9",
     "#264249",
@@ -35,19 +35,25 @@
   },
   "guidance": [
     [
-      "Use drafting detail to clarify an actual relationship.",
-      "Invent mechanisms, specifications or diagrams solely for atmosphere."
+      "Repeat the index number inside the frame.",
+      "Assume the index stays on screen after a jump."
     ],
     [
-      "Diagrams explain existing fixtures rather than inventing mechanisms or specifications.",
-      "Override native reading or focus behaviour for a decorative effect."
+      "Keep the interval unit with the bars.",
+      "Leave a chart to be explained by a distant heading."
     ],
     [
-      "Distinguish documented history from this site’s contemporary interpretation.",
-      "Present this software translation as a historical reconstruction or an emulation."
+      "Print the value below the slider.",
+      "Ask the reader to judge a percentage by eye alone."
     ]
   ],
   "published": "2026-12-08",
-  "revision": "2026-12-14",
-  "aliases": "engineering diagram schematic precise beautiful"
+  "revision": "2026-12-22",
+  "aliases": "engineering diagram schematic precise beautiful",
+  "searchDescriptions": {
+    "pulse": "The small 02 in the index leads to a framed drawing of twelve intervals.",
+    "daily": "A small title in the margin leads to a larger headline in the reading column.",
+    "archive": "03 Record leads to the full description below the six entries.",
+    "system": "The midpoint of the progress control can be checked against the percentage."
+  }
 }

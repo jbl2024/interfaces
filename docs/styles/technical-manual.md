@@ -5,13 +5,13 @@
 **Specimens:** `showroom/pulse-technical-manual.html` · `showroom/daily-technical-manual.html` · `showroom/archive-technical-manual.html` · `showroom/system-technical-manual.html` (all twelve component categories on one page) · `showroom/component-technical-manual.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.technical-manual`; canonical composition profile `manual` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py technical-manual`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py technical-manual`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-Numbered procedures, functional diagrams, labels and structured reference information.
+A reader can skip the first section on the way to Energy.
 
-A contemporary software interpretation. Find the procedure, then the detail. Numbered sections, a contents rail and cross-reference rules organise every operation.
+You can start at 02. On the Pulse reference page, choose Energy and leave Weather unread. Try the same shortcut on page 7 of the instax mini 12 instructions and you’ll have trouble taking a photograph.
 
 ## Design tokens
 
@@ -298,33 +298,36 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-Find the procedure, then the detail. Instructions describe real controls; no procedural theatre or fabricated specifications.
+Use the index as a set of entry points. Reserve procedural instructions for actions that depend on an earlier step.
 
 ## Visual grammar
 
-Numbered sections, a contents rail and cross-reference rules organise every operation.
+Set the two-digit numbers in a narrow column. Repeat the label on a grey strip after the gutter.
 
 ## Interaction
 
-Instructions describe real controls; no procedural theatre or fabricated specifications. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Follow Energy, change period and use the browser’s Back command. Choose Today to restore the daily sample.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Number sections and link the contents to actual destinations. | Add procedural steps that perform no useful action. |
-| Instructions describe real controls; no procedural theatre or fabricated specifications. | Override native reading or focus behaviour for a decorative effect. |
-| Keep supplied fixtures and the complete task contract. | Present this software translation as a historical reconstruction or an emulation. |
+| Give each section a short name. | Rely on a number that can change after filtering. |
+| Let readers jump straight to a result. | Require a search before showing the collection. |
+| Explain what an empty inspector needs. | Send readers back through every earlier step. |
 
 ## Application translations
 
-Pulse is a numbered reference document with a linked contents rail. Archive proceeds from query to index to record. The Daily places a contents-and-controls margin beside the text.
+- **Pulse** — Following 02 Energy adds a fragment to the address. Going back preserves the chosen period.
+- **The Daily** — The contents shrink to one numbered headline after filtering to Technology.
+- **Archive** — Jump to 03 Record before selecting a title to see the prompt in the inspector.
+- **Design System** — Open the first disclosure at 11 and locate 12 Search below it.
 
 The Design System page (`showroom/system-technical-manual.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-Numbering helps only when the sequence and labels stay consistent across screens.
+A story number only describes the current list. Quote its headline when directing someone to a filtered edition.
 
 ## Implementation acceptance
 
@@ -333,7 +336,7 @@ Numbering helps only when the sequence and labels stay consistent across screens
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
-- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -351,7 +354,8 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
-- [Google developer documentation style guide — Procedures](https://developers.google.com/style/procedures)
-- [Wikipedia — Technical writing (reference context)](https://en.wikipedia.org/wiki/Technical_writing)
+- [Fujifilm, instax mini 12, User’s Guide, Taking Pictures, p. 7 (PDF)](https://www.instax.com/mini_12/assets/pdf/manual_wwen.pdf)
+- [Google developer documentation style guide, Procedures](https://developers.google.com/style/procedures)
+- [MDN, URI fragment](https://developer.mozilla.org/en-US/docs/Web/URI/Reference/Fragment)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

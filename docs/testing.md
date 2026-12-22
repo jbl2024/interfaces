@@ -852,3 +852,11 @@ Matched the 17 inline sources to the bibliographies and guides. Checked the Curt
 In Chrome at 390 and 1440px, checked the five articles without JavaScript, the contents anchors, 45 local links, keyboard focus and horizontal fit. With scripting enabled, inspected screenshots of the 20 specimens at both widths and tested controls and resets. All ten comparison links synchronised a change at 1440px. All 88 unit tests and the five-style inline smoke run passed.
 
 The progress slider advanced from 45% to 46%. The inspector for F followed the list on a phone. Sorting by year cleared the inspector and moved saved record A to the last row. Saving B changed the button without opening the record. In the electricity chart the peak rose from 0.52 to 0.76 kWh while the bar grew shorter. Week gives no interval duration. On the Mechanical Digitalism panel the non-peak bars remain difficult to distinguish from the background.
+
+### Scientific Rationalism, Technical Manual, Technical Romanticism, Civic Futurism and Institutional Modernism — 22 December 2026
+
+All 16 source URLs returned HTTP 200. Matched each citation to the bibliography, the guide and the generated article. Checked the SI spacing rule, both NIST anchors, page 7 of the instax mini 12 instructions, the two wigmaking plates at MIT, the British direction sign examples and sheets 56 and 59 of the New York transit manual. Sheet 59 is page 62 in the scan.
+
+At 390 and 1440px in Chrome, checked the five articles without JavaScript, 50 contents anchors, 45 local links, keyboard focus and horizontal fit. Inspected screenshots of the 20 specimens at both widths with scripting enabled. Tested the controls, keyboard navigation and resets. The ten comparisons synchronised at 1440px. All 88 unit tests and the five-style inline smoke run passed.
+
+Both units stayed on the same line as their figures after switching to Fahrenheit. Browser Back removed the Energy fragment and kept the Week sample. The Technical Romanticism index scrolled above the window at both widths. Civic Futurism stacks Weather below Energy on a phone and has no linked Pulse index. In Institutional Modernism the third link leads to the first report. The distance exercise in Civic Futurism is a reading suggestion, not a measured legibility test.

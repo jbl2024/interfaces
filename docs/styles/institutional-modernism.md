@@ -5,13 +5,13 @@
 **Specimens:** `showroom/pulse-institutional-modernism.html` · `showroom/daily-institutional-modernism.html` · `showroom/archive-institutional-modernism.html` · `showroom/system-institutional-modernism.html` (all twelve component categories on one page) · `showroom/component-institutional-modernism.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.institutional-modernism`; canonical composition profile `wayfinding` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py institutional-modernism`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py institutional-modernism`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-Original study combining public signage, systematic typography and functional information design.
+The third link points to the first report.
 
-An original Interfaces study. Software as public infrastructure. A numbered public-information rail and broad dark-blue headings create predictable routes.
+Two arrows point away from one another. The word “Exit” sits to the right of both. This is the second example on page 59 of the New York City Transit Authority Graphics Standards Manual. Which way out? Either will do.
 
 ## Design tokens
 
@@ -298,33 +298,36 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-Software as public infrastructure. Treat the name as an original study, not a documented movement.
+Give the next person setting a heading a repeatable position for the number and subject. Compare the third position across applications.
 
 ## Visual grammar
 
-A numbered public-information rail and broad dark-blue headings create predictable routes.
+Small squares mark the Pulse index. Broader bands carry the section labels. Archive joins the squares into a single blue strip.
 
 ## Interaction
 
-Treat the name as an original study, not a documented movement. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Choose 03 Systems on Pulse and 03 Record in Archive. In the latter, select a book and follow the link again to read the entry.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Keep labels, routes and destinations consistent across applications. | Use official-looking authority to conceal fictional data. |
-| Treat the name as an original study, not a documented movement. | Override native reading or focus behaviour for a decorative effect. |
-| Keep supplied fixtures and the complete task contract. | Present this software translation as a historical reconstruction or an emulation. |
+| Repeat each number with its subject. | Assume the first visible section is 01. |
+| Match a contents link to the heading it reaches. | Expect 03 to mean Systems in every application. |
+| Distinguish choosing a tab from following a link. | Promise a settings page in a selection demo. |
 
 ## Application translations
 
-Pulse reads as a route through labelled status, weather and energy stops. Archive keeps query, collection and record on a visible route. The Daily gives selection a separate rail beside a numbered reading sequence.
+- **Pulse** — The third link leads to Systems at the head of the report.
+- **The Daily** — A vertical rule divides search and category controls from the numbered stories.
+- **Archive** — The third link on the blue strip leads to the record inspector.
+- **Design System** — Choose Settings to move the blue fill and update the confirmation line.
 
 The Design System page (`showroom/system-institutional-modernism.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-Institutional order can feel complete even when the dataset is deliberately small.
+The same position has a different purpose in The Daily. Story numbers identify places in a filtered list and have no corresponding contents links.
 
 ## Implementation acceptance
 
@@ -333,7 +336,7 @@ Institutional order can feel complete even when the dataset is deliberately smal
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
-- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -351,7 +354,8 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
-- [Standards Manual — Publication history, New York City Transit Authority Graphics Standards Manual](https://standardsmanual.com/pages/about)
-- [Wikipedia — Wayfinding (reference context)](https://en.wikipedia.org/wiki/Wayfinding)
+- [New York City Transit Authority, Graphics Standards Manual, 1970, pp. 56 and 59 (PDF)](https://attachments.are.na/47684762/1e16a53fb8c5272ab99869501bdf8547.pdf)
+- [Standards Manual, New York City Transit Authority Graphics Standards Manual, design credits](https://standardsmanual.com/pages/about)
+- [Order, NYCTA Graphics Standards Manual Reissue](https://order.design/project/nycta-graphics-standards-manual-reissue)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

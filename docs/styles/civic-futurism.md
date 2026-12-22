@@ -5,13 +5,13 @@
 **Specimens:** `showroom/pulse-civic-futurism.html` · `showroom/daily-civic-futurism.html` · `showroom/archive-civic-futurism.html` · `showroom/system-civic-futurism.html` (all twelve component categories on one page) · `showroom/component-civic-futurism.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.civic-futurism`; canonical composition profile `services` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py civic-futurism`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py civic-futurism`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-Original study applying public-information design to speculative civic technology.
+A red dot marks a delay across the room.
 
-An original Interfaces study. Public information can be clear and optimistic. Route numbers and blue information rails organise a spacious shared display.
+Stand back from Pulse until you can just make out the degree sign. Can you still read the word “Transit”? Can you find the delay?
 
 ## Design tokens
 
@@ -298,33 +298,36 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-Public information can be clear and optimistic. Do not invent transit routes or imply real civic-service data.
+Check what can be recognised at a distance, then step closer to read the duration of a delay.
 
 ## Visual grammar
 
-Route numbers and blue information rails organise a spacious shared display.
+A strong horizontal rule separates the status strip from the readings. On wide screens a vertical rule divides the bars from the large degree sign.
 
 ## Interaction
 
-Do not invent transit routes or imply real civic-service data. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Hide the travel notice and locate the surviving delay report. Show the notice again to recover the number of minutes.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Offer a direct textual route to every information group. | Invent routes or service data to decorate the public-information metaphor. |
-| Do not invent transit routes or imply real civic-service data. | Override native reading or focus behaviour for a decorative effect. |
-| Keep supplied fixtures and the complete task contract. | Present this software translation as a historical reconstruction or an emulation. |
+| Keep the delay in words beside the dot. | Expect colour alone to explain a disruption. |
+| Give the notice a way back. | Hide the service status along with its details. |
+| Use a recognisable label for each destination. | Give directions that depend on a second column. |
 
 ## Application translations
 
-Pulse reads as a route through labelled status, weather and energy stops. Archive keeps query, collection and record on a visible route. The Daily gives selection a separate rail beside a numbered reading sequence.
+- **Pulse** — The red transit dot remains visible after the fifteen-minute notice closes.
+- **The Daily** — The exhibition story sits below the lead on a wide page and fourth on a phone.
+- **Archive** — Search for signs to isolate the blue F above An atlas of signs.
+- **Design System** — A blue fill follows the selected button in 05 Navigation.
 
 The Design System page (`showroom/system-civic-futurism.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-Wayfinding cues become misleading if their destinations are not stable.
+The weather loses its position on the right when the readings stack. The sections have numbers but no linked contents.
 
 ## Implementation acceptance
 
@@ -333,7 +336,7 @@ Wayfinding cues become misleading if their destinations are not stable.
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
-- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -351,7 +354,8 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
-- [Design Museum — Jock Kinneir and Margaret Calvert](https://designmuseum.org/designers/jock-kinneir-and-margaret-calvert)
-- [Wikipedia — Wayfinding (reference context)](https://en.wikipedia.org/wiki/Wayfinding)
+- [Design Museum, Jock Kinneir and Margaret Calvert](https://designmuseum.org/designers/jock-kinneir-and-margaret-calvert)
+- [Department for Transport, Know Your Traffic Signs, Motorway signs, signals and road markings](https://www.gov.uk/government/publications/know-your-traffic-signs/motorway-signs-signals-and-road-markings)
+- [Department for Transport, Know Your Traffic Signs, Direction signs on all-purpose roads](https://www.gov.uk/government/publications/know-your-traffic-signs/direction-signs-on-all-purpose-roads)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

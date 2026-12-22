@@ -5,13 +5,13 @@
 **Specimens:** `showroom/pulse-scientific-rationalism.html` · `showroom/daily-scientific-rationalism.html` · `showroom/archive-scientific-rationalism.html` · `showroom/system-scientific-rationalism.html` (all twelve component categories on one page) · `showroom/component-scientific-rationalism.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.scientific-rationalism`; canonical composition profile `laboratory` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py scientific-rationalism`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py scientific-rationalism`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-Original study centred on measurements, units, relationships and precise presentation.
+The gap between a temperature and its unit.
 
-An original Interfaces study. Every element communicates a quantity or relation. White measurement fields and precise annotation columns expose units and fixture limits.
+A thermometer reads 12°C. A line on a drawing slopes at 12°. Put a space before the degree sign in one of those examples. Which one?
 
 ## Design tokens
 
@@ -297,33 +297,36 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-Every element communicates a quantity or relation. Omit invented certainty, accuracy claims and decorative scientific equations.
+Read each number with its unit and the period or category it describes. Test the narrowest column after changing units.
 
 ## Visual grammar
 
-White measurement fields and precise annotation columns expose units and fixture limits.
+The energy plot occupies the wide column. Large weather figures and smaller status lines share the other. On a phone the weather follows the chart.
 
 ## Interaction
 
-Omit invented certainty, accuracy claims and decorative scientific equations. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Choose °F. The unit and number change together, while the period and total beside the energy plot stay put.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Pair every quantitative display with its unit and context. | Fill the page with decorative equations or invented precision. |
-| Omit invented certainty, accuracy claims and decorative scientific equations. | Override native reading or focus behaviour for a decorative effect. |
-| Keep supplied fixtures and the complete task contract. | Present this software translation as a historical reconstruction or an emulation. |
+| Keep a reading and its unit on one line. | Leave the unit stranded at the start of the next line. |
+| Name the period covered by a total. | Make readers guess how much time a figure covers. |
+| Check the arithmetic before rounding. | Treat extra decimal places as proof of accuracy. |
 
 ## Application translations
 
-Pulse treats energy as a labelled figure with observations beside it. Archive uses a collection register and inspection column. The Daily separates edition context from the reading column.
+- **Pulse** — The temperature changes from 12°C to 54°F while the energy total stays at 3.24 kWh.
+- **The Daily** — The number of matching stories appears above a note on the size of the edition.
+- **Archive** — The publication year follows the author into the inspector.
+- **Design System** — Two dates in the data table share a single Year heading.
 
 The Design System page (`showroom/system-scientific-rationalism.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-A small fixture can support demonstration, not statistical inference.
+The weather display omits the space before °C used in SI typography. Decimal places alone tell us little about measurement error.
 
 ## Implementation acceptance
 
@@ -332,7 +335,7 @@ A small fixture can support demonstration, not statistical inference.
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
-- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -350,7 +353,8 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
-- [BIPM — The International System of Units, ninth edition, writing quantity values (PDF)](https://www.bipm.org/documents/20126/41483022/SI-Brochure-9.pdf/fcf090b2-04e6-88cc-1149-c3e029ad8232#page=146)
-- [Wikipedia — Scientific visualization (reference context)](https://en.wikipedia.org/wiki/Scientific_visualization)
+- [BIPM, The International System of Units, ninth edition, §5.4.3, Formatting the value of a quantity (PDF)](https://www.bipm.org/documents/20126/41483022/SI-Brochure-9.pdf/fcf090b2-04e6-88cc-1149-c3e029ad8232)
+- [NIST, Guide to the SI, §7.2, Space between numerical value and unit symbol](https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-7-rules-and-style-conventions-expressing-values)
+- [NIST, SI Units, Temperature, exact conversions](https://www.nist.gov/pml/owm/si-units-temperature)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

@@ -1,32 +1,32 @@
-An original Interfaces study. Engineering detail can carry expressive beauty. Fine drafting rules and generous annotation space frame numbered instrument and document sections.
+In the top half of [an engraving of a wigmaker’s shop](https://libraries.mit.edu/app/uploads/sites/2/2010/12/Perruquier-01.jpg) a boy tends a fire. It takes a moment to find him among the customers and the hanging wigs. In the bottom half, a single comb has a clear stretch of paper all to itself.
 
 ## Origins & context {#origins-context-1}
 
-[MIT Libraries](https://libraries.mit.edu/exhibits/diderots-encyclopedia-exhibit-preview/engraving-the-plates/) describes a striking division of space in the engraved plates of Diderot’s Encyclopédie. A scene of work in progress shares a plate with detailed views of the tools. The reader can move from an account of what people do to the shape of the implement that makes it possible.
+The fire heats the irons for curling hair. [MIT Libraries’ account of the twelve plates](https://libraries.mit.edu/exhibits/diderots-encyclopedia-exhibit-preview/wigmaking/) devoted to the trade in Diderot’s Encyclopédie identifies the boy by the letter e. A letter takes up very little space in a crowded room.
 
-Our manual uses a similar change of scale. The contents rail gives the whole sequence of operations at a glance. A numbered section lets the reader stop at one measurement. The space in the margin keeps those two views of the instrument available together.
+The engravers had another way to make room. They [divided the sheet between a workshop scene and its tools](https://libraries.mit.edu/exhibits/diderots-encyclopedia-exhibit-preview/engraving-the-plates/). By [plate III](https://libraries.mit.edu/app/uploads/sites/2/2010/12/Perruquier-03.jpg) the people have gone altogether. Figure 21 stretches almost the full width of the page. You can follow the threads from one upright to the other.
 
 ## Philosophy {#philosophy-2}
 
-Engineering detail can carry expressive beauty. Diagrams explain existing fixtures rather than inventing mechanisms or specifications.
+I like the extravagance of giving so much space to a piece of equipment that would barely show up in the shop. On a screen the equivalent pleasure is to pick a tiny entry in an index and find a whole drawing waiting for you.
 
 ## Visual grammar {#visual-grammar-3}
 
-Fine drafting rules and generous annotation space frame numbered instrument and document sections.
+The [Pulse index](../showroom/pulse-technical-romanticism.html) sets three small underlined words below the large serif title. Each has a pair of figures beside it. Look at the top left corner of the Weather panel. Two fine blue-green rules meet the upright edge of the frame and run a little way past it.
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Diagrams explain existing fixtures rather than inventing mechanisms or specifications.
+Follow **02 Energy**. Inside the frame, a second rectangle encloses twelve bars. The words “kWh / interval” sit at the top of the plot. Choose Week and the tallest bar moves from tenth to sixth place. The frame fits both drawings.
 
 ## Digital translation {#digital-translation-5}
 
-[Pulse](../showroom/pulse-technical-romanticism.html) is a numbered reference document with a linked contents rail. [Archive](../showroom/archive-technical-romanticism.html) proceeds from query to index to record. [The Daily](../showroom/daily-technical-romanticism.html) places a contents-and-controls margin beside the text.
+[The Daily](../showroom/daily-technical-romanticism.html) prints the title of the home computer story twice. Follow the small type in the margin to the much larger headline, then open the story. The margin loses its list of titles while you read.
 
-Set the [Design System](../showroom/system-technical-romanticism.html) progress bar near halfway. Read the percentage to check your estimate from the graphic.
+In [Archive](../showroom/archive-technical-romanticism.html), open **The screen as instrument** and follow **03 Record** to the description below the list. In the [Design System](../showroom/system-technical-romanticism.html) try moving the little disc in **09 Progress** to the midpoint by eye. The percentage below the drawing gives the game away.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
-Fine linework needs to remain subordinate to text and functional boundaries.
+The engraving lets you glance back at the boy whenever you please. Follow the Energy link on a laptop and the index can disappear above the window. What survives of the larger view is the small 02 inside the frame.
 
 ## Do & do not {#practice-guidance}
 
@@ -39,7 +39,9 @@ Fine linework needs to remain subordinate to text and functional boundaries.
 
 ## References & further reading {#references-amp-further-reading-10}
 
-- [MIT Libraries — Engraving the Plates, Diderot’s Encyclopédie](https://libraries.mit.edu/exhibits/diderots-encyclopedia-exhibit-preview/engraving-the-plates/)
-- [Wikipedia — Technical writing (reference context)](https://en.wikipedia.org/wiki/Technical_writing)
+- [Encyclopédie, Perruquier barbier, plate I, MIT Libraries (image)](https://libraries.mit.edu/app/uploads/sites/2/2010/12/Perruquier-01.jpg)
+- [MIT Libraries, Diderot’s Encyclopedia, Wigmaking](https://libraries.mit.edu/exhibits/diderots-encyclopedia-exhibit-preview/wigmaking/)
+- [MIT Libraries, Diderot’s Encyclopedia, Engraving the Plates](https://libraries.mit.edu/exhibits/diderots-encyclopedia-exhibit-preview/engraving-the-plates/)
+- [Encyclopédie, Perruquier barbier, Tresses, plate III, MIT Libraries (image)](https://libraries.mit.edu/app/uploads/sites/2/2010/12/Perruquier-03.jpg)
 
-<p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>
+<p class="note">Technical Romanticism is an original Interfaces study. The linked engravings belong to the Encyclopédie. The instrument panels were drawn for this edition.</p>

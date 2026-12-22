@@ -1,13 +1,13 @@
 {
   "id": "institutional-modernism",
-  "cardDescription": "Public signage translated into systematic information layouts.",
+  "cardDescription": "Numbered blue squares and broad bands identify the same sections.",
   "name": "Institutional Modernism",
   "pageTitle": "Institutional Modernism — Public Signage and UI Typography",
   "family": "Original Studies",
   "kind": "Original study",
   "era": "Original Interfaces study",
   "date": null,
-  "tag": "Original study combining public signage, systematic typography and functional information design",
+  "tag": "The third link points to the first report",
   "colors": [
     "#eceee3",
     "#153644",
@@ -35,19 +35,25 @@
   },
   "guidance": [
     [
-      "Keep labels, routes and destinations consistent across applications.",
-      "Use official-looking authority to conceal fictional data."
+      "Repeat each number with its subject.",
+      "Assume the first visible section is 01."
     ],
     [
-      "Treat the name as an original study, not a documented movement.",
-      "Override native reading or focus behaviour for a decorative effect."
+      "Match a contents link to the heading it reaches.",
+      "Expect 03 to mean Systems in every application."
     ],
     [
-      "Distinguish documented history from this site’s contemporary interpretation.",
-      "Present this software translation as a historical reconstruction or an emulation."
+      "Distinguish choosing a tab from following a link.",
+      "Promise a settings page in a selection demo."
     ]
   ],
   "published": "2026-12-08",
-  "revision": "2026-12-14",
-  "aliases": "government public service civic trust"
+  "revision": "2026-12-22",
+  "aliases": "government public service civic trust",
+  "searchDescriptions": {
+    "pulse": "The third link leads to Systems at the head of the report.",
+    "daily": "A vertical rule divides search and category controls from the numbered stories.",
+    "archive": "The third link on the blue strip leads to the record inspector.",
+    "system": "Choose Settings to move the blue fill and update the confirmation line."
+  }
 }

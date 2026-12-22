@@ -5,13 +5,13 @@
 **Specimens:** `showroom/pulse-technical-romanticism.html` · `showroom/daily-technical-romanticism.html` · `showroom/archive-technical-romanticism.html` · `showroom/system-technical-romanticism.html` (all twelve component categories on one page) · `showroom/component-technical-romanticism.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.technical-romanticism`; canonical composition profile `manual` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py technical-romanticism`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py technical-romanticism`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-Original study using engineering annotations and technical drawing as visual references.
+Three small entries in the margin open onto a page of drawings.
 
-An original Interfaces study. Engineering detail can carry expressive beauty. Fine drafting rules and generous annotation space frame numbered instrument and document sections.
+In the top half of an engraving of a wigmaker’s shop a boy tends a fire. It takes a moment to find him among the customers and the hanging wigs. In the bottom half, a single comb has a clear stretch of paper all to itself.
 
 ## Design tokens
 
@@ -299,33 +299,36 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-Engineering detail can carry expressive beauty. Diagrams explain existing fixtures rather than inventing mechanisms or specifications.
+Give a small index entry and the object it names different scales. Leave enough information inside the frame to identify the object on its own.
 
 ## Visual grammar
 
-Fine drafting rules and generous annotation space frame numbered instrument and document sections.
+Serif headings sit above condensed labels. Two fine blue-green rules extend beyond the upright at the corner of each reading panel.
 
 ## Interaction
 
-Diagrams explain existing fixtures rather than inventing mechanisms or specifications. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Follow 02 Energy. Switch to Week and find the peak moving from interval ten to interval six within the same frame.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Use drafting detail to clarify an actual relationship. | Invent mechanisms, specifications or diagrams solely for atmosphere. |
-| Diagrams explain existing fixtures rather than inventing mechanisms or specifications. | Override native reading or focus behaviour for a decorative effect. |
-| Keep supplied fixtures and the complete task contract. | Present this software translation as a historical reconstruction or an emulation. |
+| Repeat the index number inside the frame. | Assume the index stays on screen after a jump. |
+| Keep the interval unit with the bars. | Leave a chart to be explained by a distant heading. |
+| Print the value below the slider. | Ask the reader to judge a percentage by eye alone. |
 
 ## Application translations
 
-Pulse is a numbered reference document with a linked contents rail. Archive proceeds from query to index to record. The Daily places a contents-and-controls margin beside the text.
+- **Pulse** — The small 02 in the index leads to a framed drawing of twelve intervals.
+- **The Daily** — A small title in the margin leads to a larger headline in the reading column.
+- **Archive** — 03 Record leads to the full description below the six entries.
+- **Design System** — The midpoint of the progress control can be checked against the percentage.
 
 The Design System page (`showroom/system-technical-romanticism.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-Fine linework needs to remain subordinate to text and functional boundaries.
+The index can scroll out of sight. A reader who wants to compare neighbouring entries may have to scroll back to the top.
 
 ## Implementation acceptance
 
@@ -334,7 +337,7 @@ Fine linework needs to remain subordinate to text and functional boundaries.
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
-- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -352,7 +355,9 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
-- [MIT Libraries — Engraving the Plates, Diderot’s Encyclopédie](https://libraries.mit.edu/exhibits/diderots-encyclopedia-exhibit-preview/engraving-the-plates/)
-- [Wikipedia — Technical writing (reference context)](https://en.wikipedia.org/wiki/Technical_writing)
+- [Encyclopédie, Perruquier barbier, plate I, MIT Libraries (image)](https://libraries.mit.edu/app/uploads/sites/2/2010/12/Perruquier-01.jpg)
+- [MIT Libraries, Diderot’s Encyclopedia, Wigmaking](https://libraries.mit.edu/exhibits/diderots-encyclopedia-exhibit-preview/wigmaking/)
+- [MIT Libraries, Diderot’s Encyclopedia, Engraving the Plates](https://libraries.mit.edu/exhibits/diderots-encyclopedia-exhibit-preview/engraving-the-plates/)
+- [Encyclopédie, Perruquier barbier, Tresses, plate III, MIT Libraries (image)](https://libraries.mit.edu/app/uploads/sites/2/2010/12/Perruquier-03.jpg)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.
