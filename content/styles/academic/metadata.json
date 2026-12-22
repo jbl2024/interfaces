@@ -1,13 +1,13 @@
 {
   "id": "academic",
-  "cardDescription": "Citations, numbered sections and structured reference text.",
+  "cardDescription": "A numbered index in the margin leads to each story.",
   "name": "Academic Publishing",
   "pageTitle": "Academic Publishing on Screen — Citations and Page Layout",
   "family": "Publishing",
   "kind": "Design tradition",
   "era": "Scholarly books and journals",
   "date": null,
-  "tag": "Structured text, citations, numbered sections and reference apparatus",
+  "tag": "Numbered entries and marginal notes for readers moving between a text and its index",
   "colors": [
     "#f8f6ec",
     "#282824",
@@ -35,19 +35,25 @@
   },
   "guidance": [
     [
-      "Separate the reading text from its supporting apparatus.",
-      "Fabricate footnotes or citations to make fixtures look scholarly."
+      "Repeat the index number above the byline.",
+      "Leave the reader to match long headlines by eye alone."
     ],
     [
-      "Do not invent citations, peer review or scholarly authority for fictional records.",
-      "Override native reading or focus behaviour for a decorative effect."
+      "Keep the year beside the author as the list narrows.",
+      "Hide the date in the inspector."
     ],
     [
-      "Distinguish documented history from this site’s contemporary interpretation.",
-      "Present this software translation as a historical reconstruction or an emulation."
+      "Identify the category in the filter menu.",
+      "Treat a subject heading as evidence of a publisher."
     ]
   ],
   "published": "2026-12-08",
-  "revision": "2026-12-14",
-  "aliases": "journal citation footnotes serif scholarly apparatus"
+  "revision": "2026-12-22",
+  "aliases": "journal citation footnotes serif scholarly apparatus",
+  "searchDescriptions": {
+    "pulse": "The rail notice moves from the right margin to a place below the chart.",
+    "daily": "The contents list moves above the stories on a phone. The numbers still match.",
+    "archive": "The entry and inspector both give E. Martin, 1974 and the subject of the work.",
+    "system": "Sort the two rows by year to put Atlas above Index."
+  }
 }

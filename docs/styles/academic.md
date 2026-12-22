@@ -5,13 +5,13 @@
 **Specimens:** `showroom/pulse-academic.html` · `showroom/daily-academic.html` · `showroom/archive-academic.html` · `showroom/system-academic.html` (all twelve component categories on one page) · `showroom/component-academic.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.academic`; canonical composition profile `marginalia` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py academic`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py academic`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-Structured text, citations, numbered sections and reference apparatus.
+Numbered entries and marginal notes for readers moving between a text and its index.
 
-A contemporary software interpretation. Content gains a reference apparatus. A main text column sits beside labelled notes and a compact record index.
+Which copy of Hilary Mantel’s Wolf Hall have you got? The Booker Prizes website gives 30 April 2009. In the Modern Language Association’s example of a book by one author the date is 2010. Read back a word or two in each entry and you’ll find two publishers, 4th Estate and Picador.
 
 ## Design tokens
 
@@ -298,33 +298,36 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-Content gains a reference apparatus. Do not invent citations, peer review or scholarly authority for fictional records.
+A short reference has to lead to the right entry. The numbered links in the margin repeat the numbers above the headlines.
 
 ## Visual grammar
 
-A main text column sits beside labelled notes and a compact record index.
+Small labels set off the author and year beneath each serif title. A vertical rule divides the desktop list from the record inspector.
 
 ## Interaction
 
-Do not invent citations, peer review or scholarly authority for fictional records. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Choose 02 in the newspaper index to jump to the journal story. In Archive the underlined title opens a description of the work.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Separate the reading text from its supporting apparatus. | Fabricate footnotes or citations to make fixtures look scholarly. |
-| Do not invent citations, peer review or scholarly authority for fictional records. | Override native reading or focus behaviour for a decorative effect. |
-| Keep supplied fixtures and the complete task contract. | Present this software translation as a historical reconstruction or an emulation. |
+| Repeat the index number above the byline. | Leave the reader to match long headlines by eye alone. |
+| Keep the year beside the author as the list narrows. | Hide the date in the inspector. |
+| Identify the category in the filter menu. | Treat a subject heading as evidence of a publisher. |
 
 ## Application translations
 
-Pulse has main readings and a status margin. Archive keeps records and metadata inspection adjacent. The Daily puts selection and contents into a narrow margin beside the article.
+- **Pulse** — The rail notice moves from the right margin to a place below the chart.
+- **The Daily** — The contents list moves above the stories on a phone. The numbers still match.
+- **Archive** — The entry and inspector both give E. Martin, 1974 and the subject of the work.
+- **Design System** — Sort the two rows by year to put Atlas above Index.
 
 The Design System page (`showroom/system-academic.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-Marginal information needs a clear stacked position when a second column no longer fits.
+These fictional entries omit the publisher. A title, author and date can leave the edition in doubt.
 
 ## Implementation acceptance
 
@@ -333,7 +336,7 @@ Marginal information needs a clear stacked position when a second column no long
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
-- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -351,7 +354,8 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
-- [MLA Style Center — Works-Cited-List Entries](https://style.mla.org/works-cited/citations-by-format/)
-- [Wikipedia — Academic publishing (reference context)](https://en.wikipedia.org/wiki/Academic_publishing)
+- [MLA Style Center — Citations by Format, Books](https://style.mla.org/works-cited/citations-by-format/)
+- [The Booker Prizes — Wolf Hall by Hilary Mantel](https://thebookerprizes.com/the-booker-library/books/wolf-hall)
+- [MLA Style Center — In-Text Citations, An Overview](https://style.mla.org/in-text-citations-overview/)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

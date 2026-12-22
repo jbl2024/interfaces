@@ -1,32 +1,34 @@
-A contemporary software interpretation. Keep only the task and its evidence. A single narrow column uses plain links and decisive whitespace rather than containers.
+The train in Northbank is running fifteen minutes late. There’s time to buy a paper and a cup of coffee. Fold up the travel notice and all you know is that the train is late.
 
 ## Origins & context {#origins-context-1}
 
-[Dieter Rams’s principles](https://designmuseum.org/designers/dieter-rams), published by the Design Museum, include a call to reduce design to what is essential. For an industrial designer, that decision can be embodied in a product for years. In software there is another possibility. An item can be absent from the first view and still be one action away.
+Dieter Rams’s [tenth principle of good design](https://www.vitsoe.com/us/about/good-design) calls for as little design as possible. One Braun record player acquired its most distinctive feature because a lid rattled.
 
-Our Pulse specimen makes this trade with a disclosure below the main reading. Count the actions needed to check the second measurement. That extra action is part of the price of the quiet first view. A warning that affects a journey has a stronger claim to immediate space.
+In 1956 Rams and Hans Gugelot worked on the [SK4 radio and record player](https://designmuseum.org/designers/dieter-rams). The metal cover vibrated in tests. Rams suggested transparent plastic. With the new lid down you could still see the turntable.
 
 ## Philosophy {#philosophy-2}
 
-Keep only the task and its evidence. Keep search, status and reset visible; reduction cannot remove capabilities.
+How much can you tell with the cover down? For someone still at home, word of a delay might be enough. At the station, it matters whether you have two minutes or twenty.
 
 ## Visual grammar {#visual-grammar-3}
 
-A single narrow column uses plain links and decisive whitespace rather than containers.
+The first section number on [Pulse](../showroom/pulse-radical-minimalism.html) after the heading is **03**. The numbers run backwards. Systems comes first, with a red dot beside the transit delay. Energy takes up the middle of the column. The largest type on the page, the temperature, comes last.
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Keep search, status and reset visible; reduction cannot remove capabilities.
+**Hide travel notice** leaves the red dot and the words “delay reported”. One press on **Show travel notice** brings back the fifteen minutes. Another hides them again.
+
+The full electricity chart stays on the page throughout. On a phone you scroll past a day’s worth of readings to find out whether to take a coat.
 
 ## Digital translation {#digital-translation-5}
 
-[Pulse](../showroom/pulse-radical-minimalism.html) shows its main reading before a native disclosure containing secondary readings. [Archive](../showroom/archive-radical-minimalism.html) places record inspection before the collection. [The Daily](../showroom/daily-radical-minimalism.html) uses a single measured reading column.
+In the [Design System](../showroom/system-radical-minimalism.html), **Design principles** stays on the page as you open and close the paragraph underneath it. That’s the job of the [summary in an HTML disclosure](https://html.spec.whatwg.org/multipage/interactive-elements.html#the-details-element). The label tells you what you’ll find before you open it.
 
-In the [Design System](../showroom/system-radical-minimalism.html), compare the visible and expanded states of the disclosure. What clue remains when the text is hidden?
+[The Daily](../showroom/daily-radical-minimalism.html) gives away considerably more. You can learn what the city intends to do with its library from the sentence under the headline. In [Archive](../showroom/archive-radical-minimalism.html) the sentence about **The domestic machine** only appears once you’ve chosen the title.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
-Discoverability can become the hidden cost of visual reduction.
+“15 min late” would fit in the space now occupied by “delay reported”. The traveller could order the coffee without having to touch the screen.
 
 ## Do & do not {#practice-guidance}
 
@@ -39,7 +41,8 @@ Discoverability can become the hidden cost of visual reduction.
 
 ## References & further reading {#references-amp-further-reading-10}
 
-- [Design Museum — Dieter Rams and the development of the Braun SK4](https://designmuseum.org/designers/dieter-rams)
-- [Wikipedia — Minimalism (reference context)](https://en.wikipedia.org/wiki/Minimalism)
+- [Vitsœ — Dieter Rams’s ten principles for good design](https://www.vitsoe.com/us/about/good-design)
+- [Design Museum — Dieter Rams and the Braun SK4](https://designmuseum.org/designers/dieter-rams)
+- [WHATWG — HTML Standard, §4.11.1, The details element](https://html.spec.whatwg.org/multipage/interactive-elements.html)
 
-<p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>
+<p class="note">The delay is part of the Northbank simulation. The suggested wording is an editorial alternative. The SK4 is a point of comparison for the design of the controls.</p>

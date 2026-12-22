@@ -1,13 +1,13 @@
 {
   "id": "luxury-editorial",
-  "cardDescription": "High-contrast serif type and generous editorial spacing.",
+  "cardDescription": "A full column for the library drawing before the first headline.",
   "name": "Luxury Editorial",
   "pageTitle": "Luxury Editorial Design — Serif Type and White Space",
   "family": "Publishing",
   "kind": "Design tradition",
   "era": "1934–1958 · Brodovitch at Harper’s Bazaar",
   "date": 1934,
-  "tag": "High-contrast serif type, restrained palettes and generous editorial spacing",
+  "tag": "Fine serif type and broad margins around a single illustrated story",
   "colors": [
     "#f4eee0",
     "#292523",
@@ -35,24 +35,25 @@
   },
   "guidance": [
     [
-      "Let whitespace establish pacing between substantial elements.",
-      "Shrink utility text to preserve a luxurious-looking page."
+      "Check where the headline falls on a phone.",
+      "Assume the picture and headline fit in the first view."
     ],
     [
-      "Keep utility controls legible instead of reducing them to hairline text.",
-      "Override native reading or focus behaviour for a decorative effect."
+      "Leave the byline beside the title when the drawing goes.",
+      "Repeat a large illustration above the article text."
     ],
     [
-      "Distinguish documented history from this site’s contemporary interpretation.",
-      "Present this software translation as a historical reconstruction or an emulation."
+      "Keep related dates close enough to compare.",
+      "Give every table row the space of a lead story."
     ]
   ],
   "published": "2026-12-08",
-  "revision": "2026-12-14",
+  "revision": "2026-12-22",
   "aliases": "fashion magazine glossy pacing generous margins",
   "searchDescriptions": {
-    "pulse": "Pulse balances weather, electricity and services in three ruled bays. Archive pairs a record register with an inspection slip. The Daily places a centred lead above a three-column digest. Design System presents twelve numbered studies with a working section index.",
-    "daily": "Pulse balances weather, electricity and services in three ruled bays. Archive pairs a record register with an inspection slip. The Daily places a centred lead above a three-column digest. Design System presents twelve numbered studies with a working section index.",
-    "archive": "Pulse balances weather, electricity and services in three ruled bays. Archive pairs a record register with an inspection slip. The Daily places a centred lead above a three-column digest. Design System presents twelve numbered studies with a working section index."
+    "pulse": "Small unit controls sit below the centred temperature. Energy and Systems follow.",
+    "daily": "The library roof comes into view before the headline. Opening the story removes the illustration.",
+    "archive": "The selected description appears above the first title in the collection.",
+    "system": "Short table rows bring the two dates together below the sort control."
   }
 }

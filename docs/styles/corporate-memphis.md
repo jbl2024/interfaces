@@ -5,13 +5,13 @@
 **Specimens:** `showroom/pulse-corporate-memphis.html` · `showroom/daily-corporate-memphis.html` · `showroom/archive-corporate-memphis.html` · `showroom/system-corporate-memphis.html` (all twelve component categories on one page) · `showroom/component-corporate-memphis.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.corporate-memphis`; canonical composition profile `planes` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py corporate-memphis`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py corporate-memphis`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-Simplified geometric illustrations, bright accents and approachable graphic forms.
+Flat illustrations with interchangeable parts and grounds of pink and green.
 
-A contemporary software interpretation. Illustration gives way to useful content. Original abstract figures sit outside generous flat panels with rounded geometry.
+The open book in The Daily would do for a review of almost anything. Four purple strokes stand for the lines of print on each page. It takes the headline underneath to tell us we’re looking at a journal.
 
 ## Design tokens
 
@@ -298,33 +298,36 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-Illustration gives way to useful content. Illustration never pretends to be a data display or interactive control.
+The story drawing belongs to the article. Its coloured ground belongs to the slot the article occupies in the list.
 
 ## Visual grammar
 
-Original abstract figures sit outside generous flat panels with rounded geometry.
+Purple outlines on green and pink recur in the story drawings. A disc and a tilted ochre shape form the figure beside the Archive heading on a wide screen.
 
 ## Interaction
 
-Illustration never pretends to be a data display or interactive control. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Filter the edition to the journal and clear the query. The book moves between first and second place. Saving an Archive entry changes its button and the total above the list.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Keep illustration separate from data and interaction targets. | Make a decorative figure resemble a meaningful status display. |
-| Illustration never pretends to be a data display or interactive control. | Override native reading or focus behaviour for a decorative effect. |
-| Keep supplied fixtures and the complete task contract. | Present this software translation as a historical reconstruction or an emulation. |
+| Keep the drawing recognisable on both grounds. | Use the colour behind a story as its category label. |
+| Put the tick beside the title it belongs to. | Rely on a change of fill to confirm a save. |
+| Give the illustration room beside the heading. | Let the figure overlap the search field on a phone. |
 
 ## Application translations
 
-Pulse treats its three functional groups as distinct objects. Archive keeps document objects beside an inspection area. The Daily presents stories as individually selectable reading objects.
+- **Pulse** — The weather fills the cream panel. A chart sits on pink below the green status panel.
+- **The Daily** — Search for “journal” to see the same open book on a different ground.
+- **Archive** — A purple button and a tick mark a saved title beneath the ochre figure.
+- **Design System** — The table, progress bar and search field share the pink of every third panel.
 
 The Design System page (`showroom/system-corporate-memphis.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-Illustration can dominate a small workspace unless its role remains secondary.
+The same pink can sit behind different subjects after a search. Readers need the byline and category to identify the story.
 
 ## Implementation acceptance
 
@@ -333,7 +336,7 @@ Illustration can dominate a small workspace unless its role remains secondary.
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
-- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -351,8 +354,8 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
-- [WIRED — Why does every advert look the same? Blame Corporate Memphis](https://www.wired.com/story/corporate-memphis-design-tech/)
 - [BUCK — Facebook Alegria, project account](https://buck.co/work/facebook-alegria)
-- [Wikipedia — Corporate Memphis (reference context)](https://en.wikipedia.org/wiki/Corporate_Memphis)
+- [Pablo Stanley — Humaaans, illustration library](https://www.humaaans.com/)
+- [Josh Gabert-Doyon — Why does every advert look the same? Blame Corporate Memphis, WIRED, 2021](https://www.wired.com/story/corporate-memphis-design-tech/)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

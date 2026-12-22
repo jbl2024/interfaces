@@ -5,13 +5,13 @@
 **Specimens:** `showroom/pulse-luxury-editorial.html` · `showroom/daily-luxury-editorial.html` · `showroom/archive-luxury-editorial.html` · `showroom/system-luxury-editorial.html` (all twelve component categories on one page) · `showroom/component-luxury-editorial.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.luxury-editorial`; canonical composition profile `ceremony` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py luxury-editorial`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py luxury-editorial`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-High-contrast serif type, restrained palettes and generous editorial spacing.
+Fine serif type and broad margins around a single illustrated story.
 
-A contemporary software interpretation. Pacing gives content its weight. Large serif headlines and unusually generous margins establish a slow reading sequence.
+Cover the photograph on the left of Beauties of Our Time and you can still make out Marella Agnelli’s silhouette. It follows the changing line lengths on the facing page.
 
 ## Design tokens
 
@@ -298,33 +298,36 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-Pacing gives content its weight. Keep utility controls legible instead of reducing them to hairline text.
+The length of the interval between an illustration and its headline depends on the height of the window as well as the space on the page.
 
 ## Visual grammar
 
-Large serif headlines and unusually generous margins establish a slow reading sequence.
+The large serif headline sits below a drawing in brown on beige. In the reading view the byline and title lead directly into the summary.
 
 ## Interaction
 
-Keep utility controls legible instead of reducing them to hairline text. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Open the library story and compare the distance to the first sentence. In Archive selecting a title fills the space above the list.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Let whitespace establish pacing between substantial elements. | Shrink utility text to preserve a luxurious-looking page. |
-| Keep utility controls legible instead of reducing them to hairline text. | Override native reading or focus behaviour for a decorative effect. |
-| Keep supplied fixtures and the complete task contract. | Present this software translation as a historical reconstruction or an emulation. |
+| Check where the headline falls on a phone. | Assume the picture and headline fit in the first view. |
+| Leave the byline beside the title when the drawing goes. | Repeat a large illustration above the article text. |
+| Keep related dates close enough to compare. | Give every table row the space of a lead story. |
 
 ## Application translations
 
-Pulse puts weather on the main axis before secondary readings. Archive starts with the selected reading slip. The Daily uses a generous central reading surface.
+- **Pulse** — Small unit controls sit below the centred temperature. Energy and Systems follow.
+- **The Daily** — The library roof comes into view before the headline. Opening the story removes the illustration.
+- **Archive** — The selected description appears above the first title in the collection.
+- **Design System** — Short table rows bring the two dates together below the sort control.
 
 The Design System page (`showroom/system-luxury-editorial.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-The composition becomes empty marketing if typographic drama exceeds the value of the content.
+A page turn can reveal a complete spread. A phone may show only part of the picture before the reader has to scroll.
 
 ## Implementation acceptance
 
@@ -333,7 +336,7 @@ The composition becomes empty marketing if typographic drama exceeds the value o
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
-- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -351,7 +354,8 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
-- [Metropolitan Museum of Art — Alexey Brodovitch](https://www.metmuseum.org/es/research-centers/leonard-a-lauder-research-center/research-resources/modern-art-index-project/brodovitch)
-- [Wikipedia — Book design (reference context)](https://en.wikipedia.org/wiki/Book_design)
+- [The Metropolitan Museum of Art — Alexey Brodovitch, Modern Art Index Project](https://www.metmuseum.org/research-centers/leonard-a-lauder-research-center/research-resources/modern-art-index-project/brodovitch)
+- [The Metropolitan Museum of Art — Richard Avedon, Marella Agnelli, 1953, printed 1981](https://www.metmuseum.org/art/collection/search/265032)
+- [Phillips — Richard Avedon, Marella Agnelli, lot 36, catalogue essay on Beauties of Our Time](https://www.phillips.com/detail/richard-avedon/UK040213/36)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

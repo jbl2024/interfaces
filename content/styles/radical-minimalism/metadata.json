@@ -1,13 +1,13 @@
 {
   "id": "radical-minimalism",
-  "cardDescription": "Essential text and controls with minimal decoration.",
+  "cardDescription": "The delay comes first and the largest number comes last.",
   "name": "Radical Minimalism",
   "pageTitle": "Radical Minimalism in UI — Essential Controls and Content",
   "family": "Digital-native",
   "kind": "Contemporary aesthetic",
   "era": "Reduced interface controls",
   "date": null,
-  "tag": "Essential information and controls with minimal decoration or interface chrome",
+  "tag": "Plain type, underlined actions and a travel notice that folds down to a line",
   "colors": [
     "#ffffff",
     "#242721",
@@ -35,19 +35,25 @@
   },
   "guidance": [
     [
-      "Remove competing signals while retaining the complete task contract.",
-      "Hide essential actions merely to achieve a sparse screenshot."
+      "Keep the delay visible when the notice closes.",
+      "Hide the only warning behind a generic label."
     ],
     [
-      "Keep search, status and reset visible; reduction cannot remove capabilities.",
-      "Override native reading or focus behaviour for a decorative effect."
+      "Name the notice in both button states.",
+      "Leave a bare arrow where the action used to be."
     ],
     [
-      "Distinguish documented history from this site’s contemporary interpretation.",
-      "Present this software translation as a historical reconstruction or an emulation."
+      "Distinguish the selected interval with a solid fill.",
+      "Make readers infer the interval from the height of the bars."
     ]
   ],
   "published": "2026-12-08",
-  "revision": "2026-12-14",
-  "aliases": "minimalism reduction essential only"
+  "revision": "2026-12-22",
+  "aliases": "minimalism reduction essential only",
+  "searchDescriptions": {
+    "pulse": "Systems, Energy and Weather run down the page in reverse numerical order.",
+    "daily": "The headline and summary share the column without a drawing between them.",
+    "archive": "Underlined titles lead to the record description. A separate action saves each entry.",
+    "system": "Two disclosure headings remain visible when their paragraphs close."
+  }
 }

@@ -1,32 +1,32 @@
-A contemporary software interpretation. Pacing gives content its weight. Large serif headlines and unusually generous margins establish a slow reading sequence.
+Cover the photograph on the left of [Beauties of Our Time](https://www.phillips.com/detail/richard-avedon/UK040213/36) and you can still make out Marella Agnelli’s silhouette. It follows the changing line lengths on the facing page.
 
 ## Origins & context {#origins-context-1}
 
-Alexey Brodovitch directed the art of Harper’s Bazaar from 1934 to 1958. The [Metropolitan Museum of Art](https://www.metmuseum.org/es/research-centers/leonard-a-lauder-research-center/research-resources/modern-art-index-project/brodovitch) describes how he varied the scale and kind of material across successive pages. A small image could acquire its force from what the reader had just seen on the previous spread.
+Richard Avedon made the [portrait of Agnelli](https://www.metmuseum.org/art/collection/search/265032) in 1953. For the April 1954 issue of Harper’s Bazaar the photograph ran right out to the edges of the left page.
 
-A scrolling page has no guaranteed page turn. In The Daily we put the pause into the distance between a headline and the next piece of information. The test comes on a phone, where too generous a pause can put the beginning of a story out of sight.
+[Alexey Brodovitch](https://www.metmuseum.org/research-centers/leonard-a-lauder-research-center/research-resources/modern-art-index-project/brodovitch) was art director of Harper’s Bazaar from 1934 to 1958. The Met describes how he varied the scale of the pictures from one spread to the next. A small photograph after a page like this one would look smaller still.
 
 ## Philosophy {#philosophy-2}
 
-Pacing gives content its weight. Keep utility controls legible instead of reducing them to hairline text.
+There’s a small luxury in having the facing page at your disposal. You know which two things the reader will see together. On a continuous roll of paper, where would you put the portrait?
 
 ## Visual grammar {#visual-grammar-3}
 
-Large serif headlines and unusually generous margins establish a slow reading sequence.
+The public library in [The Daily](../showroom/daily-luxury-editorial.html) is a few brown lines on a field of beige. A triangle for the pediment, a row of rectangles for the openings. Below the drawing come a small number, a byline and a headline in a serif with very fine cross strokes.
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Keep utility controls legible instead of reducing them to hairline text.
+At the top of the edition on a phone, the building comes into view well before its name. In our 390 × 844 phone window the bottom edge of the screen cut straight through the roof. Open the story and the drawing goes. Now the word “library” has a line to itself, with “An old civic building” just underneath.
 
 ## Digital translation {#digital-translation-5}
 
-[Pulse](../showroom/pulse-luxury-editorial.html) puts weather on the main axis before secondary readings. [Archive](../showroom/archive-luxury-editorial.html) starts with the selected reading slip. [The Daily](../showroom/daily-luxury-editorial.html) uses a generous central reading surface.
+On [Pulse](../showroom/pulse-luxury-editorial.html), the two unit controls sit immediately below the enormous temperature reading. Press the little F and the 12 above it becomes 54.
 
-In the [Design System](../showroom/system-luxury-editorial.html), compare the spacing around the small status badges with the space around a story title.
+In [Archive](../showroom/archive-luxury-editorial.html) the editor has reserved a place above the list for a single record. Choose **The domestic machine** near the foot of the list and its description appears up there, ahead of the first title.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
-The composition becomes empty marketing if typographic drama exceeds the value of the content.
+The years in the [Design System](../showroom/system-luxury-editorial.html) table sit close enough together to take in at a glance. Give each row as much space as the library and you’d have to remember one date while looking for the other.
 
 ## Do & do not {#practice-guidance}
 
@@ -39,8 +39,8 @@ The composition becomes empty marketing if typographic drama exceeds the value o
 
 ## References & further reading {#references-amp-further-reading-10}
 
-- [Harper’s Bazaar — 1934–1958 · Brodovitch at Harper’s Bazaar](https://www.harpersbazaar.com/fashion/a71180357/lillian-bassman-exhibit-the-metropolitan-museum-of-art-2026/)
-- [Metropolitan Museum of Art — Alexey Brodovitch](https://www.metmuseum.org/es/research-centers/leonard-a-lauder-research-center/research-resources/modern-art-index-project/brodovitch)
-- [Wikipedia — Book design (reference context)](https://en.wikipedia.org/wiki/Book_design)
+- [The Metropolitan Museum of Art — Alexey Brodovitch, Modern Art Index Project](https://www.metmuseum.org/research-centers/leonard-a-lauder-research-center/research-resources/modern-art-index-project/brodovitch)
+- [The Metropolitan Museum of Art — Richard Avedon, Marella Agnelli, 1953, printed 1981](https://www.metmuseum.org/art/collection/search/265032)
+- [Phillips — Richard Avedon, Marella Agnelli, lot 36, catalogue essay on Beauties of Our Time](https://www.phillips.com/detail/richard-avedon/UK040213/36)
 
-<p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>
+<p class="note">The April 1954 layout is described in the Phillips catalogue essay. The Met’s print of Avedon’s photograph dates from 1981. The accompanying specimens use original artwork.</p>

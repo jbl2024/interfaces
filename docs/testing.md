@@ -872,3 +872,13 @@ The exhibition headline occupied five lines at 1440px and three at 390px. Openin
 For the editorial revision, tried two temporary changes in Chrome after the fonts loaded. In the 575.25px column at a viewport width of 1440px, reducing the exhibition headline from 72px in one-pixel steps first brought “An exhibition” onto one line at 67px. At the original sizes, substituting “A show about everyday signs” saved one line at each width. Neither trial changed the published specimen.
 
 Known issue in The Daily at both widths with an 844px viewport height. Back to edition restored keyboard focus to the second Letterpress headline and the fourth Typographic Maximalism headline below the visible window. The same check on the second Modernist Book Design headline left it in view. Reproduced on the standalone pages. This editorial pass did not change shared focus or scrolling behaviour.
+
+### Corporate Memphis, Academic Publishing, Luxury Editorial, Radical Minimalism and Spatial Computing — 22 December 2026
+
+Checked 15 sources against the article text, bibliographies, rendered links and guides. Twelve direct requests returned HTTP 200. The Booker Prizes returned 403 and both Met pages returned 429. Read those three pages through web search. The Booker listing dates the 4th Estate publication of Wolf Hall to 2009. The MLA example cites Picador, 2010. The Phillips essay describes the April 1954 spread. The Met dates the portrait to 1953 and its print to 1981.
+
+In Chrome at 390 and 1440px, reviewed the five articles without JavaScript, 45 local links, 50 contents anchors and keyboard focus. Checked screenshots, controls, resets and horizontal fit across the 20 specimens. After one frame timed out, reran the ten comparisons separately at 1440px and confirmed synchronisation. All 88 unit tests and the five-style inline smoke run passed.
+
+Searching for “journal” changed the ground from pink to green and preserved the SVG. On the standalone Luxury Editorial page at 390 × 844, the window ended partway through the library roof. In Radical Minimalism the proposed “15 min late” measured 60px against 83px for “delay reported” in the same type. Sorting by year in Spatial Computing moved the atlas to first place and cleared the inspector.
+
+Known issue in the standalone Daily at 1440 × 844. Back to edition returned focus to a partially visible headline in Corporate Memphis after a search for “journal” and in Luxury Editorial after opening the library story. At 390 × 844 the focus outline on the second Academic Publishing headline extended just below the window. Shared scrolling and focus behaviour are unchanged.

@@ -1,13 +1,13 @@
 {
   "id": "spatial-computing",
-  "cardDescription": "Position and spatial relationships organise information.",
+  "cardDescription": "A two-column index collapses into a list above the inspector.",
   "name": "Spatial Computing",
   "pageTitle": "Spatial Computing — Depth and Position in Interface Design",
   "family": "Original Studies",
   "kind": "Original study",
   "era": "Original Interfaces study",
   "date": null,
-  "tag": "Original study arranging information through position and spatial relationships",
+  "tag": "A two-dimensional study of how readers find a record when its position changes",
   "colors": [
     "#dce4dd",
     "#29423b",
@@ -35,19 +35,25 @@
   },
   "guidance": [
     [
-      "Pair spatial arrangement with an explicit textual route.",
-      "Present abstract layout coordinates as geographic or immersive data."
+      "Name both destinations in the strip above the results.",
+      "Refer to the inspector only as the area on the right."
     ],
     [
-      "This is a two-dimensional original study, not an AR, VR or immersive-computing implementation.",
-      "Override native reading or focus behaviour for a decorative effect."
+      "Retain the title and year when results move.",
+      "Use a slot number as a permanent record identifier."
     ],
     [
-      "Distinguish documented history from this site’s contemporary interpretation.",
-      "Present this software translation as a historical reconstruction or an emulation."
+      "Show the selection prompt after sorting clears the inspector.",
+      "Leave the previous description under a new selection."
     ]
   ],
   "published": "2026-12-08",
-  "revision": "2026-12-14",
-  "aliases": "spatial layout zones proximity canvas"
+  "revision": "2026-12-22",
+  "aliases": "spatial layout zones proximity canvas",
+  "searchDescriptions": {
+    "pulse": "Numbered links lead to Weather, Energy and Systems.",
+    "daily": "At desktop width the computer story follows the printed journal in the right column.",
+    "archive": "Collection and Record inspector link to the same two regions when the columns stack.",
+    "system": "Closing the dialog with Escape returns focus to the button that opened it."
+  }
 }

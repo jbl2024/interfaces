@@ -5,13 +5,13 @@
 **Specimens:** `showroom/pulse-radical-minimalism.html` · `showroom/daily-radical-minimalism.html` · `showroom/archive-radical-minimalism.html` · `showroom/system-radical-minimalism.html` (all twelve component categories on one page) · `showroom/component-radical-minimalism.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.radical-minimalism`; canonical composition profile `mass` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py radical-minimalism`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py radical-minimalism`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-Essential information and controls with minimal decoration or interface chrome.
+Plain type, underlined actions and a travel notice that folds down to a line.
 
-A contemporary software interpretation. Keep only the task and its evidence. A single narrow column uses plain links and decisive whitespace rather than containers.
+The train in Northbank is running fifteen minutes late. There’s time to buy a paper and a cup of coffee. Fold up the travel notice and all you know is that the train is late.
 
 ## Design tokens
 
@@ -297,33 +297,36 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-Keep only the task and its evidence. Keep search, status and reset visible; reduction cannot remove capabilities.
+The collapsed notice still reports a delay. The cost of the shorter view is an extra action to recover the number of minutes.
 
 ## Visual grammar
 
-A single narrow column uses plain links and decisive whitespace rather than containers.
+Fine rules divide the three readings. Red marks the delay and a dark fill picks out the selected unit and interval.
 
 ## Interaction
 
-Keep search, status and reset visible; reduction cannot remove capabilities. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Hide travel notice removes the fifteen-minute detail. Show travel notice restores it. The chart and weather remain available throughout.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Remove competing signals while retaining the complete task contract. | Hide essential actions merely to achieve a sparse screenshot. |
-| Keep search, status and reset visible; reduction cannot remove capabilities. | Override native reading or focus behaviour for a decorative effect. |
-| Keep supplied fixtures and the complete task contract. | Present this software translation as a historical reconstruction or an emulation. |
+| Keep the delay visible when the notice closes. | Hide the only warning behind a generic label. |
+| Name the notice in both button states. | Leave a bare arrow where the action used to be. |
+| Distinguish the selected interval with a solid fill. | Make readers infer the interval from the height of the bars. |
 
 ## Application translations
 
-Pulse shows its main reading before a native disclosure containing secondary readings. Archive places record inspection before the collection. The Daily uses a single measured reading column.
+- **Pulse** — Systems, Energy and Weather run down the page in reverse numerical order.
+- **The Daily** — The headline and summary share the column without a drawing between them.
+- **Archive** — Underlined titles lead to the record description. A separate action saves each entry.
+- **Design System** — Two disclosure headings remain visible when their paragraphs close.
 
 The Design System page (`showroom/system-radical-minimalism.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-Discoverability can become the hidden cost of visual reduction.
+The chart separates the warning from the weather. Checking both on a phone means scrolling past the energy readings.
 
 ## Implementation acceptance
 
@@ -332,7 +335,7 @@ Discoverability can become the hidden cost of visual reduction.
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
-- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -350,7 +353,8 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
-- [Design Museum — Dieter Rams and the development of the Braun SK4](https://designmuseum.org/designers/dieter-rams)
-- [Wikipedia — Minimalism (reference context)](https://en.wikipedia.org/wiki/Minimalism)
+- [Vitsœ — Dieter Rams’s ten principles for good design](https://www.vitsoe.com/us/about/good-design)
+- [Design Museum — Dieter Rams and the Braun SK4](https://designmuseum.org/designers/dieter-rams)
+- [WHATWG — HTML Standard, §4.11.1, The details element](https://html.spec.whatwg.org/multipage/interactive-elements.html)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

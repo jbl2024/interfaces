@@ -1,32 +1,32 @@
-An original Interfaces study. Information is organised through position. Distinct work areas and a persistent textual legend assign location to tasks and records.
+The atlas is the second title in the collection. Ask someone where to find it and you might well say “top right”. It’s a good answer if you both have wide screens and neither of you has sorted the books by year.
 
 ## Origins & context {#origins-context-1}
 
-Apple’s [2023 session on spatial design](https://developer.apple.com/videos/play/wwdc2023/10072/) treats depth, scale and the placement of windows as decisions that affect a person’s comfort. Its designers can place content at different apparent distances. A flat browser page gives us a much narrower question to investigate. Can a reader remember where a task belongs after the information changes?
+In 1998 George Robertson and his colleagues gave readers a slope on which to arrange miniature web pages. In [Data Mountain](https://www.microsoft.com/en-us/research/wp-content/uploads/1998/01/p153-robertson.pdf) you could put a page where you liked and use the marks on the hillside to help find it again. A mouse was enough to do the arranging.
 
-This original study assigns each task a region on a two-dimensional surface. In Archive the legend links directly to the collection and the record inspector. On a phone those regions stack, so the labels take over some of the work of location. There is no headset, tracking or simulated depth.
+A quarter of a century later, Apple showed a different way of laying out browser tabs in [Principles of spatial design](https://developer.apple.com/videos/play/wwdc2023/10072/). In the Safari demonstration the tabs form a wide grid. Those at the edges turn in towards the viewer so that even the ones furthest away are easier to read.
 
 ## Philosophy {#philosophy-2}
 
-Information is organised through position. This is a two-dimensional original study, not an AR, VR or immersive-computing implementation.
+In Data Mountain you could put two pages together because you wanted to read them over lunch. In our two-dimensional study two titles end up together because they start with the same letter.
 
 ## Visual grammar {#visual-grammar-3}
 
-Distinct work areas and a persistent textual legend assign location to tasks and records.
+At desktop width, [Archive](../showroom/archive-spatial-computing.html) gives six cream slips two columns of their own. **An atlas of signs** sits to the right of **A language of grids**. Beyond the slips there’s a considerable expanse of pale green with a small heading, **Record inspector**.
 
 ## Interaction grammar {#interaction-grammar-4}
 
-This is a two-dimensional original study, not an AR, VR or immersive-computing implementation.
+Follow **Collection** in the strip above the slips and open the atlas. The inspector now gives the author as S. Dubois. Sort by year. The atlas, dated 2018, moves one place to the left. The inspector goes back to asking you to select a title.
 
 ## Digital translation {#digital-translation-5}
 
-[Pulse](../showroom/pulse-spatial-computing.html) assigns readings to distinct work areas with a textual legend. [Archive](../showroom/archive-spatial-computing.html) arranges record objects beside inspection. [The Daily](../showroom/daily-spatial-computing.html) distributes stories spatially; no geographic dataset is implied.
+On a phone the six slips form a queue. The inspector comes after the last of them. The second link in the strip, **Record inspector**, takes you straight there. The W3C describes the use of a single column on narrow screens in its [guide to reflow](https://www.w3.org/WAI/WCAG22/Understanding/reflow.html).
 
-Open the [Design System](../showroom/system-spatial-computing.html) dialog with the keyboard. Follow the focus indicator as it enters and leaves the foreground.
+The strip on [Pulse](../showroom/pulse-spatial-computing.html) has three destinations. **02 Energy** saves a scroll past the weather on a phone. In [The Daily](../showroom/daily-spatial-computing.html) the computer story sits below the printed journal on the right at desktop width.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
-Position alone is unreliable when the collection changes or the screen becomes narrow.
+Open the dialog in the [Design System](../showroom/system-spatial-computing.html) with the keyboard. Escape puts the focus back on **Open dialog**. The inspector has no such memory. After a sort you have to recognise the title in a new place and open it again.
 
 ## Do & do not {#practice-guidance}
 
@@ -39,7 +39,8 @@ Position alone is unreliable when the collection changes or the screen becomes n
 
 ## References & further reading {#references-amp-further-reading-10}
 
-- [Apple — Principles of spatial design, WWDC 2023](https://developer.apple.com/videos/play/wwdc2023/10072/)
-- [Wikipedia — Spatial computing (reference context)](https://en.wikipedia.org/wiki/Spatial_computing)
+- [George Robertson and colleagues — Data Mountain, Using Spatial Memory for Document Management, 1998, PDF](https://www.microsoft.com/en-us/research/wp-content/uploads/1998/01/p153-robertson.pdf)
+- [Apple — Principles of spatial design, WWDC 2023, 5 min 26 s](https://developer.apple.com/videos/play/wwdc2023/10072/)
+- [W3C — Understanding Success Criterion 1.4.10, Reflow](https://www.w3.org/WAI/WCAG22/Understanding/reflow.html)
 
-<p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>
+<p class="note">Interfaces uses ordinary flat browser windows. Data Mountain and the Safari demonstration are separate examples of how readers can locate a page.</p>

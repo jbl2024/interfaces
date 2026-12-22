@@ -5,13 +5,13 @@
 **Specimens:** `showroom/pulse-spatial-computing.html` · `showroom/daily-spatial-computing.html` · `showroom/archive-spatial-computing.html` · `showroom/system-spatial-computing.html` (all twelve component categories on one page) · `showroom/component-spatial-computing.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.spatial-computing`; canonical composition profile `map` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py spatial-computing`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py spatial-computing`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-Original study arranging information through position and spatial relationships.
+A two-dimensional study of how readers find a record when its position changes.
 
-An original Interfaces study. Information is organised through position. Distinct work areas and a persistent textual legend assign location to tasks and records.
+The atlas is the second title in the collection. Ask someone where to find it and you might well say “top right”. It’s a good answer if you both have wide screens and neither of you has sorted the books by year.
 
 ## Design tokens
 
@@ -298,33 +298,36 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-Information is organised through position. This is a two-dimensional original study, not an AR, VR or immersive-computing implementation.
+A region can keep its name while the contents change. The two legend links address regions and each title selects an individual record.
 
 ## Visual grammar
 
-Distinct work areas and a persistent textual legend assign location to tasks and records.
+At desktop width two columns of cream slips sit to the left of the inspector. At phone width the inspector follows a single column of titles.
 
 ## Interaction
 
-This is a two-dimensional original study, not an AR, VR or immersive-computing implementation. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Use Collection to reach the slips. Open the atlas, follow Record inspector and sort by year. The atlas moves to the first slot and the inspector clears.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Pair spatial arrangement with an explicit textual route. | Present abstract layout coordinates as geographic or immersive data. |
-| This is a two-dimensional original study, not an AR, VR or immersive-computing implementation. | Override native reading or focus behaviour for a decorative effect. |
-| Keep supplied fixtures and the complete task contract. | Present this software translation as a historical reconstruction or an emulation. |
+| Name both destinations in the strip above the results. | Refer to the inspector only as the area on the right. |
+| Retain the title and year when results move. | Use a slot number as a permanent record identifier. |
+| Show the selection prompt after sorting clears the inspector. | Leave the previous description under a new selection. |
 
 ## Application translations
 
-Pulse assigns readings to distinct work areas with a textual legend. Archive places a two-link legend above the work area. Collection jumps to the titles and Record inspector jumps to the selected record. Both destinations remain available when the columns stack. The Daily distributes stories spatially; no geographic dataset is implied.
+- **Pulse** — Numbered links lead to Weather, Energy and Systems.
+- **The Daily** — At desktop width the computer story follows the printed journal in the right column.
+- **Archive** — Collection and Record inspector link to the same two regions when the columns stack.
+- **Design System** — Closing the dialog with Escape returns focus to the button that opened it.
 
 The Design System page (`showroom/system-spatial-computing.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-Position alone is unreliable when the collection changes or the screen becomes narrow.
+A remembered position can go stale after a sort. This flat browser study offers no control over depth or manual placement.
 
 ## Implementation acceptance
 
@@ -333,7 +336,7 @@ Position alone is unreliable when the collection changes or the screen becomes n
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
-- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -351,7 +354,8 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
-- [Apple — Principles of spatial design, WWDC 2023](https://developer.apple.com/videos/play/wwdc2023/10072/)
-- [Wikipedia — Spatial computing (reference context)](https://en.wikipedia.org/wiki/Spatial_computing)
+- [George Robertson and colleagues — Data Mountain, Using Spatial Memory for Document Management, 1998, PDF](https://www.microsoft.com/en-us/research/wp-content/uploads/1998/01/p153-robertson.pdf)
+- [Apple — Principles of spatial design, WWDC 2023, 5 min 26 s](https://developer.apple.com/videos/play/wwdc2023/10072/)
+- [W3C — Understanding Success Criterion 1.4.10, Reflow](https://www.w3.org/WAI/WCAG22/Understanding/reflow.html)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.
