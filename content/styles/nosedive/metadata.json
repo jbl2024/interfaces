@@ -1,13 +1,13 @@
 {
   "id": "nosedive",
-  "cardDescription": "Peach and lilac surfaces with fine typography.",
+  "cardDescription": "Fine plum type and rose rules on a peach and lilac screen.",
   "name": "Nosedive-inspired Pastel",
   "pageTitle": "Nosedive-Inspired UI — Pastel Colour and Typography",
   "family": "Speculative futurism",
   "kind": "Fiction-inspired interpretation",
   "era": "2016 · Black Mirror, Nosedive",
   "date": 2016,
-  "tag": "A peach-to-lilac screen, fine typography and clear personal-information layouts",
+  "tag": "A pastel household screen with a profile rating precise to three decimal places",
   "colors": [
     "#f6e5e8",
     "#51484d",
@@ -46,26 +46,28 @@
   ],
   "guidance": [
     [
-      "Keep pastel colour in surfaces and dark ink in reading text.",
-      "Invent people ratings, popularity scores or live social data."
+      "Set small labels in dark ink against the pastel ground.",
+      "Rely on a fine rule alone to separate stories."
     ],
     [
-      "Use circular framing to organise a real reading or identify an existing author.",
-      "Use glossy gel, neon light or glass blur for this matte interpretation."
+      "Pair the author’s initials with the full name.",
+      "Use the same circles for unlabelled actions."
     ],
     [
-      "Preserve all shared fixtures, explicit labels and reset actions.",
-      "Copy programme graphics or present this as an official interface."
+      "Show the saved count beside the filter.",
+      "Tie the household rating to the reading list."
     ]
   ],
   "published": "2026-12-08",
-  "revision": "2026-12-08",
+  "revision": "2026-12-22",
   "applicationAliases": [
     "Black Mirror",
     "Nosedive"
   ],
   "searchDescriptions": {
-    "system": "Pulse places weather and services in a left column beside energy, below a fictional household profile and section links. The Daily is a clear personal edition with author initials and a prominent lead. Archive puts search beside a ruled reading list and a persistent inspection sheet. The Design System uses a two-column control reference with a real section index.",
-    "style": "A peach-to-lilac screen, fine typography and clear personal-information layouts An original interpretation of the soft, pristine pastel world of Black Mirror’s “Nosedive”: a continuous peach-to-lilac field, fine rose rules and clear plum text."
+    "pulse": "A fixed profile rating sits above the weather and electricity readings.",
+    "daily": "Circled initials introduce each writer. Saving a story updates the count by the filter.",
+    "archive": "Save one title and inspect another without losing the first.",
+    "system": "The notification switch confirms its position in words."
   }
 }

@@ -5,11 +5,11 @@
 **Specimens:** `showroom/pulse-anti-design.html` · `showroom/daily-anti-design.html` · `showroom/archive-anti-design.html` · `showroom/system-anti-design.html` (all twelve component categories on one page) · `showroom/component-anti-design.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.anti-design`; canonical composition profile `dispatch` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py anti-design`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py anti-design`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-Deliberate departures from conventional alignment, typography and visual hierarchy.
+Staggered headlines, heavy red rules and a yellow page.
 
 A headline can pull your eye across the page. Should the next press of the Tab key take you there too?
 
@@ -298,33 +298,36 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-Conventions are questioned visibly. Do not confuse visual rebellion with making tasks impossible.
+The newspaper invites readers to scan down either column. Keyboard users move across each row before starting the next.
 
 ## Visual grammar
 
-Misaligned headline blocks and abrupt type changes interrupt an otherwise operable document.
+Thick red rules pick out alternating stories against yellow. The inset remains when the two columns collapse.
 
 ## Interaction
 
-Do not confuse visual rebellion with making tasks impossible. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Keep each headline and its Save story button together in the document. The index links in the component study go to named sections.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Break a visual convention for a specific compositional reason. | Make the user decode hidden navigation or impossible hit targets. |
-| Do not confuse visual rebellion with making tasks impossible. | Override native reading or focus behaviour for a decorative effect. |
-| Keep supplied fixtures and the complete task contract. | Present this software translation as a historical reconstruction or an emulation. |
+| Give the indented headlines a common edge. | Reorder the buttons to follow the largest type. |
+| Keep each save button with its story. | Put all four save buttons at the end of the edition. |
+| Check how the narrower headlines wrap on a phone. | Cut off a title to keep two rows level. |
 
 ## Application translations
 
-Pulse sets energy against a separate weather-and-status column. Archive gives the selected record an offset position. The Daily uses varied headline placement while retaining a normal reading order.
+- **Pulse** — Service status comes first in the keyboard order, ahead of the large temperature.
+- **The Daily** — Heavy red rules set the second and fourth stories apart.
+- **Archive** — Alternate titles move inwards while the Save buttons stay in line.
+- **Design System** — A numbered index leads to twelve staggered examples.
 
 The Design System page (`showroom/system-anti-design.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-Rebellion becomes arbitrary when no stable hierarchy remains to interpret it.
+The inset narrows every other story on small screens. Allow for extra lines in long titles.
 
 ## Implementation acceptance
 
@@ -333,7 +336,7 @@ Rebellion becomes arbitrary when no stable hierarchy remains to interpret it.
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
-- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -351,6 +354,7 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
-- [Nielsen Norman Group — Brutalism and Antidesign](https://www.nngroup.com/articles/brutalism-antidesign/)
+- [Angelica Frey, Eye on Design — The Era of Rebellious Web Design Is Here](https://eyeondesign.aiga.org/the-era-of-nonchalant-web-design-is-here/)
+- [Kate Moran, Nielsen Norman Group — Brutalism and Antidesign](https://www.nngroup.com/articles/brutalism-antidesign/)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

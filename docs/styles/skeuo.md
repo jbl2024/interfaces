@@ -5,13 +5,13 @@
 **Specimens:** `showroom/pulse-skeuo.html` · `showroom/daily-skeuo.html` · `showroom/archive-skeuo.html` · `showroom/system-skeuo.html` (all twelve component categories on one page) · `showroom/component-skeuo.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.skeuo`; canonical composition profile `base specimen layout` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py skeuo`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py skeuo`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-Digital controls modelled on familiar physical objects and materials.
+A Celsius dial with a separate digital readout and two unit keys.
 
-A design approach that carries familiar characteristics of physical objects into digital interfaces. A notebook, instrument, shelf or switch can suggest both a use and an expected behaviour.
+Switch the thermometer to Fahrenheit. The display says 54°F and the needle still points just past 10. Is the instrument broken?
 
 ## Design tokens
 
@@ -281,33 +281,36 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-Material cues should communicate how an object behaves. A switch indicates a binary state; a recessed well suggests a region containing information. The metaphor is a bridge, not an obligation to reproduce every physical limitation.
+A familiar instrument creates an expectation about what will move. The temperature controls change the display unit alone.
 
 ## Visual grammar
 
-Build recognisable objects rather than a uniform beige skin: wooden cabinets with CSS grain, screwed brushed-metal faceplates, glazed brass-rimmed meters, recessed LCDs with scanlines and seven-segment counters, annunciator lamps, metal key banks, cream index cards and ruled paper. Keep highlights above and to the left, shadows below, and texture away from reading surfaces.
+Keep the Celsius legend inside the dial and the changing number in its own window. The depressed key has a lit dot.
 
 ## Interaction
 
-Raised key caps depress when pressed; selected keys stay recessed with a lit indicator dot. A native checkbox becomes a sliding switch with an explicit text status. The temperature dial is a read-only Celsius instrument; labelled unit keys change its digital readout, not the sampled temperature. The energy LCD swaps its seven-segment total and segmented bar chart between the today and week reporting periods. All state changes re-render through the shared action contract, so they stay observable, resettable and synchronised in comparison panes.
+Use labelled buttons for the units. The dial is a read-only image with a description of its scale and needle position.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Make depth correspond to affordance. | Imitate leather stitching without a conceptual purpose. |
-| Provide real text labels and native controls. | Require dragging as the only way to operate a dial. |
-| Keep materials and lighting coherent. | Make digital reading obey arbitrary physical constraints. |
+| Print the scale’s unit on the dial. | Move the needle when the reader changes display units. |
+| Show which key stays down after a press. | Use a coloured lamp as the only sign of selection. |
+| Keep numbers legible against a plain background. | Run the wood grain through the scale markings. |
 
 ## Application translations
 
-Pulse pairs a glazed Celsius meter with a recessed energy display in a wooden case. Archive places searchable index cards in a metal drawer beside a ruled record slip. The Daily uses a bound paper folio and bookmark-like save buttons, without page-turn effects.
+- **Pulse** — The display switches from 12°C to 54°F while the needle stays at 12.
+- **The Daily** — Each illustrated story has its own bookmark control.
+- **Archive** — Choose a card in the drawer to read its description on a separate slip.
+- **Design System** — A sliding switch and a sentence report the notification setting.
 
 The Design System page (`showroom/system-skeuo.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-This is an original contemporary interpretation for a fictional collection, not a historical reconstruction or emulator; see the monograph for scope caveats.
+The large Fahrenheit reading can be mistaken for the value on the dial. Keep the explanation by the keys visible.
 
 ## Implementation acceptance
 
@@ -318,7 +321,7 @@ This is an original contemporary interpretation for a fictional collection, not 
 - The Daily's folio reflows to a single reading column on narrow screens. Bookmark keys retain explicit save labels and pressed state. No page-flip animation or simulated pagination.
 - The Design System renders the twelve component categories as instrument modules inside the same cabinet; each keeps native inputs, labels, dialogs and progress semantics, and the sliding checkbox has an observable text status.
 - Materials and illustrations are original CSS and SVG, with no external image, font or runtime dependencies. The cited examples inform the material approach; their screenshots are not redistributed.
-- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -336,8 +339,6 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
-- [Apple — iOS 7 announcement (2013)](https://www.apple.com/newsroom/2013/06/10Apple-Unveils-iOS-7/)
-- [Apple — iOS 7 UI Transition Guide](https://developer.apple.com/library/archive/documentation/UserExperience/Conceptual/TransitionGuide/)
-- [LogRocket — Skeuomorphism in UX design: examples and practices](https://blog.logrocket.com/ux-design/skeuomorphism-ux-design-examples/)
-- [Aesthetics Wiki — Skeuomorphism (community visual overview)](https://aesthetics.fandom.com/wiki/Skeuomorphism)
-- [Wikipedia — Skeuomorph](https://en.wikipedia.org/wiki/Skeuomorph)
+- [John Gruber, Daring Fireball — The Skeuomorphism Rift Within Apple, 2012](https://daringfireball.net/linked/2012/09/11/skeuomorphism-apple)
+- [Apple — Apple Unveils iOS 7, 2013](https://www.apple.com/newsroom/2013/06/10Apple-Unveils-iOS-7/)
+- [Apple — iOS 7 UI Transition Guide, Before You Start](https://developer.apple.com/library/archive/documentation/UserExperience/Conceptual/TransitionGuide/)

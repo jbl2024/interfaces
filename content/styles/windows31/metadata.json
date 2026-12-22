@@ -1,13 +1,13 @@
 {
   "id": "windows31",
-  "cardDescription": "Program groups, menu bars and framed desktop windows.",
+  "cardDescription": "A collection of document icons beside a record inspector.",
   "name": "Windows 3.1",
   "pageTitle": "Windows 3.1 UI — Program Groups, Menus and Dialog Boxes",
   "family": "Digital archaeology",
   "kind": "Interface paradigm",
   "era": "1992 · Windows 3.1",
   "date": 1992,
-  "tag": "Program groups, framed windows, menu bars and early graphical desktop controls",
+  "tag": "Program groups with named windows and labelled document icons",
   "colors": [
     "#828282",
     "#111111",
@@ -35,19 +35,25 @@
   },
   "guidance": [
     [
-      "Use nested groups to distinguish collections from individual work areas.",
-      "Add a Windows 95 Start bar to the earlier interface reference."
+      "Give the group and each document separate names.",
+      "Make the reader guess which sheet of paper opens which record."
     ],
     [
-      "Keep document objects labelled with their full titles.",
-      "Draw inactive system-menu, minimise or maximise controls."
+      "Keep full titles visible when they wrap.",
+      "Require a double-click to read a document."
     ],
     [
-      "Retain white reading areas within grey outer framing.",
-      "Hide titles beneath tiny icons or demand double-click navigation."
+      "Return focus to the title when the inspector closes.",
+      "Draw window controls that cannot be used."
     ]
   ],
   "published": "2026-12-08",
-  "revision": "2026-12-14",
-  "aliases": "Win 3.1 Program Manager groups Microsoft"
+  "revision": "2026-12-22",
+  "aliases": "Win 3.1 Program Manager groups Microsoft",
+  "searchDescriptions": {
+    "pulse": "The Energy link leads to the group above the electricity chart.",
+    "daily": "Search and four stories share the edition window.",
+    "archive": "Six document icons share a group beside a separate inspector.",
+    "system": "Blue title strips identify each group of controls."
+  }
 }

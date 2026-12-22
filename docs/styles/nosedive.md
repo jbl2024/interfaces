@@ -5,13 +5,13 @@
 **Specimens:** `showroom/pulse-nosedive.html` · `showroom/daily-nosedive.html` · `showroom/archive-nosedive.html` · `showroom/system-nosedive.html` (all twelve component categories on one page) · `showroom/component-nosedive.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.nosedive`; canonical composition profile `nosedive` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py nosedive`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py nosedive`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-A peach-to-lilac screen, fine typography and clear personal-information layouts.
+A pastel household screen with a profile rating precise to three decimal places.
 
-An original interpretation of the soft, pristine pastel world of Black Mirror’s “Nosedive”: a continuous peach-to-lilac field, fine rose rules and clear plum text.
+The most precise number on the Northbank home screen is 4.267. The temperature gets no decimal places at all. The household’s rating gets three.
 
 ## Design tokens
 
@@ -302,37 +302,38 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-A welcoming surface should make information easy to read. The episode’s tension between pleasing appearances and social judgement remains reference context; the decorative fixed household-profile score does not implement people scoring.
+Give the fictional profile a prominent position. Keep the controls for daily tasks beside the information they affect.
 
 ## Visual grammar
 
-A warm-white device rim, continuous peach-to-lilac screen, subtle grain, thin rose rules, very light sans-serif headings and outlined circular motifs. Profile, weather and energy share one screen; a personal edition and a quiet catalogue use different hierarchies.
+Thin rose rules run across a continuous peach and lilac background. Dark type carries the small labels. The last two digits of the profile rating are smaller than the first two.
 
 ## Interaction
 
-Use labelled native controls, underlined selected states and clear textual feedback. Saving means adding a story or record to the shared local reading list. Decorative circles are never controls. The fixed, explicitly fictional profile rating is a story-world detail, with no account, rating action or relationship to household readings.
+Save story changes to Saved with a tick. Show saved filters the edition. The stars beside the profile are decorative.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Keep pastel colour in surfaces and dark ink in reading text. | Introduce functional people ratings, popularity ranking or live social data. |
-| Use circular framing to organise a real reading or identify an existing author. | Use glossy gel, neon light or glass blur for this matte interpretation. |
-| Preserve all shared fixtures, explicit labels and reset actions. | Copy programme graphics or present this as an official interface. |
+| Set small labels in dark ink against the pastel ground. | Rely on a fine rule alone to separate stories. |
+| Pair the author’s initials with the full name. | Use the same circles for unlabelled actions. |
+| Show the saved count beside the filter. | Tie the household rating to the reading list. |
 
 ## Application translations
 
-Pulse places weather and services in a left column beside energy, below a fictional household profile and section links. The Daily is a clear personal edition with author initials and a prominent lead. Archive puts search beside a ruled reading list and a persistent inspection sheet. The Design System uses a two-column control reference with a real section index.
+- **Pulse** — A fixed profile rating sits above the weather and electricity readings.
+- **The Daily** — Circled initials introduce each writer. Saving a story updates the count by the filter.
+- **Archive** — Save one title and inspect another without losing the first.
+- **Design System** — The notification switch confirms its position in words.
 
-Nearest contrast: **Soft UI**. Compare Pulse in the initial travel-notice state using `laboratory.html?app=pulse&left=nosedive&right=soft-ui&scenario=morning`. Nosedive uses one luminous screen with hairline divisions; Soft UI uses neutral relief around its control surface. Both keep the same delay, units and reset actions. Corporate Dystopian is a second contrast in tone and administrative hierarchy.
+Compare the railway notice with **Soft UI** in `laboratory.html?app=pulse&left=nosedive&right=soft-ui&scenario=disruption`. The control for the notice is underlined in Nosedive and raised in Soft UI.
 
 The Design System page (`showroom/system-nosedive.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-Pastels need dark reading text and visible boundaries. Large circles must yield to text on small screens. The fixed fictional profile rating follows the user’s reference; no social-rating system is added to the shared task contract.
-
-The profile, stars and thin-line service/weather illustrations are adapted from the user-supplied HTML study; author initials still derive from existing fictional bylines. No episode assets are embedded. The programme’s dystopian social mechanism is contextual reference, not a feature of this software.
+The pale dividers are easy to miss. Keep full author names beside the initials and check the smallest type at narrow widths.
 
 ## Implementation acceptance
 
@@ -341,7 +342,7 @@ The profile, stars and thin-line service/weather illustrations are adapted from 
 - No overflow at 390px, 768px and 1440px; reading and selected states remain clear.
 - Native keyboard activation, dialog Escape/focus return and labelled form controls remain available.
 - Capture previews and inspect narrow/wide screenshots before recording acceptance. Verification is in `docs/testing.md`.
-- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -359,8 +360,9 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
-- [WePresent — Plot Devices: interviews with the Black Mirror designers](https://wepresent.wetransfer.com/stories/designing-fictional-ui-for-tv-and-film)
-- [Pushing Pixels — production design interview with Joel Collins](https://www.pushing-pixels.org/2017/02/22/production-design-of-black-mirror-interview-with-joel-collins.html)
+- [Netflix — Black Mirror, 2016 premiere announcement](https://about.netflix.com/en/news/netflix-announces-premiere-dates-for-nine-series-including-black-mirror-chefs-table-france-gilmore-girls-a-year-in-the-life-and-more?uuid=BSJ4nf8UnOna2oXm0178)
+- [WePresent — Plot Devices, interviews with the Black Mirror designers](https://wepresent.wetransfer.com/stories/designing-fictional-ui-for-tv-and-film)
+- [Pushing Pixels — Production design of Black Mirror, interview with Joel Collins](https://www.pushing-pixels.org/2017/02/22/production-design-of-black-mirror-interview-with-joel-collins.html)
 
 The WePresent interview supplies the documented matte/pastel direction; the Pushing Pixels interview supplies production context. All CSS, SVG and layout choices here are original. No programme screenshots, logos, sound effects or copied screen assets are bundled.
 

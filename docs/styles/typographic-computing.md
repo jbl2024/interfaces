@@ -5,13 +5,13 @@
 **Specimens:** `showroom/pulse-typographic-computing.html` · `showroom/daily-typographic-computing.html` · `showroom/archive-typographic-computing.html` · `showroom/system-typographic-computing.html` (all twelve component categories on one page) · `showroom/component-typographic-computing.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.typographic-computing`; canonical composition profile `typewall` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py typographic-computing`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py typographic-computing`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-Original study using text, scale and typographic alignment as primary interface elements.
+Newspaper headlines that double as buttons.
 
-A title can name a document and open it. This original Interfaces study asks how scale, alignment and wording can make both roles clear.
+“A new life for the public library” fills two lines on a narrow screen. One press of Tab takes you past the whole headline.
 
 ## Design tokens
 
@@ -300,33 +300,36 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-Let the words a reader recognises in the index become the control that opens the document. Preserve the full title when it wraps.
+The story title identifies both the text and the action that opens it. The edition heading only names the page.
 
 ## Visual grammar
 
-Large actionable titles and aligned textual readouts establish hierarchy without pictorial widgets.
+Large serif headlines wrap above smaller summaries. The subject and byline stay outside the title button.
 
 ## Interaction
 
-Links and buttons retain visible focus and recognisable action labels. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+The browser takes the accessible name from the button text. Back to edition restores focus to the same headline.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Give each text scale a functional role. | Make interactive titles indistinguishable from passive headings. |
-| Links and buttons retain visible focus and recognisable action labels. | Override native reading or focus behaviour for a decorative effect. |
-| Keep supplied fixtures and the complete task contract. | Present this software translation as a historical reconstruction or an emulation. |
+| Use the whole headline as the button name. | Repeat “Read more” for every story. |
+| Draw one focus outline around all the lines of a title. | Split a title into separate controls at a line break. |
+| Keep the unit beside its reading. | Make the largest figure look like a unit selector. |
 
 ## Application translations
 
-Pulse contrasts a dominant typographic reading with secondary text fields. Archive puts inspection and query in opposing columns. The Daily builds hierarchy from headline scale.
+- **Pulse** — The temperature occupies a line of its own above the two unit buttons.
+- **The Daily** — The headline gives the story button its full name.
+- **Archive** — A fine underline marks each title that opens a record.
+- **Design System** — The chosen category appears again in the confirmation below the field.
 
 The Design System page (`showroom/system-typographic-computing.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-Expressive text must wrap naturally and preserve readable paragraphs.
+On a touchscreen the line below Save story is easier to discover than the underline that appears over a headline on hover.
 
 ## Implementation acceptance
 
@@ -335,7 +338,7 @@ Expressive text must wrap naturally and preserve readable paragraphs.
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
-- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -353,8 +356,8 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
-- [Home Office Design Manual — Operable, guidance on link text](https://design.homeoffice.gov.uk/accessibility/standard/operable)
-- [GOV.UK Design System — Headings and type hierarchy](https://design-system.service.gov.uk/styles/headings/)
-- [Wikipedia — Typography (reference context)](https://en.wikipedia.org/wiki/Typography)
+- [GOV.UK Design System — Headings](https://design-system.service.gov.uk/styles/headings/)
+- [Home Office Design Manual — Operable, 2.4.4 Link purpose in context](https://design.homeoffice.gov.uk/accessibility/standard/operable)
+- [W3C, ARIA Authoring Practices Guide — Button Pattern](https://www.w3.org/WAI/ARIA/apg/patterns/button/)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

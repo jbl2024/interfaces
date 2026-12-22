@@ -924,3 +924,13 @@ Two existing focus problems remain. At 390 × 844px in embedded Palm Archive, op
 Quiet Computing opened with energy and service readings expanded. Collapsing the group hid the rail status and the duration. Hiding only the travel notice preserved the status. In Xerox Star, saving B left the inspector empty and removing B from the saved list left F open. Borland’s Window menu and status bar both reached the energy window. Escape closed the menu and the Help dialog in separate checks.
 
 Reviewed screenshots, keyboard actions and resets for all twenty specimens at both widths. All ten linked comparisons synchronised at 1440px. A separate rerun after the build tests completed resolved a timeout while loading Palm Pulse.
+
+### Windows 3.1, Anti-Design, Typographic Computing, Nosedive, Skeuomorphism and Swiss Style — 22 December 2026
+
+Opened all 18 references without signing in and checked the cited passages or images. The Windows Basics lesson comes from Windows for Workgroups 3.11. The matte finish is discussed in WePresent. Poster House explains the dot in *Giselle* on its Armin Hofmann page. The publisher’s account of *Neue Grafik* expands under Read more.
+
+Checked 61 contents anchors and 56 internal links across the six articles with JavaScript disabled at 390 and 1440px. Reviewed screenshots, keyboard actions and resets for all 24 specimens at both widths. All 13 comparison links synchronised at 1440px. The former Nosedive link opened Ordinary morning with the delay hidden. Travel disruption showed the fifteen-minute delay on both sides and hiding it in Nosedive also hid it in Soft UI. All 88 unit tests and the six-style inline smoke run passed.
+
+In The Daily, Tab moved from the library headline to Save story and then the journal in Anti-Design. In Typographic Computing, the library headline occupied two lines with one accessible button name. Swiss showed a red outline on keyboard focus and an underline on hover. The saved count changed in Nosedive, while the Pulse profile stayed at 4.267. The Skeuomorphism dial remained at 12°C when the readout changed to 54°F.
+
+A keyboard-only Archive check at 390 × 844px and 1440 × 844px found an existing focus issue. Open The domestic machine with Enter, tab to Close record and press Enter. In Windows 3.1 focus returns to the visible title. In Anti-Design and Typographic Computing the focused title is below the viewport at both widths. Tab brings its Save button into view. The extra check timed out once loading Typographic Computing and passed through all six cases on rerun.

@@ -1,13 +1,13 @@
 {
   "id": "swiss",
-  "cardDescription": "Modular grids, bold type and precise alignment.",
+  "cardDescription": "A small byline and a large headline share a left edge.",
   "name": "Swiss Style",
   "pageTitle": "Swiss Style in UI Design — Grids and Typography",
   "family": "Modernism",
   "kind": "Historical movement",
   "era": "1950s–1960s · Swiss graphic design",
   "date": 1950,
-  "tag": "Modular grids, asymmetric composition, sans-serif typography and strong alignment",
+  "tag": "Modular grids, asymmetric composition, sans serif type and shared margins",
   "colors": [
     "#ffffff",
     "#171717",
@@ -34,24 +34,25 @@
   },
   "guidance": [
     [
-      "Establish a repeatable grid and align edges.",
-      "Make every view a symmetric card grid."
+      "Line up the illustration, byline and headline.",
+      "Centre each line independently."
     ],
     [
-      "Use type scale and spacing before adding surfaces.",
-      "Treat red and Helvetica as sufficient evidence of Swiss design."
+      "Give the lead a wider column.",
+      "Make all four illustrations the same size."
     ],
     [
-      "Let an accent communicate a specific hierarchy.",
-      "Suppress focus or error states in the name of neutrality."
+      "Show which words have keyboard focus.",
+      "Let the red rule above an image stand in for focus."
     ]
   ],
   "published": "2026-12-08",
-  "revision": "2026-12-14",
+  "revision": "2026-12-22",
   "aliases": "International Typographic Style Helvetica Akzidenz grid Müller-Brockmann Ruder Hofmann",
   "searchDescriptions": {
-    "pulse": "A personal information dashboard. Order is a form of expression.",
-    "daily": "An independent fictional newspaper. Order is a form of expression.",
-    "archive": "A searchable digital library. Order is a form of expression."
+    "pulse": "Two large readings line up across the weather and electricity columns.",
+    "daily": "The lead illustration shares a margin with its byline, title and summary.",
+    "archive": "Underlined titles run down the page beside red record letters.",
+    "system": "The year column keeps its position when the table is sorted."
   }
 }

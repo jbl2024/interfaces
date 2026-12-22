@@ -1,32 +1,32 @@
-A Windows 3.1 interpretation centred on Program Manager-like groups: grey outer framing, white work areas, blue title bands and collections of labelled document objects.
+In Windows 3.1, a double-click on an icon could open a group of programs. A second double-click, on an icon inside that group, could start your word processor.
 
 ## Origins & context {#origins-context-1}
 
-Microsoft [released Windows 3.1 in April 1992](https://www.computerhistory.org/tdih/April/6/). To understand its organisation, start with the question a new user faced on opening [Program Manager](https://guidebookgallery.org/screenshots/win31/). Was the icon on screen a program to run, or a group containing other icons? The [Windows Basics tutorial](https://guidebookgallery.org/tutorials/windows311forworkgroups/windowsbasicslessons/) preserved by GUIdebook explains that distinction step by step. It comes from the related Windows for Workgroups 3.11 release.
+[Microsoft shipped Windows 3.1 on 6 April 1992](https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1992). Look at [Program Manager on the Windows 3.1 desktop](https://guidebookgallery.org/screenshots/win31/). How could a newcomer tell which icon to open first?
 
-The grouped arrangement matters more to our interpretation than the blue title bands. In Archive, first locate a group of documents and then open a record. The group remains a visible point of return. Compare the same task in [Windows 95](windows95.html), where named work areas share a desktop without that extra level of grouping.
+The [Windows Basics lesson](https://guidebookgallery.org/tutorials/windows311forworkgroups/windowsbasicslessons/) names both icons. Double-click **Accessories** and a window opens full of icons. Double-click **Write** and you can start typing. The lesson survives in a copy of Windows for Workgroups 3.11, a later release.
 
 ## Philosophy {#philosophy-2}
 
-Groups organise the workspace before documents open. Group labels are headings and section links lead to real tasks. Record objects open with a single button activation. Native controls support keyboard focus; decorative system-menu and minimise/maximise controls are omitted.
+Once you know where Write lives, you can ignore every group except **Accessories**. In our [Archive](../showroom/archive-windows31.html), all six documents look like the same little sheet of paper. You need the words under each one to tell them apart.
 
 ## Visual grammar {#visual-grammar-3}
 
-Use a grey desktop, restrained raised borders and white group interiors. A blue title strip names the active work area. Group related record objects spatially, with their full titles visible beneath original document marks.
+Here the groups are already open. Look for the blue **Collection** strip above the six sheets. Each has a title underneath it. Across the grey gap on a wide screen, a second white area is headed **Record inspector**.
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Group labels are headings and section links lead to real tasks. Record objects open with a single button activation. Native controls support keyboard focus; decorative system-menu and minimise/maximise controls are omitted.
+Open **The domestic machine** with Enter. Its date, 1974, appears in the inspector. Choose **Close record** and keyboard focus returns to the title in the collection. Press Tab once and you can save that record without opening it again.
 
 ## Digital translation {#digital-translation-5}
 
-[Pulse](../showroom/pulse-windows31.html) nests its weather group beside an energy-and-system group within a named manager frame. [Archive](../showroom/archive-windows31.html) organises record objects beside a separate inspection group. [The Daily](../showroom/daily-windows31.html) collects its edition in a broad reading group beneath query controls.
+In [Pulse](../showroom/pulse-windows31.html), the **Energy** link takes you to the group headed **02 / Energy**, just above the electricity chart.
 
-In the [Design System](../showroom/system-windows31.html), open the confirmation dialog. Compare its title with the label of the control that opened it.
+[The Daily](../showroom/daily-windows31.html) keeps all four stories in one edition group. For a window you can close with a keystroke, try the [Design System](../showroom/system-windows31.html). Find **08 Modal dialog**, open it and press Escape to return to the button.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
-Groups are responsive regions rather than movable child windows. The design uses system fonts and contemporary target sizes instead of reproducing historical pixels.
+On a phone the inspector falls below all six documents. Open the first title and the details can be a whole screen away. The blue strip tells you where you are, but gives no hint of what just changed further down.
 
 ## Do & do not {#practice-guidance}
 
@@ -39,10 +39,8 @@ Groups are responsive regions rather than movable child windows. The design uses
 
 ## References & further reading {#references-amp-further-reading-10}
 
-- [Microsoft — 1992 · Windows 3.1](https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1992)
-- [Computer History Museum — Windows 3.1 release](https://www.computerhistory.org/tdih/April/6/)
-- [GUIdebook — Windows for Workgroups 3.11 tutorial](https://guidebookgallery.org/tutorials/windows311forworkgroups/windowsbasicslessons/)
-- [Wikipedia — Windows 3.1](https://en.wikipedia.org/wiki/Windows_3.1)
-- [GUIdebook — Windows 3.1 screenshots (reference only)](https://guidebookgallery.org/screenshots/win31/)
+- [Microsoft — The History of Microsoft, 1992](https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1992)
+- [GUIdebook — Windows 3.1 screenshots](https://guidebookgallery.org/screenshots/win31/)
+- [GUIdebook — Windows Basics lessons, Windows for Workgroups 3.11](https://guidebookgallery.org/tutorials/windows311forworkgroups/windowsbasicslessons/)
 
-<p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>
+<p class="note">The document icons are original drawings. The groups fit the browser window and cannot be moved around the desktop.</p>

@@ -2,29 +2,31 @@ A headline can pull your eye across the page. Should the next press of the Tab k
 
 ## Origins & context {#origins-context-1}
 
-[Nielsen Norman Group’s comparison of brutalism and antidesign](https://www.nngroup.com/articles/brutalism-antidesign/) asks what happens when designers deliberately break familiar web conventions. In this study the headlines break alignment while the controls keep their place in the document.
+When Gawker relaunched in 2021, the top half of its name looked as though it had been cut off. [Angelica Frey describes the masthead](https://eyeondesign.aiga.org/the-era-of-nonchalant-web-design-is-here/) in *Eye on Design*. Try covering the top half of a familiar name, then do it to a menu you have never seen before.
+
+[Kate Moran’s account of antidesign](https://www.nngroup.com/articles/brutalism-antidesign/) describes sites with disorienting patterns and strange cursors. In our newspaper, the odd thing is the position of every other story.
 
 ## Philosophy {#philosophy-2}
 
-A jolt of type can make a reader pause over a headline. A misplaced search button costs the reader time on every visit.
+On a wide screen [The Daily](../showroom/daily-anti-design.html) offers two ways to skim the edition. Read across the top and you go from the library to the printed journal. Follow the left margin straight down and you get the home computer next.
 
 ## Visual grammar {#visual-grammar-3}
 
-Misaligned headline blocks and abrupt type changes interrupt an otherwise operable document.
+The journal story starts a little lower, with a thick red rule to its left. The exhibition below it gets the same treatment. The two red rules line up even though the headlines on either side start at different heights.
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Read the headlines in the order they catch your eye, then use Tab to follow the links. Where do those two routes diverge?
+Tab follows the rows. Start on the library headline and press Tab once. You reach **Save story** for the library. Press again to cross to the journal. Its own **Save story** comes next, then the computer headline back on the left.
 
 ## Digital translation {#digital-translation-5}
 
-[Pulse](../showroom/pulse-anti-design.html) sets energy against a separate weather-and-status column. [Archive](../showroom/archive-anti-design.html) gives the selected record an offset position. [The Daily](../showroom/daily-anti-design.html) uses varied headline placement while retaining a normal reading order.
+In [Pulse](../showroom/pulse-anti-design.html) the huge **12°C** is hard to miss. Press Tab on a fresh page and the first button you reach is **Hide travel notice**, over in **03 / Systems**.
 
-In the [Design System](../showroom/system-anti-design.html), follow the focus indicator from one control to the next. Does it follow the order you expected from the headings?
+In [Archive](../showroom/archive-anti-design.html), alternate records step in from the left, while the Save buttons line up on the right. In the [Design System](../showroom/system-anti-design.html), the numbered index gives a straight route to **08 Modal dialog** among the staggered boxes.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
-Rebellion becomes arbitrary when no stable hierarchy remains to interpret it.
+On a narrow screen there is only one column of stories. Every other headline still starts further in. The indentation now costs the longest titles a few words per line.
 
 ## Do & do not {#practice-guidance}
 
@@ -37,6 +39,7 @@ Rebellion becomes arbitrary when no stable hierarchy remains to interpret it.
 
 ## References & further reading {#references-amp-further-reading-10}
 
-- [Nielsen Norman Group — Brutalism and Antidesign](https://www.nngroup.com/articles/brutalism-antidesign/)
+- [Angelica Frey, Eye on Design — The Era of Rebellious Web Design Is Here](https://eyeondesign.aiga.org/the-era-of-nonchalant-web-design-is-here/)
+- [Kate Moran, Nielsen Norman Group — Brutalism and Antidesign](https://www.nngroup.com/articles/brutalism-antidesign/)
 
-<p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>
+<p class="note">The Gawker masthead is a comparison. The layouts and fictional edition were made for Interfaces.</p>

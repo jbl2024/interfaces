@@ -1,13 +1,13 @@
 {
   "id": "skeuo",
-  "cardDescription": "Physical dials, tactile controls and material surfaces.",
+  "cardDescription": "A fixed needle and a display that switches between °C and °F.",
   "name": "Skeuomorphism",
   "pageTitle": "Skeuomorphism — Physical Controls in Digital Interfaces",
   "family": "Physical & industrial",
   "kind": "Interface paradigm",
   "era": "2012 · debate over skeuomorphism at Apple",
   "date": 2012,
-  "tag": "Digital controls modelled on familiar physical objects and materials",
+  "tag": "A Celsius dial with a separate digital readout and two unit keys",
   "colors": [
     "#754a30",
     "#302a22",
@@ -34,24 +34,25 @@
   },
   "guidance": [
     [
-      "Make depth correspond to affordance.",
-      "Imitate leather stitching without a conceptual purpose."
+      "Print the scale’s unit on the dial.",
+      "Move the needle when the reader changes display units."
     ],
     [
-      "Provide real text labels and native controls.",
-      "Require dragging as the only way to operate a dial."
+      "Show which key stays down after a press.",
+      "Use a coloured lamp as the only sign of selection."
     ],
     [
-      "Keep materials and lighting coherent.",
-      "Make digital reading obey arbitrary physical constraints."
+      "Keep numbers legible against a plain background.",
+      "Run the wood grain through the scale markings."
     ]
   ],
   "published": "2026-12-08",
-  "revision": "2026-12-08",
+  "revision": "2026-12-22",
   "aliases": "skeuomorphic physical objects leather wood gauges tactile",
   "searchDescriptions": {
-    "pulse": "A personal information dashboard. Digital objects with physical memory.",
-    "daily": "An independent fictional newspaper. Digital objects with physical memory.",
-    "archive": "A searchable digital library. Digital objects with physical memory."
+    "pulse": "The display switches from 12°C to 54°F while the needle stays at 12.",
+    "daily": "Each illustrated story has its own bookmark control.",
+    "archive": "Choose a card in the drawer to read its description on a separate slip.",
+    "system": "A sliding switch and a sentence report the notification setting."
   }
 }

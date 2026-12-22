@@ -5,13 +5,13 @@
 **Specimens:** `showroom/pulse-windows31.html` · `showroom/daily-windows31.html` · `showroom/archive-windows31.html` · `showroom/system-windows31.html` (all twelve component categories on one page) · `showroom/component-windows31.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.windows31`; canonical composition profile `program-manager` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py windows31`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py windows31`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-Program groups, framed windows, menu bars and early graphical desktop controls.
+Program groups with named windows and labelled document icons.
 
-A Windows 3.1 interpretation centred on Program Manager-like groups: grey outer framing, white work areas, blue title bands and collections of labelled document objects.
+In Windows 3.1, a double-click on an icon could open a group of programs. A second double-click, on an icon inside that group, could start your word processor.
 
 ## Design tokens
 
@@ -298,33 +298,36 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-Groups organise the workspace before documents open. Group labels are headings and section links lead to real tasks. Record objects open with a single button activation. Native controls support keyboard focus; decorative system-menu and minimise/maximise controls are omitted.
+Separate the name of the collection from the titles of the objects inside it. The groups start open.
 
 ## Visual grammar
 
-Use a grey desktop, restrained raised borders and white group interiors. A blue title strip names the active work area. Group related record objects spatially, with their full titles visible beneath original document marks.
+White work areas sit inside grey frames. A sheet of paper marks each document, with its title below.
 
 ## Interaction
 
-Group labels are headings and section links lead to real tasks. Record objects open with a single button activation. Native controls support keyboard focus; decorative system-menu and minimise/maximise controls are omitted.
+Open a title with a single activation. Close record restores focus to that title. Tab then reaches its Save button.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Use nested groups to distinguish collections from individual work areas. | Add a Windows 95 Start bar to the earlier interface reference. |
-| Keep document objects labelled with their full titles. | Draw inactive system-menu, minimise or maximise controls. |
-| Retain white reading areas within grey outer framing. | Hide titles beneath tiny icons or demand double-click navigation. |
+| Give the group and each document separate names. | Make the reader guess which sheet of paper opens which record. |
+| Keep full titles visible when they wrap. | Require a double-click to read a document. |
+| Return focus to the title when the inspector closes. | Draw window controls that cannot be used. |
 
 ## Application translations
 
-Pulse nests its weather group beside an energy-and-system group within a named manager frame. Archive organises record objects beside a separate inspection group. The Daily collects its edition in a broad reading group beneath query controls.
+- **Pulse** — The Energy link leads to the group above the electricity chart.
+- **The Daily** — Search and four stories share the edition window.
+- **Archive** — Six document icons share a group beside a separate inspector.
+- **Design System** — Blue title strips identify each group of controls.
 
 The Design System page (`showroom/system-windows31.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-Groups are responsive regions rather than movable child windows. The design uses system fonts and contemporary target sizes instead of reproducing historical pixels.
+The groups reflow and cannot be dragged. On a narrow display the inspector follows the last document.
 
 ## Implementation acceptance
 
@@ -333,7 +336,7 @@ Groups are responsive regions rather than movable child windows. The design uses
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
-- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -351,9 +354,8 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
-- [Computer History Museum — Windows 3.1 release](https://www.computerhistory.org/tdih/April/6/)
-- [GUIdebook — Windows for Workgroups 3.11 tutorial](https://guidebookgallery.org/tutorials/windows311forworkgroups/windowsbasicslessons/)
-- [Wikipedia — Windows 3.1](https://en.wikipedia.org/wiki/Windows_3.1)
-- [GUIdebook — Windows 3.1 screenshots (reference only)](https://guidebookgallery.org/screenshots/win31/)
+- [Microsoft — The History of Microsoft, 1992](https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1992)
+- [GUIdebook — Windows 3.1 screenshots](https://guidebookgallery.org/screenshots/win31/)
+- [GUIdebook — Windows Basics lessons, Windows for Workgroups 3.11](https://guidebookgallery.org/tutorials/windows311forworkgroups/windowsbasicslessons/)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

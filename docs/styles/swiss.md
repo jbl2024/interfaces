@@ -5,13 +5,13 @@
 **Specimens:** `showroom/pulse-swiss.html` · `showroom/daily-swiss.html` · `showroom/archive-swiss.html` · `showroom/system-swiss.html` (all twelve component categories on one page) · `showroom/component-swiss.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.swiss`; canonical composition profile `base specimen layout` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py swiss`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py swiss`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-Modular grids, asymmetric composition, sans-serif typography and strong alignment.
+Modular grids, asymmetric composition, sans serif type and shared margins.
 
-Swiss Style, also known as the International Typographic Style, uses alignment, scale and space to show how pieces of information belong together. A headline can span several columns while a small date shares its left edge. The difference in size establishes a reading order. The shared edge connects the two.
+A headline can span several columns while a small date shares its left edge. The difference in size tells you which to read first. The shared edge tells you they belong together.
 
 ## Design tokens
 
@@ -358,33 +358,36 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-The designer makes relationships visible. A grid provides a common measure, but asymmetric composition can generate rhythm and tension. Typography is information, not an embellishment applied after the layout is finished.
+Use a shared edge to connect details of different sizes. A wider column gives the lead story more space.
 
 ## Visual grammar
 
-Use a disciplined modular grid, flush-left typography, strong differences of scale, aligned baselines and a restrained accent. Treat whitespace as a measurable interval. Prefer neutral grotesques and geometric graphic devices to ornamental decoration.
+Set the byline flush with the illustration and headline. The red rule belongs to the illustration and stays in place when focus moves.
 
 ## Interaction
 
-Use visible text labels, simple rules, predictable focus order and direct selection. An active item can be indicated by a red mark and a textual state. Make errors specific; use structure rather than decorative animation to explain a transition.
+Hover underlines the headline. Keyboard focus draws a red outline around the whole title. Archive titles carry an underline at rest.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Establish a repeatable grid and align edges. | Make every view a symmetric card grid. |
-| Use type scale and spacing before adding surfaces. | Treat red and Helvetica as sufficient evidence of Swiss design. |
-| Let an accent communicate a specific hierarchy. | Suppress focus or error states in the name of neutrality. |
+| Line up the illustration, byline and headline. | Centre each line independently. |
+| Give the lead a wider column. | Make all four illustrations the same size. |
+| Show which words have keyboard focus. | Let the red rule above an image stand in for focus. |
 
 ## Application translations
 
-Pulse places its lead temperature in a large typographic block and aligns readings on a common axis. Archive uses an index-like list with a separate metadata column. The Daily prioritises a lead story without imitating a printed broadsheet. The nearest contrast is Newspaper Editorial: compare the same energy-period task to see Swiss’s numeric grid against a publication-led briefing.
+- **Pulse** — Two large readings line up across the weather and electricity columns.
+- **The Daily** — The lead illustration shares a margin with its byline, title and summary.
+- **Archive** — Underlined titles run down the page beside red record letters.
+- **Design System** — The year column keeps its position when the table is sorted.
 
 The Design System page (`showroom/system-swiss.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-This is an original contemporary interpretation for a fictional collection, not a historical reconstruction or emulator; see the monograph for scope caveats.
+A printed layout can show which facts belong together. On screen, the reader still needs to discover which words open a story.
 
 ## Implementation acceptance
 
@@ -393,7 +396,7 @@ This is an original contemporary interpretation for a fictional collection, not 
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
-- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -411,6 +414,7 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
-- [Poster House — The Swiss Grid](https://swissgrid.posterhouse.org/)
+- [Swiss National Library — The International Style, 1950–1970](https://www.nb.admin.ch/en/the-international-style-1950-1970)
 - [About Switzerland — Swiss Style forever](https://www.aboutswitzerland.eda.admin.ch/en/swiss-style-forever-the-story-of-a-graphic-design-tradition)
-- [Wikipedia — International Typographic Style](https://en.wikipedia.org/wiki/International_Typographic_Style)
+- [Lars Müller Publishers — *Neue Grafik*, facsimile edition, 1958–1965](https://www.lars-mueller-publishers.com/neue-grafiknew-graphic-designgraphisme-actuel-1958-1965)
+- [Poster House — Armin Hofmann, 1920–2020](https://posterhouse.org/blog/armin-hofmann-1920-2020/)

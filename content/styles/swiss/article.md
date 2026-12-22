@@ -1,28 +1,32 @@
-Swiss Style, also known as the [International Typographic Style](https://en.wikipedia.org/wiki/International_Typographic_Style), uses alignment, scale and space to show how pieces of information belong together. A headline can span several columns while a small date shares its left edge. The difference in size establishes a reading order. The shared edge connects the two.
+A headline can span several columns while a small date shares its left edge. The difference in size tells you which to read first. The shared edge tells you they belong together.
 
 ## Origins & context {#origins-context-1}
 
-In [postwar Switzerland](https://www.aboutswitzerland.eda.admin.ch/en/swiss-style-forever-the-story-of-a-graphic-design-tradition), Basel and Zürich became centres of graphic design. In Basel, [Emil Ruder](https://en.wikipedia.org/wiki/Emil_Ruder) and [Armin Hofmann](https://en.wikipedia.org/wiki/Armin_Hofmann) taught together and collaborated on posters. In Zürich, [Josef Müller-Brockmann](https://en.wikipedia.org/wiki/Josef_M%C3%BCller-Brockmann), Richard Paul Lohse, Hans Neuburg and Carlo Vivarelli edited [*Neue Grafik*](https://www.lars-mueller-publishers.com/neue-grafiknew-graphic-designgraphisme-actuel-1958-1965). Its 18 issues, published between 1958 and 1965, brought Swiss graphic design to an international readership.
+Swiss Style also goes by the name [International Typographic Style](https://www.nb.admin.ch/en/the-international-style-1950-1970). Its designers used a grid to arrange type and photographs on the page. In the 1950s and 1960s, [Basel and Zürich](https://www.aboutswitzerland.eda.admin.ch/en/swiss-style-forever-the-story-of-a-graphic-design-tradition) were two centres of this work. Armin Hofmann and Emil Ruder taught at the Basel School of Design.
+
+In Zürich, Josef Müller-Brockmann, Richard Paul Lohse, Hans Neuburg and Carlo Vivarelli edited [*Neue Grafik*](https://www.lars-mueller-publishers.com/neue-grafiknew-graphic-designgraphisme-actuel-1958-1965). The journal ran to eighteen issues between 1958 and 1965.
 
 ## Philosophy {#philosophy-2}
 
-A grid makes a departure from it visible. In Hofmann’s 1959 poster for [*Giselle*](https://swissgrid.posterhouse.org/), the dot over the “i” rises above the tall letters in the title. Poster House points out that the round dot sits where the dancer’s knee would be. A tiny typographic decision joins the word to the photograph.
+A grid makes a departure from it visible. In Hofmann’s 1959 poster for [*Giselle*](https://posterhouse.org/blog/armin-hofmann-1920-2020/), the dot over the “i” rises above the tall letters in the title. Poster House points out that the round dot sits where the dancer’s knee would be. A tiny typographic decision joins the word to the photograph.
 
 ## Visual grammar {#visual-grammar-3}
 
-Set text flush left and let the right edge vary with the length of each line. Align the baselines of neighbouring columns. To give one item more weight, let it occupy a wider span or leave a larger interval around it. The underlying grid can stay the same.
+Follow the left edge of the library drawing in [The Daily](../showroom/daily-swiss.html) down the page. First comes **Design / Maya Keller** in small capital letters, then the much larger **A new life for the public library**. Even the summary starts on that same edge.
 
 ## Interaction grammar {#interaction-grammar-4}
 
-In these specimens, text labels name each action. A red marker can draw attention to a selection, but the label or control state should also identify it. Keep keyboard focus visible and let it follow the reading order.
+Which of those three pieces of text opens the story? Move the pointer over the headline and an underline appears. Tab from **Show saved** and a red outline frames the title. The byline and the opening sentence stay outside it.
 
 ## Digital translation {#digital-translation-5}
 
-In [Pulse](../showroom/pulse-swiss.html), the temperature dominates the page. Smaller readings share a common axis. [Archive](../showroom/archive-swiss.html) separates the list of records from the selected record’s details. [The Daily](../showroom/daily-swiss.html) gives the lead story more space than its neighbours. In the [Design System](../showroom/system-swiss.html), numbered headings and horizontal rules make the twelve examples easy to scan.
+[Archive](../showroom/archive-swiss.html) leaves the underline in place. You can pick out all six titles before moving the pointer. The little red letters down the left identify the records.
+
+In [Pulse](../showroom/pulse-swiss.html), the tops of the large figures for temperature and electricity line up across the columns. For a much smaller example, find the years in **06 Data table** in the [Design System](../showroom/system-swiss.html). Sort them and watch the titles change places beside them.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
-Consistent alignment helps readers compare values or find a familiar control. The same discipline can make a text button look like an ordinary label. Spacing, underlines and visible focus states help readers recognise what they can operate.
+The grid groups the picture, the byline and the story so neatly that you might expect to be able to press anywhere in the group. Only the headline opens the article.
 
 ## Do & do not {#practice-guidance}
 
@@ -35,13 +39,9 @@ Consistent alignment helps readers compare values or find a familiar control. Th
 
 ## References & further reading {#references-amp-further-reading-10}
 
-- [SWI swissinfo.ch — 1950s–1960s · Swiss graphic design](https://www.swissinfo.ch/eng/culture/flicker-form-future-how-swiss-design-learned-to-move/91568360)
-- [Wikipedia — International Typographic Style](https://en.wikipedia.org/wiki/International_Typographic_Style)
-- [Poster House — The Swiss Grid](https://swissgrid.posterhouse.org/)
-- [Lars Müller Publishers — *Neue Grafik*, facsimile edition, 1958–1965](https://www.lars-mueller-publishers.com/neue-grafiknew-graphic-designgraphisme-actuel-1958-1965)
+- [Swiss National Library — The International Style, 1950–1970](https://www.nb.admin.ch/en/the-international-style-1950-1970)
 - [About Switzerland — Swiss Style forever](https://www.aboutswitzerland.eda.admin.ch/en/swiss-style-forever-the-story-of-a-graphic-design-tradition)
-- [Wikipedia — Emil Ruder](https://en.wikipedia.org/wiki/Emil_Ruder)
-- [Wikipedia — Josef Müller-Brockmann](https://en.wikipedia.org/wiki/Josef_M%C3%BCller-Brockmann)
-- [Wikipedia — Armin Hofmann](https://en.wikipedia.org/wiki/Armin_Hofmann)
+- [Lars Müller Publishers — *Neue Grafik*, facsimile edition, 1958–1965](https://www.lars-mueller-publishers.com/neue-grafiknew-graphic-designgraphisme-actuel-1958-1965)
+- [Poster House — Armin Hofmann, 1920–2020](https://posterhouse.org/blog/armin-hofmann-1920-2020/)
 
-<p class="note">The graphic plates and software implementations are original contemporary interpretations, not historical reproductions.</p>
+<p class="note">The newspaper illustrations and layouts are original. Poster House reproduces the Giselle poster alongside its commentary.</p>
