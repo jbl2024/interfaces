@@ -896,3 +896,11 @@ In Paper Computing, selecting Cities in print replaced the atlas description whi
 Checked the 29LT account of Balmain’s 2018 redesign and Monotype’s definition of “blanding” in fresh Chrome sessions without signing in. Both passages were readable, including after rejecting optional cookies on Monotype. Checked the Didot account, the 2018 Balmain monogram and wordmark, the comparison with Balenciaga and the two Burberry identities. The typeface names in the specimen analysis come from the rendered page.
 
 Checked the revised localhost page without JavaScript at 390 and 1440px, including ten anchors and nine local links. Reviewed screenshots of the four specimens at both widths, keyboard actions, resets and both linked comparisons. Chrome loaded Bodoni Moda and DM Sans. In Pulse the temperature used 165px type at 1440px and 90px at 390px. The unit controls used 16px at both widths. Opening the library story reduced the headline from two lines to one at desktop width only. The previously recorded partial visibility on return to the edition persists. All 88 tests and the Luxury Editorial smoke run passed.
+
+### Olivetti, New Wave, Architectural Brutalism, Clinical Futurism and Cyberpunk — 22 December 2026
+
+Read the relevant passages in all eleven external sources in fresh Chrome sessions without signing in. Checked the five articles without JavaScript at 390 and 1440px, including 51 contents anchors and 45 local links. Reviewed screenshots of the twenty specimens at both widths and tested keyboard actions and resets. All ten linked comparisons synchronised at 1440px. All 88 unit tests and the five-style inline smoke run passed.
+
+Olivetti’s report changed from a daily total of 3.24 kWh to a week sample of 5.18 kWh. New Wave’s edition title occupied two lines at 1440px and one at 390px. Clinical Futurism rounded the sixth week sample from 0.756 to 0.76 kWh. In Cyberpunk, hiding the notice left the delay status visible and showing it again restored the minutes.
+
+Known limitation in Architectural Brutalism at 390px. Opening “A language of grids” in Archive scrolled the record into view while keyboard focus stayed on the title above the viewport. At 1440px both remained visible. This editorial revision leaves that behaviour unchanged.

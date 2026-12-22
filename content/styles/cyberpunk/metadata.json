@@ -1,13 +1,13 @@
 {
   "id": "cyberpunk",
-  "cardDescription": "Dense technical readouts and sharply marked alerts.",
+  "cardDescription": "Dark panels, yellow rules and a red dot beside Transit.",
   "name": "Cyberpunk",
   "pageTitle": "Cyberpunk UI Design — Dense Data Displays and Neon Accents",
   "family": "Speculative futurism",
   "kind": "Speculative interpretation",
   "era": "1984 · Neuromancer",
   "date": 1984,
-  "tag": "Dense technical information, sharp contrasts and strongly marked alert states",
+  "tag": "A passenger’s control over a crowded service display",
   "colors": [
     "#171d24",
     "#e3f0d7",
@@ -35,19 +35,25 @@
   },
   "guidance": [
     [
-      "Establish one clear lead channel within the dense field.",
-      "Make every item blink or look like an emergency."
+      "Keep the service name beside the warning.",
+      "Rely on the dot alone to identify a delay."
     ],
     [
-      "Density must not conceal labels, focus or the source of a warning.",
-      "Override native reading or focus behaviour for a decorative effect."
+      "Keep the delay status visible after dismissal.",
+      "Mark the service as operational when the notice closes."
     ],
     [
-      "Distinguish documented history from this site’s contemporary interpretation.",
-      "Present this software translation as a historical reconstruction or an emulation."
+      "Offer a way to recover the minutes.",
+      "Make the passenger reset the entire display."
     ]
   ],
   "published": "2026-12-08",
-  "revision": "2026-12-14",
-  "aliases": "Neuromancer neon hacking dystopia dark"
+  "revision": "2026-12-22",
+  "aliases": "Neuromancer neon hacking dystopia dark",
+  "searchDescriptions": {
+    "pulse": "Hide the rail notice and check which part of the warning remains.",
+    "daily": "A bright yellow rule singles out the lead story.",
+    "archive": "The inspector has a column of its own to the left of the search field.",
+    "system": "Dismiss the rail notice and use Restore notice to bring it back."
+  }
 }

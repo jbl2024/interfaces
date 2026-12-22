@@ -1,13 +1,13 @@
 {
   "id": "olivetti",
-  "cardDescription": "Office-machine forms with warm, humanist typography.",
+  "cardDescription": "An amber case and a cream sheet with a perforated edge.",
   "name": "Olivetti Modernism",
   "pageTitle": "Olivetti Modernism — From Office Machines to UI Design",
   "family": "Physical & industrial",
   "kind": "Design tradition",
   "era": "1968 · Valentine typewriter design",
   "date": 1968,
-  "tag": "Italian office-machine design, humanist typography and restrained industrial detailing",
+  "tag": "Italian office machines and the design of the printed report",
   "colors": [
     "#ece5d9",
     "#283933",
@@ -35,19 +35,25 @@
   },
   "guidance": [
     [
-      "Give the document more room than its utility controls.",
-      "Imitate a typewriter keyboard that serves no application task."
+      "Print the period alongside the total.",
+      "Leave the reader to infer the period from a key."
     ],
     [
-      "Give document content more space than the machinery around it.",
-      "Override native reading or focus behaviour for a decorative effect."
+      "Label the intervals beneath the plot.",
+      "Give the weekly sample a calendar scale."
     ],
     [
-      "Distinguish documented history from this site’s contemporary interpretation.",
-      "Present this software translation as a historical reconstruction or an emulation."
+      "Put each Save button next to its story.",
+      "Make readers count down a separate bank of keys."
     ]
   ],
   "published": "2026-12-08",
-  "revision": "2026-12-14",
-  "aliases": "Lettera 32 typewriter Marcello Nizzoli Milano"
+  "revision": "2026-12-22",
+  "aliases": "Lettera 32 typewriter Marcello Nizzoli Milano",
+  "searchDescriptions": {
+    "pulse": "Change the period on the amber console and read the new caption on the sheet.",
+    "daily": "The edition sits on cream paper beside the search controls.",
+    "archive": "Selecting a title on the sheet brings up its details on the console.",
+    "system": "The numbered index occupies the casing beside the control examples."
+  }
 }

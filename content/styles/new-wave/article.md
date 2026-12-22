@@ -1,32 +1,32 @@
-A contemporary software interpretation. Break the grid with intent. Expanded tracking and an offset headline interrupt a disciplined text measure.
+On a wide screen the last word of “The daily edition” gets a line to itself. On a phone all three words fit on one line. Look at the gaps between the letters in “edition”.
 
 ## Origins & context {#origins-context-1}
 
-One route into New Wave typography runs through the very school whose discipline it appears to challenge. In Basel, Wolfgang Weingart experimented with materials while working on Emil Ruder’s tightly specified exercises. Armin Hofmann later brought Weingart into the advanced graphic design programme established in 1968. The [Letterform Archive](https://letterformarchive.org/news/from-the-collection-legacies-of-swiss-style-part-2-wolfgang-weingart/) traces those experiments through work produced in the typeshop. The Museum of Design in Zurich received [Weingart’s archive](https://eyeondesign.aiga.org/museum-of-design-zurich-unveils-the-weingart-archive/) in 2010.
+In Basel, Wolfgang Weingart experimented with type while working on Emil Ruder’s tightly specified exercises. He went on to teach in the [advanced graphic design programme](https://eyeondesign.aiga.org/museum-of-design-zurich-unveils-the-weingart-archive/) that Ruder and Armin Hofmann founded in 1968.
 
-Look at what happens to a word when its letters move apart. At first the word simply grows wider. Eventually the spaces become as conspicuous as the letters. Our headings test that threshold. In the story underneath, the spaces go back to doing their quieter job of separating one word from the next.
+One of his experiments with spacing appears in a [spread from the December 1976 issue of Typografische Monatsblätter](https://letterformarchive.org/news/from-the-collection-legacies-of-swiss-style-part-2-wolfgang-weingart/), reproduced by the Letterform Archive. Weingart set the type over a photograph of the desert and left enough room between the letters for the landscape to show through.
 
 ## Philosophy {#philosophy-2}
 
-Break the grid with intent. Keep experimental display type away from long reading passages.
+At first, moving the letters apart simply makes a word wider. Eventually the gaps inside a word begin to look like the gaps between words. Where would you risk doing that in a newspaper?
 
 ## Visual grammar {#visual-grammar-3}
 
-Expanded tracking and an offset headline interrupt a disciplined text measure.
+On the front page of [The Daily](../showroom/daily-new-wave.html), “edition” has a whole line to spread out on. At a window width of 1440 pixels we added just over five pixels between letters.
+
+Imagine adding the same space to “A new life for the public library”. How far apart could you set the letters of “new” before they began to look like initials?
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Keep experimental display type away from long reading passages.
+Open the library story. The headline shrinks, and you meet “library” again in the first sentence. Both use the typeface’s usual letter spacing. At the foot of the article, even “edition” has closed up in the button marked “Back to edition”.
 
 ## Digital translation {#digital-translation-5}
 
-[Pulse](../showroom/pulse-new-wave.html) sets energy against a separate weather-and-status column. [Archive](../showroom/archive-new-wave.html) gives the selected record an offset position. [The Daily](../showroom/daily-new-wave.html) uses varied headline placement while retaining a normal reading order.
-
-In the [Design System](../showroom/system-new-wave.html), tab from the name field to Submit. Does the spacing suggest the same sequence as the keyboard?
+[Pulse](../showroom/pulse-new-wave.html) gives “information” a line of its own. In [Archive](../showroom/archive-new-wave.html) the word is “collection”. The [Design System](../showroom/system-new-wave.html) has twelve short headings to fit into a grid. Here the extra space between letters amounts to little more than a pixel.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
-An expressive heading can overwhelm a short application unless its supporting text stays quiet.
+Back in The Daily, narrow the window to phone width. The title loses its indent and the line break disappears. The letters in “edition” are now a little closer together than the font would normally set them. Further down the page the red digits of “01” still stand well apart. A number that short can afford the space.
 
 ## Do & do not {#practice-guidance}
 
@@ -39,8 +39,7 @@ An expressive heading can overwhelm a short application unless its supporting te
 
 ## References & further reading {#references-amp-further-reading-10}
 
-- [Letterform Archive — Wolfgang Weingart and the Basel typeshop](https://letterformarchive.org/news/from-the-collection-legacies-of-swiss-style-part-2-wolfgang-weingart/)
-- [AIGA Eye on Design — the Weingart Archive in Zurich](https://eyeondesign.aiga.org/museum-of-design-zurich-unveils-the-weingart-archive/)
-- [Wikipedia — New Wave (design) (reference context)](https://en.wikipedia.org/wiki/New_Wave_(design))
+- [Letterform Archive — Legacies of Swiss Style, Part 2, Wolfgang Weingart](https://letterformarchive.org/news/from-the-collection-legacies-of-swiss-style-part-2-wolfgang-weingart/)
+- [AIGA Eye on Design — Museum of Design Zurich Unveils the Wolfgang Weingart Archive](https://eyeondesign.aiga.org/museum-of-design-zurich-unveils-the-weingart-archive/)
 
-<p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>
+<p class="note">The type settings described here belong to the Interfaces specimens.</p>

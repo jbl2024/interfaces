@@ -1,32 +1,32 @@
-A contemporary software interpretation. Weight comes from structure. Deep monochrome divisions and repeated vertical bays establish a monumental hierarchy.
+At London’s Barbican Centre you can see the marks of the hammers on the concrete columns in the foyers. Reach for the handrail and your fingers meet smooth brass.
 
 ## Origins & context {#origins-context-1}
 
-At London’s Barbican Centre, opened in 1982, the foyer columns expose the texture left by hammering reinforced concrete by hand. The [centre’s account of the foyers](https://www.barbican.org.uk/exhibition-guides/barbican-renewal-jan-feb-2025-public-consultation) draws attention to a smaller, smoother detail beside them, the brass handrails. The distinction between something that carries weight and something you touch is useful on a screen.
+The arts centre opened in 1982. Its [account of the foyers](https://www.barbican.org.uk/exhibition-guides/barbican-renewal-jan-feb-2025-public-consultation) singles out those two materials, along with the wood blocks underfoot.
 
-Our Archive gives the register a heavy outline. A title inside it needs a much lighter touch. Making each title as massive as the frame would obscure the difference between the room and the things in it.
+On the wider estate, builders [chipped away the surface of the concrete](https://www.barbicanliving.co.uk/barbican-story/construction/hammered-and-brushed-finish/) to expose the granite underneath. They had to judge how much to take off. The columns still had to carry the building.
 
 ## Philosophy {#philosophy-2}
 
-Weight comes from structure. Use contrast and scale instead of distressed concrete textures.
+The most conspicuous feature of a Brutalist building can be a part you never touch. The same is true of a page divided by heavy rules. How do you pick out the small part that responds to a click?
 
 ## Visual grammar {#visual-grammar-3}
 
-Deep monochrome divisions and repeated vertical bays establish a monumental hierarchy.
+On a wide screen, a thick grey line divides [Archive](../showroom/archive-architectural-brutalism.html) into a list and a space for the selected record. Find “The domestic machine”. A much thinner black rectangle fits closely round the underlined title. The author and year sit just outside it.
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Use contrast and scale instead of distressed concrete textures.
+Tab to the title. A rust-red outline appears a few pixels beyond the black border. Press Enter and the description opens across the grey divide. The coloured outline stays on the title. Tab once more and it moves to Save, while the description stays open.
 
 ## Digital translation {#digital-translation-5}
 
-[Pulse](../showroom/pulse-architectural-brutalism.html) establishes three heavily divided information bays. [Archive](../showroom/archive-architectural-brutalism.html) uses a substantial register and an inspection block. [The Daily](../showroom/daily-architectural-brutalism.html) repeats structural divisions instead of coloured card decoration.
+In [Pulse](../showroom/pulse-architectural-brutalism.html) the two small boxes beneath the temperature invite you to change units. In [The Daily](../showroom/daily-architectural-brutalism.html) the headlines have no boxes at all. The Save buttons do. A first-time reader could easily miss the fact that the headline opens the story.
 
-Open the dialog in the [Design System](../showroom/system-architectural-brutalism.html). Its edge has to distinguish a temporary layer from the heavier divisions already on the page.
+Open the dialog in the [Design System](../showroom/system-architectural-brutalism.html) and press Escape. The coloured outline takes you back to the button that opened it.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
-Heavy rules can crowd controls and need to become simpler when the layout stacks.
+On a phone the record opens below all six titles. Choose the first one and the screen scrolls down to the description, leaving the keyboard focus on a title you can no longer see.
 
 ## Do & do not {#practice-guidance}
 
@@ -39,8 +39,7 @@ Heavy rules can crowd controls and need to become simpler when the layout stacks
 
 ## References & further reading {#references-amp-further-reading-10}
 
-- [Historic England — 1950s–1970s · postwar architecture](https://historicengland.org.uk/research/inclusive-heritage/womens-history/glossary/a-z/brutalist-architecture/?gt=&showdetails=y)
-- [Barbican Centre — Renewal consultation, foyer materials and construction](https://www.barbican.org.uk/exhibition-guides/barbican-renewal-jan-feb-2025-public-consultation)
-- [Wikipedia — Brutalist architecture (reference context)](https://en.wikipedia.org/wiki/Brutalist_architecture)
+- [Barbican Living — Hammered concrete finish in the Barbican Estate](https://www.barbicanliving.co.uk/barbican-story/construction/hammered-and-brushed-finish/)
+- [Barbican Centre — Barbican Renewal, January–February 2025 public consultation, Foyers](https://www.barbican.org.uk/exhibition-guides/barbican-renewal-jan-feb-2025-public-consultation)
 
-<p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>
+<p class="note">The comparison with the Barbican is an editorial interpretation by Interfaces.</p>

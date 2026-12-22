@@ -5,13 +5,13 @@
 **Specimens:** `showroom/pulse-architectural-brutalism.html` · `showroom/daily-architectural-brutalism.html` · `showroom/archive-architectural-brutalism.html` · `showroom/system-architectural-brutalism.html` (all twelve component categories on one page) · `showroom/component-architectural-brutalism.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.architectural-brutalism`; canonical composition profile `mass` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py architectural-brutalism`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py architectural-brutalism`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-Heavy geometric forms, repetitive structures and raw, restrained surfaces.
+The Barbican’s concrete columns and brass handrails as a guide to scale.
 
-A contemporary software interpretation. Weight comes from structure. Deep monochrome divisions and repeated vertical bays establish a monumental hierarchy.
+At London’s Barbican Centre you can see the marks of the hammers on the concrete columns in the foyers. Reach for the handrail and your fingers meet smooth brass.
 
 ## Design tokens
 
@@ -297,33 +297,36 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-Weight comes from structure. Use contrast and scale instead of distressed concrete textures.
+Distinguish a division between regions from the edge of a control by its weight and length.
 
 ## Visual grammar
 
-Deep monochrome divisions and repeated vertical bays establish a monumental hierarchy.
+A continuous grey rule separates the list and the record. Each title has a black border, an underline and space for the focus outline.
 
 ## Interaction
 
-Use contrast and scale instead of distressed concrete textures. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Activating a title scrolls the record into view. The keyboard focus remains on the title.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Build hierarchy from repeated bays and structural weight. | Confuse architectural mass with colourful offset-shadow cards. |
-| Use contrast and scale instead of distressed concrete textures. | Override native reading or focus behaviour for a decorative effect. |
-| Keep supplied fixtures and the complete task contract. | Present this software translation as a historical reconstruction or an emulation. |
+| Give the register a clear boundary. | Draw every row separator as heavily as the main divide. |
+| Fit the title border to the words. | Enclose the author and year in the same button. |
+| Leave a gap around the focus outline. | Let the outline merge with the fixed border. |
 
 ## Application translations
 
-Pulse establishes three heavily divided information bays. Archive uses a substantial register and an inspection block. The Daily repeats structural divisions instead of coloured card decoration.
+- **Pulse** — Wide grey divisions separate the services, electricity chart and weather.
+- **The Daily** — Save buttons have a border that the headlines lack.
+- **Archive** — A heavy divider separates the list of titles from the record inspector.
+- **Design System** — Open the dialog and follow the focus outline back to its button.
 
 The Design System page (`showroom/system-architectural-brutalism.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-Heavy rules can crowd controls and need to become simpler when the layout stacks.
+On small screens the description can scroll into view while the focused title disappears above the viewport.
 
 ## Implementation acceptance
 
@@ -332,7 +335,7 @@ Heavy rules can crowd controls and need to become simpler when the layout stacks
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
-- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -350,7 +353,7 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
-- [Barbican Centre — Renewal consultation, foyer materials and construction](https://www.barbican.org.uk/exhibition-guides/barbican-renewal-jan-feb-2025-public-consultation)
-- [Wikipedia — Brutalist architecture (reference context)](https://en.wikipedia.org/wiki/Brutalist_architecture)
+- [Barbican Living — Hammered concrete finish in the Barbican Estate](https://www.barbicanliving.co.uk/barbican-story/construction/hammered-and-brushed-finish/)
+- [Barbican Centre — Barbican Renewal, January–February 2025 public consultation, Foyers](https://www.barbican.org.uk/exhibition-guides/barbican-renewal-jan-feb-2025-public-consultation)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

@@ -5,13 +5,13 @@
 **Specimens:** `showroom/pulse-clinical-futurism.html` · `showroom/daily-clinical-futurism.html` · `showroom/archive-clinical-futurism.html` · `showroom/system-clinical-futurism.html` (all twelve component categories on one page) · `showroom/component-clinical-futurism.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.clinical-futurism`; canonical composition profile `laboratory` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py clinical-futurism`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py clinical-futurism`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-Sparse scientific displays, precise alignment and restrained status indicators.
+A household display based on Vika’s light table in Oblivion.
 
-A contemporary software interpretation of a light-table terminal: a pale instrument desk around a dark cyan screen, circular humidity scale, coordinate rules and coral travel advisory.
+A coral bar marks the two hours when the household used most electricity. A train drawn in the same colour means the service is running late. Is there anything wrong with the electricity supply?
 
 ## Design tokens
 
@@ -323,33 +323,36 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-Precision is the visual atmosphere. State the sample's units and avoid invented diagnostic conclusions.
+The readings are fictional. Use the caption to explain why an instrument singles out a value.
 
 ## Visual grammar
 
-A pale layered chassis encloses a dark dotted display. Fine cyan rules separate instruments, sample registers and diagnostic symbols; coral marks the peak and delayed rail service.
+A pale surround frames a dark screen. Coral links the highest bar to its value in the register and also marks a separate rail advisory.
 
 ## Interaction
 
-State the sample's units and avoid invented diagnostic conclusions. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Week changes the peak from a two-hour slot to a numbered interval. The service notice is independent of this setting.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Show units and fixture limits beside each reading. | Imply that the display provides medical or diagnostic information. |
-| State the sample's units and avoid invented diagnostic conclusions. | Override native reading or focus behaviour for a decorative effect. |
-| Keep supplied fixtures and the complete task contract. | Present this software translation as a historical reconstruction or an emulation. |
+| Keep the time interval beside the peak. | Rely on the bar colour to explain the reading. |
+| Give the length of a delay in minutes. | Expect a train symbol to tell passengers how late it is. |
+| Check the rounded caption against the register. | Treat the highest sample as evidence of a fault. |
 
 ## Application translations
 
-Pulse places atmosphere, consumption and service diagnostics in three instrument regions. Archive separates query controls, the collection register and record inspection. The Daily pairs a lead reading field with secondary dispatches. Design System places a numbered index beside twelve working control studies.
+- **Pulse** — The maximum reading and the rail delay share a colour.
+- **The Daily** — A large field holds the lead dispatch beside three shorter entries.
+- **Archive** — Fine cyan lines separate the query, register and selected record.
+- **Design System** — The rail notice gives the service status without the length of the delay.
 
 The Design System page (`showroom/system-clinical-futurism.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-Sparse data still requires context; empty space is not evidence of accuracy.
+Coral can suggest a warning even where the display gives no threshold.
 
 ## Implementation acceptance
 
@@ -358,7 +361,7 @@ Sparse data still requires context; empty space is not evidence of accuracy.
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
-- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -376,10 +379,8 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
-- [GMUNK — Oblivion GFX / Light Table UI](https://gmunk.com/Oblivion-GFX)
-- [Territory Studio — The Martian](https://territorystudio.com/project/the-martian/)
-- [Production Designers Collective — Connecting the Dots: 2001: A Space Odyssey](https://www.productiondesignerscollective.org/Connecting-The-Dots-2001-A-Space-Odyssey/)
-
-- [Wikipedia — Scientific visualization (reference context)](https://en.wikipedia.org/wiki/Scientific_visualization)
+- [GMUNK — Oblivion GFX, Light Table UI](https://gmunk.com/Oblivion-GFX)
+- [Pushing Pixels — Screen graphics for The Martian, interview with Marti Romances and David Sheldon-Hicks of Territory Studio](https://www.pushing-pixels.org/2016/01/12/screen-graphics-the-martian-marti-romances-david-sheldon-hicks-territory-studio.html)
+- [Production Designers Collective — Connecting the Dots, 2001: A Space Odyssey](https://www.productiondesignerscollective.org/Connecting-The-Dots-2001-A-Space-Odyssey/)
 
 Supplied inline SVG/CSS provenance is recorded in `assets/clinical-futurism/provenance.json`. References supply context; no external fonts or historical screen assets are required.

@@ -1,13 +1,13 @@
 {
   "id": "new-wave",
-  "cardDescription": "Layered type and deliberately disrupted grids.",
+  "cardDescription": "Widely spaced titles, red rules and offset columns.",
   "name": "New Wave Typography",
   "pageTitle": "New Wave Typography — Layered Type and Broken Grids on Screen",
   "family": "Modernism",
   "kind": "Historical reference",
   "era": "1968 · Basel postgraduate design programme",
   "date": 1968,
-  "tag": "Layered type, disrupted grids and unconventional spacing",
+  "tag": "Wolfgang Weingart’s experiments in Basel and the space between letters",
   "colors": [
     "#e8e4d7",
     "#182326",
@@ -35,24 +35,25 @@
   },
   "guidance": [
     [
-      "Disrupt one level of hierarchy while stabilising the others.",
-      "Layer text over controls or confuse visual order with tab order."
+      "Try extra letter spacing on a short title.",
+      "Apply the setting to the whole article."
     ],
     [
-      "Keep experimental display type away from long reading passages.",
-      "Override native reading or focus behaviour for a decorative effect."
+      "Check where the longest word breaks on a phone.",
+      "Assume that smaller type alone will make it fit."
     ],
     [
-      "Distinguish documented history from this site’s contemporary interpretation.",
-      "Present this software translation as a historical reconstruction or an emulation."
+      "Keep the headline with its byline.",
+      "Let a change of alignment suggest the wrong author."
     ]
   ],
   "published": "2026-12-08",
-  "revision": "2026-12-14",
+  "revision": "2026-12-22",
   "aliases": "David Carson Ray Gun experimental typography 1990s",
   "searchDescriptions": {
-    "pulse": "Pulse leads with a halftone rail collage and a red delay annotation above weather, service and meter scraps. Archive stacks alternating record clippings beside a copied inspection panel. The Daily pastes a lead headline over an illustrated fragment and reading scrap. Design System uses a cuttings index and twelve working scraps.",
-    "daily": "Pulse leads with a halftone rail collage and a red delay annotation above weather, service and meter scraps. Archive stacks alternating record clippings beside a copied inspection panel. The Daily pastes a lead headline over an illustrated fragment and reading scrap. Design System uses a cuttings index and twelve working scraps.",
-    "archive": "Pulse leads with a halftone rail collage and a red delay annotation above weather, service and meter scraps. Archive stacks alternating record clippings beside a copied inspection panel. The Daily pastes a lead headline over an illustrated fragment and reading scrap. Design System uses a cuttings index and twelve working scraps."
+    "pulse": "The broad heading puts “information” on a second line at desktop width.",
+    "daily": "The title closes up on a phone while the red story numbers stay widely spaced.",
+    "archive": "Alternate entries in the register start a little further to the right.",
+    "system": "Red and black rules separate the numbered control groups."
   }
 }

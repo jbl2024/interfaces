@@ -5,13 +5,13 @@
 **Specimens:** `showroom/pulse-new-wave.html` · `showroom/daily-new-wave.html` · `showroom/archive-new-wave.html` · `showroom/system-new-wave.html` (all twelve component categories on one page) · `showroom/component-new-wave.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.new-wave`; canonical composition profile `montage` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py new-wave`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py new-wave`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-Layered type, disrupted grids and unconventional spacing.
+Wolfgang Weingart’s experiments in Basel and the space between letters.
 
-A contemporary software interpretation. Break the grid with intent. Expanded tracking and an offset headline interrupt a disciplined text measure.
+On a wide screen the last word of “The daily edition” gets a line to itself. On a phone all three words fit on one line. Look at the gaps between the letters in “edition”.
 
 ## Design tokens
 
@@ -298,33 +298,36 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-Break the grid with intent. Keep experimental display type away from long reading passages.
+Compare the gaps within words with the spaces between words before choosing the tracking.
 
 ## Visual grammar
 
-Expanded tracking and an offset headline interrupt a disciplined text measure.
+At 1440px the edition title is indented and widely spaced. At 390px it aligns with the search field and uses tighter tracking.
 
 ## Interaction
 
-Keep experimental display type away from long reading passages. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Opening the library story reduces the headline size. The paragraphs and the return button use normal letter spacing.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Disrupt one level of hierarchy while stabilising the others. | Layer text over controls or confuse visual order with tab order. |
-| Keep experimental display type away from long reading passages. | Override native reading or focus behaviour for a decorative effect. |
-| Keep supplied fixtures and the complete task contract. | Present this software translation as a historical reconstruction or an emulation. |
+| Try extra letter spacing on a short title. | Apply the setting to the whole article. |
+| Check where the longest word breaks on a phone. | Assume that smaller type alone will make it fit. |
+| Keep the headline with its byline. | Let a change of alignment suggest the wrong author. |
 
 ## Application translations
 
-Pulse sets energy against a separate weather-and-status column. Archive gives the selected record an offset position. The Daily uses varied headline placement while retaining a normal reading order.
+- **Pulse** — The broad heading puts “information” on a second line at desktop width.
+- **The Daily** — The title closes up on a phone while the red story numbers stay widely spaced.
+- **Archive** — Alternate entries in the register start a little further to the right.
+- **Design System** — Red and black rules separate the numbered control groups.
 
 The Design System page (`showroom/system-new-wave.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-An expressive heading can overwhelm a short application unless its supporting text stays quiet.
+A heading that fits on one line on a phone can occupy two lines on a wider screen. Check both settings.
 
 ## Implementation acceptance
 
@@ -333,7 +336,7 @@ An expressive heading can overwhelm a short application unless its supporting te
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
-- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -351,8 +354,7 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
-- [Letterform Archive — Wolfgang Weingart and the Basel typeshop](https://letterformarchive.org/news/from-the-collection-legacies-of-swiss-style-part-2-wolfgang-weingart/)
-- [AIGA Eye on Design — the Weingart Archive in Zurich](https://eyeondesign.aiga.org/museum-of-design-zurich-unveils-the-weingart-archive/)
-- [Wikipedia — New Wave (design) (reference context)](https://en.wikipedia.org/wiki/New_Wave_(design))
+- [Letterform Archive — Legacies of Swiss Style, Part 2, Wolfgang Weingart](https://letterformarchive.org/news/from-the-collection-legacies-of-swiss-style-part-2-wolfgang-weingart/)
+- [AIGA Eye on Design — Museum of Design Zurich Unveils the Wolfgang Weingart Archive](https://eyeondesign.aiga.org/museum-of-design-zurich-unveils-the-weingart-archive/)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

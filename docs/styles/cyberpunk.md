@@ -5,13 +5,13 @@
 **Specimens:** `showroom/pulse-cyberpunk.html` · `showroom/daily-cyberpunk.html` · `showroom/archive-cyberpunk.html` · `showroom/system-cyberpunk.html` (all twelve component categories on one page) · `showroom/component-cyberpunk.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.cyberpunk`; canonical composition profile `dispatch` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py cyberpunk`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py cyberpunk`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-Dense technical information, sharp contrasts and strongly marked alert states.
+A passenger’s control over a crowded service display.
 
-A travel warning competes with a dense field of readings. The question for this fictional console is which signal can cut through the noise.
+You can dismiss a warning about a late train. Can you still find out how late it is?
 
 ## Design tokens
 
@@ -299,33 +299,36 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-The urgent channel cuts through noise. Density must not conceal labels, focus or the source of a warning.
+Distinguish the service status from the message the passenger can dismiss.
 
 ## Visual grammar
 
-Asymmetric dark panes, acid rules and compact data fragments privilege the active task.
+A bright vertical line marks the service panel. The Transit row has a red dot and a written status.
 
 ## Interaction
 
-Density must not conceal labels, focus or the source of a warning. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Hide travel notice removes the duration. Show travel notice restores it. The separate notification example hides the whole message.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Establish one clear lead channel within the dense field. | Make every item blink or look like an emergency. |
-| Density must not conceal labels, focus or the source of a warning. | Override native reading or focus behaviour for a decorative effect. |
-| Keep supplied fixtures and the complete task contract. | Present this software translation as a historical reconstruction or an emulation. |
+| Keep the service name beside the warning. | Rely on the dot alone to identify a delay. |
+| Keep the delay status visible after dismissal. | Mark the service as operational when the notice closes. |
+| Offer a way to recover the minutes. | Make the passenger reset the entire display. |
 
 ## Application translations
 
-Pulse leads with system conditions rather than the largest number. Archive places the inspection brief beside the query and list. The Daily favours a lead story with secondary dispatches.
+- **Pulse** — Hide the rail notice and check which part of the warning remains.
+- **The Daily** — A bright yellow rule singles out the lead story.
+- **Archive** — The inspector has a column of its own to the left of the search field.
+- **Design System** — Dismiss the rail notice and use Restore notice to bring it back.
 
 The Design System page (`showroom/system-cyberpunk.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-High visual pressure can fatigue reading unless secondary information stays subordinate.
+At phone width the status list occupies the first screen even when the passenger hides the notice.
 
 ## Implementation acceptance
 
@@ -334,7 +337,7 @@ High visual pressure can fatigue reading unless secondary information stays subo
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
-- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -352,8 +355,7 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
-- [The Encyclopedia of Science Fiction — William Gibson](https://sf-encyclopedia.com/entry/gibson_william)
+- [The Encyclopedia of Science Fiction — Gibson, William](https://sf-encyclopedia.com/entry/gibson_william)
 - [Penguin Random House — William Gibson, Neuromancer](https://www.penguinrandomhouse.com/books/538861/neuromancer-by-william-gibson/)
-- [Wikipedia — Cyberpunk (reference context)](https://en.wikipedia.org/wiki/Cyberpunk)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

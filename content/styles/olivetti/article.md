@@ -1,30 +1,32 @@
-A contemporary software interpretation. The office machine has a human scale. An amber moulded housing separates tactile operator keys from a cream paper report.
+The Valentine portable typewriter has two dates in the museum record. [The Met](https://www.metmuseum.org/art/collection/search/739409) credits Ettore Sottsass and Perry King and dates it to 1968. [London’s Design Museum](https://designmuseum.org/designers/ettore-sottsass) gives the bright red Olivetti a date of 1969.
 
 ## Origins & context {#origins-context-1}
 
-The Valentine portable typewriter has two dates in the museum record. [MoMA](https://www.moma.org/collection/works/4576) credits Ettore Sottsass and Perry King and dates the design to 1968. [London’s Design Museum](https://designmuseum.org/designers/ettore-sottsass) discusses the red plastic machine under 1969. Both place a conspicuous object in the middle of an ordinary job, putting words on paper.
-
-Our Olivetti study separates the machine from what comes out of it. Look at the weather keys in Pulse, then at the energy report. The keys belong to the operator. The report could leave the desk and still make sense.
+Sottsass wanted to make a cheap portable and proposed leaving out the lower-case letters. Olivetti objected. Had he got his way, even a love letter would have come out in capitals.
 
 ## Philosophy {#philosophy-2}
 
-The office machine has a human scale. Give document content more space than the machinery around it.
+You can put a typewriter away as soon as you finish a letter. How much of the energy report in [Pulse](../showroom/pulse-olivetti.html) could you read without the machine?
 
 ## Visual grammar {#visual-grammar-3}
 
-An amber moulded housing separates tactile operator keys from a cream paper report.
+Cover the amber half of the screen. On the cream sheet, “Daily total” sits just above 3.24 kWh. A red dot picks out the highest reading on the chart. The small print beneath it tells you that each reading covers two hours.
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Give document content more space than the machinery around it.
+Uncover the keys and press Week. The sheet now says “Week sample total” above 5.18 kWh. There are still twelve dots, but the hours along the bottom have gone. The caption calls these “12 illustrative intervals”.
+
+The keys let you change the period. The sheet tells the next reader which period you chose.
 
 ## Digital translation {#digital-translation-5}
 
-[Pulse](../showroom/pulse-olivetti.html) pairs weather and operator keys with a paper energy report. [Archive](../showroom/archive-olivetti.html) puts query and inspection controls beside a printed record register. [The Daily](../showroom/daily-olivetti.html) presents its edition on a paper reading surface. [Design System](../showroom/system-olivetti.html) pairs a numbered index with twelve working control studies.
+In [Archive](../showroom/archive-olivetti.html) the paper stays in place when you choose “The domestic machine”. Its description appears on the amber panel, where you can consult it while looking down the list. Cover that panel again and you lose the description.
+
+The paper in [The Daily](../showroom/daily-olivetti.html) even has buttons. Each “Save story” button sits just below its story. In the [Design System](../showroom/system-olivetti.html) the amber panel holds the index, while the buttons and fields you can try sit on the sheet.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
-A machine metaphor can become cumbersome when search and selection need many controls.
+Try to find Monday’s consumption. You can circle the highest dot on the weekly report, but there is no way of knowing which day to write beside it. The Week key promises rather more than the sample can deliver.
 
 ## Do & do not {#practice-guidance}
 
@@ -37,8 +39,7 @@ A machine metaphor can become cumbersome when search and selection need many con
 
 ## References & further reading {#references-amp-further-reading-10}
 
-- [MoMA — Ettore Sottsass and Perry King, Valentine Portable Typewriter](https://www.moma.org/collection/works/4576)
-- [Design Museum — Ettore Sottsass and Olivetti](https://designmuseum.org/designers/ettore-sottsass)
-- [Wikipedia — Olivetti (reference context)](https://en.wikipedia.org/wiki/Olivetti)
+- [The Metropolitan Museum of Art — Ettore Sottsass and Perry King, Valentine Portable Typewriter, 1968](https://www.metmuseum.org/art/collection/search/739409)
+- [Design Museum, London — Ettore Sottsass, the 1969 Valentine](https://designmuseum.org/designers/ettore-sottsass)
 
-<p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>
+<p class="note">The amber housing and the fictional Northbank reports are original designs by Interfaces.</p>

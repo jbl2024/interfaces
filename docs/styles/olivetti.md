@@ -5,13 +5,13 @@
 **Specimens:** `showroom/pulse-olivetti.html` · `showroom/daily-olivetti.html` · `showroom/archive-olivetti.html` · `showroom/system-olivetti.html` (all twelve component categories on one page) · `showroom/component-olivetti.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.olivetti`; canonical composition profile `writing` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py olivetti`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py olivetti`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-Italian office-machine design, humanist typography and restrained industrial detailing.
+Italian office machines and the design of the printed report.
 
-A contemporary software interpretation. The office machine has a human scale. An amber moulded housing separates tactile operator keys from a cream paper report.
+The Valentine portable typewriter has two dates in the museum record. The Met credits Ettore Sottsass and Perry King and dates it to 1968. London’s Design Museum gives the bright red Olivetti a date of 1969.
 
 ## Design tokens
 
@@ -291,33 +291,36 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-The office machine has a human scale. Give document content more space than the machinery around it.
+A reader should be able to identify the period and units from the report alone.
 
 ## Visual grammar
 
-An amber moulded housing separates tactile operator keys from a cream paper report.
+The upper edge of the cream paper meets a dark slot. The chart repeats the red of the peak reading in a single dot.
 
 ## Interaction
 
-Give document content more space than the machinery around it. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Today and Week change the total, scale and caption together. In Archive the description occupies the panel that holds the controls.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Give the document more room than its utility controls. | Imitate a typewriter keyboard that serves no application task. |
-| Give document content more space than the machinery around it. | Override native reading or focus behaviour for a decorative effect. |
-| Keep supplied fixtures and the complete task contract. | Present this software translation as a historical reconstruction or an emulation. |
+| Print the period alongside the total. | Leave the reader to infer the period from a key. |
+| Label the intervals beneath the plot. | Give the weekly sample a calendar scale. |
+| Put each Save button next to its story. | Make readers count down a separate bank of keys. |
 
 ## Application translations
 
-Pulse pairs weather and operator keys with a paper energy report. Archive puts query and inspection controls beside a printed record register. The Daily presents its edition on a paper reading surface. Design System pairs a numbered index with twelve working control studies.
+- **Pulse** — Change the period on the amber console and read the new caption on the sheet.
+- **The Daily** — The edition sits on cream paper beside the search controls.
+- **Archive** — Selecting a title on the sheet brings up its details on the console.
+- **Design System** — The numbered index occupies the casing beside the control examples.
 
 The Design System page (`showroom/system-olivetti.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-A machine metaphor can become cumbersome when search and selection need many controls.
+The weekly sample contains twelve illustrative intervals without calendar dates.
 
 ## Implementation acceptance
 
@@ -326,7 +329,7 @@ A machine metaphor can become cumbersome when search and selection need many con
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
-- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -344,8 +347,7 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
-- [MoMA — Ettore Sottsass and Perry King, Valentine Portable Typewriter](https://www.moma.org/collection/works/4576)
-- [Design Museum — Ettore Sottsass and Olivetti](https://designmuseum.org/designers/ettore-sottsass)
-- [Wikipedia — Olivetti (reference context)](https://en.wikipedia.org/wiki/Olivetti)
+- [The Metropolitan Museum of Art — Ettore Sottsass and Perry King, Valentine Portable Typewriter, 1968](https://www.metmuseum.org/art/collection/search/739409)
+- [Design Museum, London — Ettore Sottsass, the 1969 Valentine](https://designmuseum.org/designers/ettore-sottsass)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.
