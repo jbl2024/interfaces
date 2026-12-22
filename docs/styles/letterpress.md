@@ -5,13 +5,13 @@
 **Specimens:** `showroom/pulse-letterpress.html` · `showroom/daily-letterpress.html` · `showroom/archive-letterpress.html` · `showroom/system-letterpress.html` (all twelve component categories on one page) · `showroom/component-letterpress.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.letterpress`; canonical composition profile `manual` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py letterpress`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py letterpress`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-Ink-like surfaces, restricted colour, letterforms and print-based spacing.
+The space inside a lowercase o.
 
-A contemporary software interpretation. Ink and spacing define the page. A limited ink palette and heavy rules suggest impression through restrained text shadows.
+Turn a letterpress invitation over and you may be able to read it by touch. That would have been a poor result for a printer aiming at a kiss impression. The ink should cover the face of every letter evenly and leave the back of the sheet smooth enough to print on.
 
 ## Design tokens
 
@@ -298,33 +298,36 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-Ink and spacing define the page. Do not erode letterforms or claim a digital surface has physical texture.
+Compare the counter of the o in Save story with the stroke around the button. Judge the two at reading size.
 
 ## Visual grammar
 
-A limited ink palette and heavy rules suggest impression through restrained text shadows.
+The illustration starts with a six-pixel red rule. Finer red lines describe the object below it. A two-pixel frame surrounds the save label.
 
 ## Interaction
 
-Do not erode letterforms or claim a digital surface has physical texture. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Follow 02 to the journal. Save the story and compare the short new label with the original. Open the headline to read the full text.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Use spacing and ink contrast before impression effects. | Blur or erode text to imitate distressed printing. |
-| Do not erode letterforms or claim a digital surface has physical texture. | Override native reading or focus behaviour for a decorative effect. |
-| Keep supplied fixtures and the complete task contract. | Present this software translation as a historical reconstruction or an emulation. |
+| Keep the counters of small letters open. | Outline the label as heavily as its frame. |
+| Separate the illustration from its caption by weight. | Thicken every stroke in the drawing. |
+| Leave room for the tick beside Saved. | Depend on a shadow to show a change of state. |
 
 ## Application translations
 
-Pulse is a sequence of chapter-like sections. Archive becomes a linked reference page. The Daily uses a book-like reading measure without simulated pagination.
+- **Pulse** — A red line runs under the heading of each numbered section.
+- **The Daily** — A heavy rule spans the open book illustration above the journal story.
+- **Archive** — A dark line closes the entry for Cities in print. The red one marks the inspector.
+- **Design System** — Thin rules connect the titles and years in the sortable table.
 
 The Design System page (`showroom/system-letterpress.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-Tactile effects lose their purpose when they reduce legibility.
+A shadow can suggest the edge of a letter on screen. It gives no information about the pressure a printer would need.
 
 ## Implementation acceptance
 
@@ -333,7 +336,7 @@ Tactile effects lose their purpose when they reduce legibility.
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
-- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -351,7 +354,9 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
-- [Letterpress Commons — Impression](https://letterpresscommons.com/impression/)
-- [Wikipedia — Letterpress printing (reference context)](https://en.wikipedia.org/wiki/Letterpress_printing)
+- [Letterpress Commons, Impression](https://letterpresscommons.com/impression/)
+- [Library of Congress, The Gutenberg Bible at the Library of Congress, Introduction](https://guides.loc.gov/gutenberg)
+- [Leeds Print Workshop, Letterpress, Adana set-up (PDF)](https://leedsprintworkshop.org/wp-content/uploads/2022/04/Letterpress-at-Leeds-Print-Workshop-notes.pdf)
+- [Monotype, Typography Terms and Definitions, Counter](https://www.monotype.com/resources/expertise/typography-terms-and-definitions)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

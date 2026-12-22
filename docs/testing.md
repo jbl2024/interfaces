@@ -860,3 +860,15 @@ All 16 source URLs returned HTTP 200. Matched each citation to the bibliography,
 At 390 and 1440px in Chrome, checked the five articles without JavaScript, 50 contents anchors, 45 local links, keyboard focus and horizontal fit. Inspected screenshots of the 20 specimens at both widths with scripting enabled. Tested the controls, keyboard navigation and resets. The ten comparisons synchronised at 1440px. All 88 unit tests and the five-style inline smoke run passed.
 
 Both units stayed on the same line as their figures after switching to Fahrenheit. Browser Back removed the Energy fragment and kept the Week sample. The Technical Romanticism index scrolled above the window at both widths. Civic Futurism stacks Weather below Energy on a phone and has no linked Pulse index. In Institutional Modernism the third link leads to the first report. The distance exercise in Civic Futurism is a reading suggestion, not a measured legibility test.
+
+### Arts and Crafts, Letterpress, Modernist Book Design, Typographic Maximalism and Deconstructivism — 22 December 2026
+
+Matched the 18 sources in the articles to the bibliographies, guides and generated links. Fourteen requests returned HTTP 200, including the Met’s image of Book III. The Met object record returned 429. CreativePro and two MoMA pages returned 403. Checked their text via web search. Inspected the Adana proof instructions on PDF page 4 and the first-stage Gehry drawing on printed page 24 of the catalogue (PDF page 27). The MoMA project list and catalogue give different date ranges for the house. The article dates the exhibition only.
+
+Chrome checks at 390 and 1440px covered the articles without JavaScript, 45 local links, 50 contents anchors and keyboard focus. Inspected screenshots of the 20 specimens at both widths with scripting enabled, exercised controls and resets and checked synchronisation on the ten linked comparisons at 1440px. All 88 unit tests and the five-style inline smoke run passed.
+
+The exhibition headline occupied five lines at 1440px and three at 390px. Opening it changed the type from 72 to 20.25px and from 28.5 to 30px respectively. On the narrow Deconstructivism page, filtering to the atlas reduced the distance from the bottom of its title button to the inspector from 1028 to 160px.
+
+For the editorial revision, tried two temporary changes in Chrome after the fonts loaded. In the 575.25px column at a viewport width of 1440px, reducing the exhibition headline from 72px in one-pixel steps first brought “An exhibition” onto one line at 67px. At the original sizes, substituting “A show about everyday signs” saved one line at each width. Neither trial changed the published specimen.
+
+Known issue in The Daily at both widths with an 844px viewport height. Back to edition restored keyboard focus to the second Letterpress headline and the fourth Typographic Maximalism headline below the visible window. The same check on the second Modernist Book Design headline left it in view. Reproduced on the standalone pages. This editorial pass did not change shared focus or scrolling behaviour.

@@ -1,13 +1,13 @@
 {
   "id": "deconstructivism",
-  "cardDescription": "Fragmented geometry and competing alignments.",
+  "cardDescription": "A staggered list with a straight column of buttons.",
   "name": "Deconstructivism",
   "pageTitle": "Deconstructivism in Web Design — Fragmented Layouts",
   "family": "Modernism",
   "kind": "Historical reference",
   "era": "1988 · MoMA architecture exhibition",
   "date": 1988,
-  "tag": "Fragmented composition, competing alignments and intentionally disrupted geometry",
+  "tag": "Every other title steps in behind a red line",
   "colors": [
     "#dedbd2",
     "#21292b",
@@ -35,24 +35,25 @@
   },
   "guidance": [
     [
-      "Expose a deliberate conflict between two readable orders.",
-      "Break reading order simply to make the page look experimental."
+      "Leave one continuous edge on the list.",
+      "Stagger the save buttons as well as the titles."
     ],
     [
-      "This graphic interpretation is not architectural deconstructivism or a replica of Ray Gun.",
-      "Override native reading or focus behaviour for a decorative effect."
+      "Repeat the letter and title in the inspector.",
+      "Read an even row’s red line as a selection mark."
     ],
     [
-      "Distinguish documented history from this site’s contemporary interpretation.",
-      "Present this software translation as a historical reconstruction or an emulation."
+      "Measure the gap to the result on a phone.",
+      "Assume the inspector will stay alongside the list."
     ]
   ],
   "published": "2026-12-08",
-  "revision": "2026-12-14",
+  "revision": "2026-12-22",
   "aliases": "architecture Derrida deconstruction tension",
   "searchDescriptions": {
-    "pulse": "Pulse leads with a halftone rail collage and a red delay annotation above weather, service and meter scraps. Archive stacks alternating record clippings beside a copied inspection panel. The Daily pastes a lead headline over an illustrated fragment and reading scrap. Design System uses a cuttings index and twelve working scraps.",
-    "daily": "Pulse leads with a halftone rail collage and a red delay annotation above weather, service and meter scraps. Archive stacks alternating record clippings beside a copied inspection panel. The Daily pastes a lead headline over an illustrated fragment and reading scrap. Design System uses a cuttings index and twelve working scraps.",
-    "archive": "Pulse leads with a halftone rail collage and a red delay annotation above weather, service and meter scraps. Archive stacks alternating record clippings beside a copied inspection panel. The Daily pastes a lead headline over an illustrated fragment and reading scrap. Design System uses a cuttings index and twelve working scraps."
+    "pulse": "Systems starts farther in than the temperature below it.",
+    "daily": "The second and fourth headlines sit behind red vertical rules.",
+    "archive": "Filtering to one title removes the red edge from An atlas of signs.",
+    "system": "A lowered form keeps Submit one tab stop from the name field."
   }
 }

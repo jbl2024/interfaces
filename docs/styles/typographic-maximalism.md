@@ -5,13 +5,13 @@
 **Specimens:** `showroom/pulse-typographic-maximalism.html` · `showroom/daily-typographic-maximalism.html` · `showroom/archive-typographic-maximalism.html` · `showroom/system-typographic-maximalism.html` (all twelve component categories on one page) · `showroom/component-typographic-maximalism.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.typographic-maximalism`; canonical composition profile `typewall` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py typographic-maximalism`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py typographic-maximalism`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-Large type, dramatic scale contrasts and densely composed text.
+Five words take five lines in the exhibition headline.
 
-A contemporary software interpretation. Hierarchy is built from scale. Oversized headings, tight leading and small reference text share a dense typographic field.
+“An” has a whole line to itself. So does “exhibition”. By the time the fourth headline in The Daily gets to “signs”, five words have taken up five lines. The longer headline above it in the right column fits into four.
 
 ## Design tokens
 
@@ -299,33 +299,36 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-Hierarchy is built from scale. Expressive headings may wrap but must not overlap controls.
+Use the same edition at both widths. Compare the longest title with the one that takes the most lines.
 
 ## Visual grammar
 
-Oversized headings, tight leading and small reference text share a dense typographic field.
+Two wide columns give way to a single stack. The secondary headlines shrink from 72 pixels at 1,440 to 28.5 at 390.
 
 ## Interaction
 
-Expressive headings may wrap but must not overlap controls. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Open the exhibition story. The heading shrinks in the wide layout and grows slightly on a phone.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Give each text scale a specific role in the hierarchy. | Overlap expressive headings with real controls or body text. |
-| Expressive headings may wrap but must not overlap controls. | Override native reading or focus behaviour for a decorative effect. |
-| Keep supplied fixtures and the complete task contract. | Present this software translation as a historical reconstruction or an emulation. |
+| Test the headlines with the intended typeface loaded. | Predict line count from character count. |
+| Read the final word at both widths. | Assume a narrower window means more lines. |
+| Keep the summary clear of the last line. | Make the headline cover the save button. |
 
 ## Application translations
 
-Pulse contrasts a dominant typographic reading with secondary text fields. Archive puts inspection and query in opposing columns. The Daily builds hierarchy from headline scale.
+- **Pulse** — Four characters fill the weather reading at 180 pixels on a wide screen.
+- **The Daily** — At 1,440 pixels the five words of the exhibition headline occupy five lines.
+- **Archive** — A large underlined title returns at a smaller size in the left inspector.
+- **Design System** — A small percentage below the slider records a one-point change.
 
 The Design System page (`showroom/system-typographic-maximalism.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-Large type uses space rapidly and must wrap without creating horizontal scroll.
+The tested wraps depend on font metrics, available width and zoom. The short word An can fill a line by itself.
 
 ## Implementation acceptance
 
@@ -334,7 +337,7 @@ Large type uses space rapidly and must wrap without creating horizontal scroll.
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
-- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -352,7 +355,8 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
-- [Letterform Archive — The Proliferation of Wood Type and Its Impact on Typographic Norms](https://letterformarchive.org/events/view/the-proliferation-of-19th-and-20th-century-wood-type-and-its-impact-on-typographic-norms/)
-- [Wikipedia — Typography (reference context)](https://en.wikipedia.org/wiki/Typography)
+- [Letterform Archive, The Proliferation of Wood Type and Its Impact on Typographic Norms](https://letterformarchive.org/events/view/the-proliferation-of-19th-and-20th-century-wood-type-and-its-impact-on-typographic-norms/)
+- [Hamilton Wood Type & Printing Museum, What Is Wood Type?](https://woodtype.org/pages/what-is-wood-type)
+- [Rob Roy Kelly American Wood Type Collection, University of Texas at Austin, Antique XXX Condensed, box 031](https://rrk.finearts.utexas.edu/woodtype/antique/egyptian/antique-xxx-condensed/)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

@@ -1,13 +1,13 @@
 {
   "id": "modernist-book",
-  "cardDescription": "Measured columns and consistent page-like typography.",
+  "cardDescription": "A short line of type at each end of a long rule.",
   "name": "Modernist Book Design",
   "pageTitle": "Modernist Book Design — Grids and Reading Layouts on Screen",
   "family": "Publishing",
   "kind": "Design tradition",
   "era": "1928 · Tschichold’s The New Typography",
   "date": 1928,
-  "tag": "Measured text columns, consistent typographic hierarchy and page-like composition",
+  "tag": "The running head on a page that scrolls",
   "colors": [
     "#f4f1e6",
     "#272722",
@@ -35,19 +35,25 @@
   },
   "guidance": [
     [
-      "Keep a consistent reading measure and chapter hierarchy.",
-      "Force continuous text into fake pages or page-turn effects."
+      "Keep the author with the open story.",
+      "Use its position as its only identifier."
     ],
     [
-      "Reflow the page; do not simulate pagination that hides content.",
-      "Override native reading or focus behaviour for a decorative effect."
+      "Return focus to the headline after reading.",
+      "Rely on a saved count to identify the saved item."
     ],
     [
-      "Distinguish documented history from this site’s contemporary interpretation.",
-      "Present this software translation as a historical reconstruction or an emulation."
+      "Let a disclosure move the text below it.",
+      "Cut a paragraph to fit a fixed page height."
     ]
   ],
   "published": "2026-12-08",
-  "revision": "2026-12-14",
-  "aliases": "book typography measure running heads chapters"
+  "revision": "2026-12-22",
+  "aliases": "book typography measure running heads chapters",
+  "searchDescriptions": {
+    "pulse": "A short contents list precedes the column of readings.",
+    "daily": "Saving the journal story before opening it leaves a tick to find on return.",
+    "archive": "03 Record leads to the inspector after the last title.",
+    "system": "Opening Design principles moves Search down the page."
+  }
 }

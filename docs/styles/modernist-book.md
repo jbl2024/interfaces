@@ -5,13 +5,13 @@
 **Specimens:** `showroom/pulse-modernist-book.html` · `showroom/daily-modernist-book.html` · `showroom/archive-modernist-book.html` · `showroom/system-modernist-book.html` (all twelve component categories on one page) · `showroom/component-modernist-book.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.modernist-book`; canonical composition profile `book` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py modernist-book`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py modernist-book`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-Measured text columns, consistent typographic hierarchy and page-like composition.
+The running head on a page that scrolls.
 
-A contemporary software interpretation. A sequence of well-measured pages. A quiet running head, chapter-like divisions and consistent text measure organise reading.
+Hold an open book with your thumbs at the bottom corners. In John D. Berry’s second example you’ve just covered both page numbers. The running heads, tucked up at the top on either side of the fold, are still in plain sight.
 
 ## Design tokens
 
@@ -298,33 +298,36 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-A sequence of well-measured pages. Reflow the page; do not simulate pagination that hides content.
+Track the issue, the story and the reader’s place separately. Check which of the three survives a return to the list.
 
 ## Visual grammar
 
-A quiet running head, chapter-like divisions and consistent text measure organise reading.
+The publication name and edition number span the outer measure. The search controls, headlines and body text begin farther in.
 
 ## Interaction
 
-Reflow the page; do not simulate pagination that hides content. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Save the second story, open it and use Back to edition. Focus returns to the headline and the saved mark remains below the summary.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Keep a consistent reading measure and chapter hierarchy. | Force continuous text into fake pages or page-turn effects. |
-| Reflow the page; do not simulate pagination that hides content. | Override native reading or focus behaviour for a decorative effect. |
-| Keep supplied fixtures and the complete task contract. | Present this software translation as a historical reconstruction or an emulation. |
+| Keep the author with the open story. | Use its position as its only identifier. |
+| Return focus to the headline after reading. | Rely on a saved count to identify the saved item. |
+| Let a disclosure move the text below it. | Cut a paragraph to fit a fixed page height. |
 
 ## Application translations
 
-Pulse is a sequence of chapter-like sections. Archive becomes a linked reference page. The Daily uses a book-like reading measure without simulated pagination.
+- **Pulse** — A short contents list precedes the column of readings.
+- **The Daily** — Saving the journal story before opening it leaves a tick to find on return.
+- **Archive** — 03 Record leads to the inspector after the last title.
+- **Design System** — Opening Design principles moves Search down the page.
 
 The Design System page (`showroom/system-modernist-book.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-A measured page must still adapt to larger text and narrow screens.
+The header scrolls out of view. A reader arriving halfway down the page cannot see the edition number.
 
 ## Implementation acceptance
 
@@ -333,7 +336,7 @@ A measured page must still adapt to larger text and narrow screens.
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
-- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -351,7 +354,9 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
-- [MoMA — The New Typography](https://www.moma.org/calendar/exhibitions/1013)
-- [Wikipedia — Book design (reference context)](https://en.wikipedia.org/wiki/Book_design)
+- [John D. Berry, Designing Running Heads, figure 2, CreativePro](https://creativepro.com/dot-font-running-heads/)
+- [Letterform Archive, Jan Tschichold, Die neue Typographie, 1928](https://exhibitions.letterformarchive.org/bauhaus/artworks/the-new-typography)
+- [Museum of Modern Art, The New Typography](https://www.moma.org/calendar/exhibitions/1013)
+- [Paul Shaw, Blue Pencil no. 16, Jan Tschichold, Designer, The Penguin Years](https://www.paulshawletterdesign.com/2011/05/blue-pencil-no-16%E2%80%94jan-tschichold-designer-the-penguin-years/)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

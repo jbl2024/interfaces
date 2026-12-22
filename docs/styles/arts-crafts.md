@@ -5,13 +5,13 @@
 **Specimens:** `showroom/pulse-arts-crafts.html` · `showroom/daily-arts-crafts.html` · `showroom/archive-arts-crafts.html` · `showroom/system-arts-crafts.html` (all twelve component categories on one page) · `showroom/component-arts-crafts.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.arts-crafts`; canonical composition profile `writing` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py arts-crafts`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py arts-crafts`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-Handcrafted ornament, decorative borders and print-inspired typography.
+Four drawings mark the beginnings of four stories.
 
-A contemporary software interpretation. The page carries a crafted border. Leaf-like original rules and warm ink frame a measured book column.
+The quickest way into Book III of The Well at the World’s End is by way of two short lines of red type. They give the chapter its name, “An Adventure in the Wood under the Mountains”. Just below, the first letter of the story has almost disappeared into the undergrowth.
 
 ## Design tokens
 
@@ -298,33 +298,36 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-The page carries a crafted border. Keep ornament in the margins rather than weaving it through body text.
+Locate the beginning of a story twice, first by the drawing and then by the author’s name once the drawing has gone.
 
 ## Visual grammar
 
-Leaf-like original rules and warm ink frame a measured book column.
+Fine rules enclose the wide edition. Green line drawings sit on tinted fields. The lead spans the height of two neighbouring stories.
 
 ## Interaction
 
-Keep ornament in the margins rather than weaving it through body text. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Open the library headline and go back to the edition. The three openings in the façade identify the first story.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Put ornament around the reading measure rather than through it. | Treat floral decoration as a replacement for task structure. |
-| Keep ornament in the margins rather than weaving it through body text. | Override native reading or focus behaviour for a decorative effect. |
-| Keep supplied fixtures and the complete task contract. | Present this software translation as a historical reconstruction or an emulation. |
+| Give each drawing enough room to identify the story. | Carry every illustration into the reading column. |
+| Keep the byline with the headline. | Make readers remember the position of a picture. |
+| Leave a clear space inside a decorated number. | Run the ornament through the digits. |
 
 ## Application translations
 
-Pulse is a sequence of chapter-like sections. Archive becomes a linked reference page. The Daily uses a book-like reading measure without simulated pagination.
+- **Pulse** — A double rule separates the pale reading sheet from its surroundings.
+- **The Daily** — The library drawing gives way to a fine rule above Maya Keller’s byline.
+- **Archive** — An atlas of signs opens while its neighbours remain in the catalogue.
+- **Design System** — Leaf-shaped frames enclose the numbers above the component studies.
 
 The Design System page (`showroom/system-arts-crafts.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-Detailed borders become visual noise if they compete with small labels.
+The outside border identifies the extent of the sheet. It gives little help in finding a particular entry.
 
 ## Implementation acceptance
 
@@ -333,7 +336,7 @@ Detailed borders become visual noise if they compete with small labels.
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
-- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -351,8 +354,9 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
-- [Victoria and Albert Museum — Introducing William Morris](https://www.vam.ac.uk/articles/introducing-william-morris)
-- [Metropolitan Museum of Art — William Morris, The Well at the World’s End](https://www.metmuseum.org/art/collection/search/354288)
-- [Wikipedia — Arts and Crafts movement (reference context)](https://en.wikipedia.org/wiki/Arts_and_Crafts_movement)
+- [William Morris, The Well at the World’s End, opening of Book III, Metropolitan Museum of Art (image)](https://collectionapi.metmuseum.org/api/collection/v1/iiif/354288/1348880/main-image)
+- [Metropolitan Museum of Art, The Well at the World’s End, Kelmscott Press, 1896](https://www.metmuseum.org/art/collection/search/354288)
+- [Victoria and Albert Museum, William Morris, literature and book design](https://www.vam.ac.uk/articles/william-morris-text)
+- [William Morris Archive, University of Iowa, Introduction to the Kelmscott Press](https://morrisarchive.lib.uiowa.edu/exhibits/show/bookarts/kelmscottpress/bookarts-kp-introduction)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

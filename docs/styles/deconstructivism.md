@@ -5,13 +5,13 @@
 **Specimens:** `showroom/pulse-deconstructivism.html` · `showroom/daily-deconstructivism.html` · `showroom/archive-deconstructivism.html` · `showroom/system-deconstructivism.html` (all twelve component categories on one page) · `showroom/component-deconstructivism.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.deconstructivism`; canonical composition profile `register` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py deconstructivism`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py deconstructivism`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-Fragmented composition, competing alignments and intentionally disrupted geometry.
+Every other title steps in behind a red line.
 
-A contemporary software interpretation. Expose the tension between competing orders. Split headline strips and dislocated framing interrupt a stable semantic text flow.
+There’s a perfectly ordinary bungalow in Frank Gehry’s drawing of his house in Santa Monica. You can trace the ridge of its pitched roof almost from end to end. Try doing the same with the front wall.
 
 ## Design tokens
 
@@ -298,33 +298,36 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-Expose the tension between competing orders. This graphic interpretation is not architectural deconstructivism or a replica of Ray Gun.
+Compare the alternating left edge with the steady right edge. Use a filter to separate position from record identity.
 
 ## Visual grammar
 
-Split headline strips and dislocated framing interrupt a stable semantic text flow.
+A red stroke and extra inset move every second title to the right. The save buttons share a vertical axis.
 
 ## Interaction
 
-This graphic interpretation is not architectural deconstructivism or a replica of Ray Gun. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Open An atlas of signs, search for atlas and open it again. The record keeps its letter F when it moves to the first row.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Expose a deliberate conflict between two readable orders. | Break reading order simply to make the page look experimental. |
-| This graphic interpretation is not architectural deconstructivism or a replica of Ray Gun. | Override native reading or focus behaviour for a decorative effect. |
-| Keep supplied fixtures and the complete task contract. | Present this software translation as a historical reconstruction or an emulation. |
+| Leave one continuous edge on the list. | Stagger the save buttons as well as the titles. |
+| Repeat the letter and title in the inspector. | Read an even row’s red line as a selection mark. |
+| Measure the gap to the result on a phone. | Assume the inspector will stay alongside the list. |
 
 ## Application translations
 
-Pulse sets energy against a separate weather-and-status column. Archive gives the selected record an offset position. The Daily uses varied headline placement while retaining a normal reading order.
+- **Pulse** — Systems starts farther in than the temperature below it.
+- **The Daily** — The second and fourth headlines sit behind red vertical rules.
+- **Archive** — Filtering to one title removes the red edge from An atlas of signs.
+- **Design System** — A lowered form keeps Submit one tab stop from the name field.
 
 The Design System page (`showroom/system-deconstructivism.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-Displacement needs enough underlying structure for the reader to recover the intended sequence.
+At phone width the inspector follows every result. The gap below the second title can exceed a thousand pixels.
 
 ## Implementation acceptance
 
@@ -333,7 +336,7 @@ Displacement needs enough underlying structure for the reader to recover the int
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
-- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -351,8 +354,8 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
-- [MoMA — 1988 exhibition announcement (PDF)](https://www.moma.org/momaorg/shared/pdfs/docs/press_archives/6526/releases/MOMA_1988_0029_29.pdf)
-- [Philip Johnson and Mark Wigley — exhibition catalogue (PDF)](https://www.moma.org/documents/moma_catalogue_1813_300062863.pdf)
-- [Wikipedia — New Wave (design) (reference context)](https://en.wikipedia.org/wiki/New_Wave_(design))
+- [Philip Johnson and Mark Wigley, Deconstructivist Architecture, MoMA, 1988, p. 24, fig. 2 (PDF)](https://www.moma.org/documents/moma_catalogue_1813_300062863.pdf)
+- [Museum of Modern Art, Deconstructivist Architecture, exhibition fact sheet and project list, March 1988 (PDF)](https://www.moma.org/momaorg/shared/pdfs/docs/press_archives/6526/releases/MOMA_1988_0029_29.pdf)
+- [Museum of Modern Art, Frank O. Gehry, artist biography](https://www.moma.org/artists/2108-frank-o-gehry)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

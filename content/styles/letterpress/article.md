@@ -1,32 +1,32 @@
-A contemporary software interpretation. Ink and spacing define the page. A limited ink palette and heavy rules suggest impression through restrained text shadows.
+Turn a letterpress invitation over and you may be able to read it by touch. That would have been a poor result for a printer aiming at a [kiss impression](https://letterpresscommons.com/impression/). The ink should cover the face of every letter evenly and leave the back of the sheet smooth enough to print on.
 
 ## Origins & context {#origins-context-1}
 
-The depth of a mark in paper can be a misleading clue to the printer’s intentions. [Letterpress Commons](https://letterpresscommons.com/impression/) describes the traditional kiss impression, in which the printer applies just enough pressure for an even transfer of ink. A deep indentation is only one possible finish.
+An open book can be a deceptive sample of a printer’s work. Buyers of the [Gutenberg Bible](https://guides.loc.gov/gutenberg), printed in Mainz in 1454–55, paid local craftspeople to add coloured lettering and illumination and to bind the sheets. Copies from the same press came to look quite different.
 
-Our screen has no physical depth. The dark rules in The Daily carry the division between sections even if the faint shadow is hard to see. That leaves the smaller type free of an effect that would muddy the counters of the letters.
+For a good test of the press itself, four letters will do. In the [Leeds Print Workshop’s instructions for setting up an Adana](https://leedsprintworkshop.org/wp-content/uploads/2022/04/Letterpress-at-Leeds-Print-Workshop-notes.pdf#page=4), one large piece of type goes in each corner. A pale letter on the proof tells the printer which of the four screws behind the bed to adjust.
 
 ## Philosophy {#philosophy-2}
 
-Ink and spacing define the page. Do not erode letterforms or claim a digital surface has physical texture.
+Look closely at a lowercase o. The ink has to reach all the way round the ring. A little too much and the white space inside it, the [counter](https://www.monotype.com/resources/expertise/typography-terms-and-definitions), starts to close up.
 
 ## Visual grammar {#visual-grammar-3}
 
-A limited ink palette and heavy rules suggest impression through restrained text shadows.
+The drawing of an open journal in [The Daily](../showroom/daily-letterpress.html) offers the printer a similar problem. A broad band of brick red crosses the page above it. In the very same red, four fine strokes on each page of the journal stand for lines of text. At a distance the band is still a solid line long after the strokes have begun to blur together.
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Do not erode letterforms or claim a digital surface has physical texture.
+The dark outline round **Save story** is a third as thick as the red band. Inside it, the o in “story” has a clear centre. Saving the article replaces the label with **Saved** and a tick. The outline stays put.
 
 ## Digital translation {#digital-translation-5}
 
-[Pulse](../showroom/pulse-letterpress.html) is a sequence of chapter-like sections. [Archive](../showroom/archive-letterpress.html) becomes a linked reference page. [The Daily](../showroom/daily-letterpress.html) uses a book-like reading measure without simulated pagination.
+On [Pulse](../showroom/pulse-letterpress.html) the red has another use. It underlines the numbered headings. In [Archive](../showroom/archive-letterpress.html) you can see exactly where one entry ends and a new section begins by searching for “cities”. The dark line closes the entry for **Cities in print**. The red one belongs to the inspector.
 
-Sort the [Design System](../showroom/system-letterpress.html) table and follow the line from each title to its year. The gap between the columns has to hold the pair together.
+There’s a finer rule still under each row of **06 Data table** in the [Design System](../showroom/system-letterpress.html). A single pixel carries the eye across the gap from Atlas to 2018.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
-Tactile effects lose their purpose when they reduce legibility.
+A pixel added to the band above the journal would be hard to spot. Take a pixel from the white inside that o and you might have to redraw the letter.
 
 ## Do & do not {#practice-guidance}
 
@@ -39,8 +39,9 @@ Tactile effects lose their purpose when they reduce legibility.
 
 ## References & further reading {#references-amp-further-reading-10}
 
-- [Library of Congress — 1450s · Gutenberg’s movable type in Europe](https://www.loc.gov/item/2021666734/)
-- [Letterpress Commons — Impression](https://letterpresscommons.com/impression/)
-- [Wikipedia — Letterpress printing (reference context)](https://en.wikipedia.org/wiki/Letterpress_printing)
+- [Letterpress Commons, Impression](https://letterpresscommons.com/impression/)
+- [Library of Congress, The Gutenberg Bible at the Library of Congress, Introduction](https://guides.loc.gov/gutenberg)
+- [Leeds Print Workshop, Letterpress, Adana set-up (PDF)](https://leedsprintworkshop.org/wp-content/uploads/2022/04/Letterpress-at-Leeds-Print-Workshop-notes.pdf)
+- [Monotype, Typography Terms and Definitions, Counter](https://www.monotype.com/resources/expertise/typography-terms-and-definitions)
 
-<p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>
+<p class="note">The Adana exercise describes a physical press. The rules and lettering in the specimens are set in CSS.</p>

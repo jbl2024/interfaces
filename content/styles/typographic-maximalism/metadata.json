@@ -1,13 +1,13 @@
 {
   "id": "typographic-maximalism",
-  "cardDescription": "Oversized type and dense contrasts of scale.",
+  "cardDescription": "Oversized headlines in two closely set columns.",
   "name": "Typographic Maximalism",
   "pageTitle": "Typographic Maximalism — Oversized Type in Web Design",
   "family": "Publishing",
   "kind": "Design tradition",
   "era": "Expressive display typography",
   "date": null,
-  "tag": "Large type, dramatic scale contrasts and densely composed text",
+  "tag": "Five words take five lines in the exhibition headline",
   "colors": [
     "#efe5cc",
     "#221e25",
@@ -35,19 +35,25 @@
   },
   "guidance": [
     [
-      "Give each text scale a specific role in the hierarchy.",
-      "Overlap expressive headings with real controls or body text."
+      "Test the headlines with the intended typeface loaded.",
+      "Predict line count from character count."
     ],
     [
-      "Expressive headings may wrap but must not overlap controls.",
-      "Override native reading or focus behaviour for a decorative effect."
+      "Read the final word at both widths.",
+      "Assume a narrower window means more lines."
     ],
     [
-      "Distinguish documented history from this site’s contemporary interpretation.",
-      "Present this software translation as a historical reconstruction or an emulation."
+      "Keep the summary clear of the last line.",
+      "Make the headline cover the save button."
     ]
   ],
   "published": "2026-12-08",
-  "revision": "2026-12-14",
-  "aliases": "big type poster scale display"
+  "revision": "2026-12-22",
+  "aliases": "big type poster scale display",
+  "searchDescriptions": {
+    "pulse": "Four characters fill the weather reading at 180 pixels on a wide screen.",
+    "daily": "At 1,440 pixels the five words of the exhibition headline occupy five lines.",
+    "archive": "A large underlined title returns at a smaller size in the left inspector.",
+    "system": "A small percentage below the slider records a one-point change."
+  }
 }

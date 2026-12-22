@@ -1,32 +1,34 @@
-A contemporary software interpretation. A sequence of well-measured pages. A quiet running head, chapter-like divisions and consistent text measure organise reading.
+Hold an open book with your thumbs at the bottom corners. In [John D. Berry’s second example](https://creativepro.com/dot-font-running-heads/) you’ve just covered both page numbers. The running heads, tucked up at the top on either side of the fold, are still in plain sight.
 
 ## Origins & context {#origins-context-1}
 
-MoMA’s exhibition [The New Typography](https://www.moma.org/calendar/exhibitions/1013) traces an important change in Central European printing in the 1920s and 1930s. Designers including Jan Tschichold could arrange blocks of type and photographs asymmetrically across a page. An empty stretch of paper became one way of relating two blocks to one another.
+Jan Tschichold’s [Die neue Typographie](https://exhibitions.letterformarchive.org/bauhaus/artworks/the-new-typography) appeared in Berlin in 1928. The [examples assembled by MoMA](https://www.moma.org/calendar/exhibitions/1013) show what a departure it was to treat a blank sheet as a field on which a photograph might occupy one corner and a block of type another.
 
-A book adds a further demand. The reader has to find a way back after many pages. Our interpretation repeats the position of the running head and changes the depth of the sections beneath it. The Daily gives the story room to grow while keeping its place in the edition legible.
+For the running heads in Penguin books, Tschichold specified small capitals with a little extra space between the letters. [Paul Shaw went looking for that space](https://www.paulshawletterdesign.com/2011/05/blue-pencil-no-16%E2%80%94jan-tschichold-designer-the-penguin-years/) in the running heads of a book about Tschichold’s years at Penguin. He could see no sign of it.
 
 ## Philosophy {#philosophy-2}
 
-A sequence of well-measured pages. Reflow the page; do not simulate pagination that hides content.
+A running head earns its keep when you pick up a book you put down a week ago. The chapter title tells you roughly how far you got. For the exact sentence, you’re on your own.
 
 ## Visual grammar {#visual-grammar-3}
 
-A quiet running head, chapter-like divisions and consistent text measure organise reading.
+In [The Daily](../showroom/daily-modernist-book.html), a long rule stretches from the name of the paper to the edition number. The headlines start well inside its left end. Even the largest type on the page, “The daily reader”, respects that narrower margin.
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Reflow the page; do not simulate pagination that hides content.
+Save **The quiet return of the printed journal** and open it. Ana Reyes’s name stays above the headline. The story number disappears, and the only trace of the tick is a count of one saved story near the search box.
+
+With **Back to edition**, keyboard focus returns to the headline. For a moment two marks pick out the same story. A press of Tab moves the focus outline on to the next control. The tick remains.
 
 ## Digital translation {#digital-translation-5}
 
-[Pulse](../showroom/pulse-modernist-book.html) is a sequence of chapter-like sections. [Archive](../showroom/archive-modernist-book.html) becomes a linked reference page. [The Daily](../showroom/daily-modernist-book.html) uses a book-like reading measure without simulated pagination.
+The little tables of contents in [Pulse](../showroom/pulse-modernist-book.html) and [Archive](../showroom/archive-modernist-book.html) give you a way of skipping ahead. The third link in Archive is a particularly long jump. The description of the first book comes after the last of the six titles.
 
-Open the disclosure in the [Design System](../showroom/system-modernist-book.html). Follow the left margin from its heading into the newly visible text.
+In the [Design System](../showroom/system-modernist-book.html), opening **Design principles** under **11 Disclosure** pushes Search down the page. The old directions still work. It’s section 12.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
-A measured page must still adapt to larger text and narrow screens.
+By the time you reach the last headline on a phone, the edition number is well out of sight. A heading at the top of a long web page does the work of a running head just once.
 
 ## Do & do not {#practice-guidance}
 
@@ -39,8 +41,9 @@ A measured page must still adapt to larger text and narrow screens.
 
 ## References & further reading {#references-amp-further-reading-10}
 
-- [Letterform Archive — 1928 · Tschichold’s The New Typography](https://exhibitions.letterformarchive.org/bauhaus/artworks/the-new-typography)
-- [MoMA — The New Typography](https://www.moma.org/calendar/exhibitions/1013)
-- [Wikipedia — Book design (reference context)](https://en.wikipedia.org/wiki/Book_design)
+- [John D. Berry, Designing Running Heads, figure 2, CreativePro](https://creativepro.com/dot-font-running-heads/)
+- [Letterform Archive, Jan Tschichold, Die neue Typographie, 1928](https://exhibitions.letterformarchive.org/bauhaus/artworks/the-new-typography)
+- [Museum of Modern Art, The New Typography](https://www.moma.org/calendar/exhibitions/1013)
+- [Paul Shaw, Blue Pencil no. 16, Jan Tschichold, Designer, The Penguin Years](https://www.paulshawletterdesign.com/2011/05/blue-pencil-no-16%E2%80%94jan-tschichold-designer-the-penguin-years/)
 
-<p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>
+<p class="note">Berry’s diagram shows the positions of running heads and page numbers. The Daily presents one fictional edition on a continuous page.</p>
