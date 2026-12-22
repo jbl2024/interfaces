@@ -1,13 +1,13 @@
 {
   "id": "post-dashboard",
-  "cardDescription": "Active notices take priority over routine readings.",
+  "cardDescription": "The railway takes the place usually reserved for the weather.",
   "name": "Post-Dashboard",
   "pageTitle": "Post-Dashboard UI — Putting Alerts Ahead of Metrics",
   "family": "Original Studies",
   "kind": "Original study",
   "era": "Original Interfaces study",
   "date": null,
-  "tag": "Original study that promotes active notices ahead of routine dashboard readings",
+  "tag": "A dashboard that changes the reading order when a rail delay takes priority",
   "colors": [
     "#f3f1e4",
     "#253a3a",
@@ -35,19 +35,25 @@
   },
   "guidance": [
     [
-      "Explain the state that changes the document order.",
-      "Reorder content unpredictably without an observable cause."
+      "Keep the section number when a panel moves.",
+      "Make a reader identify a panel by position alone."
     ],
     [
-      "Reordering follows explicit user state and keeps all tasks available.",
-      "Override native reading or focus behaviour for a decorative effect."
+      "Check the next Tab stop after hiding the notice.",
+      "Assume that keyboard focus has moved to the first reading."
     ],
     [
-      "Distinguish documented history from this site’s contemporary interpretation.",
-      "Present this software translation as a historical reconstruction or an emulation."
+      "Leave the service status visible.",
+      "Treat a hidden warning as a train running on time."
     ]
   ],
   "published": "2026-12-08",
-  "revision": "2026-12-14",
-  "aliases": "priority alert reorder hierarchy state-driven"
+  "revision": "2026-12-22",
+  "aliases": "priority alert reorder hierarchy state-driven",
+  "searchDescriptions": {
+    "pulse": "Hiding the notice moves Weather up and the button for restoring it down.",
+    "daily": "Showing saved stories alone gives the printed journal story first place.",
+    "archive": "The Save button changes without shifting the book or its neighbours.",
+    "system": "Dismissing the notification shortens section 07 and brings section 08 closer."
+  }
 }

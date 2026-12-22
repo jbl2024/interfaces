@@ -5,13 +5,13 @@
 **Specimens:** `showroom/pulse-borland.html` · `showroom/daily-borland.html` · `showroom/archive-borland.html` · `showroom/system-borland.html` (all twelve component categories on one page) · `showroom/component-borland.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.borland`; canonical composition profile `borland` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py borland`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py borland`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-Character-based windows, command strips, framed dialogs and keyboard guidance.
+Numbered windows and keyboard commands in Borland’s Turbo Vision.
 
-A Borland-inspired text interface: a stippled blue desktop, numbered windows, grey menus and a status line. The reference is Turbo Vision, not a generic green terminal.
+Look for the number 2 beside “Energy consumption”. You’ll find it in the window frame, in a menu at the top of the screen and on a grey strip at the bottom. Two of those numbers will take you to the chart.
 
 ## Design tokens
 
@@ -323,33 +323,36 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-A windowed environment made of characters. The Window menu and status line link to each numbered pane. Tab moves between commands. Escape closes an open menu or dialog.
+A window can be reached from the menu above the desktop or the status line below it.
 
 ## Visual grammar
 
-Use a blue workspace with cyan selections, grey command strips, yellow emphasis and squared double-rule frames. A reading pane and a dialog must remain visually different; use a fixed-width system font without claiming historical character-cell fidelity.
+Numbered frames sit on a blue stippled background. The grey Window menu repeats the numbers in red.
 
 ## Interaction
 
-The Window menu and status line link to each numbered pane. Tab moves between commands. Escape closes an open menu or dialog.
+Tab and Enter operate the links. Escape closes an open menu or Help dialog and returns focus to its trigger.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Separate command strips, reading panes and dialogs. | Reduce Borland to a blue background behind ordinary cards. |
-| Show only keyboard hints that actually work. | Draw File/Edit menus, editor cursors or function-key hints that do nothing. |
-| Keep the entire shared dataset and its reset actions. | Force an 80-column screen that clips text on mobile. |
+| Repeat each window number beside its title. | Reuse a number for two destinations on the same screen. |
+| Update the menu and status line when a window changes name. | Leave Bulletin in the strip when the reader is open. |
+| Return focus to the menu heading on Escape. | Advertise Alt shortcuts reserved by the browser. |
 
 ## Application translations
 
-Pulse puts weather, energy, systems and a session log in four windows. Archive places the query above the results and record inspector. The Daily pairs a bulletin with a reading list. Design System gives each control group its own window.
+- **Pulse** — Jump to window 2, change the period and read the entry in window 4.
+- **The Daily** — Window 1 changes from Bulletin to Reader when a story opens.
+- **Archive** — A title in Results opens its description in Inspect, window 3.
+- **Design System** — The Window menu numbers all twelve examples, ending with Search.
 
 The Design System page (`showroom/system-borland.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-Historical character grids and exact keyboard bindings are not emulated. Long titles reflow, and focus remains visible inside every command and dialog surface.
+The specimens scroll to sections in a browser. They do not bind the original Alt shortcuts or bring overlapping windows to the front.
 
 ## Implementation acceptance
 
@@ -358,7 +361,7 @@ Historical character grids and exact keyboard bindings are not emulated. Long ti
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
-- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -376,7 +379,7 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
-- [Wikipedia — Turbo Vision](https://en.wikipedia.org/wiki/Turbo_Vision)
-- [Borland — Turbo Vision 2.0 Programming Guide (1992), archived by Bitsavers](https://bitsavers.org/pdf/borland/Turbo_Vision_Version_2.0_Programming_Guide_1992.pdf)
+- [Borland — Turbo Vision 2.0 Programming Guide, 1992, “Using window numbers”, p. 202 (PDF)](https://jexer.sourceforge.io/tvision/Turbo_Vision_Version_2.0_Programming_Guide_1992.pdf#page=223)
+- [Borland — Turbo Vision 2.0 Programming Guide, 1992, “Status lines”, p. 104 (PDF)](https://jexer.sourceforge.io/tvision/Turbo_Vision_Version_2.0_Programming_Guide_1992.pdf#page=125)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

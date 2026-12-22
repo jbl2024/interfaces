@@ -1,13 +1,13 @@
 {
   "id": "palm",
-  "cardDescription": "Compact monochrome forms and handheld navigation.",
+  "cardDescription": "A narrow olive display with ruled entries and underlined titles.",
   "name": "Palm OS",
   "pageTitle": "Palm OS Interface Design — Forms on Small Screens",
   "family": "Digital archaeology",
   "kind": "Interface paradigm",
   "era": "1996 · Pilot handhelds from Palm",
   "date": 1996,
-  "tag": "Compact monochrome screens, simple forms and task-focused handheld navigation",
+  "tag": "Finding a book on a screen with room for only a few titles",
   "colors": [
     "#b0b997",
     "#263326",
@@ -35,19 +35,25 @@
   },
   "guidance": [
     [
-      "Expose categories and the current item within a short reading path.",
-      "Reproduce a small device by making text and targets tiny."
+      "Keep the record near the search field.",
+      "Make readers repeat a search to return to the list."
     ],
     [
-      "The small-device reference must not force small text or stylus-only operation.",
-      "Override native reading or focus behaviour for a decorative effect."
+      "Check the return path from the fifth book.",
+      "Judge the layout from the first record alone."
     ],
     [
-      "Distinguish documented history from this site’s contemporary interpretation.",
-      "Present this software translation as a historical reconstruction or an emulation."
+      "Leave space for a title to wrap.",
+      "Cut off the last word to keep every row the same height."
     ]
   ],
   "published": "2026-12-08",
-  "revision": "2026-12-14",
-  "aliases": "Palm Pilot stylus handheld small screen"
+  "revision": "2026-12-22",
+  "aliases": "Palm Pilot stylus handheld small screen",
+  "searchDescriptions": {
+    "pulse": "Weather, service reports and the electricity chart share a single column.",
+    "daily": "Opening the journal story replaces the four headlines until you return to the edition.",
+    "archive": "The inspector sits above all six books, even when you open the last one.",
+    "system": "An index at the top offers a direct route to the disclosure controls."
+  }
 }

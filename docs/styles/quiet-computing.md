@@ -5,13 +5,13 @@
 **Specimens:** `showroom/pulse-quiet-computing.html` · `showroom/daily-quiet-computing.html` · `showroom/archive-quiet-computing.html` · `showroom/system-quiet-computing.html` (all twelve component categories on one page) · `showroom/component-quiet-computing.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.quiet-computing`; canonical composition profile `quiet` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py quiet-computing`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py quiet-computing`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-Original study using restrained visual emphasis and low-distraction information display.
+The difference between a signal you can ignore and a reading you have to uncover.
 
-An original Interfaces study. Demand as little attention as the task allows. A restrained text column exposes the current reading before secondary operations.
+You’ve checked how much electricity you used today. Fold the chart away and you also hide the news that your train is running fifteen minutes late.
 
 ## Design tokens
 
@@ -299,33 +299,36 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-Demand as little attention as the task allows. Keep warnings visible; calm presentation cannot silently suppress relevant state.
+A peripheral signal can still draw attention when it changes. Hidden content requires the reader to go looking.
 
 ## Visual grammar
 
-A restrained text column exposes the current reading before secondary operations.
+A large temperature and a smaller humidity reading precede an initially open panel. The chart fills the space between the weather and services.
 
 ## Interaction
 
-Keep warnings visible; calm presentation cannot silently suppress relevant state. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+The disclosure hides both energy and services. Hide travel notice removes only the message with the number of minutes.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Reduce competition around the current task. | Suppress an important status merely to preserve a quiet surface. |
-| Keep warnings visible; calm presentation cannot silently suppress relevant state. | Override native reading or focus behaviour for a decorative effect. |
-| Keep supplied fixtures and the complete task contract. | Present this software translation as a historical reconstruction or an emulation. |
+| Name the services inside a folded panel. | Make passengers guess that a train delay is filed under system readings. |
+| Keep the transit status near the main reading. | Hide every trace of a delay with the chart. |
+| Give each story a short summary. | Make readers open a story to discover its subject. |
 
 ## Application translations
 
-Pulse shows its main reading before a native disclosure containing secondary readings. Archive places record inspection before the collection. The Daily uses a single measured reading column.
+- **Pulse** — Collapse the chart and compare the humidity reading with the missing travel notice.
+- **The Daily** — A sentence beneath each headline helps readers choose a story.
+- **Archive** — The year beneath each title allows a comparison before opening any records.
+- **Design System** — The two disclosure labels distinguish design principles from implementation.
 
 The Design System page (`showroom/system-quiet-computing.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-Calmness can turn into uncertainty if the user cannot tell what changed.
+When the panel is closed, neither the service status nor the duration of a rail delay is visible.
 
 ## Implementation acceptance
 
@@ -334,7 +337,7 @@ Calmness can turn into uncertainty if the user cannot tell what changed.
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
-- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -352,7 +355,7 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
-- [Mark Weiser and John Seely Brown — Designing Calm Technology, 1995 (PDF hosted by MIT)](https://people.csail.mit.edu/rudolph/Teaching/weiser.pdf)
-- [Wikipedia — Calm technology (reference context)](https://en.wikipedia.org/wiki/Calm_technology)
+- [Mark Weiser and John Seely Brown — Designing Calm Technology, Xerox PARC, 1995](https://calmtech.com/papers/designing-calm-technology)
+- [W3C, ARIA Authoring Practices Guide — Disclosure (Show/Hide) Pattern](https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

@@ -1,13 +1,13 @@
 {
   "id": "quiet-computing",
-  "cardDescription": "Restrained emphasis and low-distraction information layouts.",
+  "cardDescription": "A weather report above a folding panel of household readings.",
   "name": "Quiet Computing",
   "pageTitle": "Quiet Computing — Low-Distraction Interface Design",
   "family": "Original Studies",
   "kind": "Original study",
   "era": "Original Interfaces study",
   "date": null,
-  "tag": "Original study using restrained visual emphasis and low-distraction information display",
+  "tag": "The difference between a signal you can ignore and a reading you have to uncover",
   "colors": [
     "#f4f3e9",
     "#394139",
@@ -35,19 +35,25 @@
   },
   "guidance": [
     [
-      "Reduce competition around the current task.",
-      "Suppress an important status merely to preserve a quiet surface."
+      "Name the services inside a folded panel.",
+      "Make passengers guess that a train delay is filed under system readings."
     ],
     [
-      "Keep warnings visible; calm presentation cannot silently suppress relevant state.",
-      "Override native reading or focus behaviour for a decorative effect."
+      "Keep the transit status near the main reading.",
+      "Hide every trace of a delay with the chart."
     ],
     [
-      "Distinguish documented history from this site’s contemporary interpretation.",
-      "Present this software translation as a historical reconstruction or an emulation."
+      "Give each story a short summary.",
+      "Make readers open a story to discover its subject."
     ]
   ],
   "published": "2026-12-08",
-  "revision": "2026-12-14",
-  "aliases": "calm technology attention minimal notifications"
+  "revision": "2026-12-22",
+  "aliases": "calm technology attention minimal notifications",
+  "searchDescriptions": {
+    "pulse": "Collapse the chart and compare the humidity reading with the missing travel notice.",
+    "daily": "A sentence beneath each headline helps readers choose a story.",
+    "archive": "The year beneath each title allows a comparison before opening any records.",
+    "system": "The two disclosure labels distinguish design principles from implementation."
+  }
 }

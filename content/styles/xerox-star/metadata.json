@@ -1,13 +1,13 @@
 {
   "id": "xerox-star",
-  "cardDescription": "Document icons and a monochrome office desktop.",
+  "cardDescription": "Black and white sheets with a Save button on each record.",
   "name": "Xerox PARC / Star",
   "pageTitle": "Xerox Star Interface — The Document-Centred Desktop",
   "family": "Digital archaeology",
   "kind": "Interface paradigm",
   "era": "1981 · Xerox Star workstation",
   "date": 1981,
-  "tag": "A document-centred desktop inspired by the Xerox Star office system",
+  "tag": "Choosing a document and deciding what to do with it",
   "colors": [
     "#d4d4c9",
     "#101410",
@@ -35,19 +35,25 @@
   },
   "guidance": [
     [
-      "Make each document object open a real record.",
-      "Draw file objects whose apparent actions are unavailable."
+      "Keep each Save button with its title.",
+      "Make saving depend on opening the inspector."
     ],
     [
-      "Document-shaped buttons open records; decoration is never a fake file action.",
-      "Override native reading or focus behaviour for a decorative effect."
+      "Leave the saved mark on the book it belongs to.",
+      "Move the mark when another record opens."
     ],
     [
-      "Distinguish documented history from this site’s contemporary interpretation.",
-      "Present this software translation as a historical reconstruction or an emulation."
+      "Name the document in a confirmation question.",
+      "Ask about “this record” when no title is visible."
     ]
   ],
   "published": "2026-12-08",
-  "revision": "2026-12-14",
-  "aliases": "Xerox PARC Star desktop icons windows mouse"
+  "revision": "2026-12-22",
+  "aliases": "Xerox PARC Star desktop icons windows mouse",
+  "searchDescriptions": {
+    "pulse": "The contents take you to the energy sheet and its period controls.",
+    "daily": "Each story has its own Save button below the summary.",
+    "archive": "Save one title and open another to see which sheet keeps the tick.",
+    "system": "The confirmation dialog asks about a record without giving its title."
+  }
 }

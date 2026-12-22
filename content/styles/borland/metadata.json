@@ -1,13 +1,13 @@
 {
   "id": "borland",
-  "cardDescription": "Character-based windows, command strips and framed dialogs.",
+  "cardDescription": "A stippled blue desktop with grey menus and a numbered status line.",
   "name": "Borland / Turbo Vision",
   "pageTitle": "Borland Turbo Vision — Text Windows and Keyboard Menus",
   "family": "Digital archaeology",
   "kind": "Interface paradigm",
   "era": "1992 · Turbo Vision 2.0 Programming Guide",
   "date": 1992,
-  "tag": "Character-based windows, command strips, framed dialogs and keyboard guidance",
+  "tag": "Numbered windows and keyboard commands in Borland’s Turbo Vision",
   "colors": [
     "#0000aa",
     "#ffffff",
@@ -35,19 +35,25 @@
   },
   "guidance": [
     [
-      "Separate command strips, reading panes and dialogs.",
-      "Reduce Borland to a blue background behind ordinary cards."
+      "Repeat each window number beside its title.",
+      "Reuse a number for two destinations on the same screen."
     ],
     [
-      "Show only keyboard hints that actually work.",
-      "Draw File/Edit menus, editor cursors or function-key hints that do nothing."
+      "Update the menu and status line when a window changes name.",
+      "Leave Bulletin in the strip when the reader is open."
     ],
     [
-      "Keep the entire shared dataset and its reset actions.",
-      "Force an 80-column screen that clips text on mobile."
+      "Return focus to the menu heading on Escape.",
+      "Advertise Alt shortcuts reserved by the browser."
     ]
   ],
   "published": "2026-12-08",
-  "revision": "2026-12-08",
-  "aliases": "Turbo Vision Turbo Pascal IDE double-line frames"
+  "revision": "2026-12-22",
+  "aliases": "Turbo Vision Turbo Pascal IDE double-line frames",
+  "searchDescriptions": {
+    "pulse": "Jump to window 2, change the period and read the entry in window 4.",
+    "daily": "Window 1 changes from Bulletin to Reader when a story opens.",
+    "archive": "A title in Results opens its description in Inspect, window 3.",
+    "system": "The Window menu numbers all twelve examples, ending with Search."
+  }
 }

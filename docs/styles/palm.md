@@ -5,13 +5,13 @@
 **Specimens:** `showroom/pulse-palm.html` · `showroom/daily-palm.html` · `showroom/archive-palm.html` · `showroom/system-palm.html` (all twelve component categories on one page) · `showroom/component-palm.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.palm`; canonical composition profile `handheld` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py palm`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py palm`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-Compact monochrome screens, simple forms and task-focused handheld navigation.
+Finding a book on a screen with room for only a few titles.
 
-A compact organiser gives one task the width of the screen. The order of the next few lines matters as much as the controls themselves.
+Jeff Hawkins took a wooden model of the PalmPilot to meetings and pretended to take notes with a chopstick. He counted the steps needed to carry out everyday tasks.
 
 ## Design tokens
 
@@ -298,33 +298,36 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-One compact task at a time. The small-device reference must not force small text or stylus-only operation.
+Count the steps from a title to its description and back to the next title.
 
 ## Visual grammar
 
-A narrow olive display uses underlined headings, ruled entries and small category controls.
+Thin rules separate entries on an olive ground. The title occupies a line of its own above the author and date.
 
 ## Interaction
 
-The small-device reference must not force small text or stylus-only operation. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Close record returns keyboard focus to the selected title. The following two Tab stops are its Save button and the next title.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Expose categories and the current item within a short reading path. | Reproduce a small device by making text and targets tiny. |
-| The small-device reference must not force small text or stylus-only operation. | Override native reading or focus behaviour for a decorative effect. |
-| Keep supplied fixtures and the complete task contract. | Present this software translation as a historical reconstruction or an emulation. |
+| Keep the record near the search field. | Make readers repeat a search to return to the list. |
+| Check the return path from the fifth book. | Judge the layout from the first record alone. |
+| Leave space for a title to wrap. | Cut off the last word to keep every row the same height. |
 
 ## Application translations
 
-Pulse becomes a compact vertical sequence. Archive presents query, the selected record and collection in one column. The Daily uses a single reading surface without requiring a stylus.
+- **Pulse** — Weather, service reports and the electricity chart share a single column.
+- **The Daily** — Opening the journal story replaces the four headlines until you return to the edition.
+- **Archive** — The inspector sits above all six books, even when you open the last one.
+- **Design System** — An index at the top offers a direct route to the disclosure controls.
 
 The Design System page (`showroom/system-palm.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-A narrow container must expand naturally for long titles and larger text settings.
+When the chosen title is far down the list, closing the description can leave the focus outline outside the visible area.
 
 ## Implementation acceptance
 
@@ -333,7 +336,7 @@ A narrow container must expand naturally for long titles and larger text setting
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
-- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -351,7 +354,7 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
-- [Computer History Museum — 1996 timeline, Palm Pilot is introduced](https://www.computerhistory.org/timeline/1996/)
-- [Wikipedia — Palm OS (reference context)](https://en.wikipedia.org/wiki/Palm_OS)
+- [Computer History Museum — The PalmPilot, including Jeff Hawkins’s wooden model](https://www.computerhistory.org/revolution/story/321)
+- [Computer History Museum — Palm Pilot is introduced, 1996](https://www.computerhistory.org/timeline/1996/)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

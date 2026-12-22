@@ -1,32 +1,34 @@
-An original Interfaces study. Demand as little attention as the task allows. A restrained text column exposes the current reading before secondary operations.
+You’ve checked how much electricity you used today. Fold the chart away and you also hide the news that your train is running fifteen minutes late.
 
 ## Origins & context {#origins-context-1}
 
-In [Designing Calm Technology](https://people.csail.mit.edu/rudolph/Teaching/weiser.pdf), a 1995 essay from Xerox PARC, Mark Weiser and John Seely Brown describe Natalie Jeremijenko’s Dangling String. A strand of plastic moved in response to traffic on a computer network. Someone passing through the hallway could notice a change without stopping to read a meter.
+In [Designing Calm Technology](https://calmtech.com/papers/designing-calm-technology), a 1995 essay from Xerox PARC, Mark Weiser and John Seely Brown describe Natalie Jeremijenko’s Dangling String. A strand of plastic hung from a small motor connected to the office network. Light traffic made it twitch. On a busy network the string whirled fast enough to make a distinctive sound.
 
-A browser disclosure works differently. It asks the reader to choose when to bring a detail into view. Our Pulse study puts secondary observations behind that choice while leaving a travel warning where it can attract attention. Deciding what deserves an interruption is the difficult part of the design.
+You could hear the difference from a nearby office. Nobody had to go out into the hallway to check.
 
 ## Philosophy {#philosophy-2}
 
-Demand as little attention as the task allows. Keep warnings visible; calm presentation cannot silently suppress relevant state.
+The string could catch your attention even when you’d forgotten about it. A closed panel on a screen depends on you remembering to look inside.
 
 ## Visual grammar {#visual-grammar-3}
 
-A restrained text column exposes the current reading before secondary operations.
+[Pulse](../showroom/pulse-quiet-computing.html) opens with “Energy and system readings” expanded. The largest type on the page gives the temperature, 12°C. Underneath, in much smaller type, you can read the humidity, 82%. The rail delay comes after the entire electricity chart.
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Keep warnings visible; calm presentation cannot silently suppress relevant state.
+Tab to “Energy and system readings” and press Space. The [disclosure control](https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/) closes. You can still read the humidity. To find out about the train you now have to open the panel.
+
+Try “Hide travel notice” inside the panel instead. The fifteen minutes disappear, but “Transit · delay reported” stays in view. That short line gives you a reason to look further.
 
 ## Digital translation {#digital-translation-5}
 
-[Pulse](../showroom/pulse-quiet-computing.html) shows its main reading before a native disclosure containing secondary readings. [Archive](../showroom/archive-quiet-computing.html) places record inspection before the collection. [The Daily](../showroom/daily-quiet-computing.html) uses a single measured reading column.
+In [The Daily](../showroom/daily-quiet-computing.html) you can read a sentence about each story before opening it. In [Archive](../showroom/archive-quiet-computing.html) the author and year sit under each title. You can find the oldest book without opening a single record.
 
-In the [Design System](../showroom/system-quiet-computing.html), expand the disclosure. Its closed label is all the information you have when deciding whether to open it.
+The [Design System](../showroom/system-quiet-computing.html) puts two folded sections one below the other. Their labels, “Design principles” and “Implementation”, tell you what to expect inside.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
-Calmness can turn into uncertainty if the user cannot tell what changed.
+“Energy and system readings” gives no such hint about trains. Leaving “Transit · delay reported” beside the temperature would let a passenger pick up the news in passing, on the way to checking the weather.
 
 ## Do & do not {#practice-guidance}
 
@@ -39,7 +41,7 @@ Calmness can turn into uncertainty if the user cannot tell what changed.
 
 ## References & further reading {#references-amp-further-reading-10}
 
-- [Mark Weiser and John Seely Brown — Designing Calm Technology, 1995 (PDF hosted by MIT)](https://people.csail.mit.edu/rudolph/Teaching/weiser.pdf)
-- [Wikipedia — Calm technology (reference context)](https://en.wikipedia.org/wiki/Calm_technology)
+- [Mark Weiser and John Seely Brown — Designing Calm Technology, Xerox PARC, 1995](https://calmtech.com/papers/designing-calm-technology)
+- [W3C, ARIA Authoring Practices Guide — Disclosure (Show/Hide) Pattern](https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/)
 
-<p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>
+<p class="note">Quiet Computing is an original Interfaces study. The readings are fictional.</p>

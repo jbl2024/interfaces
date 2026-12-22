@@ -914,3 +914,13 @@ In Early Web, Back returned from Energy to Weather and left Week selected. Openi
 At 390px the ninth and tenth bars in Frutiger Aero’s week sample differed by about one CSS pixel. The edition count remained below the picture when the bubble disappeared. In HyperCard the Technology filter moved B from card 5 of 6 to 1 of 2. Next card showed E and then B again. In LCARS the keyboard moved from Systems to Advisory, skipping the date, and from Reset to Celsius, skipping the lower bend.
 
 All 88 unit tests and the five-style inline smoke run passed.
+
+### Palm OS, Post-Dashboard, Quiet Computing, Xerox Star and Borland — 22 December 2026
+
+Opened the ten citation targets without signing in and checked each passage. The two Borland links open the same manual at printed pages 202 and 104 (PDF pages 223 and 125). The Xerox links open the 1989 retrospective at printed page 16 and the 1998 demonstration transcript at page 14. Checked 50 contents anchors and 45 local links with JavaScript disabled at 390 and 1440px. All 88 unit tests and the five-style inline smoke run passed.
+
+Two existing focus problems remain. At 390 × 844px in embedded Palm Archive, opening the fifth title left the first two titles fully visible below the description. Closing it returned focus to the fifth title below the viewport. Two presses of Tab led to Save and then the sixth title. In Post-Dashboard, hiding the notice moved the focused button below the viewport at both widths. Tab reached Reset. With the notice restored, Tab reached °C.
+
+Quiet Computing opened with energy and service readings expanded. Collapsing the group hid the rail status and the duration. Hiding only the travel notice preserved the status. In Xerox Star, saving B left the inspector empty and removing B from the saved list left F open. Borland’s Window menu and status bar both reached the energy window. Escape closed the menu and the Help dialog in separate checks.
+
+Reviewed screenshots, keyboard actions and resets for all twenty specimens at both widths. All ten linked comparisons synchronised at 1440px. A separate rerun after the build tests completed resolved a timeout while loading Palm Pulse.

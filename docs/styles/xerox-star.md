@@ -5,13 +5,13 @@
 **Specimens:** `showroom/pulse-xerox-star.html` · `showroom/daily-xerox-star.html` · `showroom/archive-xerox-star.html` · `showroom/system-xerox-star.html` (all twelve component categories on one page) · `showroom/component-xerox-star.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.xerox-star`; canonical composition profile `documents` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py xerox-star`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py xerox-star`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-A document-centred desktop inspired by the Xerox Star office system.
+Choosing a document and deciding what to do with it.
 
-Choose the document first, then decide what to do with it. Our reading of the Xerox Star puts the objects of office work ahead of the commands.
+Choose the document first, then decide what to do with it. Our reading of the Xerox Star puts the objects of office work ahead of the commands. But do you have to open a book before you can save it?
 
 ## Design tokens
 
@@ -297,33 +297,36 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-Begin with the document. Document-shaped buttons open records; decoration is never a fake file action.
+A title identifies the object. Its local Save button applies to that book independently of the open record.
 
 ## Visual grammar
 
-Monochrome document sheets and shared commands organise the collection as objects.
+At desktop width six white sheets form two columns beside an inspector. Black headings and folded corners separate the regions.
 
 ## Interaction
 
-Document-shaped buttons open records; decoration is never a fake file action. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Selecting a title replaces the description. Saving or removing a book changes the local button while the inspector stays open.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Make each document object open a real record. | Draw file objects whose apparent actions are unavailable. |
-| Document-shaped buttons open records; decoration is never a fake file action. | Override native reading or focus behaviour for a decorative effect. |
-| Keep supplied fixtures and the complete task contract. | Present this software translation as a historical reconstruction or an emulation. |
+| Keep each Save button with its title. | Make saving depend on opening the inspector. |
+| Leave the saved mark on the book it belongs to. | Move the mark when another record opens. |
+| Name the document in a confirmation question. | Ask about “this record” when no title is visible. |
 
 ## Application translations
 
-Pulse becomes a set of labelled sheets with shared contents. Archive separates selectable documents from a reading pane. The Daily treats the edition as a collection of document objects.
+- **Pulse** — The contents take you to the energy sheet and its period controls.
+- **The Daily** — Each story has its own Save button below the summary.
+- **Archive** — Save one title and open another to see which sheet keeps the tick.
+- **Design System** — The confirmation dialog asks about a record without giving its title.
 
 The Design System page (`showroom/system-xerox-star.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-The object metaphor must remain usable without dragging or spatial memory.
+A folded corner appears on both catalogue records and dashboard readings. It cannot tell the reader which actions are available.
 
 ## Implementation acceptance
 
@@ -332,7 +335,7 @@ The object metaphor must remain usable without dragging or spatial memory.
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
-- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -350,7 +353,7 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
-- [Computer History Museum — The Final Demonstration of the Xerox ‘Star’ Computer, recorded in 1998 (PDF, p. 14)](https://archive.computerhistory.org/resources/access/text/2015/09/102737965-05-01-acc.pdf#page=14)
-- [Wikipedia — Xerox Star (reference context)](https://en.wikipedia.org/wiki/Xerox_Star)
+- [Jeff Johnson and colleagues — The Xerox Star: A Retrospective, Computer, September 1989, p. 16 (PDF)](https://worrydream.com/refs/Johnson_1989_-_The_Xerox_Star%2C_a_Retrospective.pdf#page=6)
+- [Computer History Museum — The Final Demonstration of the Xerox ‘Star’ Computer, recorded 17 June 1998, p. 14 (PDF)](https://archive.computerhistory.org/resources/access/text/2015/09/102737965-05-01-acc.pdf#page=14)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

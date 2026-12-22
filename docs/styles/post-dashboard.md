@@ -5,13 +5,13 @@
 **Specimens:** `showroom/pulse-post-dashboard.html` · `showroom/daily-post-dashboard.html` · `showroom/archive-post-dashboard.html` · `showroom/system-post-dashboard.html` (all twelve component categories on one page) · `showroom/component-post-dashboard.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.post-dashboard`; canonical composition profile `priority` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py post-dashboard`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py post-dashboard`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-Original study that promotes active notices ahead of routine dashboard readings.
+A dashboard that changes the reading order when a rail delay takes priority.
 
-An original Interfaces study. Relevance can change the entire composition. An active travel notice moves the status region ahead of weather and energy; hiding it restores the ordinary reading hierarchy.
+Where would you look for the temperature? On this dashboard the answer depends on whether you’ve dismissed a warning about a late train.
 
 ## Design tokens
 
@@ -298,33 +298,36 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-Relevance can change the entire composition. Reordering follows explicit user state and keeps all tasks available.
+Follow the weather controls through a change in the priority of the service report.
 
 ## Visual grammar
 
-An active travel notice moves the status region ahead of weather and energy; hiding it restores the ordinary reading hierarchy.
+A rust-red rule marks the first panel. Its heading changes from 03 Systems to 01 Weather when the notice is hidden.
 
 ## Interaction
 
-Reordering follows explicit user state and keeps all tasks available. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+The document order changes from Systems, Weather, Energy to Weather, Energy, Systems. Keyboard focus follows the button within Systems.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Explain the state that changes the document order. | Reorder content unpredictably without an observable cause. |
-| Reordering follows explicit user state and keeps all tasks available. | Override native reading or focus behaviour for a decorative effect. |
-| Keep supplied fixtures and the complete task contract. | Present this software translation as a historical reconstruction or an emulation. |
+| Keep the section number when a panel moves. | Make a reader identify a panel by position alone. |
+| Check the next Tab stop after hiding the notice. | Assume that keyboard focus has moved to the first reading. |
+| Leave the service status visible. | Treat a hidden warning as a train running on time. |
 
 ## Application translations
 
-Pulse changes its document order when the travel notice is shown or hidden. Archive places query, collection and inspection in a shared field. The Daily retains the complete edition and reading view.
+- **Pulse** — Hiding the notice moves Weather up and the button for restoring it down.
+- **The Daily** — Showing saved stories alone gives the printed journal story first place.
+- **Archive** — The Save button changes without shifting the book or its neighbours.
+- **Design System** — Dismissing the notification shortens section 07 and brings section 08 closer.
 
 The Design System page (`showroom/system-post-dashboard.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-A changing hierarchy needs reliable focus and must not remove secondary tasks.
+After dismissal the focused button can sit below the viewport. The next Tab stop is Reset, even though Weather is now visible.
 
 ## Implementation acceptance
 
@@ -333,7 +336,7 @@ A changing hierarchy needs reliable focus and must not remove secondary tasks.
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
-- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -351,7 +354,7 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
-- [GOV.UK Design System — Notification banner, use and limitations](https://design-system.service.gov.uk/components/notification-banner/)
-- [Wikipedia — Information design (reference context)](https://en.wikipedia.org/wiki/Information_design)
+- [GOV.UK Design System — Notification banner, when not to use this component](https://design-system.service.gov.uk/components/notification-banner/)
+- [W3C — Understanding Success Criterion 2.4.3, Focus Order](https://www.w3.org/WAI/WCAG22/Understanding/focus-order.html)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.
