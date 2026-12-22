@@ -327,7 +327,7 @@ The Design System page (`showroom/system-palm.html`) renders all twelve componen
 
 ## Limitations
 
-When the chosen title is far down the list, closing the description can leave the focus outline outside the visible area.
+Opening a record near the end of the list scrolls its neighbours out of view. Closing the description brings the selected title back on screen.
 
 ## Implementation acceptance
 

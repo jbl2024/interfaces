@@ -36,6 +36,26 @@ class Quiet(SimpleHTTPRequestHandler):
         pass
 
 
+def archive_focus_return(page, base):
+    # Keep the full list. Filtering to one record hides the scroll regression.
+    for width in (390, 1440):
+        page.set_viewport_size({'width': width, 'height': 844})
+        for style in ('anti-design', 'typographic-computing', 'palm', 'windows31'):
+            page.goto(f'{base}/showroom/archive-{style}.html?embed=1')
+            title = page.locator('[data-action=select][data-value=b]')
+            title.press('Enter')
+            page.locator('[data-action=close]').press('Enter')
+            expect(title).to_be_focused()
+            assert title.evaluate("""el => {
+                const {top, bottom} = el.getBoundingClientRect();
+                const css = getComputedStyle(el);
+                const ring = parseFloat(css.outlineWidth) + parseFloat(css.outlineOffset);
+                return el.matches(':focus-visible') && top >= ring && bottom + ring <= innerHeight;
+            }"""), (style, width, title.bounding_box())
+            page.keyboard.press('Tab')
+            expect(page.locator('[data-action=save][data-value=b]')).to_be_focused()
+
+
 def main():
     # Publication journeys run against the built dist/ (generated styles/ and
     # journal/ pages exist only there); fall back to the checkout for file-mode.
@@ -278,6 +298,8 @@ def main():
         # embed mode: no publication nav inside the frame document
         page.goto(base + '/showroom/pulse-memphis.html?embed=1')
         assert page.locator('.spec-nav').count() == 0
+
+        archive_focus_return(page, base)
 
         # Storage disabled: browse and deep links still work.
         ctx = browser.new_context(viewport={'width': 1440, 'height': 900}, storage_state=None)

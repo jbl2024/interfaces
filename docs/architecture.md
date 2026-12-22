@@ -89,6 +89,8 @@ The laboratory is the `workspace` layout mode: compact masthead, one heading row
 
 State is session-local in each frame. `initial()` defines canonical state. `act()` changes state. `pulse()`, `archive()`, `daily()` define the independent presentation branches; `system()` stacks all twelve `componentHTML` categories on one page per style. Shared markup helpers implement small native controls, list items and fixtures; each style can introduce its own structure as required. Reset is deterministic. A style must not alter fixtures to improve its appearance.
 
+When a reader closes an Archive record, the shared click handler restores focus to the title with the same record ID and lets the browser scroll it into view. A synchronised close in the other comparison pane only updates its contents.
+
 ## Components
 
 `showroom/component-<style>.html?component=<category>` selects one of twelve examples; `showroom/system-<style>.html` renders all twelve on one page. Native controls demonstrate state and functionality with a minimal client-side event layer. Source is `componentHTML` and component event handling in `apps.js`, with style rules in `specimen.css`.

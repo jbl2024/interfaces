@@ -3,6 +3,7 @@
 .quality{font-size:16px;line-height:1.55}
 .quality .wrap{width:100%}
 .quality :is(button,input,select,summary){scroll-margin-top:24px}
+.quality[data-app=archive] button[data-action=select]{scroll-margin-bottom:24px}
 .quality :is(button,select,input:not([type=checkbox]):not([type=radio]):not([type=range])){min-height:44px}
 .quality input[type=checkbox],.quality input[type=radio]{width:18px;height:18px;min-height:0;flex-shrink:0}
 .quality :is(input,select){max-width:100%}

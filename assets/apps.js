@@ -1906,7 +1906,24 @@ window.addEventListener('resize',()=>{const h=styles[style]?.onResize;if(h){h();
 function run(action,value,remote=false){act(action,value);
  styles[style]?.onAction?.(action);
  render(true);if(!remote)send(action,value)}
-root.addEventListener('click',e=>{const b=e.target.closest('button[data-action]');if(b){const {action,value}=b.dataset,previous=state.selected;run(action,value);let newButton=[...root.querySelectorAll('button[data-action]')].find(x=>!x.closest('details:not([open])')&&x.dataset.action===action&&x.dataset.value===value);if(!newButton&&action==='close')newButton=[...root.querySelectorAll('button[data-action=select]')].find(x=>x.dataset.value===previous);if(newButton)newButton.focus({preventScroll:true});else if(action==='select'){const heading=root.querySelector('.detail h1,.detail h2');if(heading){heading.tabIndex=-1;heading.focus({preventScroll:true})}}if(action==='select')root.querySelector('.detail')?.scrollIntoView({block:'nearest'});return}const demo=e.target.closest('[data-demo]');if(!demo)return;const sc=demo.closest('.component-demo')||root;const s=sc.querySelector('.demo-status');switch(demo.dataset.demo){case'reset':render();root.querySelector('[data-demo=reset]')?.focus();break;case'action':if(s)s.textContent='Action completed.';break;case'nav':sc.querySelectorAll('[data-demo=nav]').forEach(x=>x.setAttribute('aria-pressed',String(x===demo)));if(s)s.textContent=demo.textContent+' selected.';break;case'dismiss':sc.querySelector('.demo-alert').hidden=true;break;case'restore':sc.querySelector('.demo-alert').hidden=false;break;case'open':sc.querySelector('.demo-dialog').showModal();break;}});
+root.addEventListener('click',e=>{
+ const b=e.target.closest('button[data-action]');
+ if(b){
+  const {action,value}=b.dataset,previous=state.selected;
+  run(action,value);
+  let newButton=[...root.querySelectorAll('button[data-action]')].find(x=>!x.closest('details:not([open])')&&x.dataset.action===action&&x.dataset.value===value);
+  if(!newButton&&action==='close')newButton=[...root.querySelectorAll('button[data-action=select]')].find(x=>x.dataset.value===previous);
+  if(newButton){
+   newButton.focus({preventScroll:true});
+   if(app==='archive'&&action==='close')newButton.scrollIntoView({block:'nearest',inline:'nearest'});
+  }else if(action==='select'){
+   const heading=root.querySelector('.detail h1,.detail h2');
+   if(heading){heading.tabIndex=-1;heading.focus({preventScroll:true})}
+  }
+  if(action==='select')root.querySelector('.detail')?.scrollIntoView({block:'nearest'});
+  return
+ }
+ const demo=e.target.closest('[data-demo]');if(!demo)return;const sc=demo.closest('.component-demo')||root;const s=sc.querySelector('.demo-status');switch(demo.dataset.demo){case'reset':render();root.querySelector('[data-demo=reset]')?.focus();break;case'action':if(s)s.textContent='Action completed.';break;case'nav':sc.querySelectorAll('[data-demo=nav]').forEach(x=>x.setAttribute('aria-pressed',String(x===demo)));if(s)s.textContent=demo.textContent+' selected.';break;case'dismiss':sc.querySelector('.demo-alert').hidden=true;break;case'restore':sc.querySelector('.demo-alert').hidden=false;break;case'open':sc.querySelector('.demo-dialog').showModal();break;}});
 window.addEventListener('hashchange',()=>{styles[style]?.onHash?.();});
 root.addEventListener('input',e=>{let t=e.target;if(t.dataset.field==='query')run('field',{field:'query',value:t.value});const sc=t.closest('.component-demo')||root;if(t.classList.contains('demo-range')){const pr=sc.querySelector('.demo-progress'),st=sc.querySelector('.demo-status');if(pr)pr.value=t.value;if(st)st.textContent=t.value+'%';styles[style]?.onDemoRange?.(t,sc);}if(t.classList.contains('demo-search')){let n=0;sc.querySelectorAll('.demo-list li').forEach(li=>{li.hidden=!li.textContent.toLowerCase().includes(t.value.toLowerCase());if(!li.hidden)n++});const st=sc.querySelector('.demo-status');if(st)st.textContent=n+' results'}});
 document.addEventListener('change',e=>{const t=e.target;if(t.classList&&t.classList.contains('spec-style-select')){location.href=app+'-'+t.value+'.html'+retQ;return}});root.addEventListener('change',e=>{let t=e.target;if(t.dataset.field&&t.dataset.field!=='query')run('field',{field:t.dataset.field,value:t.value});const sc=t.closest('.component-demo')||root;const st=sc?sc.querySelector('.demo-status'):null;if(t.classList.contains('demo-select')&&st)st.textContent=t.value+' selected.';if(t.classList.contains('demo-toggle')&&st)st.textContent='Notifications '+(t.checked?'on.':'off.')});

@@ -934,3 +934,11 @@ Checked 61 contents anchors and 56 internal links across the six articles with J
 In The Daily, Tab moved from the library headline to Save story and then the journal in Anti-Design. In Typographic Computing, the library headline occupied two lines with one accessible button name. Swiss showed a red outline on keyboard focus and an underline on hover. The saved count changed in Nosedive, while the Pulse profile stayed at 4.267. The Skeuomorphism dial remained at 12°C when the readout changed to 54°F.
 
 A keyboard-only Archive check at 390 × 844px and 1440 × 844px found an existing focus issue. Open The domestic machine with Enter, tab to Close record and press Enter. In Windows 3.1 focus returns to the visible title. In Anti-Design and Typographic Computing the focused title is below the viewport at both widths. Tab brings its Save button into view. The extra check timed out once loading Typographic Computing and passed through all six cases on rerun.
+
+### Archive keyboard return — 22 December 2026
+
+The earlier Archive findings for Anti-Design, Typographic Computing and Palm OS are resolved. Before the fix the fifth title regained focus below the viewport. The new browser journey opens record B in the full list and closes it with Enter. It checks the focused title, its outline and the next Tab stop (Save for B) in those three styles and Windows 3.1 at 390 × 844px and 1440 × 844px.
+
+In Chrome, all 84 Archive layouts with a Close record button returned focus to B within the viewport at both sizes. Reviewed the screenshots and checked HyperCard’s separate stack index and reset. In the four regression styles, also checked the first, fifth and last titles in standalone pages. In Compare, closing B in Anti-Design closed the matching record in Typographic Computing and kept focus in the initiating pane.
+
+All 88 unit tests, browser journeys A–E and the four-style inline smoke run passed. These checks cover keyboard return after closing a record. They do not assess screen reader output.

@@ -18,7 +18,7 @@ A description just below the title would push the next book down the screen. Put
 
 Open the fifth book. In a 390 × 844 pixel window there’s room for the description and the first two titles. The book you picked is now well out of sight.
 
-Choose “Close record”. The third title comes into view. The keyboard focus has returned to the fifth, still below the bottom edge. Press Tab once and the page scrolls to its Save button. One more Tab takes you to the sixth book.
+Choose “Close record”. The list scrolls back to “The domestic machine”, now outlined in red. Press Tab once to reach its Save button and once more to reach the sixth book.
 
 ## Digital translation {#digital-translation-5}
 
@@ -28,7 +28,7 @@ In [Pulse](../showroom/pulse-palm.html) you scroll past the service reports to r
 
 ## Strengths & limitations {#strengths-limitations-6}
 
-A reader scrolling by hand has to recognise the fifth title all over again. It would help if closing a record brought its title back into view.
+Keeping the list together makes it easy to compare neighbouring titles. To read the description of the sixth book, though, you have to go all the way back to the top of the list.
 
 ## Do & do not {#practice-guidance}
 
