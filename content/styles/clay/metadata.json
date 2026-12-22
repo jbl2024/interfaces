@@ -1,13 +1,13 @@
 {
   "id": "clay",
-  "cardDescription": "Rounded volumes with soft, sculpted shading.",
+  "cardDescription": "Raised headlines on thick, softly lit panels.",
   "name": "Claymorphism",
   "pageTitle": "Claymorphism in UI Design — Soft Shadows and Sculpted Buttons",
   "family": "Digital-native",
   "kind": "Contemporary aesthetic",
   "era": "2021 · Claymorphism in user interfaces",
   "date": 2021,
-  "tag": "Rounded volumes, soft shading and tactile, sculpted-looking surfaces",
+  "tag": "A headline, a button and a whole story cast three different shadows",
   "colors": [
     "#e3d1ba",
     "#403328",
@@ -35,19 +35,25 @@
   },
   "guidance": [
     [
-      "Reserve volumetric emphasis for meaningful task objects.",
-      "Round and emboss every small label into its own object."
+      "Give the headline and Save separate targets.",
+      "Make the story summary look like a third button."
     ],
     [
-      "Claymorphism is a contemporary descriptive label, not a historical school.",
-      "Override native reading or focus behaviour for a decorative effect."
+      "Keep the confirmation close to Continue.",
+      "Rely on a change of shadow to show completion."
     ],
     [
-      "Distinguish documented history from this site’s contemporary interpretation.",
-      "Present this software translation as a historical reconstruction or an emulation."
+      "Check the label on a disabled key.",
+      "Assume a thick edge means a button works."
     ]
   ],
   "published": "2026-12-08",
-  "revision": "2026-12-14",
-  "aliases": "claymorphism 3D soft inflated clay"
+  "revision": "2026-12-22",
+  "aliases": "claymorphism 3D soft inflated clay",
+  "searchDescriptions": {
+    "pulse": "Switch units and compare the edges of the two rounded keys.",
+    "daily": "The raised headline opens a story. The sentence underneath stays put.",
+    "archive": "A tick appears on Save. Opening a title puts its details above the list.",
+    "system": "Compare the lower edges of Continue and Unavailable before pressing Continue."
+  }
 }

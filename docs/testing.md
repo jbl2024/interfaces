@@ -818,3 +818,29 @@ At 390 and 1440px in Chrome, checked the five articles without scripting, includ
 The supplied Atompunk console reports 23.62 kWh over seven days. The shared weekly sample reports 5.18 kWh across twelve illustrative intervals. The Atompunk comparisons used temperature. This editorial revision leaves both datasets unchanged.
 
 All 88 unit tests and the targeted browser smoke suite passed. Guide captures at 390, 768 and 1440px reported no horizontal overflow or page errors. Other browser engines and a full accessibility audit were outside this check.
+
+### Corporate Dystopian, Web Brutalism, Digital Maximalism, Bento UI and Soft UI — 22 December 2026
+
+Read the 21 external sources and matched each inline citation to its bibliography entry in the generated pages. A separate HTTP check returned 200 for twenty sources. The Washington Post article was readable through web search but the direct request timed out.
+
+At 390 and 1440px in Chrome, checked the contents anchors, local links, keyboard navigation and page width of the five articles without JavaScript. Reviewed captures of the articles and twenty specimens. With scripting on, hid and restored the rail notice, checked focus after Escape, submitted a blank name and then a valid one, followed the gold frame through two newspaper filters and compared the height of the Bento service panel before and after hiding its notice. In Soft UI, Tab skipped the disabled button and typing a name left it disabled. At 1440px all ten comparison links synchronised an action from left to right.
+
+All 88 unit tests and the targeted browser smoke suite passed. Guide captures at 390, 768 and 1440px reported no horizontal overflow or page errors. Other browser engines and a full accessibility audit were outside this check.
+
+### Claymorphism, Dark Industrial, High-Tech Architecture, Domestic Futurism and Instrumentation Design — 22 December 2026
+
+Checked twenty inline links against their bibliography entries and the source passages. Two links point to versions of Malewicz’s essay. A second HTTP check returned 200 for seventeen URLs. UX Collective, MoMA and the MoMA Design Store returned 403 to that check. Their article, collection entry and clock description were readable through web search.
+
+In Chrome at 390 and 1440px, checked the five articles without scripting, including local destinations, contents anchors, Tab between links and page width. Reviewed captures of the articles and all twenty specimens. Checked which part of the clay newspaper opens the story, hid and restored the fifteen-minute delay, followed the peak from the tenth bar to the sixth and checked the four yellow rules in the component studies. Toggled the household notification setting with Space. Switching to Fahrenheit left the pointer in place. Sorting by year put 2018 before 1961 and changed the arrow to point up. At 1440px each of the ten comparison links synchronised a meter period or record selection from left to right.
+
+The 88 unit tests and the targeted browser smoke suite passed. Guide captures at 390, 768 and 1440px reported no horizontal overflow or page errors. Other browser engines and a full accessibility audit were outside this check.
+
+### Source and link review across 21 monographs — 22 December 2026
+
+Rechecked Giscardpunk and the four batches above. Compared the passages with their sources, then matched all 94 external links in the prose to the 89 bibliography entries in the generated pages. There are 88 distinct source URLs after removing fragments. The two thermometer articles share a NIST table. The two editions of Malewicz’s essay are the same work. Checked the named targets in the linked HTML and the page numbers in the PDFs, including the IBM keyboard instructions and Burke’s figure 3.
+
+Direct HTTP requests returned 200 for 76 source URLs. Eleven returned 403 to the automated client, covering Sony, MoMA, the MoMA Design Store, AFI, the National Gallery of Art, the Science Museum Group and UX Collective. The Washington Post request ended with an HTTP/2 stream error. All twelve texts or records were readable through web search. This check cannot establish availability in every region or browser.
+
+The Henry Ford’s Pretzel clock entry gives different dates in its summary and object fields. The article retains the maker and design attribution and omits the disputed year. The Vienna chart counts children without specifying repeat attendance. The Yamauchi site describes a possible future for the family. The Bento example comes from a promotional video for the Mac.
+
+Chrome checks at 390 and 1440px covered all 195 local links in the article columns, contents anchors and keyboard navigation without JavaScript. Repeated the specimen exercises with scripting enabled. All 43 comparison links synchronised a change at 1440px. All 88 unit tests passed.

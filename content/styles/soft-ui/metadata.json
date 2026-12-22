@@ -1,13 +1,13 @@
 {
   "id": "soft-ui",
-  "cardDescription": "Gentle surface contrasts and rounded controls.",
+  "cardDescription": "Cream panels, fine green outlines and a shallow shadow.",
   "name": "Soft UI",
   "pageTitle": "Soft UI Design — Rounded Controls and Subtle Contrast",
   "family": "Digital-native",
   "kind": "Contemporary aesthetic",
   "era": "Low-contrast digital surfaces",
   "date": null,
-  "tag": "Gentle surface contrasts, rounded forms and understated visual transitions",
+  "tag": "Two pale buttons, only one of them disabled",
   "colors": [
     "#eeece3",
     "#3b453c",
@@ -35,19 +35,25 @@
   },
   "guidance": [
     [
-      "Keep boundaries and focus visible within the gentle treatment.",
-      "Assume a low-contrast surface is inherently approachable."
+      "Keep both temperature keys in the tab order.",
+      "Treat the unselected unit as disabled."
     ],
     [
-      "The term overlaps neumorphism; this interpretation emphasises calm spacing over embossed keys.",
-      "Override native reading or focus behaviour for a decorative effect."
+      "Keep the saved tick beside its label.",
+      "Use a change of shadow alone to acknowledge a save."
     ],
     [
-      "Distinguish documented history from this site’s contemporary interpretation.",
-      "Present this software translation as a historical reconstruction or an emulation."
+      "Check where Tab goes after Continue.",
+      "Let focus stop on Unavailable."
     ]
   ],
   "published": "2026-12-08",
-  "revision": "2026-12-14",
-  "aliases": "soft rounded gentle calm surfaces"
+  "revision": "2026-12-22",
+  "aliases": "soft rounded gentle calm surfaces",
+  "searchDescriptions": {
+    "pulse": "The paler temperature key is the one that changes the reading.",
+    "daily": "A small tick appears on the button below the story description when it is saved.",
+    "archive": "The Save button runs down the right edge of each catalogue row.",
+    "system": "Tab from Continue to the name field and watch which button is skipped."
+  }
 }

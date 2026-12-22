@@ -5,13 +5,13 @@
 **Specimens:** `showroom/pulse-clay.html` · `showroom/daily-clay.html` · `showroom/archive-clay.html` · `showroom/system-clay.html` (all twelve component categories on one page) · `showroom/component-clay.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.clay`; canonical composition profile `ceremony` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py clay`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py clay`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-Rounded volumes, soft shading and tactile, sculpted-looking surfaces.
+A headline, a button and a whole story cast three different shadows.
 
-A contemporary software interpretation. Soft objects form a workspace. Rounded volumes with thick inner highlights separate manipulable controls from data.
+The first story in The Daily looks as if you could prise it off the page with a fingernail. So do the headline and the little Save story button. Which of the three would you press to read the story?
 
 ## Design tokens
 
@@ -298,33 +298,36 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-Soft objects form a workspace. Claymorphism is a contemporary descriptive label, not a historical school.
+The shape of a surface and its distance above the page are separate decisions. Neither tells a reader which part accepts a press.
 
 ## Visual grammar
 
-Rounded volumes with thick inner highlights separate manipulable controls from data.
+Use opposing inset shadows on the story and a five-pixel outer shadow below. The smaller buttons have a light inset and a three-pixel brown edge.
 
 ## Interaction
 
-Claymorphism is a contemporary descriptive label, not a historical school. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Keep the title and Save as independent buttons. The title opens the story. Saving updates the label and count in the edition.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Reserve volumetric emphasis for meaningful task objects. | Round and emboss every small label into its own object. |
-| Claymorphism is a contemporary descriptive label, not a historical school. | Override native reading or focus behaviour for a decorative effect. |
-| Keep supplied fixtures and the complete task contract. | Present this software translation as a historical reconstruction or an emulation. |
+| Give the headline and Save separate targets. | Make the story summary look like a third button. |
+| Keep the confirmation close to Continue. | Rely on a change of shadow to show completion. |
+| Check the label on a disabled key. | Assume a thick edge means a button works. |
 
 ## Application translations
 
-Pulse treats its three functional groups as distinct objects. Archive keeps document objects beside an inspection area. The Daily presents stories as individually selectable reading objects.
+- **Pulse** — Switch units and compare the edges of the two rounded keys.
+- **The Daily** — The raised headline opens a story. The sentence underneath stays put.
+- **Archive** — A tick appears on Save. Opening a title puts its details above the list.
+- **Design System** — Compare the lower edges of Continue and Unavailable before pressing Continue.
 
 The Design System page (`showroom/system-clay.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-Too much apparent softness can weaken boundaries between controls and content.
+The largest raised area includes ordinary text. The disabled example retains the same apparent depth as Continue.
 
 ## Implementation acceptance
 
@@ -333,7 +336,7 @@ Too much apparent softness can weaken boundaries between controls and content.
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
-- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -351,7 +354,9 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
-- [Michał Malewicz — Claymorphism in user interfaces](https://hype4.academy/articles/design/claymorphism-in-user-interfaces)
-- [Wikipedia — Skeuomorph (reference context)](https://en.wikipedia.org/wiki/Skeuomorph)
+- [Michał Malewicz, UX Collective — Claymorphism in User Interfaces, 20 December 2021](https://uxdesign.cc/claymorphism-in-user-interfaces-1757fabaa377)
+- [Michał Malewicz, SquarePlanet — Claymorphism in User Interfaces, illustrated tutorial](https://hype4.academy/articles/design/claymorphism-in-user-interfaces)
+- [Adrian Bece — clay.css, 10 January 2022](https://dev.to/adrianbdesigns/claycss-micro-css-util-for-creating-claymorphic-ui-cmc)
+- [W3C, ARIA Authoring Practices Guide — Button Pattern](https://www.w3.org/WAI/ARIA/apg/patterns/button/)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

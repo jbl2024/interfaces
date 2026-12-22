@@ -11,7 +11,7 @@
 
 A row of plugs measures household electricity.
 
-How many meals did Vienna serve its schoolchildren in 1927? You can count every figure in this exhibition chart and still be none the wiser. Each small figure stands for 2,000 children who received school meals. A child who came back every day still counts once.
+How many meals did Vienna serve its schoolchildren in 1927? You can count every figure in this exhibition chart and still be none the wiser. Each small figure stands for 2,000 children who received school meals. The caption gives no count of how often they ate there.
 
 ## Design tokens
 

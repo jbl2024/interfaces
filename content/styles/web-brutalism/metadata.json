@@ -1,13 +1,13 @@
 {
   "id": "web-brutalism",
-  "cardDescription": "Raw document structure and minimal cosmetic styling.",
+  "cardDescription": "Blue contents links between black rules.",
   "name": "Web Brutalism",
   "pageTitle": "Web Brutalism — Raw HTML and Browser Controls",
   "family": "Digital-native",
   "kind": "Contemporary aesthetic",
   "era": "2016 · coverage of Brutalist Websites",
   "date": 2016,
-  "tag": "Exposed document structure, raw web conventions and minimal cosmetic styling",
+  "tag": "Plain links, heavy rules and a form that borrows the browser’s voice",
   "colors": [
     "#ffffff",
     "#151515",
@@ -35,19 +35,25 @@
   },
   "guidance": [
     [
-      "Leave links and document structure plainly visible.",
-      "Use raw presentation as an excuse for broken navigation."
+      "Repeat the section number at the link destination.",
+      "Make a reader guess where a jump landed."
     ],
     [
-      "Raw presentation is not permission for broken navigation or inaccessible controls.",
-      "Override native reading or focus behaviour for a decorative effect."
+      "Give every field a permanent label.",
+      "Use a sample name as the only instruction."
     ],
     [
-      "Distinguish documented history from this site’s contemporary interpretation.",
-      "Present this software translation as a historical reconstruction or an emulation."
+      "Check the empty form in a second browser language.",
+      "Assume the browser will use the language of the article."
     ]
   ],
   "published": "2026-12-08",
-  "revision": "2026-12-08",
-  "aliases": "raw HTML unstyled default browser plain"
+  "revision": "2026-12-22",
+  "aliases": "raw HTML unstyled default browser plain",
+  "searchDescriptions": {
+    "pulse": "Three numbered links lead to the weather, electricity meter and services.",
+    "daily": "The small headline locates a story on the page. The large one opens it.",
+    "archive": "The record link leads to the inspector even before a title is selected.",
+    "system": "Submit a blank name, then enter two letters and compare the two messages."
+  }
 }

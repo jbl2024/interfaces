@@ -4,7 +4,7 @@ It’s raining in Northbank. On either side of the glasshouse, solar panels tilt
 
 In [Gerson Lodi-Ribeiro’s Brazilian anthology Solarpunk](https://editoradraco.com/produto/solarpunk-historias-ecologicas-e-fantasticas-em-um-mundo-sustentavel/), nine writers from Brazil and Portugal imagined life with different sources of energy. One possibility was a ship driven by the pressure of sunlight. Another was a human being capable of photosynthesis. Fábio Fernandes translated the collection for [the English edition published in 2018](https://www.world-weaver-press.com/store/p3/Solarpunk%3A_Ecological_and_Fantastical_Stories_in_a_Sustainable_World.html).
 
-That September the editors of Low-tech Magazine gave their readers a practical reason to take an interest in the weather. Their website [sometimes goes offline](https://solar.lowtechmagazine.com/about/the-solar-website/) when the weather in Barcelona is bad?
+That September the editors of Low-tech Magazine described a more modest use for sunlight. A solar panel on a balcony in Barcelona powered their web server. After a long stretch of cloudy weather the site [can go offline](https://solar.lowtechmagazine.com/about/the-solar-website/).
 
 ## Philosophy {#philosophy-2}
 

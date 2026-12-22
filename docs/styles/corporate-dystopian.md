@@ -5,13 +5,13 @@
 **Specimens:** `showroom/pulse-corporate-dystopian.html` · `showroom/daily-corporate-dystopian.html` · `showroom/archive-corporate-dystopian.html` · `showroom/system-corporate-dystopian.html` (all twelve component categories on one page) · `showroom/component-corporate-dystopian.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.corporate-dystopian`; canonical composition profile `bureau` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py corporate-dystopian`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py corporate-dystopian`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-Institutional signage, rigid layouts, sparse controls and restrained colour.
+A household weather report on a terminal that belongs to the department.
 
-A contemporary fictional workstation interpretation. An ivory institutional housing encloses a recessed navy display with cyan records and a separate operator deck.
+Before you get to the weather you pass the seal of the Department of Domestic Records, the words “Internal use only” and a reminder, printed on the ivory case, that the machine belongs to the department. All you wanted to know was whether it was raining.
 
 ## Design tokens
 
@@ -318,33 +318,36 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-Institutional order becomes atmosphere. Preserve user agency; no fake approvals, surveillance or deliberately blocked actions.
+The department owns the machine. The person using it chooses which notices to read and can reverse that decision.
 
 ## Visual grammar
 
-An ivory housing, deep blue bezel, cyan monospaced records, exact interval matrix and tactile operator keys establish the hierarchy.
+Place the seal outside the navy bezel. Set the interval readings in two ruled rows of six. Use the same cyan type for times and quantities.
 
 ## Interaction
 
-Preserve user agency; no fake approvals, surveillance or deliberately blocked actions. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Keep the notice action on the deck below the screen. Its label changes between Hide travel notice and Show travel notice. The service record remains visible.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Use blank space and order to establish atmosphere. | Create fake approvals, surveillance or deliberately blocked tasks. |
-| Preserve user agency; no fake approvals, surveillance or deliberately blocked actions. | Override native reading or focus behaviour for a decorative effect. |
-| Keep supplied fixtures and the complete task contract. | Present this software translation as a historical reconstruction or an emulation. |
+| Keep the notice number visible after dismissal. | Change the transit record when hiding a message. |
+| Label the key that restores a notice. | Require a reset to see it again. |
+| Return focus to the control that opened a dialog. | Make a reader confirm a choice to leave the dialog. |
 
 ## Application translations
 
-Pulse displays environmental and electrical records with an exact interval matrix. Archive separates record query, index and inspection. The Daily uses an internal bulletin reader. The Design System is a numbered operator manual inside the same workstation.
+- **Pulse** — Hide notice 03–01 and check the transit entry in the service register.
+- **The Daily** — The operator key takes you to the internal bulletin. Each headline opens a story.
+- **Archive** — The keys beneath the screen link to the query and the selected record.
+- **Design System** — Escape closes the eighth study’s dialog and returns focus to its button.
 
 The Design System page (`showroom/system-corporate-dystopian.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-An oppressive visual setting must never become an oppressive interaction contract.
+The case implies an institutional audience. Keep the local demonstration label in view. No notice or choice is sent to a department.
 
 ## Implementation acceptance
 
@@ -353,7 +356,7 @@ An oppressive visual setting must never become an oppressive interaction contrac
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
-- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -371,8 +374,10 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
-- [The Credits — Severance production design](https://www.motionpictures.org/2022/06/severance-production-designer-jeremy-hindle/)
-- [Wikipedia — Retrofuturism (broader context)](https://en.wikipedia.org/wiki/Retrofuturism)
+- [Hugh Hart, The Credits — Severance production designer Jeremy Hindle’s dystopian office space, 2022](https://www.motionpictures.org/2022/06/severance-production-designer-jeremy-hindle/)
+- [Jacob Ridley, PC Gamer — The keyboards in the TV show Severance have no Escape key and that’s profoundly creepy, 2022](https://www.pcgamer.com/the-keyboards-in-the-tv-show-severance-have-no-escape-key-and-thats-profoundly-creepy/)
+- [Rachel Bartgis, US National Archives — Holding It Together, Before Passwords — Ribbons and Seals for Document Security, 2021](https://prologue.blogs.archives.gov/2021/10/14/holding-it-together-before-passwords-ribbons-and-seals-for-document-security/)
+- [W3C, ARIA Authoring Practices Guide — Dialog (Modal) Pattern](https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.
 

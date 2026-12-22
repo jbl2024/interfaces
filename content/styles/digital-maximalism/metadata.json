@@ -1,13 +1,13 @@
 {
   "id": "digital-maximalism",
-  "cardDescription": "Dense graphics and dramatic contrasts of scale.",
+  "cardDescription": "Oversized cream type and gold rules on navy.",
   "name": "Digital Maximalism",
   "pageTitle": "Digital Maximalism — Layered Graphics and Dense Web Layouts",
   "family": "Digital-native",
   "kind": "Contemporary aesthetic",
   "era": "Dense digital compositions",
   "date": null,
-  "tag": "Dense compositions, layered graphics and strong contrasts of scale and colour",
+  "tag": "Four headlines compete for attention with a gold frame",
   "colors": [
     "#1c2741",
     "#fff1ce",
@@ -35,19 +35,25 @@
   },
   "guidance": [
     [
-      "Choose one dominant hierarchy within the layered field.",
-      "Turn every item into an equally loud visual event."
+      "Keep the saved mark next to the story title it belongs to.",
+      "Treat the gold frame as evidence that an item is saved."
     ],
     [
-      "Keep every real control unobscured and avoid animated visual noise.",
-      "Override native reading or focus behaviour for a decorative effect."
+      "Leave space around the unit keys below the temperature.",
+      "Extend the thick divider through the controls."
     ],
     [
-      "Distinguish documented history from this site’s contemporary interpretation.",
-      "Present this software translation as a historical reconstruction or an emulation."
+      "Show a percentage next to the progress bar.",
+      "Ask the reader to judge a small change by line length alone."
     ]
   ],
   "published": "2026-12-08",
-  "revision": "2026-12-14",
-  "aliases": "maximalism dense layered high intensity"
+  "revision": "2026-12-22",
+  "aliases": "maximalism dense layered high intensity",
+  "searchDescriptions": {
+    "pulse": "Look below the large temperature to find the gold unit key.",
+    "daily": "Save the second story, then show only saved items to see which marks travel with it.",
+    "archive": "Thick gold lines mark the list on the right. Notes open across the gap on the left.",
+    "system": "Move the slider one step and check the printed percentage below it."
+  }
 }

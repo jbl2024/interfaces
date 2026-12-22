@@ -1,13 +1,13 @@
 {
   "id": "bento",
-  "cardDescription": "Unequal rectangular modules within a shared grid.",
+  "cardDescription": "Two short panels beside a tall service register.",
   "name": "Bento UI",
   "pageTitle": "Bento UI — Grid Layouts and Interactive Examples",
   "family": "Digital-native",
   "kind": "Contemporary aesthetic",
   "era": "Modular interface layouts",
   "date": null,
-  "tag": "Unequal rectangular modules arranged within a shared grid",
+  "tag": "A service notice as tall as the weather and the meter together",
   "colors": [
     "#dfe5df",
     "#263d3d",
@@ -35,24 +35,25 @@
   },
   "guidance": [
     [
-      "Allocate module area according to information priority.",
-      "Preserve a desktop mosaic by shrinking everything on mobile."
+      "Check which panel sets the bottom of a shared row.",
+      "Expect a shorter notice to shrink its neighbours."
     ],
     [
-      "Reflow modules in reading order instead of shrinking the desktop mosaic.",
-      "Override native reading or focus behaviour for a decorative effect."
+      "Follow the unit and period keys with Tab.",
+      "Assume focus travels across the top row first."
     ],
     [
-      "Distinguish documented history from this site’s contemporary interpretation.",
-      "Present this software translation as a historical reconstruction or an emulation."
+      "Check where the train notice lands in one column.",
+      "Rely on its position beside the weather to keep it visible."
     ]
   ],
   "published": "2026-12-08",
-  "revision": "2026-12-14",
+  "revision": "2026-12-22",
   "aliases": "bento grid modules tiles dashboard",
   "searchDescriptions": {
-    "pulse": "Pulse pairs a circular weather reading with a dark energy panel and a geometric service register. Archive separates query controls and blue inspection from a dark record register. The Daily pairs an edition disc with a lead reading panel and ruled digest. Design System uses a numbered index and working control studies.",
-    "daily": "Pulse pairs a circular weather reading with a dark energy panel and a geometric service register. Archive separates query controls and blue inspection from a dark record register. The Daily pairs an edition disc with a lead reading panel and ruled digest. Design System uses a numbered index and working control studies.",
-    "archive": "Pulse pairs a circular weather reading with a dark energy panel and a geometric service register. Archive separates query controls and blue inspection from a dark record register. The Daily pairs an edition disc with a lead reading panel and ruled digest. Design System uses a numbered index and working control studies."
+    "pulse": "The tall service panel comes after the meter when the three sections stack.",
+    "daily": "One lead story spans the height of two smaller stories beside it.",
+    "archive": "A blank inspector reserves space for the next selected title.",
+    "system": "Dismiss the notification and check the position of the next row beneath the table."
   }
 }

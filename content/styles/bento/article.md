@@ -1,32 +1,36 @@
-A contemporary software interpretation. Unequal modules share a finite field. A compact matrix assigns more area to the current reading than to secondary controls.
+The largest compartment in [Pulse](../showroom/pulse-bento.html) belongs to three lines about the household services and a short notice about the trains. Weather and electricity have to share the other half of the page.
 
 ## Origins & context {#origins-context-1}
 
-The lunch-box comparison describes the appearance of a divided field. A more precise account of its construction comes from [MDN’s guide to grid layout](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Grid_layout/Basic_concepts). An item can span several tracks while sharing its edges with smaller neighbours. The reader can see the relationship even when the cells hold quite different material.
+In 2012 the [Windows Phone team explained how they chose four columns](https://blogs.windows.com/windowsexperience/2012/11/02/the-story-behind-the-windows-phone-8-start-screen/) for the Start screen. With three columns there were too few ways of arranging the tiles. At five across, a tile became hard to read and to hit with a finger.
 
-Pulse gives weather more room than the adjacent controls. When the field collapses into a narrow column, the shared edges disappear. Reading order then has to do the work that relative area did on the wider screen.
+Every app could have a small or medium tile. A large one had to earn its keep. Calendar, for instance, had appointments to show you.
 
 ## Philosophy {#philosophy-2}
 
-Unequal modules share a finite field. Reflow modules in reading order instead of shrinking the desktop mosaic.
+In 2023 [Jayhan Sim illustrated the term “bento box”](https://www.jay-han.com/2023/03/19/web-design-trend-bento-box/) with a still from a promotional video for the Mac. Apple could count the features it wanted to fit into the frame. A calendar designer has no idea how busy you’ll be next Thursday.
 
 ## Visual grammar {#visual-grammar-3}
 
-A compact matrix assigns more area to the current reading than to secondary controls.
+On a wide display the pale green service panel starts level with the weather and finishes level with the bottom of the chart. The panel [spans two rows](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Grid_layout/Basic_concepts#grid_areas). It gets plenty of space even on a day when the heating and the network are both working.
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Reflow modules in reading order instead of shrinking the desktop mosaic.
+Hide the travel notice. The green panel loses a line of type and keeps its height. The chart next door determines where the green panel ends.
+
+Show the notice again and narrow the window until the panels form a single column. The service report now comes third. A notice that was near the top of the page has travelled below an entire electricity chart.
 
 ## Digital translation {#digital-translation-5}
 
-[Pulse](../showroom/pulse-bento.html) gives weather more area than the energy and status modules. [Archive](../showroom/archive-bento.html) divides its collection field from inspection. [The Daily](../showroom/daily-bento.html) gives the lead story a larger module than secondary stories.
+In the wide edition of [The Daily](../showroom/daily-bento.html) the library story stands as tall as the next two stories together. Choose **Culture** and the printed journal gets the library’s old plot.
 
-In the [Design System](../showroom/system-bento.html), dismiss the rail notice and restore it. Watch how much of the surrounding layout changes with one small block.
+Open **The domestic machine** in [Archive](../showroom/archive-bento.html). On a desktop the record appears at the top of the right column, level with the first book in the list. On a phone you’ll find it below the sixth.
+
+Try **07 Notification** in the [Design System](../showroom/system-bento.html) on a wide screen. Press **Dismiss**. This time the green block beside the notice holds a table of years. Watch the space open up under the notice while the next row stays put.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
-The grid becomes a conventional dashboard if every module receives equal weight.
+The numbers 01, 02 and 03 on Pulse are a better guide to the [keyboard route](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Grid_layout/Accessibility#re-ordering_content_in_css_grid_layout) than the view across the top row. Start on **°F** and press Tab. You arrive at **Today**, below the thermometer, before you can reach the train notice to the right.
 
 ## Do & do not {#practice-guidance}
 
@@ -39,7 +43,9 @@ The grid becomes a conventional dashboard if every module receives equal weight.
 
 ## References & further reading {#references-amp-further-reading-10}
 
+- [Microsoft, Windows Experience Blog — The story behind the Windows Phone 8 Start screen, 2012](https://blogs.windows.com/windowsexperience/2012/11/02/the-story-behind-the-windows-phone-8-start-screen/)
+- [Jayhan Sim — Web design trend, bento box, 2023](https://www.jay-han.com/2023/03/19/web-design-trend-bento-box/)
 - [MDN — Basic concepts of grid layout](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Grid_layout/Basic_concepts)
-- [Wikipedia — Information design (reference context)](https://en.wikipedia.org/wiki/Information_design)
+- [MDN — Grid layout and accessibility](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Grid_layout/Accessibility)
 
-<p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>
+<p class="note">The Windows Phone layout is an earlier example of the same problem. The specimens are original designs by Interfaces.</p>

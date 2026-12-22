@@ -1,32 +1,34 @@
-A contemporary software interpretation. A gentle interface can still be explicit. Quiet neutral surfaces use soft edge relief and generous space around labelled controls.
+Cover the labels on the first two buttons in the [Design System](../showroom/system-soft-ui.html). One of them is disabled. Can you tell which?
 
 ## Origins & context {#origins-context-1}
 
-Soft UI is a loose description of a surface treatment. A practical limit comes from the [W3C’s explanation of non-text contrast](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast). A decorative edge and an edge needed to identify an input have different responsibilities. A designer can soften the first far more freely than the second.
+Soft UI is a loose name for a family of pale, softly shaded surfaces. In [Adrian Bece’s 2020 account of neumorphism](https://css-tricks.com/neumorphism-and-css/), a designer casts two shadows from the same shape. One is dark. The other is lighter than the surface it falls on. Between them a button seems to rise out of the material of the page.
 
-Our Pulse study leaves space around a few controls and hides supplementary readings behind a disclosure. Try finding that disclosure before reading the figures. Its label must remain easy to locate even where a pale edge all but disappears.
+In our study you can see a single shadow beneath the edge of each button. The thin line round the button does most of the work.
 
 ## Philosophy {#philosophy-2}
 
-A gentle interface can still be explicit. The term overlaps neumorphism; this interpretation emphasises calm spacing over embossed keys.
+The [GOV.UK Design System](https://design-system.service.gov.uk/components/button/#disabled-buttons) advises designers to avoid disabled buttons where possible. One reason is that people have trouble seeing them. Even a reader who spots the faint outline has a puzzle to solve. Will filling in the next field bring the button to life?
 
 ## Visual grammar {#visual-grammar-3}
 
-Quiet neutral surfaces use soft edge relief and generous space around labelled controls.
+Uncover the two buttons in **01 Actions**. Both have cream faces and grey-green outlines. We drew **Unavailable** at 55 per cent opacity. That fades the word, the outline and even the shadow underneath, as if someone had laid tracing paper over the whole thing.
 
 ## Interaction grammar {#interaction-grammar-4}
 
-The term overlaps neumorphism; this interpretation emphasises calm spacing over embossed keys.
+Put keyboard focus on **Continue**. Press Tab once. The outline jumps straight to **Full name** in the next study. A [disabled button](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/disabled) drops out of the keyboard sequence.
+
+Type your name. **Unavailable** stays grey. The field belongs to a separate form. Press Shift and Tab together and you’re back on **Continue**, ready to press it with the space bar.
 
 ## Digital translation {#digital-translation-5}
 
-[Pulse](../showroom/pulse-soft-ui.html) shows its main reading before a native disclosure containing secondary readings. [Archive](../showroom/archive-soft-ui.html) places record inspection before the collection. [The Daily](../showroom/daily-soft-ui.html) uses a single measured reading column.
+In [Pulse](../showroom/pulse-soft-ui.html), the paler of the two temperature keys is the very one you need to change the reading. Press **°F**. Now **°C** is pale and available.
 
-Compare the two action buttons in the [Design System](../showroom/system-soft-ui.html). Look for the smallest change that distinguishes the unavailable action.
+[Archive](../showroom/archive-soft-ui.html) puts a tall **Save** button at the end of each row. [The Daily](../showroom/daily-soft-ui.html) sets **Save story** below the description, on a line of its own. Try saving a story. A tick joins the label.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
-Gentleness cannot compensate for unclear labels or weak control boundaries.
+The [W3C guidance on non-text contrast](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast#inactive-controls) makes an exception for inactive controls. It matters a great deal which of these pale rectangles is inactive. A reader who mistakes Fahrenheit for an unavailable option will never see the other temperature.
 
 ## Do & do not {#practice-guidance}
 
@@ -39,7 +41,9 @@ Gentleness cannot compensate for unclear labels or weak control boundaries.
 
 ## References & further reading {#references-amp-further-reading-10}
 
-- [W3C Web Accessibility Initiative — Understanding Non-text Contrast](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast)
-- [Wikipedia — Neumorphism (reference context)](https://en.wikipedia.org/wiki/Neumorphism)
+- [Adrian Bece, CSS-Tricks — Neumorphism and CSS, 2020](https://css-tricks.com/neumorphism-and-css/)
+- [GOV.UK Design System — Button, guidance on disabled buttons](https://design-system.service.gov.uk/components/button/)
+- [MDN — The disabled attribute](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/disabled)
+- [W3C Web Accessibility Initiative — Understanding Success Criterion 1.4.11, Non-text Contrast](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast)
 
-<p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>
+<p class="note">The opacity is a setting in this specimen. It gives no measure of contrast or accessibility compliance.</p>

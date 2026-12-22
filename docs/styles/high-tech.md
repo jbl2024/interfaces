@@ -5,13 +5,13 @@
 **Specimens:** `showroom/pulse-high-tech.html` · `showroom/daily-high-tech.html` · `showroom/archive-high-tech.html` · `showroom/system-high-tech.html` (all twelve component categories on one page) · `showroom/component-high-tech.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.high-tech`; canonical composition profile `services` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py high-tech`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py high-tech`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-Exposed structural relationships, visible services and modular functional zones.
+A red crosspiece above two independent instruments.
 
-A contemporary software interpretation. Expose the service structure. Functional rails connect labelled service groups around an open central workspace.
+At the Centre Pompidou in Paris, you can tell which way to go by the colour of the pipe. If you’re going upstairs, you want the one with people in it.
 
 ## Design tokens
 
@@ -298,33 +298,36 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-Expose the service structure. Show only relationships supported by the actual data.
+Put the durable frame at the edges and let the contents change arrangement. A link between two readings needs evidence beyond a shared border.
 
 ## Visual grammar
 
-Functional rails connect labelled service groups around an open central workspace.
+Run red and blue uprights along the outer edges of Pulse. The twelve-pixel red divider belongs to the group below Systems. It ends inside the outer frame.
 
 ## Interaction
 
-Show only relationships supported by the actual data. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Week changes the period, peak and horizontal labels. In Progress the thumb, bar and percentage reflect one input.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Use rails to connect actual functional groups. | Draw infrastructure links that imply nonexistent dependencies. |
-| Show only relationships supported by the actual data. | Override native reading or focus behaviour for a decorative effect. |
-| Keep supplied fixtures and the complete task contract. | Present this software translation as a historical reconstruction or an emulation. |
+| Keep the temperature key with its reading. | Leave the key above the chart when the layout stacks. |
+| Label each branch of the display. | Use a shared rule to imply that the two instruments act together. |
+| Check the yellow bars in one column. | Use every third position to identify a function. |
 
 ## Application translations
 
-Pulse exposes system status before the two measurement branches. Archive gives query and results their own framed bays. The Daily arranges the edition within an operational reading field.
+- **Pulse** — Week changes the peak beneath the red divider. The weather keeps its own unit.
+- **The Daily** — Each headline sits beneath a separate blue horizontal bar.
+- **Archive** — A blue vertical bar marks the left edge of each result.
+- **Design System** — Yellow marks every third study, including Progress and Search.
 
 The Design System page (`showroom/system-high-tech.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-Too many exposed boundaries can obscure the reading hierarchy they were meant to explain.
+The yellow tops of the third column survive in a single column. Their regular spacing can suggest a category that the studies do not share.
 
 ## Implementation acceptance
 
@@ -333,7 +336,7 @@ Too many exposed boundaries can obscure the reading hierarchy they were meant to
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
-- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -351,7 +354,9 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
-- [Centre Pompidou — An iconic architecture, the building’s colour code](https://www.centrepompidou.fr/en/centre-pompidou-is-transforming-itself/an-iconic-architecture)
-- [Wikipedia — High-tech architecture (reference context)](https://en.wikipedia.org/wiki/High-tech_architecture)
+- [Centre Pompidou — An iconic architecture, the colour code and the caterpillar](https://www.centrepompidou.fr/en/centre-pompidou-is-transforming-itself/an-iconic-architecture)
+- [RSHP — Centre Pompidou, Paris, 1971–1977](https://rshp.com/projects/culture-and-leisure/centre-pompidou/)
+- [RSHP — Lloyd’s of London, 1978–1986](https://rshp.com/projects/office/lloyds-of-london/)
+- [W3C, ARIA Authoring Practices Guide — Slider Pattern](https://www.w3.org/WAI/ARIA/apg/patterns/slider/)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

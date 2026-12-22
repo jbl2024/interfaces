@@ -5,13 +5,13 @@
 **Specimens:** `showroom/pulse-dark-industrial.html` · `showroom/daily-dark-industrial.html` · `showroom/archive-dark-industrial.html` · `showroom/system-dark-industrial.html` (all twelve component categories on one page) · `showroom/component-dark-industrial.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.dark-industrial`; canonical composition profile `services` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py dark-industrial`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py dark-industrial`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-Dark technical workspaces, compact controls and clearly separated operational states.
+An amber lamp for a working service and a red one for a delay.
 
-A contemporary software interpretation. Dense operations need clear boundaries. Dark service bays, fine steel rules and a single warning accent support grouped operations.
+Two amber lights are on in Pulse. The network is working. So is the heating. It’s the third light, a small red one, that might make you late for work.
 
 ## Design tokens
 
@@ -298,33 +298,36 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-Dense operations need clear boundaries. Do not invent live monitoring, alarms or uptime figures.
+Distinguish a delayed service from a message about that service. The message can be hidden while the delay remains in the register.
 
 ## Visual grammar
 
-Dark service bays, fine steel rules and a single warning accent support grouped operations.
+Set the blue-grey panels against charcoal. Use a fine line above the services and an eight-pixel amber divider above the instruments. The transit label is bold.
 
 ## Interaction
 
-Do not invent live monitoring, alarms or uptime figures. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Hide travel notice removes the duration. Show travel notice restores it. Both leave the transit entry and the selected meter period alone.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Give each service bay a clear operational purpose. | Invent uptime figures, alarm activity or live infrastructure data. |
-| Do not invent live monitoring, alarms or uptime figures. | Override native reading or focus behaviour for a decorative effect. |
-| Keep supplied fixtures and the complete task contract. | Present this software translation as a historical reconstruction or an emulation. |
+| Keep the delay beside the transit label. | Clear the service status when hiding the notice. |
+| Use a word as well as a light for each service. | Expect readers to infer normal operation from amber. |
+| Keep the peak identifiable by its height. | Treat high consumption as a fault. |
 
 ## Application translations
 
-Pulse exposes system status before the two measurement branches. Archive gives query and results their own framed bays. The Daily arranges the edition within an operational reading field.
+- **Pulse** — Hide the notice to see which part of the delay report remains.
+- **The Daily** — Grey rules separate the lead story from the shorter items beside it.
+- **Archive** — Filter to one title and check the thick rule at its left edge.
+- **Design System** — An amber rule stays above Restore notice after dismissal.
 
 The Design System page (`showroom/system-dark-industrial.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-A dark setting needs enough separation between adjacent surfaces and controls.
+Amber marks working services, selected controls and a peak. Its meaning depends on the accompanying word or the shape of the chart.
 
 ## Implementation acceptance
 
@@ -333,7 +336,7 @@ A dark setting needs enough separation between adjacent surfaces and controls.
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
-- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -351,7 +354,9 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
-- [IBM Carbon Design System — Colour and layer tokens](https://www.carbondesignsystem.com/building-blocks/foundations/color/overview)
-- [Wikipedia — Control panel (engineering) (reference context)](https://en.wikipedia.org/wiki/Control_panel_(engineering))
+- [Health and Safety Executive — Better alarm handling, Chemicals Sheet No 6, p. 1 (PDF)](https://www.hse.gov.uk/pubns/chis6.pdf)
+- [Health and Safety Executive — Alarm management](https://www.hse.gov.uk/humanfactors/topics/alarm-management.htm)
+- [IBM Carbon Design System — Color, dark themes and layers](https://www.carbondesignsystem.com/building-blocks/foundations/color/overview)
+- [W3C Web Accessibility Initiative — Understanding Success Criterion 1.4.1, Use of Color](https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

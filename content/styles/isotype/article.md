@@ -1,4 +1,4 @@
-How many meals did Vienna serve its schoolchildren in 1927? You can count every figure in [this exhibition chart](https://isotyperevisited.org/Isotype_representing_social_facts_pictorially.pdf#page=2) and still be none the wiser. Each small figure stands for 2,000 children who received school meals. A child who came back every day still counts once.
+How many meals did Vienna serve its schoolchildren in 1927? You can count every figure in [this exhibition chart](https://isotyperevisited.org/Isotype_representing_social_facts_pictorially.pdf#page=2) and still be none the wiser. Each small figure stands for 2,000 children who received school meals. The caption gives no count of how often they ate there.
 
 ## Origins & context {#origins-context-1}
 

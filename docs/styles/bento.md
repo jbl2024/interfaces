@@ -5,13 +5,13 @@
 **Specimens:** `showroom/pulse-bento.html` · `showroom/daily-bento.html` · `showroom/archive-bento.html` · `showroom/system-bento.html` (all twelve component categories on one page) · `showroom/component-bento.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.bento`; canonical composition profile `modules` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py bento`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py bento`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-Unequal rectangular modules arranged within a shared grid.
+A service notice as tall as the weather and the meter together.
 
-A contemporary software interpretation. Unequal modules share a finite field. A compact matrix assigns more area to the current reading than to secondary controls.
+The largest compartment in Pulse belongs to three lines about the household services and a short notice about the trains. Weather and electricity have to share the other half of the page.
 
 ## Design tokens
 
@@ -298,33 +298,36 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-Unequal modules share a finite field. Reflow modules in reading order instead of shrinking the desktop mosaic.
+Give a panel more space when its contents need room. Check how much space it inherits from adjacent panels.
 
 ## Visual grammar
 
-A compact matrix assigns more area to the current reading than to secondary controls.
+On a wide display, weather and energy each span two of four columns. The mint service panel occupies the other two columns for both rows.
 
 ## Interaction
 
-Reflow modules in reading order instead of shrinking the desktop mosaic. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Keep weather, energy and services in that order for keyboard navigation and the narrow layout. Check where focus moves after the Fahrenheit key.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Allocate module area according to information priority. | Preserve a desktop mosaic by shrinking everything on mobile. |
-| Reflow modules in reading order instead of shrinking the desktop mosaic. | Override native reading or focus behaviour for a decorative effect. |
-| Keep supplied fixtures and the complete task contract. | Present this software translation as a historical reconstruction or an emulation. |
+| Check which panel sets the bottom of a shared row. | Expect a shorter notice to shrink its neighbours. |
+| Follow the unit and period keys with Tab. | Assume focus travels across the top row first. |
+| Check where the train notice lands in one column. | Rely on its position beside the weather to keep it visible. |
 
 ## Application translations
 
-Pulse gives weather more area than the energy and status modules. Archive divides its collection field from inspection. The Daily gives the lead story a larger module than secondary stories.
+- **Pulse** — The tall service panel comes after the meter when the three sections stack.
+- **The Daily** — One lead story spans the height of two smaller stories beside it.
+- **Archive** — A blank inspector reserves space for the next selected title.
+- **Design System** — Dismiss the notification and check the position of the next row beneath the table.
 
 The Design System page (`showroom/system-bento.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-The grid becomes a conventional dashboard if every module receives equal weight.
+On a narrow screen, the service controls follow the entire chart. A short notice can be a long scroll from the temperature.
 
 ## Implementation acceptance
 
@@ -333,7 +336,7 @@ The grid becomes a conventional dashboard if every module receives equal weight.
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
-- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -351,7 +354,9 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
+- [Microsoft, Windows Experience Blog — The story behind the Windows Phone 8 Start screen, 2012](https://blogs.windows.com/windowsexperience/2012/11/02/the-story-behind-the-windows-phone-8-start-screen/)
+- [Jayhan Sim — Web design trend, bento box, 2023](https://www.jay-han.com/2023/03/19/web-design-trend-bento-box/)
 - [MDN — Basic concepts of grid layout](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Grid_layout/Basic_concepts)
-- [Wikipedia — Information design (reference context)](https://en.wikipedia.org/wiki/Information_design)
+- [MDN — Grid layout and accessibility](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Grid_layout/Accessibility)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

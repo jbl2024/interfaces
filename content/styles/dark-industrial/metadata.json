@@ -1,13 +1,13 @@
 {
   "id": "dark-industrial",
-  "cardDescription": "Dark workspaces with compact operational readouts.",
+  "cardDescription": "Amber keys and a red transit light on charcoal.",
   "name": "Dark Industrial",
   "pageTitle": "Dark Industrial UI — Compact Controls and Status Displays",
   "family": "Digital-native",
   "kind": "Contemporary aesthetic",
   "era": "Industrial control panels",
   "date": null,
-  "tag": "Dark technical workspaces, compact controls and clearly separated operational states",
+  "tag": "An amber lamp for a working service and a red one for a delay",
   "colors": [
     "#202a2d",
     "#e4e6d3",
@@ -35,19 +35,25 @@
   },
   "guidance": [
     [
-      "Give each service bay a clear operational purpose.",
-      "Invent uptime figures, alarm activity or live infrastructure data."
+      "Keep the delay beside the transit label.",
+      "Clear the service status when hiding the notice."
     ],
     [
-      "Do not invent live monitoring, alarms or uptime figures.",
-      "Override native reading or focus behaviour for a decorative effect."
+      "Use a word as well as a light for each service.",
+      "Expect readers to infer normal operation from amber."
     ],
     [
-      "Distinguish documented history from this site’s contemporary interpretation.",
-      "Present this software translation as a historical reconstruction or an emulation."
+      "Keep the peak identifiable by its height.",
+      "Treat high consumption as a fault."
     ]
   ],
   "published": "2026-12-08",
-  "revision": "2026-12-14",
-  "aliases": "dark theme industrial operational dense"
+  "revision": "2026-12-22",
+  "aliases": "dark theme industrial operational dense",
+  "searchDescriptions": {
+    "pulse": "Hide the notice to see which part of the delay report remains.",
+    "daily": "Grey rules separate the lead story from the shorter items beside it.",
+    "archive": "Filter to one title and check the thick rule at its left edge.",
+    "system": "An amber rule stays above Restore notice after dismissal."
+  }
 }

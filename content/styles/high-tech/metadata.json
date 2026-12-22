@@ -1,13 +1,13 @@
 {
   "id": "high-tech",
-  "cardDescription": "Exposed structures and clearly separated functional zones.",
+  "cardDescription": "Red and blue uprights flank a row of services.",
   "name": "High-Tech Architecture",
   "pageTitle": "High-Tech Architecture in UI Design — Exposing Structure",
   "family": "Physical & industrial",
   "kind": "Design tradition",
   "era": "1977 · Centre Pompidou opens",
   "date": 1977,
-  "tag": "Exposed structural relationships, visible services and modular functional zones",
+  "tag": "A red crosspiece above two independent instruments",
   "colors": [
     "#eceddf",
     "#162f3a",
@@ -35,19 +35,25 @@
   },
   "guidance": [
     [
-      "Use rails to connect actual functional groups.",
-      "Draw infrastructure links that imply nonexistent dependencies."
+      "Keep the temperature key with its reading.",
+      "Leave the key above the chart when the layout stacks."
     ],
     [
-      "Show only relationships supported by the actual data.",
-      "Override native reading or focus behaviour for a decorative effect."
+      "Label each branch of the display.",
+      "Use a shared rule to imply that the two instruments act together."
     ],
     [
-      "Distinguish documented history from this site’s contemporary interpretation.",
-      "Present this software translation as a historical reconstruction or an emulation."
+      "Check the yellow bars in one column.",
+      "Use every third position to identify a function."
     ]
   ],
   "published": "2026-12-08",
-  "revision": "2026-12-14",
-  "aliases": "Norman Foster Piano Centre Pompidou exposed structure services"
+  "revision": "2026-12-22",
+  "aliases": "Norman Foster Piano Centre Pompidou exposed structure services",
+  "searchDescriptions": {
+    "pulse": "Week changes the peak beneath the red divider. The weather keeps its own unit.",
+    "daily": "Each headline sits beneath a separate blue horizontal bar.",
+    "archive": "A blue vertical bar marks the left edge of each result.",
+    "system": "Yellow marks every third study, including Progress and Search."
+  }
 }

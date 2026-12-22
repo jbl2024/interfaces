@@ -5,13 +5,13 @@
 **Specimens:** `showroom/pulse-digital-maximalism.html` · `showroom/daily-digital-maximalism.html` · `showroom/archive-digital-maximalism.html` · `showroom/system-digital-maximalism.html` (all twelve component categories on one page) · `showroom/component-digital-maximalism.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.digital-maximalism`; canonical composition profile `typewall` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py digital-maximalism`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py digital-maximalism`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-Dense compositions, layered graphics and strong contrasts of scale and colour.
+Four headlines compete for attention with a gold frame.
 
-A contemporary software interpretation. Many signals require a strong hierarchy. Layered headings, contrasting blocks and dense side notes create a deliberate information field.
+Somebody has put a gold frame round “The quiet return of the printed journal”. Of the four stories in The Daily, it’s the only one to get the full treatment. Have you already saved it?
 
 ## Design tokens
 
@@ -299,33 +299,36 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-Many signals require a strong hierarchy. Keep every real control unobscured and avoid animated visual noise.
+Separate the marks that identify a position in the composition from those that describe a reader’s choice.
 
 ## Visual grammar
 
-Layered headings, contrasting blocks and dense side notes create a deliberate information field.
+A gold line turns the corner around the second story. Elsewhere use a horizontal rule above each story and a vertical stroke beside each catalogue entry.
 
 ## Interaction
 
-Keep every real control unobscured and avoid animated visual noise. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Store the saved state with the story. Update the tick, button label and count when the reader saves it. Reassign numbers and frames when the edition is filtered.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Choose one dominant hierarchy within the layered field. | Turn every item into an equally loud visual event. |
-| Keep every real control unobscured and avoid animated visual noise. | Override native reading or focus behaviour for a decorative effect. |
-| Keep supplied fixtures and the complete task contract. | Present this software translation as a historical reconstruction or an emulation. |
+| Keep the saved mark next to the story title it belongs to. | Treat the gold frame as evidence that an item is saved. |
+| Leave space around the unit keys below the temperature. | Extend the thick divider through the controls. |
+| Show a percentage next to the progress bar. | Ask the reader to judge a small change by line length alone. |
 
 ## Application translations
 
-Pulse contrasts a dominant typographic reading with secondary text fields. Archive puts inspection and query in opposing columns. The Daily builds hierarchy from headline scale.
+- **Pulse** — Look below the large temperature to find the gold unit key.
+- **The Daily** — Save the second story, then show only saved items to see which marks travel with it.
+- **Archive** — Thick gold lines mark the list on the right. Notes open across the gap on the left.
+- **Design System** — Move the slider one step and check the printed percentage below it.
 
 The Design System page (`showroom/system-digital-maximalism.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-Visual density can exceed information density and produce fatigue without adding meaning.
+The complete frame is easy to remember as a landmark. Filtering can transfer it to a different headline.
 
 ## Implementation acceptance
 
@@ -334,7 +337,7 @@ Visual density can exceed information density and produce fatigue without adding
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
-- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -352,7 +355,9 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
-- [Vitra Design Museum — Memphis, exhibition notes (PDF)](https://www.design-museum.de/fileadmin/user_upload/Downloads/Presseseite/Pressetexte/VDM-Memphis-Press-release-EN.pdf)
-- [Wikipedia — Maximalism (reference context)](https://en.wikipedia.org/wiki/Maximalism)
+- [One Page Love — Yamauchi-No.10 Family Office, 15 April 2021](https://onepagelove.com/y-n10)
+- [mount inc. — Yamauchi No.10 Family Office, project notes](https://mount.jp/en/projects/yamauchi-no-10-family-office/)
+- [Jeff Cardello, Webflow — Maximalism, how designers are turning up the volume of their work](https://webflow.com/blog/maximalism-web-design)
+- [Vitra Design Museum — Memphis, 40 Years of Kitsch and Elegance, p. 2 (PDF)](https://www.design-museum.de/fileadmin/user_upload/Downloads/Presseseite/Pressetexte/VDM-Memphis-Press-release-EN.pdf)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

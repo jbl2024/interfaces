@@ -2,7 +2,7 @@
 
 ## Origins & context {#origins-context-1}
 
-In [Spike Jonze’s Her](https://catalog.afi.com/Catalog/moviedetails/69900) (2013), Theodore Twombly earns his living writing personal letters on behalf of strangers. He has to sound like someone who knows the recipient well.
+In [Spike Jonze’s Her](https://catalog.afi.com/Catalog/moviedetails/69900) (2013), Theodore Twombly writes love letters for a living. He has to sound like someone who knows the recipient well.
 
 [Geoff McFetridge’s work for the film](https://www.itsnicethat.com/articles/her) extended from the walls of Theodore’s office to a map of public transport in Los Angeles. For the computer screen he had a painter in mind.
 

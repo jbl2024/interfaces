@@ -1,13 +1,13 @@
 {
   "id": "domestic-futurism",
-  "cardDescription": "Household electronics reinterpreted as a domestic interface.",
+  "cardDescription": "Cream digits in a green window above two round keys.",
   "name": "Domestic Futurism",
   "pageTitle": "Domestic Futurism — Home Electronics and Interface Design",
   "family": "Original Studies",
   "kind": "Original study",
   "era": "Original Interfaces study",
   "date": null,
-  "tag": "Original study informed by household electronics and retro-futuristic domestic design",
+  "tag": "A kitchen thermometer to read from the table and set at arm’s length",
   "colors": [
     "#d9cdb2",
     "#302f28",
@@ -35,19 +35,25 @@
   },
   "guidance": [
     [
-      "Let the enclosure support familiar household reading tasks.",
-      "Fill the home console with unnecessary industrial complexity."
+      "Show the unit beside the large reading.",
+      "Rely on the small key to identify the scale."
     ],
     [
-      "Keep the machinery secondary to familiar reading and search tasks.",
-      "Override native reading or focus behaviour for a decorative effect."
+      "Keep the heating report under System status.",
+      "Let the weather window stand in for the whole household."
     ],
     [
-      "Distinguish documented history from this site’s contemporary interpretation.",
-      "Present this software translation as a historical reconstruction or an emulation."
+      "Spell out the setting below the checkbox.",
+      "Require a reader to inspect a small tick from across the room."
     ]
   ],
   "published": "2026-12-08",
-  "revision": "2026-12-14",
-  "aliases": "smart home appliance kitchen household"
+  "revision": "2026-12-22",
+  "aliases": "smart home appliance kitchen household",
+  "searchDescriptions": {
+    "pulse": "The large outdoor reading sits above the smaller household service reports.",
+    "daily": "A small Save story key follows each summary.",
+    "archive": "On a wide display each Save key spans the height of the book details.",
+    "system": "The dark strip below the checkbox reports whether notifications are on."
+  }
 }

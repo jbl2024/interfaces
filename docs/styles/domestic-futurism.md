@@ -5,13 +5,13 @@
 **Specimens:** `showroom/pulse-domestic-futurism.html` · `showroom/daily-domestic-futurism.html` · `showroom/archive-domestic-futurism.html` · `showroom/system-domestic-futurism.html` (all twelve component categories on one page) · `showroom/component-domestic-futurism.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.domestic-futurism`; canonical composition profile `handheld` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py domestic-futurism`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py domestic-futurism`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-Original study informed by household electronics and retro-futuristic domestic design.
+A kitchen thermometer to read from the table and set at arm’s length.
 
-An original Interfaces study. A future designed for everyday rooms. Warm domestic housings meet precise dark readouts and a small set of physical-feeling keys.
+Put a weather display on the kitchen shelf. You ought to be able to read it from the table. To change it from Celsius to Fahrenheit you can get up and walk across the room.
 
 ## Design tokens
 
@@ -298,33 +298,36 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-A future designed for everyday rooms. Keep the machinery secondary to familiar reading and search tasks.
+Decide which reading must be legible across a room and which setting can wait until someone reaches the instrument.
 
 ## Visual grammar
 
-Warm domestic housings meet precise dark readouts and a small set of physical-feeling keys.
+Keep the case to a single column. Centre the pale temperature in its recessed green display and place the unit pair beneath the forecast. Service entries precede the energy chart.
 
 ## Interaction
 
-Keep the machinery secondary to familiar reading and search tasks. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Changing units updates the large number and its suffix. In the fourth component example, pressing Space on the checkbox updates both the tick and the separate status strip.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Let the enclosure support familiar household reading tasks. | Fill the home console with unnecessary industrial complexity. |
-| Keep the machinery secondary to familiar reading and search tasks. | Override native reading or focus behaviour for a decorative effect. |
-| Keep supplied fixtures and the complete task contract. | Present this software translation as a historical reconstruction or an emulation. |
+| Show the unit beside the large reading. | Rely on the small key to identify the scale. |
+| Keep the heating report under System status. | Let the weather window stand in for the whole household. |
+| Spell out the setting below the checkbox. | Require a reader to inspect a small tick from across the room. |
 
 ## Application translations
 
-Pulse separates an instrument readout from a measurement and status bank. Archive places query keys beside a recessed results well. The Daily separates selection controls from its reading display.
+- **Pulse** — The large outdoor reading sits above the smaller household service reports.
+- **The Daily** — A small Save story key follows each summary.
+- **Archive** — On a wide display each Save key spans the height of the book details.
+- **Design System** — The dark strip below the checkbox reports whether notifications are on.
 
 The Design System page (`showroom/system-domestic-futurism.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-Warm materials can become decorative nostalgia unless task grouping does useful work.
+The highest contrast and largest type go to outdoor conditions. A heating fault would be harder to spot from the same distance.
 
 ## Implementation acceptance
 
@@ -333,7 +336,7 @@ Warm materials can become decorative nostalgia unless task grouping does useful 
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
-- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -351,7 +354,9 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
-- [Design Museum — Dieter Rams and the development of the Braun SK4](https://designmuseum.org/designers/dieter-rams)
-- [Wikipedia — Dieter Rams (reference context)](https://en.wikipedia.org/wiki/Dieter_Rams)
+- [Design Museum — Dieter Rams, the development of the Braun SK4](https://designmuseum.org/designers/dieter-rams)
+- [Museum of Modern Art — Dieter Rams and Hans Gugelot, Radio-Phonograph (model SK 4/10), 1956](https://www.moma.org/collection/works/2649)
+- [MoMA Design Store — Braun BN-BC03 Desk Alarm Clock, operating description](https://store.moma.org/products/braun-bn-bc03-desk-alarm-clock)
+- [W3C, ARIA Authoring Practices Guide — Checkbox Pattern](https://www.w3.org/WAI/ARIA/apg/patterns/checkbox/)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

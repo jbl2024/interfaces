@@ -373,7 +373,7 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 - [Cooper Hewitt, Smithsonian Design Museum — New Designs for the Atomic Age, 2019](https://www.cooperhewitt.org/2019/03/05/new-designs-for-the-atomic-age/)
 - [Science Museum Group — Robert Sevant, Insulin 8.25 wallpaper, 1951](https://collection.sciencemuseumgroup.org.uk/objects/co8084443/festival-pattern-group-wallpaper-1951)
-- [The Henry Ford — Pretzel wall clock, attributed to George Nelson, made in 1955](https://www.thehenryford.org/collections/explore/artifact/257021)
+- [The Henry Ford — Pretzel wall clock, Howard Miller Clock Company, design attributed to George Nelson](https://www.thehenryford.org/collections/explore/artifact/257021)
 - [National Institute of Standards and Technology — SI Units, Temperature](https://www.nist.gov/pml/owm/si-units-temperature)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

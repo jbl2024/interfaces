@@ -5,13 +5,13 @@
 **Specimens:** `showroom/pulse-instrumentation.html` · `showroom/daily-instrumentation.html` · `showroom/archive-instrumentation.html` · `showroom/system-instrumentation.html` (all twelve component categories on one page) · `showroom/component-instrumentation.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.instrumentation`; canonical composition profile `instrument` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py instrumentation`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py instrumentation`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-Calibrated readouts, operational indicators and controls grouped by function.
+A Celsius dial with a window that also reads Fahrenheit.
 
-A contemporary software interpretation. Group controls by operation. Engraved-style labels, framed meters and separate annunciator rows organise readings.
+Set the thermometer to Fahrenheit. The needle points to 12. The window beneath it says 54. Before you send the thermometer back, look at the small print just above the window.
 
 ## Design tokens
 
@@ -297,35 +297,36 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-Group controls by operation. Every warning includes text and every state can be reset.
+A mark can identify a position, a record or a measured quantity. Keep the label that explains it beside the mark.
 
 ## Visual grammar
 
-Engraved-style labels, framed meters and separate annunciator rows organise readings.
+The original SVG thermometer has a cream face and a metal rim. Forty-one tick marks cover −10 to 30 °C. The pointer sits two divisions clockwise of ten. A separate bank holds the electricity chart and service indicators.
 
 ## Interaction
 
-Every warning includes text and every state can be reset. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+The pointer represents a fixed 12 °C sample. Switching units changes the selected key, numerical window and accessible reading. The Fahrenheit value rounds from 53.6 to 54.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Group controls according to the operation they affect. | Create a warning lamp with no corresponding textual state. |
-| Every warning includes text and every state can be reset. | Override native reading or focus behaviour for a decorative effect. |
-| Keep supplied fixtures and the complete task contract. | Present this software translation as a historical reconstruction or an emulation. |
+| Print the fixed unit on the dial. | Move the pointer on a scale that still reads Celsius. |
+| Repeat the selected unit inside the window. | Leave a bare 54 below the Celsius legend. |
+| Label the current sort order below the key. | Use one arrow for both the current order and the next action. |
 
 ## Application translations
 
-Pulse uses an original SVG thermometer with a fixed Celsius scale and a selected-unit numerical window. The pointer describes the same fixed 12°C sample in both unit states; a visible note identifies the scale. Cream meter paper, a metal rim and a separate annunciator bank distinguish it from Braun’s purely numeric appliance.
-
-Pulse separates an instrument readout from a measurement and status bank. Archive places query keys beside a recessed results well. The Daily separates selection controls from its reading display.
+- **Pulse** — The pointer stays two divisions past ten as the window changes to 54°F.
+- **The Daily** — Choose Technology to move the home computer story into position 01.
+- **Archive** — A search for domestic leaves record B in the first row.
+- **Design System** — The sort arrow indicates the next order. The readout gives the current one.
 
 The Design System page (`showroom/system-instrumentation.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-Instrument density is useful only while labels remain large enough to scan.
+The printed Celsius legend and the switchable window are close together. Losing the suffix in the window could lead a reader to apply the dial unit to both.
 
 ## Implementation acceptance
 
@@ -334,7 +335,7 @@ Instrument density is useful only while labels remain large enough to scan.
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
-- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -352,7 +353,9 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
-- [NASA — Computers in Spaceflight, the Apollo display and keyboard](https://www.nasa.gov/wp-content/uploads/static/history/computers/Ch2-7.html)
-- [Wikipedia — Control panel (engineering) (reference context)](https://en.wikipedia.org/wiki/Control_panel_(engineering))
+- [NASA, Apollo 11 Lunar Surface Journal — The First Lunar Landing, transcript, 102:38:26–102:38:53](https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11.landing.html)
+- [Fred H. Martin — Apollo 11, 25 Years Later, July 1994](https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11.1201-fm.html)
+- [NASA — Computers in Spaceflight, chapter 2, the display and keyboard](https://www.nasa.gov/wp-content/uploads/static/history/computers/Ch2-7.html)
+- [National Institute of Standards and Technology — SI Units, Temperature, conversion table](https://www.nist.gov/pml/owm/si-units-temperature)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

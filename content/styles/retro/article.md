@@ -4,11 +4,11 @@ On the [cover of the 1983 brochure for *L’annuaire électronique*](https://min
 
 The [French postal and telephone service](https://minitel.cquest.org/musee/minitel/1983.04%20PlaquettePresentationAnnuaireElectronique.pdf#page=2) tested its electronic directory in Saint-Malo in 1980. Under the scheme, a telephone subscription covered the terminal just as it had covered the book.
 
-Florent Deloison coined the name [GiscardPunk](https://florentdeloison.fr/en/projets/giscardpunk/) in 2013. In his alternative history of France, Valéry Giscard d’Estaing wins the 1981 election and the country goes on refining the Minitel and the orange TGV. In [Deloison’s 1988](https://giscardpunk.florentdeloison.fr/#1988), France Télécom has a portable Minitel small enough to fit in a rucksack.
+Florent Deloison dates his [GiscardPunk project](https://florentdeloison.fr/en/projets/giscardpunk/) to 2013. In his alternative history of France, Valéry Giscard d’Estaing wins the 1981 election and the country goes on refining the Minitel and the orange TGV. In [Deloison’s 1988](https://giscardpunk.florentdeloison.fr/#1988), France Télécom has a portable Minitel small enough to fit in a rucksack.
 
 ## Philosophy {#philosophy-2}
 
-Our imaginary successor to the Minitel, the TD–79, stays on the counter. You could already [look up train times on Minitel](https://www.computerhistory.org/timeline/networking-the-web/). Suppose you know the timetable by heart and all you want to check on your way out is whether the train is running late.
+Our imaginary successor to the Minitel, the TD–79, stays on the counter. You could already [look up train times on Minitel](https://www.computerhistory.org/timeline/networking-the-web/#169ebbe2ad45559efbc6eb35720e1b49). Suppose you know the timetable by heart and all you want to check on your way out is whether the train is running late.
 
 ## Visual grammar {#visual-grammar-3}
 

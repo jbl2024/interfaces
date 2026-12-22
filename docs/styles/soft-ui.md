@@ -5,13 +5,13 @@
 **Specimens:** `showroom/pulse-soft-ui.html` · `showroom/daily-soft-ui.html` · `showroom/archive-soft-ui.html` · `showroom/system-soft-ui.html` (all twelve component categories on one page) · `showroom/component-soft-ui.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.soft-ui`; canonical composition profile `capsule` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py soft-ui`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py soft-ui`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-Gentle surface contrasts, rounded forms and understated visual transitions.
+Two pale buttons, only one of them disabled.
 
-A contemporary software interpretation. A gentle interface can still be explicit. Quiet neutral surfaces use soft edge relief and generous space around labelled controls.
+Cover the labels on the first two buttons in the Design System. One of them is disabled. Can you tell which?
 
 ## Design tokens
 
@@ -298,33 +298,36 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-A gentle interface can still be explicit. The term overlaps neumorphism; this interpretation emphasises calm spacing over embossed keys.
+A pale control might be unselected or unavailable. Use words and keyboard behaviour to distinguish the two.
 
 ## Visual grammar
 
-Quiet neutral surfaces use soft edge relief and generous space around labelled controls.
+Use cream faces and grey-green outlines. Both action buttons have a single shadow. The disabled example fades the entire button to 55 per cent opacity.
 
 ## Interaction
 
-The term overlaps neumorphism; this interpretation emphasises calm spacing over embossed keys. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Keep the disabled action out of the tab order. The unit keys remain operable in both states. The saved mark follows its item through filtering.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Keep boundaries and focus visible within the gentle treatment. | Assume a low-contrast surface is inherently approachable. |
-| The term overlaps neumorphism; this interpretation emphasises calm spacing over embossed keys. | Override native reading or focus behaviour for a decorative effect. |
-| Keep supplied fixtures and the complete task contract. | Present this software translation as a historical reconstruction or an emulation. |
+| Keep both temperature keys in the tab order. | Treat the unselected unit as disabled. |
+| Keep the saved tick beside its label. | Use a change of shadow alone to acknowledge a save. |
+| Check where Tab goes after Continue. | Let focus stop on Unavailable. |
 
 ## Application translations
 
-Pulse shows its main reading before a native disclosure containing secondary readings. Archive places record inspection before the collection. The Daily uses a single measured reading column.
+- **Pulse** — The paler temperature key is the one that changes the reading.
+- **The Daily** — A small tick appears on the button below the story description when it is saved.
+- **Archive** — The Save button runs down the right edge of each catalogue row.
+- **Design System** — Tab from Continue to the name field and watch which button is skipped.
 
 The Design System page (`showroom/system-soft-ui.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-Gentleness cannot compensate for unclear labels or weak control boundaries.
+Both the unavailable action and the unselected temperature unit look pale. The disabled example never becomes available. The next form is an independent study.
 
 ## Implementation acceptance
 
@@ -333,7 +336,7 @@ Gentleness cannot compensate for unclear labels or weak control boundaries.
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
-- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -351,7 +354,9 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
-- [W3C Web Accessibility Initiative — Understanding Non-text Contrast](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast)
-- [Wikipedia — Neumorphism (reference context)](https://en.wikipedia.org/wiki/Neumorphism)
+- [Adrian Bece, CSS-Tricks — Neumorphism and CSS, 2020](https://css-tricks.com/neumorphism-and-css/)
+- [GOV.UK Design System — Button, guidance on disabled buttons](https://design-system.service.gov.uk/components/button/)
+- [MDN — The disabled attribute](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/disabled)
+- [W3C Web Accessibility Initiative — Understanding Success Criterion 1.4.11, Non-text Contrast](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

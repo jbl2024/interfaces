@@ -2,9 +2,9 @@ Cover the figures on a clock and you can still tell the time. Try it on the ther
 
 ## Origins & context {#origins-context-1}
 
-The [Pretzel clock at The Henry Ford](https://www.thehenryford.org/collections/explore/artifact/257021) has loops of wire where you might expect to find numbers. The Howard Miller Clock Company made it in Michigan in 1955. The museum attributes the design to George Nelson.
+The [Pretzel clock at The Henry Ford](https://www.thehenryford.org/collections/explore/artifact/257021) has loops of wire where you might expect to find numbers. The museum credits the Howard Miller Clock Company of Zeeland, Michigan, with making the clock and attributes the design to George Nelson.
 
-A few years earlier, British manufacturers had been [invited to make patterns from X-ray studies of crystals](https://www.cooperhewitt.org/2019/03/05/new-designs-for-the-atomic-age/) for the 1951 Festival of Britain. Visitors to the cinema at the Exhibition of Science could see [Robert Sevant’s Insulin 8.25](https://collection.sciencemuseumgroup.org.uk/objects/co8084443/festival-pattern-group-wallpaper-1951) in the foyer. Dorothy Hodgkin supplied the crystallography. The wallpaper came in pink, yellow and black.
+In 1949 the British Council of Industrial Design [invited manufacturers to make patterns from X-ray studies of crystals](https://www.cooperhewitt.org/2019/03/05/new-designs-for-the-atomic-age/) for the 1951 Festival of Britain. Visitors to the cinema at the Exhibition of Science could see [Robert Sevant’s Insulin 8.25](https://collection.sciencemuseumgroup.org.uk/objects/co8084443/festival-pattern-group-wallpaper-1951) in the foyer. Dorothy Hodgkin supplied the crystallography. The wallpaper came in pink, yellow and black.
 
 ## Philosophy {#philosophy-2}
 
@@ -43,7 +43,7 @@ Start at 50 and count two marks to the right. It would be easy to report 52°F. 
 
 - [Cooper Hewitt, Smithsonian Design Museum — New Designs for the Atomic Age, 2019](https://www.cooperhewitt.org/2019/03/05/new-designs-for-the-atomic-age/)
 - [Science Museum Group — Robert Sevant, Insulin 8.25 wallpaper, 1951](https://collection.sciencemuseumgroup.org.uk/objects/co8084443/festival-pattern-group-wallpaper-1951)
-- [The Henry Ford — Pretzel wall clock, attributed to George Nelson, made in 1955](https://www.thehenryford.org/collections/explore/artifact/257021)
+- [The Henry Ford — Pretzel wall clock, Howard Miller Clock Company, design attributed to George Nelson](https://www.thehenryford.org/collections/explore/artifact/257021)
 - [National Institute of Standards and Technology — SI Units, Temperature](https://www.nist.gov/pml/owm/si-units-temperature)
 
 <p class="note">Interfaces invented the 1957 appliance range and its model numbers. The readings are fictional.</p>

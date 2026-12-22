@@ -5,13 +5,13 @@
 **Specimens:** `showroom/pulse-web-brutalism.html` · `showroom/daily-web-brutalism.html` · `showroom/archive-web-brutalism.html` · `showroom/system-web-brutalism.html` (all twelve component categories on one page) · `showroom/component-web-brutalism.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.web-brutalism`; canonical composition profile `hypertext` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py web-brutalism`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py web-brutalism`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-Exposed document structure, raw web conventions and minimal cosmetic styling.
+Plain links, heavy rules and a form that borrows the browser’s voice.
 
-A contemporary software interpretation. The document exposes its structure. Raw rules, visible links and plain forms expose a deliberately direct page.
+When we tried this English form in Chrome, it answered in French. We had left Full name blank. Where did the French come from?
 
 ## Design tokens
 
@@ -296,33 +296,36 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-The document exposes its structure. Raw presentation is not permission for broken navigation or inaccessible controls.
+The link text and the heading at its destination should make sense together even without the page layout.
 
 ## Visual grammar
 
-Raw rules, visible links and plain forms expose a deliberately direct page.
+Use a heavy sans serif heading above the ruled index. Underline the contents links. Preserve room for the name field and its label as the screen narrows.
 
 ## Interaction
 
-Raw presentation is not permission for broken navigation or inaccessible controls. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Ordinary links jump to sections. Buttons open stories and records. The browser handles empty fields before the local submit handler runs.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Leave links and document structure plainly visible. | Use raw presentation as an excuse for broken navigation. |
-| Raw presentation is not permission for broken navigation or inaccessible controls. | Override native reading or focus behaviour for a decorative effect. |
-| Keep supplied fixtures and the complete task contract. | Present this software translation as a historical reconstruction or an emulation. |
+| Repeat the section number at the link destination. | Make a reader guess where a jump landed. |
+| Give every field a permanent label. | Use a sample name as the only instruction. |
+| Check the empty form in a second browser language. | Assume the browser will use the language of the article. |
 
 ## Application translations
 
-Pulse uses a linked contents list and ordinary document sections. Archive links query, collection and record without extra chrome. The Daily links story headings from a contents margin.
+- **Pulse** — Three numbered links lead to the weather, electricity meter and services.
+- **The Daily** — The small headline locates a story on the page. The large one opens it.
+- **Archive** — The record link leads to the inspector even before a title is selected.
+- **Design System** — Submit a blank name, then enter two letters and compare the two messages.
 
 The Design System page (`showroom/system-web-brutalism.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-Directness can become hostility when hierarchy or feedback is withheld.
+Browser prompts vary by language and disappear. A form with several errors would benefit from a persistent list of links to the affected fields.
 
 ## Implementation acceptance
 
@@ -331,7 +334,7 @@ Directness can become hostility when hierarchy or feedback is withheld.
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
-- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -349,6 +352,10 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
-- [Nielsen Norman Group — Brutalism and Antidesign](https://www.nngroup.com/articles/brutalism-antidesign/)
+- [Katherine Arcement, The Washington Post — The hottest trend in Web design is making intentionally ugly, difficult sites, 9 May 2016](https://www.washingtonpost.com/news/the-intersect/wp/2016/05/09/the-hottest-trend-in-web-design-is-intentionally-ugly-unusable-sites/)
+- [Brutalist Websites — Nathaniel Smith on tilde.town](https://brutalistwebsites.com/tilde.town/)
+- [Debian manual pages — w3m, text-based web browser](https://manpages.debian.org/trixie/w3m/w3m.1.en.html)
+- [MDN — HTMLInputElement.validationMessage](https://developer.mozilla.org/en-US/docs/Web/API/HTMLInputElement/validationMessage)
+- [GOV.UK Design System — Error summary](https://design-system.service.gov.uk/components/error-summary/)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.
