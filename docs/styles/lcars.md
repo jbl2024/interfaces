@@ -5,13 +5,13 @@
 **Specimens:** `showroom/pulse-lcars.html` · `showroom/daily-lcars.html` · `showroom/archive-lcars.html` · `showroom/system-lcars.html` (all twelve component categories on one page) · `showroom/component-lcars.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.lcars`; canonical composition profile `ribbon` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py lcars`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py lcars`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-Continuous coloured navigation structures, labelled functional zones and technical readouts.
+Michael Okuda’s television panels adapted for keyboard navigation.
 
-A long coloured rail turns the corner of the screen and becomes a row of destinations. This study adapts the graphic logic of Star Trek control panels to ordinary browser navigation.
+Follow the coloured strip across the top of the console. It turns a corner and runs down the left side, past a list of destinations, a date and a Reset button. Which parts can you reach with the Tab key?
 
 ## Design tokens
 
@@ -312,33 +312,36 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-Navigation is a continuous structure. Rail segments are real labelled anchors, not decorative numerical buttons.
+A painted panel can suggest a set of controls. Here a keyboard user must be able to identify exactly which parts respond.
 
 ## Visual grammar
 
-Broad coloured elbows and a continuous side rail connect the available tasks.
+Long curves join the upper and lower bands to the left column. A white outline follows keyboard focus across the coloured segments.
 
 ## Interaction
 
-Rail segments are real labelled anchors, not decorative numerical buttons. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+The date and the bottom curve take no focus. Advisory jumps to the transit notice. Reset acts on the whole specimen.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Make each navigation segment lead to a real section. | Fill the rail with decorative numbers that resemble buttons. |
-| Rail segments are real labelled anchors, not decorative numerical buttons. | Override native reading or focus behaviour for a decorative effect. |
-| Keep supplied fixtures and the complete task contract. | Present this software translation as a historical reconstruction or an emulation. |
+| Repeat the destination number beside its heading. | Give a decorative bend a place in the tab order. |
+| Make the outline visible over every rail colour. | Rely on a change of hue alone to show focus. |
+| Distinguish the date from the links around it. | Treat Reset as a link to another section. |
 
 ## Application translations
 
-Pulse connects atmosphere, energy, systems and transit advisory to a continuous labelled rail. Archive connects query, collection and inspection zones. The Daily pairs selection and reading-list controls with a bulletin register. Design System links its twelve working studies from the same rail.
+- **Pulse** — Tab from Systems to Advisory and past Reset to the temperature controls.
+- **The Daily** — The Reading list link goes to the saved story count.
+- **Archive** — Inspection leads to the record panel even before a title is selected.
+- **Design System** — The numbered rail links to all twelve control groups.
 
 The Design System page (`showroom/system-lcars.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-Wide bands compete with content on small screens and must become shorter horizontal routes.
+On a wide screen the date resembles a large button. At phone width the links fit into two rows and the separate date panel disappears.
 
 ## Implementation acceptance
 
@@ -347,7 +350,7 @@ Wide bands compete with content on small screens and must become shorter horizon
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
-- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -365,7 +368,7 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
-- [Ars Technica — Chris Foresman interviews Michael Okuda and the Star Trek production team](https://arstechnica.com/gadgets/2016/09/how-star-trek-artists-imagined-the-ipad-23-years-ago/)
-- [Wikipedia — LCARS (reference context)](https://en.wikipedia.org/wiki/LCARS)
+- [TrekToday — Mike & Denise Okuda Q&A, questions 2 and 4](https://trektoday.com/interviews/okuda_qa.shtml)
+- [Ars Technica — Chris Foresman, How Star Trek artists imagined the iPad… nearly 30 years ago](https://arstechnica.com/gadgets/2016/09/how-star-trek-artists-imagined-the-ipad-23-years-ago/)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

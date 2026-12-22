@@ -5,13 +5,13 @@
 **Specimens:** `showroom/pulse-frutiger-aero.html` · `showroom/daily-frutiger-aero.html` · `showroom/archive-frutiger-aero.html` · `showroom/system-frutiger-aero.html` (all twelve component categories on one page) · `showroom/component-frutiger-aero.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.frutiger-aero`; canonical composition profile `environment` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py frutiger-aero`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py frutiger-aero`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-Glossy surfaces, translucency, nature imagery and optimistic technology motifs.
+Glossy instruments against a landscape of grass, water and sky.
 
-A bright landscape lies behind a household display of glassy controls, water and sky. The scene links the weather outside to the services inside.
+At first glance the big bubble above the lake looks just like the smaller ones floating over the grass. Then you notice the blue arc just inside its rim. It’s a humidity gauge.
 
 ## Design tokens
 
@@ -309,33 +309,36 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-The environment surrounds the reading. Opaque reading surfaces preserve text clarity beneath translucent framing.
+A single figure can sit over scenery. Closely matched bars need an even background for comparison.
 
 ## Visual grammar
 
-A rounded glass rim surrounds a silver-blue masthead, bright landscape and opaque workspace. Blue fluted chart bars turn green at the peak; service lamps repeat the glossy material.
+The blue arc sits inside the humidity gauge. In the plot a single green bar identifies the maximum among the blue bars.
 
 ## Interaction
 
-Opaque reading surfaces preserve text clarity beneath translucent framing. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+The category filter changes the count in The Daily. At phone width the count survives in the strip below the landscape.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Keep readable surfaces opaque inside the glossy frame. | Use transparency over essential text without a contrast fallback. |
-| Opaque reading surfaces preserve text clarity beneath translucent framing. | Override native reading or focus behaviour for a decorative effect. |
-| Keep supplied fixtures and the complete task contract. | Present this software translation as a historical reconstruction or an emulation. |
+| Keep the reading inside the rim. | Let a bright reflection cross a digit. |
+| Give every bar the same background. | Run the horizon through the plot. |
+| Repeat the story count below the picture. | Depend on a bubble that disappears on a phone. |
 
 ## Application translations
 
-Pulse places weather and a humidity orb over the landscape, above an electricity plot and connected services. Archive uses landscape search controls and a collection/inspection workspace. The Daily places the lead story over the scene with a story-count orb and a digest below. Design System groups twelve working studies in glossy control windows.
+- **Pulse** — Compare the humidity bubble with the twelve electricity readings below the landscape.
+- **The Daily** — Filter the edition and compare the number in the bubble with the count below the grass.
+- **Archive** — The landscape shows through the search panel above the catalogue.
+- **Design System** — A translucent index sits above the twelve control examples.
 
 The Design System page (`showroom/system-frutiger-aero.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-Gloss and environmental imagery can overwhelm small readings if every surface demands attention.
+On a narrow screen there is room for the humidity gauge next to a temperature, but a long headline needs the full width.
 
 ## Implementation acceptance
 
@@ -344,7 +347,7 @@ Gloss and environmental imagery can overwhelm small readings if every surface de
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
-- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -363,7 +366,6 @@ Subjective editorial assessments of these software interpretations (0–100), no
 ## Sources
 
 - [Consumer Aesthetics Research Institute — Frutiger Aero](https://cari.institute/aesthetics/frutiger-aero)
-- [Microsoft — Desktop Window Manager, Blur Behind Overview](https://learn.microsoft.com/en-us/windows/win32/dwm/blur-ovw)
-- [Wikipedia — Frutiger Aero (reference context)](https://en.wikipedia.org/wiki/Frutiger_Aero)
+- [Microsoft — Desktop Window Manager, DWM Blur Behind Overview](https://learn.microsoft.com/en-us/windows/win32/dwm/blur-ovw)
 
 Supplied SVG/CSS provenance is recorded in `assets/frutiger-aero/provenance.json`. References supply context; no external fonts or historical screen assets are required.

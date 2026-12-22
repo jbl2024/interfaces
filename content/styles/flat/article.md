@@ -1,32 +1,34 @@
-A contemporary software interpretation. Shape replaces simulated material. Solid colour fields and flat controls establish hierarchy without relief or texture.
+“The domestic machine” appears twice when you open its catalogue record. You can press one copy of the title. The other is ordinary text. How can you tell which is which before you touch the screen?
 
 ## Origins & context {#origins-context-1}
 
-[Nielsen Norman Group](https://www.nngroup.com/articles/flat-ui-less-attention-cause-uncertainty/) compared versions of interfaces with different visual clues to clickability. In its eye-tracking study, weaker clues made it harder for participants to tell where to act. A flat surface can still give a very strong clue through a label, a boundary or a consistent position.
+When [Apple unveiled iOS 7 in 2013](https://www.apple.com/newsroom/2013/06/10Apple-Unveils-iOS-7/), it drew attention to the simpler typography as well as the use of layers, motion and translucency. One sheet sliding over another could still give an impression of depth. A button with no raised edge posed a different problem. How would you spot it before anything moved?
 
-In Archive, try to distinguish the title that opens a record from the details printed beneath it. If the two read as equivalent lines of text until the pointer arrives, the design has removed one distinction too many.
+In a [2017 eye-tracking study](https://www.nngroup.com/articles/flat-ui-less-attention-cause-uncertainty/), researchers at Nielsen Norman Group made two versions of each of nine web pages. They left the content and layout alone and varied the clues to what was clickable. The 71 participants said when they spotted the item they would click. On average, the search took 22% longer on pages with weaker clues.
 
 ## Philosophy {#philosophy-2}
 
-Shape replaces simulated material. Visible borders and text must still distinguish controls from labels.
+In a printed catalogue, bold type helps you find the title among the names and dates. On screen, that still leaves a second job for the designer. A reader needs to know which lines will respond to a tap.
 
 ## Visual grammar {#visual-grammar-3}
 
-Solid colour fields and flat controls establish hierarchy without relief or texture.
+Find “The domestic machine” in [Archive](../showroom/archive-flat.html). There’s a line beneath the words and a thin teal rectangle around them. The author, year and subject sit outside the rectangle. Both clues are there before a finger touches the screen.
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Visible borders and text must still distinguish controls from labels.
+Move a pointer over the title. The underline and border stay put. Tab to it instead and a second outline appears in rust red.
+
+Press Enter. The title appears again on a pale blue background, this time without a border or underline. Tab once more. The red outline moves to Save, and the record stays open.
 
 ## Digital translation {#digital-translation-5}
 
-[Pulse](../showroom/pulse-flat.html) gives weather more area than the energy and status modules. [Archive](../showroom/archive-flat.html) divides its collection field from inspection. [The Daily](../showroom/daily-flat.html) gives the lead story a larger module than secondary stories.
+[The Daily](../showroom/daily-flat.html) gives the Save story button a teal border. To open the article you press the plain headline above it.
 
-In the [Design System](../showroom/system-flat.html), compare the active and unavailable buttons. Can you distinguish them without a raised edge?
+In [Pulse](../showroom/pulse-flat.html) the two temperature buttons exchange colours when you switch units. White marks the current choice. In the [Design System](../showroom/system-flat.html) both Continue and Unavailable have white backgrounds. The second button looks faded and the keyboard skips it.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
-Flat surfaces need deliberate hierarchy to avoid making labels and controls look alike.
+If you learnt the controls in Archive, you might hesitate over The Daily. The one action you can pick out immediately is Save. You may still be looking for a way to read the story.
 
 ## Do & do not {#practice-guidance}
 
@@ -39,8 +41,7 @@ Flat surfaces need deliberate hierarchy to avoid making labels and controls look
 
 ## References & further reading {#references-amp-further-reading-10}
 
-- [Apple — 2013 · iOS 7 redesign](https://www.apple.com/newsroom/2013/06/10Apple-Unveils-iOS-7/)
-- [Nielsen Norman Group — Flat UI Elements Attract Less Attention and Cause Uncertainty](https://www.nngroup.com/articles/flat-ui-less-attention-cause-uncertainty/)
-- [Wikipedia — Flat design (reference context)](https://en.wikipedia.org/wiki/Flat_design)
+- [Apple — Apple Unveils iOS 7, 10 June 2013](https://www.apple.com/newsroom/2013/06/10Apple-Unveils-iOS-7/)
+- [Kate Moran, Nielsen Norman Group — Flat UI Elements Attract Less Attention and Cause Uncertainty, 2017](https://www.nngroup.com/articles/flat-ui-less-attention-cause-uncertainty/)
 
-<p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>
+<p class="note">Nielsen Norman Group tested desktop websites. The four Interfaces specimens are our own examples.</p>

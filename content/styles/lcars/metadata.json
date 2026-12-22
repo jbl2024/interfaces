@@ -1,13 +1,13 @@
 {
   "id": "lcars",
-  "cardDescription": "Continuous coloured rails and labelled technical zones.",
+  "cardDescription": "A coloured rail with long curves and numbered destinations.",
   "name": "LCARS-inspired Interfaces",
   "pageTitle": "LCARS-Inspired UI — Colour Bands and Navigation",
   "family": "Speculative futurism",
   "kind": "Speculative interpretation",
   "era": "1987 · The Next Generation display panels",
   "date": 1987,
-  "tag": "Continuous coloured navigation structures, labelled functional zones and technical readouts",
+  "tag": "Michael Okuda’s television panels adapted for keyboard navigation",
   "colors": [
     "#10151f",
     "#f6e5c7",
@@ -35,19 +35,25 @@
   },
   "guidance": [
     [
-      "Make each navigation segment lead to a real section.",
-      "Fill the rail with decorative numbers that resemble buttons."
+      "Repeat the destination number beside its heading.",
+      "Give a decorative bend a place in the tab order."
     ],
     [
-      "Rail segments are real labelled anchors, not decorative numerical buttons.",
-      "Override native reading or focus behaviour for a decorative effect."
+      "Make the outline visible over every rail colour.",
+      "Rely on a change of hue alone to show focus."
     ],
     [
-      "Distinguish documented history from this site’s contemporary interpretation.",
-      "Present this software translation as a historical reconstruction or an emulation."
+      "Distinguish the date from the links around it.",
+      "Treat Reset as a link to another section."
     ]
   ],
   "published": "2026-12-08",
-  "revision": "2026-12-14",
-  "aliases": "Star Trek LCARS spacecraft panels"
+  "revision": "2026-12-22",
+  "aliases": "Star Trek LCARS spacecraft panels",
+  "searchDescriptions": {
+    "pulse": "Tab from Systems to Advisory and past Reset to the temperature controls.",
+    "daily": "The Reading list link goes to the saved story count.",
+    "archive": "Inspection leads to the record panel even before a title is selected.",
+    "system": "The numbered rail links to all twelve control groups."
+  }
 }

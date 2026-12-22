@@ -5,13 +5,13 @@
 **Specimens:** `showroom/pulse-flat.html` · `showroom/daily-flat.html` · `showroom/archive-flat.html` · `showroom/system-flat.html` (all twelve component categories on one page) · `showroom/component-flat.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.flat`; canonical composition profile `modules` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py flat`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py flat`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-Solid colours, simplified shapes and minimal representation of physical depth.
+How an underline and a border identify a control on a flat surface.
 
-A contemporary software interpretation. Shape replaces simulated material. Solid colour fields and flat controls establish hierarchy without relief or texture.
+“The domestic machine” appears twice when you open its catalogue record. You can press one copy of the title. The other is ordinary text. How can you tell which is which before you touch the screen?
 
 ## Design tokens
 
@@ -297,33 +297,36 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-Shape replaces simulated material. Visible borders and text must still distinguish controls from labels.
+Check the first view of a control before testing its hover and focus states.
 
 ## Visual grammar
 
-Solid colour fields and flat controls establish hierarchy without relief or texture.
+The catalogue uses a teal border around the title, a separate underline and a rust-red keyboard outline. The author and year sit outside the border.
 
 ## Interaction
 
-Visible borders and text must still distinguish controls from labels. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+After opening a record with Enter, tab to Save. Focus moves and the description remains open.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Use shape and contrast to distinguish controls from readings. | Remove every boundary and expect users to infer interactivity. |
-| Visible borders and text must still distinguish controls from labels. | Override native reading or focus behaviour for a decorative effect. |
-| Keep supplied fixtures and the complete task contract. | Present this software translation as a historical reconstruction or an emulation. |
+| Make the title recognisable as a button before a tap. | Wait for the pointer to arrive before adding a clue. |
+| Distinguish keyboard focus from the selected record. | Use the focus ring as the only evidence that a record is open. |
+| Compare the headline with its Save button. | Make saving a story easier to discover than opening it. |
 
 ## Application translations
 
-Pulse gives weather more area than the energy and status modules. Archive divides its collection field from inspection. The Daily gives the lead story a larger module than secondary stories.
+- **Pulse** — The selected temperature unit has a white background on the teal panel.
+- **The Daily** — Each story has a framed Save button and a plain bold headline.
+- **Archive** — An underlined title opens a record with the same title in plain type.
+- **Design System** — Compare the opacity and keyboard behaviour of Continue and Unavailable.
 
 The Design System page (`showroom/system-flat.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-Flat surfaces need deliberate hierarchy to avoid making labels and controls look alike.
+The headlines in The Daily lack the underline and border that identify catalogue buttons.
 
 ## Implementation acceptance
 
@@ -332,7 +335,7 @@ Flat surfaces need deliberate hierarchy to avoid making labels and controls look
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
-- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -350,7 +353,7 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
-- [Nielsen Norman Group — Flat UI Elements Attract Less Attention and Cause Uncertainty](https://www.nngroup.com/articles/flat-ui-less-attention-cause-uncertainty/)
-- [Wikipedia — Flat design (reference context)](https://en.wikipedia.org/wiki/Flat_design)
+- [Apple — Apple Unveils iOS 7, 10 June 2013](https://www.apple.com/newsroom/2013/06/10Apple-Unveils-iOS-7/)
+- [Kate Moran, Nielsen Norman Group — Flat UI Elements Attract Less Attention and Cause Uncertainty, 2017](https://www.nngroup.com/articles/flat-ui-less-attention-cause-uncertainty/)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

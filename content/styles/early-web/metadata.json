@@ -1,13 +1,13 @@
 {
   "id": "early-web",
-  "cardDescription": "Linked documents and plain browser-native controls.",
+  "cardDescription": "Blue underlined links, numbered headings and a serif text face.",
   "name": "Early Web / Hypertext",
   "pageTitle": "Early Web Design — Hypertext, Links and Native Controls",
   "family": "Digital archaeology",
   "kind": "Interface paradigm",
   "era": "1990 · first web browser at CERN",
   "date": 1990,
-  "tag": "Linked documents, visible hyperlinks, native controls and document-first navigation",
+  "tag": "A table of contents made from links to headings in the same document",
   "colors": [
     "#ffffff",
     "#111111",
@@ -35,19 +35,25 @@
   },
   "guidance": [
     [
-      "Use genuine links and fragment destinations for navigation.",
-      "Style ordinary words as links when they do nothing."
+      "Give each section a stable address.",
+      "Use its distance from the top of the page as a landmark."
     ],
     [
-      "Use real fragment navigation rather than decorative menus.",
-      "Override native reading or focus behaviour for a decorative effect."
+      "Repeat the link wording at the destination.",
+      "Give unrelated sections the same heading."
     ],
     [
-      "Distinguish documented history from this site’s contemporary interpretation.",
-      "Present this software translation as a historical reconstruction or an emulation."
+      "Check a copied address in a fresh tab.",
+      "Assume that a link to Record identifies a particular book."
     ]
   ],
   "published": "2026-12-08",
-  "revision": "2026-12-14",
-  "aliases": "CERN hypertext HTML browser info.cern.ch"
+  "revision": "2026-12-22",
+  "aliases": "CERN hypertext HTML browser info.cern.ch",
+  "searchDescriptions": {
+    "pulse": "Follow Weather and Energy, choose Week and use the browser’s Back button.",
+    "daily": "The contents link leads to a summary. The headline opens the article.",
+    "archive": "Query, Collection and Record each have an address shared by all six books.",
+    "system": "Open the first disclosure and follow the link to Search after the section moves."
+  }
 }

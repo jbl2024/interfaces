@@ -904,3 +904,13 @@ Read the relevant passages in all eleven external sources in fresh Chrome sessio
 Olivetti’s report changed from a daily total of 3.24 kWh to a week sample of 5.18 kWh. New Wave’s edition title occupied two lines at 1440px and one at 390px. Clinical Futurism rounded the sixth week sample from 0.756 to 0.76 kWh. In Cyberpunk, hiding the notice left the delay status visible and showing it again restored the minutes.
 
 Known limitation in Architectural Brutalism at 390px. Opening “A language of grids” in Archive scrolled the record into view while keyboard focus stayed on the title above the viewport. At 1440px both remained visible. This editorial revision leaves that behaviour unchanged.
+
+### Early Web, Flat Design, Frutiger Aero, HyperCard and LCARS — 22 December 2026
+
+Read all ten cited sources in fresh Chrome sessions without signing in. The W3C archive and the Library of Congress replace a CERN reconstruction with a certificate error and a Science Museum page that returned HTTP 403. Checked the five articles without JavaScript at 390 and 1440px, including 50 contents anchors and 45 local links. Reviewed screenshots of the twenty specimens at both widths and tested keyboard navigation, actions and resets. The ten linked comparisons synchronised at 1440px.
+
+In Early Web, Back returned from Energy to Weather and left Week selected. Opening the Record link in a fresh tab showed the prompt to select a title. In Flat Design the border and underline were present before a tap in Chrome touch emulation. Tabbing to Save left the selected record open.
+
+At 390px the ninth and tenth bars in Frutiger Aero’s week sample differed by about one CSS pixel. The edition count remained below the picture when the bubble disappeared. In HyperCard the Technology filter moved B from card 5 of 6 to 1 of 2. Next card showed E and then B again. In LCARS the keyboard moved from Systems to Advisory, skipping the date, and from Reset to Celsius, skipping the lower bend.
+
+All 88 unit tests and the five-style inline smoke run passed.

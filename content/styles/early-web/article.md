@@ -2,31 +2,33 @@ A list of links doubles as a map of the document. Following one takes the reader
 
 ## Origins & context {#origins-context-1}
 
-The first website explained the World Wide Web itself. [CERN](https://home.cern/science/computing/the-birth-of-the-web/) records that Tim Berners-Lee hosted it on his NeXT computer. The subject and the means of publication coincided. Following a reference was one way to discover what a web of documents could do.
+The first website explained the World Wide Web itself. [CERN](https://home.cern/science/computing/the-birth-of-the-web/) records that Tim Berners-Lee hosted it on his NeXT computer. He wrote the first browser in 1990.
 
-Try using only the contents links in Pulse. A heading serves first as a promise in the list and then as a landmark in the document. Archive extends the same idea to a contemporary task, moving between the query, the collection and a selected record.
+In the [November 1992 copy of the project page](https://www.w3.org/History/19921103-hypertext/hypertext/WWW/TheProject.html), look for the link “Help”. The line below adds “on the browser you are using”. Read straight through and you have a short description of the destination. Only the first word is a link.
 
 ## Philosophy {#philosophy-2}
 
-Follow the document links. Use real fragment navigation rather than decorative menus.
+Suppose you want to send someone straight to the electricity chart. “Scroll down past the weather report” will do until someone moves the chart. Giving the section a name lets you send a link that still works after the move.
 
 ## Visual grammar {#visual-grammar-3}
 
-Underlined blue links, serif text and a linked contents list replace application chrome.
+In [Pulse](../showroom/pulse-early-web.html) a box below the title contains three blue, underlined words. Follow “Weather”, then “Energy”. The second link takes you to the heading “02 / Energy”. The address in the browser now ends in #energy.
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Use real fragment navigation rather than decorative menus.
+Choose Week. The total changes from 3.24 to 5.18 kWh. The address still ends in #energy.
+
+Press Back in the browser and you return to Weather. Scroll down to the chart. Week is still selected. Only the moves between headings went into the browser’s history.
 
 ## Digital translation {#digital-translation-5}
 
-[Pulse](../showroom/pulse-early-web.html) uses a linked contents list and ordinary document sections. [Archive](../showroom/archive-early-web.html) links query, collection and record without extra chrome. [The Daily](../showroom/daily-early-web.html) links story headings from a contents margin.
+In [The Daily](../showroom/daily-early-web.html) the title “The quiet return of the printed journal” appears twice. The link in the contents takes you to the summary. Select the same words there to read the whole article.
 
-In the [Design System](../showroom/system-early-web.html), open the disclosure and watch the next heading move down the document.
+The [Design System](../showroom/system-early-web.html) has a link to Search just below the one to Disclosure. Open “Design principles” in Disclosure and the extra paragraph pushes Search further down the page. The link still finds it.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
-A long document still needs visible headings and a route back from detail.
+Try sending someone the address of a book in [Archive](../showroom/archive-early-web.html). Choose “The domestic machine” and follow “03 Record”. Open the resulting address in a fresh tab. The heading is right, but the only text beneath it is “Select a title to inspect its record.” The address identifies the space set aside for a book. All six books share it.
 
 ## Do & do not {#practice-guidance}
 
@@ -39,8 +41,7 @@ A long document still needs visible headings and a route back from detail.
 
 ## References & further reading {#references-amp-further-reading-10}
 
-- [CERN — 1990 · first web browser at CERN](https://home.cern/science/computing/the-birth-of-the-web/where-web-was-born)
 - [CERN — The birth of the Web](https://home.cern/science/computing/the-birth-of-the-web/)
-- [Wikipedia — Hypertext (reference context)](https://en.wikipedia.org/wiki/Hypertext)
+- [W3C historical archive — The World Wide Web project, November 1992](https://www.w3.org/History/19921103-hypertext/hypertext/WWW/TheProject.html)
 
-<p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>
+<p class="note">The four Northbank documents are original examples by Interfaces.</p>

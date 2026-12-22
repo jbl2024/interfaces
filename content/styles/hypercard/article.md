@@ -1,32 +1,36 @@
-A stack can be read in sequence or entered through an index. This HyperCard study lets the reader switch between those two ways of finding a document.
+A stack can be read in sequence or entered through an index. Ask for “The domestic machine” and you know which title to pick. Ask for the next card and the answer depends on how someone has arranged the stack.
 
 ## Origins & context {#origins-context-1}
 
-In 1987 Apple’s Bill Atkinson introduced HyperCard. The [Computer History Museum](https://www.computerhistory.org/timeline/1987/) describes a tool for building applications by assembling stacks and connecting pages through hypertext. The author of a stack could give readers both an order to follow and a way to leave it.
+Apple released Bill Atkinson’s HyperCard in 1987. The [Computer History Museum](https://www.computerhistory.org/timeline/1987/) describes how Macintosh owners could make their own applications by linking cards. A stack had an order, but its author could give readers shortcuts.
 
-Open a title from the Archive index and then move to the next card. The first action depends on recognising a name, the second on knowing where you are in a sequence. The position indicator becomes especially useful when the next title is unfamiliar. Authoring a stack lies outside this specimen.
+One suggestion in an [early user guide quoted by the Library of Congress](https://blogs.loc.gov/thesignal/2021/07/all-hyped-up-for-hypercard-further-adventures-with-an-apple-legacy-format/) was a library catalogue. You go in looking for one book and come across another filed beside it.
 
 ## Philosophy {#philosophy-2}
 
-Browse a stack of related cards. Use linked headings and explicit return actions instead of hidden hotspots.
+Where would you write a card’s number? If you put it beside the title, a reader might mistake it for a permanent catalogue reference. Here the number sits on the frame around the whole stack.
 
 ## Visual grammar {#visual-grammar-3}
 
-A monochrome stack gives contents and the selected record separate card surfaces.
+Open [Archive](../showroom/archive-hypercard.html) and choose “The domestic machine” in the index. White letters on black mark the title you picked. The letter B appears there and again above the description. Above the index, the counter reads “Card 5 of 6”.
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Use linked headings and explicit return actions instead of hidden hotspots.
+Set Category to Technology. You’re still reading record B, but it’s now “Card 1 of 2”. Press Next card and you get E, “The screen as instrument”. The counter reads “Card 2 of 2”. Press it once more and you’re back at B.
+
+The letter belongs to the book. The number tells you where you are in the current selection.
 
 ## Digital translation {#digital-translation-5}
 
-[Pulse](../showroom/pulse-hypercard.html) is a stack of labelled information cards. [Archive](../showroom/archive-hypercard.html) places the selected record next to its index and offers previous/next card commands within filtered results. [The Daily](../showroom/daily-hypercard.html) becomes a stack of readable story cards.
+In [The Daily](../showroom/daily-hypercard.html), save just the second story, “The quiet return of the printed journal”. Choose Show saved. It becomes the first and only card. Both arrows now lead to the story you’re already reading.
 
-Open the [Design System](../showroom/system-hypercard.html) dialog. Close it and check which control receives focus back on the underlying page.
+[Pulse](../showroom/pulse-hypercard.html) has a fixed order. From Weather, two presses of Next card take you through Systems to Energy. The index gets you there in one.
+
+The [Design System](../showroom/system-hypercard.html) lays out all twelve examples at once. Follow “08 Modal dialog” from the index. On a wide screen you can still see Notification to its left and Progress to its right.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
-Card boundaries should not split a continuous text merely to imitate a physical stack.
+How many years separate the two technology books? The index leaves out the dates. You have to remember 1974 as you turn the card to find 1996.
 
 ## Do & do not {#practice-guidance}
 
@@ -39,8 +43,7 @@ Card boundaries should not split a continuous text merely to imitate a physical 
 
 ## References & further reading {#references-amp-further-reading-10}
 
-- [Science Museum Group — 1987 · Apple HyperCard](https://collection.sciencemuseumgroup.org.uk/objects/co8399490/apple-hypercard-software-1987)
-- [Computer History Museum — 1987 timeline, Apple HyperCard](https://www.computerhistory.org/timeline/1987/)
-- [Wikipedia — HyperCard (reference context)](https://en.wikipedia.org/wiki/HyperCard)
+- [Library of Congress — All Hyped Up for HyperCard, Further Adventures with an Apple Legacy Format](https://blogs.loc.gov/thesignal/2021/07/all-hyped-up-for-hypercard-further-adventures-with-an-apple-legacy-format/)
+- [Computer History Museum — 1987, William Atkinson designs HyperCard](https://www.computerhistory.org/timeline/1987/)
 
-<p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>
+<p class="note">The specimens let you read the stacks. HyperCard also let you author them.</p>

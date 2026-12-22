@@ -1,13 +1,13 @@
 {
   "id": "flat",
-  "cardDescription": "Solid colours and simplified graphic shapes.",
+  "cardDescription": "Teal borders, solid backgrounds and underlined catalogue titles.",
   "name": "Flat Design",
   "pageTitle": "Flat Design — Colour, Icons and Controls in User Interfaces",
   "family": "Digital-native",
   "kind": "Contemporary aesthetic",
   "era": "2013 · iOS 7 redesign",
   "date": 2013,
-  "tag": "Solid colours, simplified shapes and minimal representation of physical depth",
+  "tag": "How an underline and a border identify a control on a flat surface",
   "colors": [
     "#ecf1ed",
     "#203d46",
@@ -35,24 +35,25 @@
   },
   "guidance": [
     [
-      "Use shape and contrast to distinguish controls from readings.",
-      "Remove every boundary and expect users to infer interactivity."
+      "Make the title recognisable as a button before a tap.",
+      "Wait for the pointer to arrive before adding a clue."
     ],
     [
-      "Visible borders and text must still distinguish controls from labels.",
-      "Override native reading or focus behaviour for a decorative effect."
+      "Distinguish keyboard focus from the selected record.",
+      "Use the focus ring as the only evidence that a record is open."
     ],
     [
-      "Distinguish documented history from this site’s contemporary interpretation.",
-      "Present this software translation as a historical reconstruction or an emulation."
+      "Compare the headline with its Save button.",
+      "Make saving a story easier to discover than opening it."
     ]
   ],
   "published": "2026-12-08",
-  "revision": "2026-12-14",
+  "revision": "2026-12-22",
   "aliases": "flat design silhouette solid fills no depth",
   "searchDescriptions": {
-    "pulse": "Pulse pairs a circular weather reading with a dark energy panel and a geometric service register. Archive separates query controls and blue inspection from a dark record register. The Daily pairs an edition disc with a lead reading panel and ruled digest. Design System uses a numbered index and working control studies.",
-    "daily": "Pulse pairs a circular weather reading with a dark energy panel and a geometric service register. Archive separates query controls and blue inspection from a dark record register. The Daily pairs an edition disc with a lead reading panel and ruled digest. Design System uses a numbered index and working control studies.",
-    "archive": "Pulse pairs a circular weather reading with a dark energy panel and a geometric service register. Archive separates query controls and blue inspection from a dark record register. The Daily pairs an edition disc with a lead reading panel and ruled digest. Design System uses a numbered index and working control studies."
+    "pulse": "The selected temperature unit has a white background on the teal panel.",
+    "daily": "Each story has a framed Save button and a plain bold headline.",
+    "archive": "An underlined title opens a record with the same title in plain type.",
+    "system": "Compare the opacity and keyboard behaviour of Continue and Unavailable."
   }
 }

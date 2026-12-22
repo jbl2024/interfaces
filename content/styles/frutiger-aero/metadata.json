@@ -1,13 +1,13 @@
 {
   "id": "frutiger-aero",
-  "cardDescription": "Glossy controls over a bright sky-and-grass landscape.",
+  "cardDescription": "A humidity gauge suspended above a lake.",
   "name": "Frutiger Aero",
   "pageTitle": "Frutiger Aero UI — Glossy Surfaces and Nature Imagery",
   "family": "Digital archaeology",
   "kind": "Interface paradigm",
   "era": "2005–2013 · approximate period of popularity",
   "date": 2005,
-  "tag": "Glossy surfaces, translucency, nature imagery and optimistic technology motifs",
+  "tag": "Glossy instruments against a landscape of grass, water and sky",
   "colors": [
     "#67c7ec",
     "#163e55",
@@ -36,24 +36,25 @@
   },
   "guidance": [
     [
-      "Keep readable surfaces opaque inside the glossy frame.",
-      "Use transparency over essential text without a contrast fallback."
+      "Keep the reading inside the rim.",
+      "Let a bright reflection cross a digit."
     ],
     [
-      "Opaque reading surfaces preserve text clarity beneath translucent framing.",
-      "Override native reading or focus behaviour for a decorative effect."
+      "Give every bar the same background.",
+      "Run the horizon through the plot."
     ],
     [
-      "Distinguish documented history from this site’s contemporary interpretation.",
-      "Present this software translation as a historical reconstruction or an emulation."
+      "Repeat the story count below the picture.",
+      "Depend on a bubble that disappears on a phone."
     ]
   ],
   "published": "2026-12-08",
-  "revision": "2026-12-14",
+  "revision": "2026-12-22",
   "aliases": "Aero glossy nature wallpaper translucent bubbles",
   "searchDescriptions": {
-    "pulse": "Pulse gives weather the largest environmental field and groups secondary observations beside it. Archive exposes records and inspection together. The Daily retains a clear reading field within the environmental frame.",
-    "daily": "Pulse gives weather the largest environmental field and groups secondary observations beside it. Archive exposes records and inspection together. The Daily retains a clear reading field within the environmental frame.",
-    "archive": "Pulse gives weather the largest environmental field and groups secondary observations beside it. Archive exposes records and inspection together. The Daily retains a clear reading field within the environmental frame."
+    "pulse": "Compare the humidity bubble with the twelve electricity readings below the landscape.",
+    "daily": "Filter the edition and compare the number in the bubble with the count below the grass.",
+    "archive": "The landscape shows through the search panel above the catalogue.",
+    "system": "A translucent index sits above the twelve control examples."
   }
 }

@@ -5,11 +5,11 @@
 **Specimens:** `showroom/pulse-early-web.html` · `showroom/daily-early-web.html` · `showroom/archive-early-web.html` · `showroom/system-early-web.html` (all twelve component categories on one page) · `showroom/component-early-web.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.early-web`; canonical composition profile `hypertext` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py early-web`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py early-web`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-Linked documents, visible hyperlinks, native controls and document-first navigation.
+A table of contents made from links to headings in the same document.
 
 A list of links doubles as a map of the document. Following one takes the reader from a short description to the section it names.
 
@@ -297,33 +297,36 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-Follow the document links. Use real fragment navigation rather than decorative menus.
+A contents entry should tell the reader where the link leads and still make sense at the destination.
 
 ## Visual grammar
 
-Underlined blue links, serif text and a linked contents list replace application chrome.
+The contents box repeats the numbers and names of the main sections. Underlining identifies the links even without colour.
 
 ## Interaction
 
-Use real fragment navigation rather than decorative menus. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+In Pulse the links change the address. Switching to Week changes the readings while leaving the address alone.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Use genuine links and fragment destinations for navigation. | Style ordinary words as links when they do nothing. |
-| Use real fragment navigation rather than decorative menus. | Override native reading or focus behaviour for a decorative effect. |
-| Keep supplied fixtures and the complete task contract. | Present this software translation as a historical reconstruction or an emulation. |
+| Give each section a stable address. | Use its distance from the top of the page as a landmark. |
+| Repeat the link wording at the destination. | Give unrelated sections the same heading. |
+| Check a copied address in a fresh tab. | Assume that a link to Record identifies a particular book. |
 
 ## Application translations
 
-Pulse uses a linked contents list and ordinary document sections. Archive links query, collection and record without extra chrome. The Daily links story headings from a contents margin.
+- **Pulse** — Follow Weather and Energy, choose Week and use the browser’s Back button.
+- **The Daily** — The contents link leads to a summary. The headline opens the article.
+- **Archive** — Query, Collection and Record each have an address shared by all six books.
+- **Design System** — Open the first disclosure and follow the link to Search after the section moves.
 
 The Design System page (`showroom/system-early-web.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-A long document still needs visible headings and a route back from detail.
+The record inspector has a single address. Opening that address in another tab loses the selection.
 
 ## Implementation acceptance
 
@@ -332,7 +335,7 @@ A long document still needs visible headings and a route back from detail.
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
-- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -351,6 +354,6 @@ Subjective editorial assessments of these software interpretations (0–100), no
 ## Sources
 
 - [CERN — The birth of the Web](https://home.cern/science/computing/the-birth-of-the-web/)
-- [Wikipedia — Hypertext (reference context)](https://en.wikipedia.org/wiki/Hypertext)
+- [W3C historical archive — The World Wide Web project, November 1992](https://www.w3.org/History/19921103-hypertext/hypertext/WWW/TheProject.html)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

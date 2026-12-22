@@ -5,13 +5,13 @@
 **Specimens:** `showroom/pulse-hypercard.html` · `showroom/daily-hypercard.html` · `showroom/archive-hypercard.html` · `showroom/system-hypercard.html` (all twelve component categories on one page) · `showroom/component-hypercard.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.hypercard`; canonical composition profile `cards` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py hypercard`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py hypercard`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-Linked cards, stack-based navigation and document-like interaction.
+An index of named cards and a pair of arrows for reading in sequence.
 
-A stack can be read in sequence or entered through an index. This HyperCard study lets the reader switch between those two ways of finding a document.
+A stack can be read in sequence or entered through an index. Ask for “The domestic machine” and you know which title to pick. Ask for the next card and the answer depends on how someone has arranged the stack.
 
 ## Design tokens
 
@@ -299,33 +299,36 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-Browse a stack of related cards. Use linked headings and explicit return actions instead of hidden hotspots.
+Keep the record letter stable while the position changes with the filter.
 
 ## Visual grammar
 
-A white stack window with a 2px black frame and hard offset shadow sits on a near-white desktop. Inside, the card count and index use the monospaced data face; the visible card is separated from the index by a dotted rule; commands are rounded rectangles with a 2px shadow that collapses when pressed.
+A black fill with reversed lettering marks the current title. A rule separates the index from the card and the arrows sit at opposite ends of the lower edge.
 
 ## Interaction
 
-Use linked headings and explicit return actions instead of hidden hotspots. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Next card wraps from the final match to the first. With one match both arrows show the same card.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Keep the card index and return actions discoverable. | Hide navigation in unlabelled regions of a card. |
-| Use linked headings and explicit return actions instead of hidden hotspots. | Override native reading or focus behaviour for a decorative effect. |
-| Keep supplied fixtures and the complete task contract. | Present this software translation as a historical reconstruction or an emulation. |
+| Put the position counter above the index. | Use a changing position as the catalogue identifier. |
+| Count only the records that match the filter. | Include hidden records in the Next card sequence. |
+| Mark the current title in the index. | Make the reader remember the last arrow pressed. |
 
 ## Application translations
 
-Pulse is a three-card stack (Weather, Systems, Energy). Archive is a stack of record cards driven by search, category and sort. The Daily is an edition stack of four full story cards with save actions.
+- **Pulse** — The index jumps from Weather to Energy in one step. Next card goes via Systems.
+- **The Daily** — Save a single story to see a stack of one.
+- **Archive** — The Technology filter moves record B from fifth place to first.
+- **Design System** — Twelve examples share a page with an index of links.
 
 The Design System page (`showroom/system-hypercard.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-Card boundaries should not split a continuous text merely to imitate a physical stack.
+Publication years appear only on the cards. Comparing two dates requires a turn of the stack.
 
 ## Implementation acceptance
 
@@ -334,7 +337,7 @@ Card boundaries should not split a continuous text merely to imitate a physical 
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
-- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -352,7 +355,7 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
-- [Computer History Museum — 1987 timeline, Apple HyperCard](https://www.computerhistory.org/timeline/1987/)
-- [Wikipedia — HyperCard (reference context)](https://en.wikipedia.org/wiki/HyperCard)
+- [Library of Congress — All Hyped Up for HyperCard, Further Adventures with an Apple Legacy Format](https://blogs.loc.gov/thesignal/2021/07/all-hyped-up-for-hypercard-further-adventures-with-an-apple-legacy-format/)
+- [Computer History Museum — 1987, William Atkinson designs HyperCard](https://www.computerhistory.org/timeline/1987/)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.
