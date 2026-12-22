@@ -5,13 +5,13 @@
 **Specimens:** `showroom/pulse-editorial.html` · `showroom/daily-editorial.html` · `showroom/archive-editorial.html` · `showroom/system-editorial.html` (all twelve component categories on one page) · `showroom/component-editorial.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.editorial`; canonical composition profile `base specimen layout` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py editorial`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py editorial`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-Columns, serif headlines, fine rules and a clear hierarchy of stories.
+The railway gets the headline and the weather keeps its column.
 
-A way of arranging information through the language of publishing: mastheads, headlines, columns, captions, rules and a clear editorial hierarchy. Its digital interpretation balances browsing, scanning and deep reading.
+In February 1952 the first hint in the Manchester Guardian that George VI had died was a notice postponing a press ball. It appeared on page two. The account of the King’s death began on page four.
 
 ## Design tokens
 
@@ -317,33 +317,36 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-The page is an edited argument about what matters. A lead story deserves greater prominence than a routine update. Typography, grouping and placement create relationships that let readers choose their own path.
+A headline tells readers what matters in this edition. A regular column lets them return to the same subject tomorrow.
 
 ## Visual grammar
 
-Combine expressive serif headlines with compact sans-serif labels, fine rules, off-white paper and asymmetric columns. Keep paragraphs at a readable measure. Use distinct headline, deck, byline and caption treatments.
+Give the lead a wide serif measure. A vertical rule reserves a narrower measure for the forecast or the remaining stories. Set section names in small red capitals.
 
 ## Interaction
 
-Use legible links, section navigation and discreet utility controls. Keep the reading position stable when switching sections. Forms should feel like functional instruments rather than typographic ornaments.
+Retain the service digest when hiding the lead notice. Recompose the front page after a category change and keep the selection desk above it.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Edit the hierarchy before designing the grid. | Use tiny text to mimic a physical newspaper. |
-| Use rules to separate groups instead of boxing every item. | Make every headline the same size. |
-| Allow mobile reading to flow in one clear column. | Confuse a serif font with editorial composition. |
+| Reserve a regular place for the forecast. | Let a long headline push the temperature out of its column. |
+| Keep the delay in the digest when the lead is hidden. | Report normal service because a reader dismissed the notice. |
+| Check the new lead after filtering the edition. | Keep an excluded story in the lead position. |
 
 ## Application translations
 
-Pulse leads with the transport disruption beside weather, followed by an energy data desk and service digest. The Daily presents a lead story beside a secondary news column. Archive pairs an annotated bibliography with catalogue notes. Design System uses a reference edition with a numbered contents index and working studies.
+- **Pulse** — The rail delay leads the household edition and appears again in the service digest.
+- **The Daily** — Choosing Culture moves the printed journal story from the digest to the lead.
+- **Archive** — A ruled bibliography shares the page with catalogue notes for the selected title.
+- **Design System** — A numbered index leads to twelve studies, each marked in red.
 
 The Design System page (`showroom/system-editorial.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-This is an original contemporary interpretation for a fictional collection, not a historical reconstruction or emulator; see the monograph for scope caveats.
+The narrow layout puts the forecast below transport. Hiding the notice still leaves a full-sized headline between the masthead and the weather.
 
 ## Implementation acceptance
 
@@ -352,7 +355,7 @@ This is an original contemporary interpretation for a fictional collection, not 
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
-- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -370,5 +373,7 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
-- [Smashing Magazine — What Newspapers Can Teach Us About Web Design](https://www.smashingmagazine.com/2019/11/newspapers-teach-web-design/)
-- [Wikipedia — News design](https://en.wikipedia.org/wiki/News_design)
+- [Katy Stoddard, The Guardian — Sixty years of headline news, 2012](https://www.theguardian.com/theguardian/from-the-archive-blog/2012/sep/28/guardian-front-page-news-1952)
+- [Manchester Guardian — Re-designing the Guardian, 29 September 1952](https://www.theguardian.com/news/1952/sep/29/mainsection.leadersandreply2)
+- [The Guardian Foundation — Manchester Guardian’s first front page of news 1952, teaching resource, 2016](https://www.theguardian.com/gnmeducationcentre/2016/sep/09/manchester-guardians-first-front-page-of-news)
+- [Frederick O’Brien, Smashing Magazine — What Newspapers Can Teach Us About Web Design, 2019](https://www.smashingmagazine.com/2019/11/newspapers-teach-web-design/)

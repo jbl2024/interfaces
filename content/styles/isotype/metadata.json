@@ -1,13 +1,13 @@
 {
   "id": "isotype",
-  "cardDescription": "Repeated pictograms show quantities through visual units.",
+  "cardDescription": "Rows of pictograms with a key and exact counts.",
   "name": "Infographic Modernism / ISOTYPE",
   "pageTitle": "ISOTYPE and Infographic Modernism — Pictograms in UI Design",
   "family": "Publishing",
   "kind": "Design tradition",
   "era": "1925 · Marie Reidemeister joins the Vienna museum",
   "date": 1925,
-  "tag": "Pictograms, repeated visual units and systematic presentation of quantities",
+  "tag": "A row of plugs measures household electricity",
   "colors": [
     "#f3ecd9",
     "#282b26",
@@ -38,22 +38,25 @@
   },
   "guidance": [
     [
-      "Use equal visual units for equal quantities.",
-      "Change symbol size or meaning between comparable readings."
+      "Print the unit beside the chart it explains.",
+      "Compare row lengths across charts with different keys."
     ],
     [
-      "Equal shapes represent equal values; never substitute pictograms for exact readings.",
-      "Override native reading or focus behaviour for a decorative effect."
+      "Repeat a fixed-size plug for each full unit.",
+      "Enlarge the plug to show a higher reading."
     ],
     [
-      "Distinguish documented history from this site’s contemporary interpretation.",
-      "Present this software translation as a historical reconstruction or an emulation."
+      "Give each row an exact figure.",
+      "Ask the reader to estimate a decimal from part of a plug."
     ]
   ],
   "published": "2026-12-08",
-  "revision": "2026-12-14",
+  "revision": "2026-12-22",
   "aliases": "Otto Neurath ISOTYPE Vienna Method pictograms statistics",
   "searchDescriptions": {
-    "system": "Pulse is a pictorial statistics plate: equal-sized plugs encode grouped canonical energy readings, drops show humidity and clocks show the travel delay. Archive and The Daily pair filtered records and stories with exact category tallies. The Design System uses a numbered control register and a pictorial completion scale with an explicit unit."
+    "pulse": "Plugs measure electricity, drops measure humidity and three clocks mark a fifteen-minute delay.",
+    "daily": "A document stands for one visible story. The tally follows the category filter.",
+    "archive": "Count the document symbols against the visible catalogue titles in each subject.",
+    "system": "Move the completion slider and watch each block fill over ten percentage points."
   }
 }

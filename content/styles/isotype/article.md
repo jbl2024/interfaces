@@ -1,34 +1,32 @@
-A contemporary software interpretation. Repeated units make comparison possible. Numbered rows and unit-labelled blocks replace decorative data pictures.
+How many meals did Vienna serve its schoolchildren in 1927? You can count every figure in [this exhibition chart](https://isotyperevisited.org/Isotype_representing_social_facts_pictorially.pdf#page=2) and still be none the wiser. Each small figure stands for 2,000 children who received school meals. A child who came back every day still counts once.
 
 ## Origins & context {#origins-context-1}
 
-In Vienna in the 1920s a team working with Otto Neurath developed ways to explain social statistics through pictures. The University of Reading preserves evidence of two distinct kinds of work behind those charts. [Gerd Arntz](https://collections.reading.ac.uk/art-collections/collections/arntz-gerd/) brought the economy of a printmaker to the symbols. [Marie Neurath](https://collections.reading.ac.uk/special-collections/collections/marie-neurath-collection/) worked as a transformer, deciding how to organise information so a reader could make a comparison. The method became known as Isotype, the International System of Typographic Picture Education.
-
-Choosing what one picture stands for is an editorial decision. Give a plug too large a value and two different intervals appear identical. Make its value very small and the reader has to count dozens of marks. Enlarging the plug introduces another question. Is the quantity supposed to follow its height or its area?
-
-Pulse keeps its plugs the same size and prints the readings alongside them. That lets the reader use the pictures to find a difference and the numbers to check its size. The plugs are our own drawings. The archives linked below document the people and working methods behind the comparison.
+Two years earlier [Marie Reidemeister](https://archive.reading.ac.uk/news-events/2019/July/pr803382.html), later Marie Neurath, had joined Otto Neurath’s Museum of Society and Economy in Vienna. Her job acquired the unusual title of [transformer](https://collections.reading.ac.uk/special-collections/collections/marie-neurath-collection/). She worked through the raw figures and sketched how a chart might look before handing it to the artists. The printmaker [Gerd Arntz](https://collections.reading.ac.uk/art-collections/collections/arntz-gerd/) designed many of the pictograms for the method that came to be called Isotype, the International System of Typographic Picture Education.
 
 ## Philosophy {#philosophy-2}
 
-Repeated units make comparison possible. Equal shapes represent equal values; never substitute pictograms for exact readings.
-
-The current specimens adapt a printed-plate study, using original geometric pictograms, warm paper, fine rules and local system fonts. Symbols stay equal in size; legends state their units and numeric values remain available.
+Look again at [the three queues in Vienna](https://isotyperevisited.org/Isotype_representing_social_facts_pictorially.pdf#page=2). Each starts at a serving table. As more children receive meals, the queue gets longer. Imagine trying to make the same point by drawing a taller child. You might reasonably conclude that the school dinners had done the children good.
 
 ## Visual grammar {#visual-grammar-3}
 
-Numbered rows and unit-labelled blocks replace decorative data pictures.
+In [Pulse](../showroom/pulse-isotype.html) the first six hours of the day take up three green plugs. The key gives each plug a value of 0.1 kWh. Between six in the evening and midnight the household uses 1.05 kWh. At the end of the red row you get half a plug.
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Equal shapes represent equal values; never substitute pictograms for exact readings.
+Choose **Week** and watch the first row shrink. Now read the figure at the right. It has gone up from 0.30 to 0.484 kWh.
+
+The first row now covers three intervals in a sample. The key below it has changed too. At 0.2 kWh to the plug, 0.484 kWh takes a little under two and a half plugs.
 
 ## Digital translation {#digital-translation-5}
 
-[Pulse](../showroom/pulse-isotype.html) is a pictorial statistics plate: equal-sized plugs encode grouped canonical energy readings, drops show humidity and clocks show the travel delay. [Archive](../showroom/archive-isotype.html) and [The Daily](../showroom/daily-isotype.html) pair filtered records and stories with exact category tallies. The [Design System](../showroom/system-isotype.html) uses a numbered control register and a pictorial completion scale with an explicit unit.
+Set the category to **Technology** in [Archive](../showroom/archive-isotype.html) and [The Daily](../showroom/daily-isotype.html). Two little documents in the catalogue, one in the paper. Here you can check the tally simply by counting titles.
+
+In **09 Progress** in the [Design System](../showroom/system-isotype.html), four whole blocks and half a fifth give 45 per cent. Move the slider one point to the right. Can you see the difference without looking at the percentage?
 
 ## Strengths & limitations {#strengths-limitations-6}
 
-A pictorial system is misleading when the reader cannot recover the exact value and unit.
+Half a rectangle is easy to draw. Cut a plug a quarter of the way across and you may miss most of the ink. For the difference between two close readings, use the figures in the margin. **View 12 original readings** lets you check the arithmetic.
 
 ## Do & do not {#practice-guidance}
 
@@ -42,8 +40,8 @@ A pictorial system is misleading when the reader cannot recover the exact value 
 ## References & further reading {#references-amp-further-reading-10}
 
 - [University of Reading — 1925 · Marie Reidemeister joins the Vienna museum](https://archive.reading.ac.uk/news-events/2019/July/pr803382.html)
+- [Christopher Burke — Isotype, representing social facts pictorially, 2009, fig. 3 (PDF)](https://isotyperevisited.org/Isotype_representing_social_facts_pictorially.pdf)
 - [University of Reading — Marie Neurath Collection](https://collections.reading.ac.uk/special-collections/collections/marie-neurath-collection/)
 - [University of Reading — Gerd Arntz](https://collections.reading.ac.uk/art-collections/collections/arntz-gerd/)
-- [Wikipedia — Isotype (picture language) (reference context)](https://en.wikipedia.org/wiki/Isotype_(picture_language))
 
-<p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>
+<p class="note">The specimens use contemporary drawings made for this study. The household readings are fictional.</p>

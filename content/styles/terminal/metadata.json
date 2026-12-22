@@ -1,13 +1,13 @@
 {
   "id": "terminal",
-  "cardDescription": "Monospaced commands and compact status readouts.",
+  "cardDescription": "Monospaced headings and live search results.",
   "name": "Terminal UI",
   "pageTitle": "Terminal UI Design — Command Lines and Monospaced Text",
   "family": "Digital archaeology",
   "kind": "Interface paradigm",
   "era": "1964 · IBM 2260 display station",
   "date": 1964,
-  "tag": "Monospaced text, command-oriented interaction and compact status readouts",
+  "tag": "Green type, fixed columns and a catalogue that answers halfway through a word",
   "colors": [
     "#101c16",
     "#bce9c7",
@@ -35,24 +35,25 @@
   },
   "guidance": [
     [
-      "Align comparable values in columns.",
-      "Imitate a hacker movie rather than a usable terminal."
+      "Label the field where typing starts.",
+      "Style an inert heading as an editable prompt."
     ],
     [
-      "Offer visible command hints and labelled controls.",
-      "Use green text as the only signal."
+      "Report the match count as the query changes.",
+      "Clear the search field when the last match disappears."
     ],
     [
-      "Keep status messages meaningful and concise.",
-      "Require memorising commands for basic tasks."
+      "Keep each letter with its record when sorting.",
+      "Reassign identifiers to match the new row numbers."
     ]
   ],
   "published": "2026-12-08",
-  "revision": "2026-12-08",
+  "revision": "2026-12-22",
   "aliases": "CLI command line shell console monospace green screen",
   "searchDescriptions": {
-    "pulse": "A personal information dashboard. Information without a simulated object.",
-    "daily": "An independent fictional newspaper. Information without a simulated object.",
-    "archive": "A searchable digital library. Information without a simulated object."
+    "pulse": "Unit and period switches update a household status report in green type.",
+    "daily": "Filter a bulletin of four dispatches and open a headline to read the full text.",
+    "archive": "The result count changes with each letter typed into the search field.",
+    "system": "The sortable table shows the current order below the button for the next sort."
   }
 }

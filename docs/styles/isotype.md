@@ -5,13 +5,13 @@
 **Specimens:** `showroom/pulse-isotype.html` · `showroom/daily-isotype.html` · `showroom/archive-isotype.html` · `showroom/system-isotype.html` (all twelve component categories on one page) · `showroom/component-isotype.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.isotype`; canonical composition profile `modules` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py isotype`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py isotype`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-Pictograms, repeated visual units and systematic presentation of quantities.
+A row of plugs measures household electricity.
 
-A contemporary software interpretation. Repeated units make comparison possible. Numbered rows and unit-labelled blocks replace decorative data pictures.
+How many meals did Vienna serve its schoolchildren in 1927? You can count every figure in this exhibition chart and still be none the wiser. Each small figure stands for 2,000 children who received school meals. A child who came back every day still counts once.
 
 ## Design tokens
 
@@ -309,33 +309,36 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-Repeated units make comparison possible. Equal shapes represent equal values; never substitute pictograms for exact readings.
+Define what one symbol counts before drawing a row. A child, a meal and a school day would each give a different chart.
 
 ## Visual grammar
 
-Numbered rows and unit-labelled blocks replace decorative data pictures.
+Align the first plug in each row. Repeat a single silhouette at a constant size. Reserve a column for the exact totals and mark the highest row in red.
 
 ## Interaction
 
-Equal shapes represent equal values; never substitute pictograms for exact readings. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Update the key, interval labels and totals together when changing period. Preserve access to all twelve readings in the disclosure.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Use equal visual units for equal quantities. | Change symbol size or meaning between comparable readings. |
-| Equal shapes represent equal values; never substitute pictograms for exact readings. | Override native reading or focus behaviour for a decorative effect. |
-| Keep supplied fixtures and the complete task contract. | Present this software translation as a historical reconstruction or an emulation. |
+| Print the unit beside the chart it explains. | Compare row lengths across charts with different keys. |
+| Repeat a fixed-size plug for each full unit. | Enlarge the plug to show a higher reading. |
+| Give each row an exact figure. | Ask the reader to estimate a decimal from part of a plug. |
 
 ## Application translations
 
-Pulse is a pictorial statistics plate: equal-sized plugs encode grouped canonical energy readings, drops show humidity and clocks show the travel delay. Archive and The Daily pair filtered records and stories with exact category tallies. The Design System uses a numbered control register and a pictorial completion scale with an explicit unit.
+- **Pulse** — Plugs measure electricity, drops measure humidity and three clocks mark a fifteen-minute delay.
+- **The Daily** — A document stands for one visible story. The tally follows the category filter.
+- **Archive** — Count the document symbols against the visible catalogue titles in each subject.
+- **Design System** — Move the completion slider and watch each block fill over ten percentage points.
 
 The Design System page (`showroom/system-isotype.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-A pictorial system is misleading when the reader cannot recover the exact value and unit.
+Changing the period doubles the value of one plug. Compare rows within a single view. A clipped silhouette shows a fraction of its width, so use the printed figure for close comparisons.
 
 ## Implementation acceptance
 
@@ -344,7 +347,7 @@ A pictorial system is misleading when the reader cannot recover the exact value 
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
-- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -362,9 +365,10 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
+- [University of Reading — 1925 · Marie Reidemeister joins the Vienna museum](https://archive.reading.ac.uk/news-events/2019/July/pr803382.html)
+- [Christopher Burke — Isotype, representing social facts pictorially, 2009, fig. 3 (PDF)](https://isotyperevisited.org/Isotype_representing_social_facts_pictorially.pdf)
 - [University of Reading — Marie Neurath Collection](https://collections.reading.ac.uk/special-collections/collections/marie-neurath-collection/)
 - [University of Reading — Gerd Arntz](https://collections.reading.ac.uk/art-collections/collections/arntz-gerd/)
-- [Wikipedia — Isotype (picture language) (reference context)](https://en.wikipedia.org/wiki/Isotype_(picture_language))
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.
 

@@ -5,13 +5,13 @@
 **Specimens:** `showroom/pulse-terminal.html` · `showroom/daily-terminal.html` · `showroom/archive-terminal.html` · `showroom/system-terminal.html` (all twelve component categories on one page) · `showroom/component-terminal.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.terminal`; canonical composition profile `base specimen layout` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py terminal`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py terminal`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-Monospaced text, command-oriented interaction and compact status readouts.
+Green type, fixed columns and a catalogue that answers halfway through a word.
 
-A text-first interface inspired by character terminals and command-line environments. Fixed-width typography, explicit state and compact textual organisation make operations visible.
+Press Enter on an IBM 2260 and a small rectangle appears where the cursor was. Has your message gone through? The operator’s manual calls the rectangle a check symbol. The message went nowhere.
 
 ## Design tokens
 
@@ -301,33 +301,36 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-Commands and results form a readable conversation. A consistent textual structure lets the user inspect state, repeat actions and understand errors. Density is useful when it preserves scanability.
+Show when input takes effect. Each keystroke in the catalogue changes the results, while opening a record takes a separate action.
 
 ## Visual grammar
 
-Use a monospace grid, limited high-contrast colours, explicit separators and consistent labels. Distinguish data from commands through hierarchy and textual markers, not colour alone. Avoid fake scanlines that impair reading.
+Keep the monospaced record letters on a common edge. Underline the titles. Leave enough space between the green heading and the search field to see where input begins.
 
 ## Interaction
 
-Offer visible keyboard shortcuts or command syntax alongside ordinary controls. Show feedback as a concise result, keep focus predictable and never trap the keyboard. Make destructive actions explicit and reversible where possible.
+Keep keyboard focus in Search while the count changes. Backspace must recover the previous matches even after a search returns no results.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Align comparable values in columns. | Imitate a hacker movie rather than a usable terminal. |
-| Offer visible command hints and labelled controls. | Use green text as the only signal. |
-| Keep status messages meaningful and concise. | Require memorising commands for basic tasks. |
+| Label the field where typing starts. | Style an inert heading as an editable prompt. |
+| Report the match count as the query changes. | Clear the search field when the last match disappears. |
+| Keep each letter with its record when sorting. | Reassign identifiers to match the new row numbers. |
 
 ## Application translations
 
-Pulse presents readings as a status report. Archive becomes a query console with tabular results, while The Daily is a text bulletin with selectable sections and a reading pane.
+- **Pulse** — Unit and period switches update a household status report in green type.
+- **The Daily** — Filter a bulletin of four dispatches and open a headline to read the full text.
+- **Archive** — The result count changes with each letter typed into the search field.
+- **Design System** — The sortable table shows the current order below the button for the next sort.
 
 The Design System page (`showroom/system-terminal.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-This is an original contemporary interpretation for a fictional collection, not a historical reconstruction or emulator; see the monograph for scope caveats.
+The command headings are fixed text. In Pulse, `status --daily` remains above the weekly sample. The period beside the meter identifies the data on screen.
 
 ## Implementation acceptance
 
@@ -336,7 +339,7 @@ This is an original contemporary interpretation for a fictional collection, not 
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
-- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -354,6 +357,7 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
-- [Computer History Museum — Video displays](https://www.computerhistory.org/revolution/input-output/14/349)
-- [Columbia University — Computing history](https://www.cc.columbia.edu/cu/computinghistory/index.html)
-- [Wikipedia — Text-based user interface](https://en.wikipedia.org/wiki/Text-based_user_interface)
+- [Columbia University — 1964 · IBM 2260 display station](https://www1.columbia.edu/cu/computinghistory/2260.html)
+- [IBM — Operator Manual, IBM 2260 Display Station, second edition, 1968 (PDF)](https://www.columbia.edu/cu/computinghistory/2260manual1968.pdf)
+- [GNU Emacs Manual — Incremental Search](https://www.gnu.org/software/emacs/manual/html_node/emacs/Incremental-Search.html)
+- [GNU Emacs Manual — Basics of Incremental Search](https://www.gnu.org/software/emacs/manual/html_node/emacs/Basic-Isearch.html)

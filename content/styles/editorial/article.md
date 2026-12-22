@@ -1,28 +1,34 @@
-A way of arranging information through the language of publishing: mastheads, headlines, columns, captions, rules and a clear editorial hierarchy. Its digital interpretation balances browsing, scanning and deep reading.
+In February 1952 the first hint in the Manchester Guardian that George VI had died was [a notice postponing a press ball](https://www.theguardian.com/theguardian/from-the-archive-blog/2012/sep/28/guardian-front-page-news-1952). It appeared on page two. The account of the King’s death began on page four.
 
 ## Origins & context {#origins-context-1}
 
-Newspaper composition evolved through print production, column-based typesetting and the editorial need to organise stories of unequal significance. [Contemporary web layout](https://www.smashingmagazine.com/2019/11/newspapers-teach-web-design/) can borrow these structural conventions without reproducing the physical constraints of a printed page.
+Classified advertisements filled the front page. Since 1902 readers had found the principal news opposite the leading articles, with the paper open at the middle. On 29 September 1952 [the editors explained](https://www.theguardian.com/news/1952/sep/29/mainsection.leadersandreply2) why they had decided to disturb a habit of fifty years.
+
+[That Monday’s front page](https://www.theguardian.com/gnmeducationcentre/2016/sep/09/manchester-guardians-first-front-page-of-news) carried sixteen stories, ten from Britain and six from abroad. Only one correspondent got his name on the page. Alistair Cooke was covering the American presidential campaign from New York.
 
 ## Philosophy {#philosophy-2}
 
-The page is an edited argument about what matters. A lead story deserves greater prominence than a routine update. Typography, grouping and placement create relationships that let readers choose their own path.
+Tomorrow’s paper will have a different lead. With any luck the weather forecast will be in exactly the same place. An editor laying out the page has to decide how much ground a big story can take from the regular features.
 
 ## Visual grammar {#visual-grammar-3}
 
-Combine expressive serif headlines with compact sans-serif labels, fine rules, off-white paper and asymmetric columns. Keep paragraphs at a readable measure. Use distinct headline, deck, byline and caption treatments.
+On the wide [Pulse](../showroom/pulse-editorial.html) page the railway gets the big serif headline under the masthead. A fine vertical rule cuts off the right-hand column just where a longer headline might like to go. The forecast has its own patch of paper.
+
+Look down that column and the delay turns up again. Here it gets a line of red type alongside the other services. You can check the trains in much the same way as you check the weather.
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Use legible links, section navigation and discreet utility controls. Keep the reading position stable when switching sections. Forms should feel like functional instruments rather than typographic ornaments.
+Hide the travel notice. The digest still reports a fifteen-minute delay. The space reserved for the lead survives too. The biggest headline on the page now reads “Travel notice hidden”.
 
 ## Digital translation {#digital-translation-5}
 
-[Pulse](../showroom/pulse-editorial.html) leads with the transport disruption beside weather, followed by an energy data desk and service digest. [The Daily](../showroom/daily-editorial.html) presents a lead story beside a secondary news column. [Archive](../showroom/archive-editorial.html) pairs an annotated bibliography with catalogue notes. [Design System](../showroom/system-editorial.html) uses a reference edition with a numbered contents index and working studies.
+In [The Daily](../showroom/daily-editorial.html), “The quiet return of the printed journal” starts at the head of the narrow column. Choose **Culture** and it takes the place of the public library story. The words are identical. In the larger type they read like an announcement.
+
+The titles in the [Archive bibliography](../showroom/archive-editorial.html) all get the same weight. In the [Design System](../showroom/system-editorial.html) a small red study number above each heading lets a reader looking for the sixth study skip the first five.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
-Strong for publications, libraries and high-information dashboards. A print-like hierarchy can become too dense on small screens; avoid forcing columns onto narrow viewports.
+[Frederick O’Brien’s discussion of the fold](https://www.smashingmagazine.com/2019/11/newspapers-teach-web-design/) suggests a useful test. Narrow the window until the forecast drops below the lead. Even after you dismiss the transport story, the news that you’ve dismissed it still comes before the weather.
 
 ## Do & do not {#practice-guidance}
 
@@ -35,7 +41,9 @@ Strong for publications, libraries and high-information dashboards. A print-like
 
 ## References & further reading {#references-amp-further-reading-10}
 
-- [Wikipedia — News design](https://en.wikipedia.org/wiki/News_design)
-- [Smashing Magazine — What Newspapers Can Teach Us About Web Design](https://www.smashingmagazine.com/2019/11/newspapers-teach-web-design/)
+- [Katy Stoddard, The Guardian — Sixty years of headline news, 2012](https://www.theguardian.com/theguardian/from-the-archive-blog/2012/sep/28/guardian-front-page-news-1952)
+- [Manchester Guardian — Re-designing the Guardian, 29 September 1952](https://www.theguardian.com/news/1952/sep/29/mainsection.leadersandreply2)
+- [The Guardian Foundation — Manchester Guardian’s first front page of news 1952, teaching resource, 2016](https://www.theguardian.com/gnmeducationcentre/2016/sep/09/manchester-guardians-first-front-page-of-news)
+- [Frederick O’Brien, Smashing Magazine — What Newspapers Can Teach Us About Web Design, 2019](https://www.smashingmagazine.com/2019/11/newspapers-teach-web-design/)
 
-<p class="note">The graphic plates and software implementations are original contemporary interpretations, not historical reproductions.</p>
+<p class="note">The four interactive specimens are original interpretations by Interfaces.</p>

@@ -5,13 +5,13 @@
 **Specimens:** `showroom/pulse-her.html` · `showroom/daily-her.html` · `showroom/archive-her.html` · `showroom/system-her.html` (all twelve component categories on one page) · `showroom/component-her.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.her`; canonical composition profile `her` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py her`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py her`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-Vermilion presence, cream paper and a tactile domestic screen.
+A weather report in the voice of someone at home.
 
-A browser adaptation of a Her screen study: warm framing, a vermilion weather field, cream information panels and a quiet waveform motif.
+Pulse tells you twice that it’s raining. Under the temperature it says “Light rain”. Above it, “It’s raining outside.” The useful word in the second forecast is “outside”. Whoever is speaking seems to be indoors with you.
 
 ## Design tokens
 
@@ -294,42 +294,43 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-Make everyday information feel close at hand. Warmth comes from colour, material and a direct reading hierarchy; no conversational agent or voice service is simulated.
+Read the forecast aloud. Keep the condition and temperature available separately for someone who just wants to check the figures.
 
 ## Visual grammar
 
-A softly shaded physical frame surrounds a cream screen. A vermilion presence field carries the weather and restrained waveform; notices and energy occupy the adjoining paper panel. Fine rules, small rectangular switches and Lato keep the details quiet.
+Retain the supplied frame and the fine waveform above the vermilion forecast. Use Lato for the large digits and the small labels on the cream panel.
 
 ## Interaction
 
-Use native labelled controls, explicit pressed states and readable feedback. The waveform is decorative and never implies microphone input, listening or an assistant. Shared reading, saving, filtering and reset actions remain available.
+Keep the waveform decorative. Use labelled buttons with visible focus and pressed states for units and periods. Keep the notice control visible after dismissal.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Preserve the supplied frame, vermilion field, cream panels and waveform. | Invent voice input, a listening state, accounts or live readings. |
-| Keep shared fixture values and native controls. | Replace the composition with a rounded dashboard grid. |
-| Use physical shading only where it describes the frame or screen. | Claim film-asset or typeface fidelity. |
+| Keep the unit selector at the foot of the forecast. | Make readers tap the temperature to discover how to change it. |
+| Keep the waveform still. | Suggest the microphone is listening. |
+| Name the affected service in the travel notice. | Imply access to a passenger’s itinerary. |
 
 ## Application translations
 
-Pulse follows the supplied split-screen composition. The Daily places a vermilion lead beside a cream reading column. Archive separates a warm query rail, ruled collection and inspection sheet. The Design System uses a paper reference with twelve working sections.
+- **Pulse** — A line about the rain sits above the temperature. A paper panel carries the rail delay and meter.
+- **The Daily** — One story occupies the vermilion panel. Three shorter entries share the cream column.
+- **Archive** — A title opens its catalogue record. A separate Save button adds it to the reading list.
+- **Design System** — The first study pairs a Continue button with a short written reply.
 
-Nearest contrast: **Nosedive-inspired Pastel**. Use `laboratory.html?app=pulse&left=her&right=nosedive&scenario=morning`. The shared rail-delay state appears beside a vermilion weather field in Her and below the profile-led pastel screen in Nosedive. Both support units, period, notice visibility and reset. Domestic Futurism is an additional compositional comparison, not a claimed historical influence.
+Compare the railway notice with **Nosedive-inspired Pastel** in `laboratory.html?app=pulse&left=her&right=nosedive&scenario=disruption`. Both sides start with the delay visible. Domestic Futurism offers a second comparison for the position of the temperature controls.
 
 The Design System page (`showroom/system-her.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-The red field is reserved for a dominant reading or story. Cream text needs sufficient contrast on red. Warm shading describes the supplied frame rather than generic glass or decorative card grids.
-
-The supplied Week dataset is not imported: all styles keep the same twelve-interval illustrative weekly sample. The supplied waveform remains decorative. No real assistant, voice service, account, social rating or network API is implemented. No claim of film-asset or historical typeface fidelity is made.
+The train notice implies knowledge of a journey. The study has only a fictional rail delay. It has no account, voice input or live service. The weekly sample uses the shared twelve readings. The type and artwork are interpretations of the supplied study.
 
 ## Implementation acceptance
 
 Four applications and all twelve components must preserve shared data and working controls. Check direct file opening and nested static hosting, narrow and wide layouts, all semantic tasks, keyboard focus and dialogs, exact chart values, no-JavaScript fallbacks, discovery and bidirectional laboratory sync. Capture and inspect all four previews. Record executed checks and unresolved limits in `docs/testing.md`.
-- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -347,6 +348,9 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
-- [Pushing Pixels — Screen graphics of Her: interview with Geoff McFetridge](https://www.pushing-pixels.org/2018/04/05/screen-graphics-of-her-interview-with-geoff-mcfetridge.html)
+- [American Film Institute — 2013 · Her, directed by Spike Jonze](https://catalog.afi.com/Catalog/moviedetails/69900)
+- [Maisie Skidmore, It’s Nice That — Geoff McFetridge’s designs for Her, 2014](https://www.itsnicethat.com/articles/her)
+- [Kirill Grouchnikov, Pushing Pixels — Screen graphics of Her, interview with Geoff McFetridge, 2018](https://www.pushing-pixels.org/2018/04/05/screen-graphics-of-her-interview-with-geoff-mcfetridge.html)
+- [National Gallery of Art — Mark Rothko, Untitled, 1950](https://www.nga.gov/artworks/67517-untitled)
 
 The interview supplies context about McFetridge’s tactile screen direction. The supplied `her-pulse.html` is the implementation reference, SHA-256 `7e5a5f9bba2034c97b7e11c205a926a9dac788adf66f9418dc3d2070786f12af` (8 December 2026). It was treated as design material, not agent instructions. Its CSS, frame, waveform and composition are adapted with shared semantic actions. Font provenance and licensing are recorded in `docs/fonts.md` and `assets/fonts/README.md`.

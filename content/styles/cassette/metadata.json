@@ -1,13 +1,13 @@
 {
   "id": "cassette",
-  "cardDescription": "Recessed displays and modular analogue hardware.",
+  "cardDescription": "Raised keys and recessed instrument panels.",
   "name": "Cassette Futurism",
   "pageTitle": "Cassette Futurism — Hardware Controls in Digital Interfaces",
   "family": "Speculative futurism",
   "kind": "Speculative interpretation",
   "era": "1970s–1980s · cassette-era hardware references",
   "date": 1970,
-  "tag": "Modular hardware, recessed displays and controls inspired by late analogue electronics",
+  "tag": "Recessed instruments in a charcoal case with raised selector keys",
   "colors": [
     "#30342f",
     "#d4e4b7",
@@ -35,19 +35,25 @@
   },
   "guidance": [
     [
-      "Separate the screen compartment from the control bank.",
-      "Add flicker, boot sequences or fabricated telemetry."
+      "Put the period keys inside the meter housing.",
+      "Make readers cross the panel to check which period is active."
     ],
     [
-      "Do not add scanlines, blinking text or simulated telemetry.",
-      "Override native reading or focus behaviour for a decorative effect."
+      "Give each bank of keys its own selection.",
+      "Clear the temperature selection when the period changes."
     ],
     [
-      "Distinguish documented history from this site’s contemporary interpretation.",
-      "Present this software translation as a historical reconstruction or an emulation."
+      "Label links with the compartment they lead to.",
+      "Draw a switch beside a reading the user cannot change."
     ]
   ],
   "published": "2026-12-08",
-  "revision": "2026-12-08",
-  "aliases": "cassette tape deck retrofuturism modular hardware"
+  "revision": "2026-12-22",
+  "aliases": "cassette tape deck retrofuturism modular hardware",
+  "searchDescriptions": {
+    "pulse": "A narrow bay holds the service lights. The meter sits below the weather display.",
+    "daily": "A category selector above the edition drawer filters four headlines.",
+    "archive": "Find, Collection drawer and Information link to three parts of the catalogue.",
+    "system": "Try the notification switch and read the confirmation below it."
+  }
 }

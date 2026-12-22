@@ -5,13 +5,13 @@
 **Specimens:** `showroom/pulse-cassette.html` · `showroom/daily-cassette.html` · `showroom/archive-cassette.html` · `showroom/system-cassette.html` (all twelve component categories on one page) · `showroom/component-cassette.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.cassette`; canonical composition profile `workbench` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py cassette`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py cassette`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-Modular hardware, recessed displays and controls inspired by late analogue electronics.
+Recessed instruments in a charcoal case with raised selector keys.
 
-A contemporary software interpretation. A future built from replaceable modules. A charcoal equipment case surrounds pale-green text displays and labelled amber keys.
+Why put a microphone on a cassette player that cannot record? Sony’s first Walkman had two headphone sockets. If you and a friend were listening to the same tape, a button let you speak to each other through the microphone without taking off your headphones.
 
 ## Design tokens
 
@@ -298,33 +298,36 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-A future built from replaceable modules. Do not add scanlines, blinking text or simulated telemetry.
+Group controls by the part of the machine they operate. A person looking at the meter should be able to find both period keys inside its rim.
 
 ## Visual grammar
 
-A charcoal equipment case surrounds pale-green text displays and labelled amber keys.
+Pale type sits in a dark recess. The raised keys catch the light along their upper edges. Amber marks the selected unit and period, and picks out the peak on the chart.
 
 ## Interaction
 
-Do not add scanlines, blinking text or simulated telemetry. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+The top strip links to sections. Keep the anchors reachable by Tab. The controls inside each recess change readings or open records in place.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Separate the screen compartment from the control bank. | Add flicker, boot sequences or fabricated telemetry. |
-| Do not add scanlines, blinking text or simulated telemetry. | Override native reading or focus behaviour for a decorative effect. |
-| Keep supplied fixtures and the complete task contract. | Present this software translation as a historical reconstruction or an emulation. |
+| Put the period keys inside the meter housing. | Make readers cross the panel to check which period is active. |
+| Give each bank of keys its own selection. | Clear the temperature selection when the period changes. |
+| Label links with the compartment they lead to. | Draw a switch beside a reading the user cannot change. |
 
 ## Application translations
 
-Pulse separates a status-and-energy screen from the weather control bank. Archive uses separate query, result and record compartments. The Daily keeps selectors outside the reading screen.
+- **Pulse** — A narrow bay holds the service lights. The meter sits below the weather display.
+- **The Daily** — A category selector above the edition drawer filters four headlines.
+- **Archive** — Find, Collection drawer and Information link to three parts of the catalogue.
+- **Design System** — Try the notification switch and read the confirmation below it.
 
 The Design System page (`showroom/system-cassette.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-A heavy enclosure uses space quickly; its borders should shrink before its text does.
+On a tall screen a link to a compartment already in view may produce little movement. On a narrow one, reduce the casing before reducing the type.
 
 ## Implementation acceptance
 
@@ -333,7 +336,7 @@ A heavy enclosure uses space quickly; its borders should shrink before its text 
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
-- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -351,7 +354,10 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
-- [CARI — Cassette Futurism](https://cari.institute/aesthetics/cassette-futurism)
-- [Wikipedia — Retrofuturism (broader context)](https://en.wikipedia.org/wiki/Retrofuturism)
+- [Sony Design — Pressman TCM-100B, 1978](https://www.sony.com/en/SonyInfo/design/gallery/TCM-100B/)
+- [Sony Group History — A New Market Born from the Walkman](https://www.sony.com/en/SonyInfo/CorporateInfo/History/SonyHistory/2-03.html)
+- [MoMA — Sony Walkman TPS-L2, 1979](https://www.moma.org/collection/works/185344)
+- [Sony Design — Walkman WM-2, 1981](https://www.sony.com/en/SonyInfo/design/gallery/WM-2/)
+- [Consumer Aesthetics Research Institute — Cassette Futurism](https://cari.institute/aesthetics/cassette-futurism)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

@@ -7,7 +7,7 @@
   "kind": "Design tradition",
   "era": "Newspaper layout and typesetting",
   "date": null,
-  "tag": "Columns, serif headlines, fine rules and a clear hierarchy of stories",
+  "tag": "The railway gets the headline and the weather keeps its column",
   "colors": [
     "#faf7ee",
     "#23201c",
@@ -34,24 +34,25 @@
   },
   "guidance": [
     [
-      "Edit the hierarchy before designing the grid.",
-      "Use tiny text to mimic a physical newspaper."
+      "Reserve a regular place for the forecast.",
+      "Let a long headline push the temperature out of its column."
     ],
     [
-      "Use rules to separate groups instead of boxing every item.",
-      "Make every headline the same size."
+      "Keep the delay in the digest when the lead is hidden.",
+      "Report normal service because a reader dismissed the notice."
     ],
     [
-      "Allow mobile reading to flow in one clear column.",
-      "Confuse a serif font with editorial composition."
+      "Check the new lead after filtering the edition.",
+      "Keep an excluded story in the lead position."
     ]
   ],
   "published": "2026-12-08",
-  "revision": "2026-12-08",
+  "revision": "2026-12-22",
   "aliases": "newspaper broadsheet masthead headline serif columns",
   "searchDescriptions": {
-    "pulse": "A personal information dashboard. Hierarchy before decoration.",
-    "daily": "An independent fictional newspaper. Hierarchy before decoration.",
-    "archive": "A searchable digital library. Hierarchy before decoration."
+    "pulse": "The rail delay leads the household edition and appears again in the service digest.",
+    "daily": "Choosing Culture moves the printed journal story from the digest to the lead.",
+    "archive": "A ruled bibliography shares the page with catalogue notes for the selected title.",
+    "system": "A numbered index leads to twelve studies, each marked in red."
   }
 }
