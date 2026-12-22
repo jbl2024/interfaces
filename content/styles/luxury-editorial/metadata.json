@@ -1,13 +1,13 @@
 {
   "id": "luxury-editorial",
-  "cardDescription": "A full column for the library drawing before the first headline.",
+  "cardDescription": "Fashion magazine typography on a minimalist page.",
   "name": "Luxury Editorial",
   "pageTitle": "Luxury Editorial Design — Serif Type and White Space",
   "family": "Publishing",
   "kind": "Design tradition",
   "era": "1934–1958 · Brodovitch at Harper’s Bazaar",
   "date": 1934,
-  "tag": "Fine serif type and broad margins around a single illustrated story",
+  "tag": "Wide margins and bold contrasts between thick and thin strokes",
   "colors": [
     "#f4eee0",
     "#292523",
@@ -35,25 +35,25 @@
   },
   "guidance": [
     [
-      "Check where the headline falls on a phone.",
-      "Assume the picture and headline fit in the first view."
+      "Give one reading enough room to stand alone.",
+      "Enlarge every number on the page."
     ],
     [
-      "Leave the byline beside the title when the drawing goes.",
-      "Repeat a large illustration above the article text."
+      "Check the fine strokes at the smallest size readers will see.",
+      "Reduce a display letter to the size of a unit button."
     ],
     [
-      "Keep related dates close enough to compare.",
-      "Give every table row the space of a lead story."
+      "Use a distinct typeface for actions beside the title.",
+      "Expect a thin rule to distinguish a title from an action."
     ]
   ],
   "published": "2026-12-08",
   "revision": "2026-12-22",
   "aliases": "fashion magazine glossy pacing generous margins",
   "searchDescriptions": {
-    "pulse": "Small unit controls sit below the centred temperature. Energy and Systems follow.",
-    "daily": "The library roof comes into view before the headline. Opening the story removes the illustration.",
-    "archive": "The selected description appears above the first title in the collection.",
-    "system": "Short table rows bring the two dates together below the sort control."
+    "pulse": "The temperature is set in Bodoni Moda. The unit buttons repeat the same letters in DM Sans.",
+    "daily": "On a wide screen the lead headline takes two lines in the edition and one in the article.",
+    "archive": "Wide gaps separate the serif book titles from the small sans serif Save buttons.",
+    "system": "Compare the fine strokes of Data table with the even weight of Sort by year."
   }
 }

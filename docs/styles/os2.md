@@ -5,13 +5,13 @@
 **Specimens:** `showroom/pulse-os2.html` · `showroom/daily-os2.html` · `showroom/archive-os2.html` · `showroom/system-os2.html` (all twelve component categories on one page) · `showroom/component-os2.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.os2`; canonical composition profile `documents` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-19 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py os2`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py os2`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-Object-oriented desktop conventions, folders and structured workplace views.
+A teal desktop where a saved title keeps its letter as the collection changes order.
 
-A contemporary software interpretation. Treat the workspace as a collection. A teal desktop holds grey beveled windows with violet gradient title bars, warm yellow selection marks the active object, and records sit on the desktop as distinct objects.
+There’s room for a printer in the folder with the annual accounts. The same printer can sit in another folder beside the artwork for the office Christmas card. In OS/2 Warp you could put a shadow of the printer in each.
 
 ## Design tokens
 
@@ -302,33 +302,36 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-Treat the workspace as a collection. Object metaphors support opening and saving without requiring dragging.
+The letter identifies a catalogue entry in every sort order. The saved view filters a single collection. Warp shadows are the historical comparison for seeing one object in several places.
 
 ## Visual grammar
 
-A cool grey object field, teal borders and warm selection distinguish records.
+On a wide screen two columns of grey tiles sit on teal beside the inspector. Violet title bars mark the different areas and a yellow button with a tick marks a saved entry.
 
 ## Interaction
 
-Object metaphors support opening and saving without requiring dragging. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Save A language of grids. Sort by year, show the saved list and open the title. Removing the saved mark leaves the inspector open even when the list is empty.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Keep objects and their available commands visibly related. | Require a drag gesture to perform an ordinary record action. |
-| Object metaphors support opening and saving without requiring dragging. | Override native reading or focus behaviour for a decorative effect. |
-| Keep supplied fixtures and the complete task contract. | Present this software translation as a historical reconstruction or an emulation. |
+| Keep the record letter with the title when sorting. | Use the position in the list as a permanent identifier. |
+| Give the saved entry a tick and a text label. | Use yellow alone to distinguish a saved record. |
+| Name the record in a confirmation question. | Expect readers to identify it from a window behind the dialog. |
 
 ## Application translations
 
-Pulse becomes a set of labelled sheets with shared contents. Archive separates selectable documents from a reading pane. The Daily treats the edition as a collection of document objects.
+- **Pulse** — The Weather link and the violet title bar repeat a small sun and cloud.
+- **The Daily** — The printed journal story moves from 02 to 01 when it is the only saved story on view.
+- **Archive** — Sorting by year moves A language of grids from first to last. The A and the saved mark follow it.
+- **Design System** — The modal asks about a record without naming it. Escape returns focus to Open dialog.
 
 The Design System page (`showroom/system-os2.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-Spatial organisation cannot be the only way to find an item in a changing collection.
+A count of zero in the filtered list can coexist with a full description in the inspector. Show all restores the complete list.
 
 ## Implementation acceptance
 
@@ -337,7 +340,7 @@ Spatial organisation cannot be the only way to find an item in a changing collec
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
-- Machine-checked at capture (2026-12-19): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -355,6 +358,8 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
-- [Wikipedia — OS/2 (reference context)](https://en.wikipedia.org/wiki/OS/2)
+- [OS/2 Museum — OS/2 Timeline, October 1994](https://www.os2museum.com/wp/os2-history/os2-timeline/)
+- [IBM — WorkSpace On-Demand 2.0 Handbook, glossary, Workplace Shell, p. 376](https://public.dhe.ibm.com/software/network/workspace/publications/sg24511700.pdf)
+- [Peter G. Magid and Ira H. Schneider — OS/2 Warp Uncensored, IDG Books, 1995, pp. 132–133, figures 5-4 and 5-5](https://ftpmirror.your.org/pub/misc/bitsavers/pdf/ibm/pc/os2/OS2_3.x/Magid_-_OS2_Warp_Uncensored_1995.pdf)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

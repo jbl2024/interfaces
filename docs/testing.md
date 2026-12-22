@@ -882,3 +882,17 @@ In Chrome at 390 and 1440px, reviewed the five articles without JavaScript, 45 l
 Searching for “journal” changed the ground from pink to green and preserved the SVG. On the standalone Luxury Editorial page at 390 × 844, the window ended partway through the library roof. In Radical Minimalism the proposed “15 min late” measured 60px against 83px for “delay reported” in the same type. Sorting by year in Spatial Computing moved the atlas to first place and cleared the inspector.
 
 Known issue in the standalone Daily at 1440 × 844. Back to edition returned focus to a partially visible headline in Corporate Memphis after a search for “journal” and in Luxury Editorial after opening the library story. At 390 × 844 the focus outline on the second Academic Publishing headline extended just below the window. Shared scrolling and focus behaviour are unchanged.
+
+### Paper Computing, MS-DOS TUI and OS/2 Warp — 22 December 2026
+
+All ten cited URLs returned HTTP 200. Matched each inline link to its reference and guide. Checked the five PDF destinations against the printed pages, including the desk plan on p. 339 of O’Hara and Sellen, the Find dialog on p. 61 of Kantaris and Create Shadow on p. 133 of Magid and Schneider. The F3 shortcut appears on p. 55 of Kantaris. The PCjs link lands on the directory for disk 4 of the 360K set.
+
+Checked the articles in Chrome with JavaScript disabled at 390 and 1440px, including 30 contents anchors, 27 local links and keyboard navigation. Reviewed screenshots of the twelve specimens at both widths and tested controls, focus and resets. The six linked Archive comparisons synchronised at 1440px. All 88 unit tests and the three-style inline smoke run passed.
+
+In Paper Computing, selecting Cities in print replaced the atlas description while all six slips remained. Both Disclosure paragraphs could stay open together. In MS-DOS TUI, “the”, “the s” and “the sh” returned four, one and zero records respectively. In OS/2 Warp, sorting by year moved record A from first to last without removing the saved mark. Removing the last mark in the saved view left the description open beside an empty list. The printed journal story changed from 02 to 01 when shown alone.
+
+### Luxury Editorial typography revision — 22 December 2026
+
+Checked the 29LT account of Balmain’s 2018 redesign and Monotype’s definition of “blanding” in fresh Chrome sessions without signing in. Both passages were readable, including after rejecting optional cookies on Monotype. Checked the Didot account, the 2018 Balmain monogram and wordmark, the comparison with Balenciaga and the two Burberry identities. The typeface names in the specimen analysis come from the rendered page.
+
+Checked the revised localhost page without JavaScript at 390 and 1440px, including ten anchors and nine local links. Reviewed screenshots of the four specimens at both widths, keyboard actions, resets and both linked comparisons. Chrome loaded Bodoni Moda and DM Sans. In Pulse the temperature used 165px type at 1440px and 90px at 390px. The unit controls used 16px at both widths. Opening the library story reduced the headline from two lines to one at desktop width only. The previously recorded partial visibility on return to the edition persists. All 88 tests and the Luxury Editorial smoke run passed.

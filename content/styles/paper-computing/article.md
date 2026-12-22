@@ -1,32 +1,34 @@
-An original Interfaces study. Software as a collection of documents. Paper-like sheets and a narrow shared command rail distinguish files from controls.
+In Thomas Malone’s [study of office desks](https://simson.net/ref/1983/Malone_Desks.pdf#page=9), one interviewee kept two piles of work in the far left corner. A paper might stay there for a fortnight. Filing it would have defeated the purpose of the pile. Every glance in that direction was a reminder.
 
 ## Origins & context {#origins-context-1}
 
-In a [1997 laboratory study](https://www.microsoft.com/en-us/research/publication/a-comparison-of-reading-on-line-and-paper-documents/), Kenton O’Hara and Abigail Sellen compared reading on paper with reading on screen. Readers working with paper could annotate, move quickly through a text and rearrange pages around them. In [The Myth of the Paperless Office](https://www.microsoft.com/en-us/research/publication/myth-paperless-office/), Sellen and Richard Harper pursue the larger question of which activities a material makes possible.
+In 1997 Kenton O’Hara and Abigail Sellen asked ten people to summarise a four-page article. Five worked on screen. The other five received a paper copy with the pages clipped together. All five spread the pages out.
 
-This experiment keeps one of those advantages in view. A reader can inspect a document beside the collection that led to it. The sheets do not support handwritten notes or free arrangement. Their usefulness rests on whether a title can still be found after opening its neighbour.
+There’s a [drawing of one reader’s desk](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/08/reading-paper-and-online-97-.pdf#page=5) in the report. The circle at the bottom is the reader. A sheet of notes covers part of the article. From time to time the reader moved the notes aside for the few seconds it took to check a sentence.
 
 ## Philosophy {#philosophy-2}
 
-Software as a collection of documents. Do not force dragging, paper page sizes or other physical limitations.
+Sellen and Richard Harper devoted a book to [what people can do with a piece of paper](https://www.microsoft.com/en-us/research/publication/myth-paperless-office/). Moving a sheet a few inches sounds like a modest accomplishment until you try to do the equivalent with two passages on a phone.
 
 ## Visual grammar {#visual-grammar-3}
 
-Paper-like sheets and a narrow shared command rail distinguish files from controls.
+The six cream slips in [Archive](../showroom/archive-paper-computing.html) cast short shadows on a buff surface. At desktop width **An atlas of signs** sits diagonally across from **Cities in print**. The dates below the titles put the two books 36 years apart. A. Reyes published in 1982, S. Dubois in 2018.
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Do not force dragging, paper page sizes or other physical limitations.
+The two catalogue descriptions have a word in common. What does “public” mean in each?
+
+The entry for the atlas mentions “public visual communication”. Choose **Cities in print** and you’ll find “public imagination” in exactly the same place. Both dates are still in view. To check the first phrase again you have to reopen the atlas.
 
 ## Digital translation {#digital-translation-5}
 
-[Pulse](../showroom/pulse-paper-computing.html) becomes a set of labelled sheets with shared contents. [Archive](../showroom/archive-paper-computing.html) separates selectable documents from a reading pane. [The Daily](../showroom/daily-paper-computing.html) treats the edition as a collection of document objects.
+The four stories in [The Daily](../showroom/daily-paper-computing.html) each get a sheet of their own. Open the story about the printed journal and the other three headlines disappear until you go back to the edition.
 
-Sort the [Design System](../showroom/system-paper-computing.html) table by year. The column headings stay put while the entries beneath them trade places.
+[Pulse](../showroom/pulse-paper-computing.html) leaves a generous patch of bare desk below the weather on a wide screen. There’s room there for the train notice. It stays under the electricity chart, even when you switch to the weekly figures.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
-A sheet metaphor can become cumbersome if every piece of metadata becomes another document.
+The closest we get to the reader’s desk is in **11 Disclosure** in the [Design System](../showroom/system-paper-computing.html). Open **Design principles**, then **Implementation**. You can read the two short passages together and cover either one up again.
 
 ## Do & do not {#practice-guidance}
 
@@ -39,8 +41,8 @@ A sheet metaphor can become cumbersome if every piece of metadata becomes anothe
 
 ## References & further reading {#references-amp-further-reading-10}
 
-- [Microsoft Research — Abigail Sellen and Richard Harper, The Myth of the Paperless Office](https://www.microsoft.com/en-us/research/publication/myth-paperless-office/)
-- [Kenton O’Hara and Abigail Sellen — A comparison of reading on-line and paper documents, CHI 1997](https://www.microsoft.com/en-us/research/publication/a-comparison-of-reading-on-line-and-paper-documents/)
-- [Wikipedia — Book design (reference context)](https://en.wikipedia.org/wiki/Book_design)
+- [Thomas W. Malone — How Do People Organize Their Desks? ACM Transactions on Office Information Systems, 1983, pp. 106–107](https://simson.net/ref/1983/Malone_Desks.pdf)
+- [Kenton O’Hara and Abigail Sellen — A Comparison of Reading Paper and On-Line Documents, CHI 1997, p. 339, figure 1](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/08/reading-paper-and-online-97-.pdf)
+- [Abigail Sellen and Richard Harper — The Myth of the Paperless Office, book summary at Microsoft Research](https://www.microsoft.com/en-us/research/publication/myth-paperless-office/)
 
-<p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>
+<p class="note">Paper Computing is an original Interfaces study. The catalogue entries are fictional. The desk plan appears on printed page 339 of the CHI paper.</p>

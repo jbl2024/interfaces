@@ -1,13 +1,13 @@
 {
   "id": "msdos",
-  "cardDescription": "Character-cell panels and explicit keyboard commands.",
+  "cardDescription": "Yellow titles, blue panels and a count of the records found.",
   "name": "MS-DOS TUI",
   "pageTitle": "MS-DOS Text Interfaces — Commands and Keyboard Navigation",
   "family": "Digital archaeology",
   "kind": "Interface paradigm",
   "era": "1983 · MS-DOS 2.0",
   "date": 1983,
-  "tag": "Character-cell layouts, explicit commands and keyboard-oriented interaction",
+  "tag": "Full-screen text applications with separate areas for a query, its matches and the selected record",
   "colors": [
     "#000077",
     "#ffffdd",
@@ -35,19 +35,25 @@
   },
   "guidance": [
     [
-      "Keep commands and their results in labelled text regions.",
-      "Require undocumented function keys or typed commands."
+      "Keep the search term in view beside the results on wide screens.",
+      "Make the query look like a command awaiting Enter."
     ],
     [
-      "Keep visible native controls; no commands need to be memorised.",
-      "Override native reading or focus behaviour for a decorative effect."
+      "Label the count with the thing being counted.",
+      "Count repeated words as separate records."
     ],
     [
-      "Distinguish documented history from this site’s contemporary interpretation.",
-      "Present this software translation as a historical reconstruction or an emulation."
+      "Keep the description available when it explains a match.",
+      "Assume that the title contains the search term."
     ]
   ],
   "published": "2026-12-08",
-  "revision": "2026-12-14",
-  "aliases": "DOS PC-DOS command prompt blue screen"
+  "revision": "2026-12-22",
+  "aliases": "DOS PC-DOS command prompt blue screen",
+  "searchDescriptions": {
+    "pulse": "The links below the temperature lead back to Systems and Energy in the other panel.",
+    "daily": "Search for “journal” and read the article alongside the query on a wide screen.",
+    "archive": "A search for “the” returns four records, including a match in the description of Cities in print.",
+    "system": "The sort button changes the direction shown above the table and reverses the order of the years."
+  }
 }

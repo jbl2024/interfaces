@@ -1,13 +1,13 @@
 {
   "id": "paper-computing",
-  "cardDescription": "Document-like surfaces and print-derived navigation.",
+  "cardDescription": "Six slips on a buff surface, with room for one description.",
   "name": "Paper Computing",
   "pageTitle": "Paper Computing — Document-Based Interface Design",
   "family": "Original Studies",
   "kind": "Original study",
   "era": "Original Interfaces study",
   "date": null,
-  "tag": "Original study organised around document-like surfaces and print-derived navigation",
+  "tag": "Cream catalogue slips and a single space for reading the small print",
   "colors": [
     "#d7d0bc",
     "#3a382e",
@@ -35,19 +35,25 @@
   },
   "guidance": [
     [
-      "Keep common commands separate from the document field.",
-      "Require dragging or fake page sizes to work with records."
+      "Keep the year with the title.",
+      "Make readers open each record to compare dates."
     ],
     [
-      "Do not force dragging, paper page sizes or other physical limitations.",
-      "Override native reading or focus behaviour for a decorative effect."
+      "Give the open record a heading of its own.",
+      "Rely on its proximity to the matching slip."
     ],
     [
-      "Distinguish documented history from this site’s contemporary interpretation.",
-      "Present this software translation as a historical reconstruction or an emulation."
+      "Let readers leave both passages open when the task calls for comparison.",
+      "Assume that a pair of titles will do for comparing two descriptions."
     ]
   ],
   "published": "2026-12-08",
-  "revision": "2026-12-14",
-  "aliases": "paper documents sheets workspace"
+  "revision": "2026-12-22",
+  "aliases": "paper documents sheets workspace",
+  "searchDescriptions": {
+    "pulse": "The weather and electricity readings sit on separate sheets above a patch of bare desk and the rail notice.",
+    "daily": "Four cream sheets give way to one article when you open a headline.",
+    "archive": "The slips keep both publication dates in sight while the inspector replaces one description with another.",
+    "system": "Open both paragraphs in 11 Disclosure to compare their wording."
+  }
 }

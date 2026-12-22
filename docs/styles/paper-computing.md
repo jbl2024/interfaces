@@ -5,13 +5,13 @@
 **Specimens:** `showroom/pulse-paper-computing.html` · `showroom/daily-paper-computing.html` · `showroom/archive-paper-computing.html` · `showroom/system-paper-computing.html` (all twelve component categories on one page) · `showroom/component-paper-computing.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.paper-computing`; canonical composition profile `documents` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py paper-computing`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py paper-computing`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-Original study organised around document-like surfaces and print-derived navigation.
+Cream catalogue slips and a single space for reading the small print.
 
-An original Interfaces study. Software as a collection of documents. Paper-like sheets and a narrow shared command rail distinguish files from controls.
+In Thomas Malone’s study of office desks, one interviewee kept two piles of work in the far left corner. A paper might stay there for a fortnight. Filing it would have defeated the purpose of the pile. Every glance in that direction was a reminder.
 
 ## Design tokens
 
@@ -298,33 +298,36 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-Software as a collection of documents. Do not force dragging, paper page sizes or other physical limitations.
+Putting two sources within reach helps when the reader needs to look back for a few seconds. The layout affords that comparison for titles and dates. Only one catalogue description fits in the inspector.
 
 ## Visual grammar
 
-Paper-like sheets and a narrow shared command rail distinguish files from controls.
+Short shadows separate cream slips from the buff background. At desktop width the records form two columns beside an unboxed reading area.
 
 ## Interaction
 
-Do not force dragging, paper page sizes or other physical limitations. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Choose the atlas, then Cities in print. The second description replaces the first. On a phone the inspector follows all six slips, so it repeats the title and year.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Keep common commands separate from the document field. | Require dragging or fake page sizes to work with records. |
-| Do not force dragging, paper page sizes or other physical limitations. | Override native reading or focus behaviour for a decorative effect. |
-| Keep supplied fixtures and the complete task contract. | Present this software translation as a historical reconstruction or an emulation. |
+| Keep the year with the title. | Make readers open each record to compare dates. |
+| Give the open record a heading of its own. | Rely on its proximity to the matching slip. |
+| Let readers leave both passages open when the task calls for comparison. | Assume that a pair of titles will do for comparing two descriptions. |
 
 ## Application translations
 
-Pulse becomes a set of labelled sheets with shared contents. Archive separates selectable documents from a reading pane. The Daily treats the edition as a collection of document objects.
+- **Pulse** — The weather and electricity readings sit on separate sheets above a patch of bare desk and the rail notice.
+- **The Daily** — Four cream sheets give way to one article when you open a headline.
+- **Archive** — The slips keep both publication dates in sight while the inspector replaces one description with another.
+- **Design System** — Open both paragraphs in 11 Disclosure to compare their wording.
 
 The Design System page (`showroom/system-paper-computing.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-A sheet metaphor can become cumbersome if every piece of metadata becomes another document.
+The sheet positions are fixed. In Pulse the unused area below the weather cannot take the rail notice.
 
 ## Implementation acceptance
 
@@ -333,7 +336,7 @@ A sheet metaphor can become cumbersome if every piece of metadata becomes anothe
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
-- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -351,8 +354,8 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
-- [Microsoft Research — Abigail Sellen and Richard Harper, The Myth of the Paperless Office](https://www.microsoft.com/en-us/research/publication/myth-paperless-office/)
-- [Kenton O’Hara and Abigail Sellen — A comparison of reading on-line and paper documents, CHI 1997](https://www.microsoft.com/en-us/research/publication/a-comparison-of-reading-on-line-and-paper-documents/)
-- [Wikipedia — Book design (reference context)](https://en.wikipedia.org/wiki/Book_design)
+- [Thomas W. Malone — How Do People Organize Their Desks? ACM Transactions on Office Information Systems, 1983, pp. 106–107](https://simson.net/ref/1983/Malone_Desks.pdf)
+- [Kenton O’Hara and Abigail Sellen — A Comparison of Reading Paper and On-Line Documents, CHI 1997, p. 339, figure 1](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/08/reading-paper-and-online-97-.pdf)
+- [Abigail Sellen and Richard Harper — The Myth of the Paperless Office, book summary at Microsoft Research](https://www.microsoft.com/en-us/research/publication/myth-paperless-office/)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

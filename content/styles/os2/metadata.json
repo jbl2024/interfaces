@@ -1,13 +1,13 @@
 {
   "id": "os2",
-  "cardDescription": "Desktop folders and structured workplace views.",
+  "cardDescription": "The yellow Saved button follows a title across the desktop.",
   "name": "OS/2 Warp",
   "pageTitle": "OS/2 Warp — Folders and the Object-Oriented Desktop",
   "family": "Digital archaeology",
   "kind": "Interface paradigm",
   "era": "1994 · OS/2 Warp",
   "date": 1994,
-  "tag": "Object-oriented desktop conventions, folders and structured workplace views",
+  "tag": "A teal desktop where a saved title keeps its letter as the collection changes order",
   "colors": [
     "#087d80",
     "#c0c0c0",
@@ -35,19 +35,25 @@
   },
   "guidance": [
     [
-      "Keep objects and their available commands visibly related.",
-      "Require a drag gesture to perform an ordinary record action."
+      "Keep the record letter with the title when sorting.",
+      "Use the position in the list as a permanent identifier."
     ],
     [
-      "Object metaphors support opening and saving without requiring dragging.",
-      "Override native reading or focus behaviour for a decorative effect."
+      "Give the saved entry a tick and a text label.",
+      "Use yellow alone to distinguish a saved record."
     ],
     [
-      "Distinguish documented history from this site’s contemporary interpretation.",
-      "Present this software translation as a historical reconstruction or an emulation."
+      "Name the record in a confirmation question.",
+      "Expect readers to identify it from a window behind the dialog."
     ]
   ],
   "published": "2026-12-08",
-  "revision": "2026-12-14",
-  "aliases": "IBM Warp Workplace Shell objects properties"
+  "revision": "2026-12-22",
+  "aliases": "IBM Warp Workplace Shell objects properties",
+  "searchDescriptions": {
+    "pulse": "The Weather link and the violet title bar repeat a small sun and cloud.",
+    "daily": "The printed journal story moves from 02 to 01 when it is the only saved story on view.",
+    "archive": "Sorting by year moves A language of grids from first to last. The A and the saved mark follow it.",
+    "system": "The modal asks about a record without naming it. Escape returns focus to Open dialog."
+  }
 }

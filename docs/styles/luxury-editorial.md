@@ -9,9 +9,9 @@
 
 ## Overview
 
-Fine serif type and broad margins around a single illustrated story.
+Wide margins and bold contrasts between thick and thin strokes.
 
-Cover the photograph on the left of Beauties of Our Time and you can still make out Marella Agnelli’s silhouette. It follows the changing line lengths on the facing page.
+A single photograph, wide margins and a few words in elegant type can make a page look like a luxury advert. The harder part is making it look like a Balmain advert.
 
 ## Design tokens
 
@@ -298,36 +298,36 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-The length of the interval between an illustration and its headline depends on the height of the window as well as the space on the page.
+Giving a single item a full row sets it apart. On a wide screen Pulse reserves the first row for the temperature, then places Energy and Systems side by side.
 
 ## Visual grammar
 
-The large serif headline sits below a drawing in brown on beige. In the reading view the byline and title lead directly into the summary.
+Bodoni Moda gives the large letters a sharp contrast between thick curves and hairlines. DM Sans sets the controls on the same cream ground. The two faces are our interpretation of magazine and fashion lettering.
 
 ## Interaction
 
-Open the library story and compare the distance to the first sentence. In Archive selecting a title fills the space above the list.
+Switch to Fahrenheit to see the same F at display and button sizes. At desktop width the library headline shrinks when the reader opens the article. On a phone it stays on two lines in both views.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Check where the headline falls on a phone. | Assume the picture and headline fit in the first view. |
-| Leave the byline beside the title when the drawing goes. | Repeat a large illustration above the article text. |
-| Keep related dates close enough to compare. | Give every table row the space of a lead story. |
+| Give one reading enough room to stand alone. | Enlarge every number on the page. |
+| Check the fine strokes at the smallest size readers will see. | Reduce a display letter to the size of a unit button. |
+| Use a distinct typeface for actions beside the title. | Expect a thin rule to distinguish a title from an action. |
 
 ## Application translations
 
-- **Pulse** — Small unit controls sit below the centred temperature. Energy and Systems follow.
-- **The Daily** — The library roof comes into view before the headline. Opening the story removes the illustration.
-- **Archive** — The selected description appears above the first title in the collection.
-- **Design System** — Short table rows bring the two dates together below the sort control.
+- **Pulse** — The temperature is set in Bodoni Moda. The unit buttons repeat the same letters in DM Sans.
+- **The Daily** — On a wide screen the lead headline takes two lines in the edition and one in the article.
+- **Archive** — Wide gaps separate the serif book titles from the small sans serif Save buttons.
+- **Design System** — Compare the fine strokes of Data table with the even weight of Sort by year.
 
 The Design System page (`showroom/system-luxury-editorial.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-A page turn can reveal a complete spread. A phone may show only part of the picture before the reader has to scroll.
+Wide margins and similar lettering can make several brands look alike. The article compares the magazine tradition with fashion logos from 2018.
 
 ## Implementation acceptance
 
@@ -354,8 +354,11 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
-- [The Metropolitan Museum of Art — Alexey Brodovitch, Modern Art Index Project](https://www.metmuseum.org/research-centers/leonard-a-lauder-research-center/research-resources/modern-art-index-project/brodovitch)
-- [The Metropolitan Museum of Art — Richard Avedon, Marella Agnelli, 1953, printed 1981](https://www.metmuseum.org/art/collection/search/265032)
-- [Phillips — Richard Avedon, Marella Agnelli, lot 36, catalogue essay on Beauties of Our Time](https://www.phillips.com/detail/richard-avedon/UK040213/36)
+- [Abbott Miller — Through thick and thin, fashion and type, Eye](https://www.eyemagazine.com/feature/article/through-thick-and-think-fashion-and-type)
+- [Pascal Zoghbi — Balmain Arabic Logo, 29LT, 2023](https://blog.29lt.com/2023/03/22/balmain-arabic-logo/)
+- [Monotype — Brand Talks Paris 2019, Keeping up with change](https://www.monotype.com/resources/expertise/brand-talks-paris-2019)
+- [Adam Wray interviews Peter Saville — How to rebrand a fashion label, Vogue Business, 2019](https://www.vogue.com/article/peter-saville-fashion-logo-design-burberry)
+- [Amy Verner — Notice Anything Different? Balmain Has a Brand-New Logo, Vogue, 2018](https://www.vogue.com/article/balmain-new-logo-launch)
+- [Creative Bloq — Is the new Burberry logo the start of an exciting design trend? 2023](https://www.creativebloq.com/news/burberry-logo)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

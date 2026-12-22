@@ -5,13 +5,13 @@
 **Specimens:** `showroom/pulse-msdos.html` · `showroom/daily-msdos.html` · `showroom/archive-msdos.html` · `showroom/system-msdos.html` (all twelve component categories on one page) · `showroom/component-msdos.html?component=<category>`
 **Styles:** `assets/specimen.css` + `assets/studies.css`, scoped to `body.msdos`; canonical composition profile `console` (`assets/study-profiles.js`).
 
-**Spec provenance:** computed styles captured from live renders on 2026-12-18 (Chromium 159.0.8154.110, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py msdos`; without Playwright the technical chapters fall back to stylesheet scraping.
+**Spec provenance:** computed styles captured from live renders on 2026-12-22 (Chromium 159.0.8154.113, `?embed=1`, viewports 390/768/1440px). Regenerate with `uv run --locked --with playwright python tools/build_style_docs.py msdos`; without Playwright the technical chapters fall back to stylesheet scraping.
 
 ## Overview
 
-Character-cell layouts, explicit commands and keyboard-oriented interaction.
+Full-screen text applications with separate areas for a query, its matches and the selected record.
 
-A contemporary software interpretation. A screen of explicit commands. Blue text panels, double rules and yellow prompts organise full-screen operations.
+Why does a search for “the” turn up Cities in print? There’s no “the” in the title, the author’s name or the subject. It’s the first result in a list of four.
 
 ## Design tokens
 
@@ -299,33 +299,36 @@ The global `@media (prefers-reduced-motion: reduce)` rule disables animation and
 
 ## Principles
 
-A screen of explicit commands. Keep visible native controls; no commands need to be memorised.
+The search field filters the list as the reader types. A title opens the full record, which may contain the only occurrence of the search term.
 
 ## Visual grammar
 
-Blue text panels, double rules and yellow prompts organise full-screen operations.
+The desktop layout puts the query across the top and the list and inspector in adjacent blue frames. Underlines distinguish the yellow titles from the author lines.
 
 ## Interaction
 
-Keep visible native controls; no commands need to be memorised. Native controls, visible keyboard focus and explicit selected states preserve the shared tasks.
+Enter “the”, then append a space and an s. The count falls from four records to one. An h clears the last result and brings up the empty message.
 
 ## Do and do not
 
 | Do | Do not |
 |---|---|
-| Keep commands and their results in labelled text regions. | Require undocumented function keys or typed commands. |
-| Keep visible native controls; no commands need to be memorised. | Override native reading or focus behaviour for a decorative effect. |
-| Keep supplied fixtures and the complete task contract. | Present this software translation as a historical reconstruction or an emulation. |
+| Keep the search term in view beside the results on wide screens. | Make the query look like a command awaiting Enter. |
+| Label the count with the thing being counted. | Count repeated words as separate records. |
+| Keep the description available when it explains a match. | Assume that the title contains the search term. |
 
 ## Application translations
 
-Pulse separates a status-and-energy screen from the weather control bank. Archive uses separate query, result and record compartments. The Daily keeps selectors outside the reading screen.
+- **Pulse** — The links below the temperature lead back to Systems and Energy in the other panel.
+- **The Daily** — Search for “journal” and read the article alongside the query on a wide screen.
+- **Archive** — A search for “the” returns four records, including a match in the description of Cities in print.
+- **Design System** — The sort button changes the direction shown above the table and reverses the order of the years.
 
 The Design System page (`showroom/system-msdos.html`) renders all twelve component categories together in this style; use it as the component-level reference.
 
 ## Limitations
 
-Text density must reflow instead of preserving an obsolete fixed character width.
+The count gives the number of records. A reader looking for the next occurrence inside a record has no equivalent of the DOS editor’s Repeat Last Find.
 
 ## Implementation acceptance
 
@@ -334,7 +337,7 @@ Text density must reflow instead of preserving an obsolete fixed character width
 - State changes are announced through text or a status region, never colour alone.
 - The twelve component categories on the Design System page match the tokens above.
 - Layout holds at 390px, 768px and 1440px without horizontal overflow.
-- Machine-checked at capture (2026-12-18): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
+- Machine-checked at capture (2026-12-22): all 4 application pages rendered with no page errors and no horizontal overflow at 390/768/1440px.
 
 ## Visual DNA
 
@@ -352,8 +355,9 @@ Subjective editorial assessments of these software interpretations (0–100), no
 
 ## Sources
 
-- [Microsoft — MS-DOS source archive, versions 1.25, 2.0 and 4.0](https://github.com/microsoft/MS-DOS/blob/main/README.md)
-- [The MS-DOS Encyclopedia — User Commands, archived by PCjs](https://msarchive.pcjs.org/mspl13/msdos/encyclopedia/section3/)
-- [Wikipedia — MS-DOS (reference context)](https://en.wikipedia.org/wiki/MS-DOS)
+- [Computer History Museum — Release of the MS-DOS source code, versions 1.1 and 2.0](https://computerhistory.org/press-releases/ms-source-code/)
+- [PCjs — Microsoft MS-DOS 5.00, 360K disk 4 directory](https://www.pcjs.org/software/pcx86/sys/dos/microsoft/5.00/)
+- [Microsoft Knowledge Base — MS-DOS EDIT and QBASIC Command Line Switches, Q81360, archived copy](https://jeffpar.github.io/kbarchive/kb/081/Q81360/)
+- [Noel Kantaris — A Concise User’s Guide to MS-DOS 5, Bernard Babani, 1992, pp. 55 and 61](https://www.worldradiohistory.com/UK/Bernards-And-Babani/Babani/Babani-318-A-Concise-Users-Guide-To-MS-Dos-5.pdf)
 
 All graphics are original SVG and CSS. References supply context; no historical screen assets, copyrighted screenshots or external fonts are required.

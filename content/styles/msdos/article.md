@@ -1,32 +1,34 @@
-A contemporary software interpretation. A screen of explicit commands. Blue text panels, double rules and yellow prompts organise full-screen operations.
+Why does a search for “the” turn up **Cities in print**? There’s no “the” in the title, the author’s name or the subject. It’s the first result in a list of four.
 
 ## Origins & context {#origins-context-1}
 
-[Microsoft’s source archive](https://github.com/microsoft/MS-DOS/blob/main/README.md) preserves several distinct releases of MS-DOS. To see the system from the typist’s side, the user commands section of [The MS-DOS Encyclopedia](https://msarchive.pcjs.org/mspl13/msdos/encyclopedia/section3/) is a better starting point. Changing directory and listing its contents are separate instructions, CHDIR and DIR. The current directory gives the next instruction its context.
+[MS-DOS 2.0](https://computerhistory.org/press-releases/ms-source-code/) dates from 1983. The full-screen MS-DOS Editor came with version 5.0 in 1991. In the directory of the [fourth 360K disk](https://www.pcjs.org/software/pcx86/sys/dos/microsoft/5.00/#directory-of-ms-dos-500-360k-disk-4), the file size beside EDIT.COM is just 413 bytes.
 
-Our screen takes its cue from full-screen text applications that could run in that environment. Archive keeps the query, its results and the inspected item in separate regions. There is deliberately no command prompt waiting for a visitor to guess what will parse.
+QBasic is on the same disk. Microsoft’s [list of command switches](https://jeffpar.github.io/kbarchive/kb/081/Q81360/) gives two ways to start the editor, EDIT at the command prompt or QBASIC /EDITOR. Even the blue was optional. EDIT /B ran in black and white.
 
 ## Philosophy {#philosophy-2}
 
-A screen of explicit commands. Keep visible native controls; no commands need to be memorised.
+On page 61 of [Noel Kantaris’s guide to MS-DOS 5](https://www.worldradiohistory.com/UK/Bernards-And-Babani/Babani/Babani-318-A-Concise-Users-Guide-To-MS-Dos-5.pdf#page=78), a reader has typed “Fi” into the Find box. The document behind it is five lines long. We can see “First” at the top and “Fifth” at the bottom. Press **OK** for the first match and F3 for **Repeat Last Find**. The editor takes you through the text one occurrence at a time.
 
 ## Visual grammar {#visual-grammar-3}
 
-Blue text panels, double rules and yellow prompts organise full-screen operations.
+In [Archive](../showroom/archive-msdos.html) the search field runs almost the width of the blue screen. Below it a double rule encloses the list of matches. A thin line runs under each yellow title. In the facing panel a single line of type asks you to choose a title.
 
 ## Interaction grammar {#interaction-grammar-4}
 
-Keep visible native controls; no commands need to be memorised.
+Enter “the” in **Search**. Four records remain. Open **Cities in print** and look in the second frame. The description includes the words “the public imagination”. There’s the missing word.
+
+Add a space and an s to the query. Only **The screen as instrument** survives. One more letter, h, and the count drops to zero.
 
 ## Digital translation {#digital-translation-5}
 
-[Pulse](../showroom/pulse-msdos.html) separates a status-and-energy screen from the weather control bank. [Archive](../showroom/archive-msdos.html) uses separate query, result and record compartments. [The Daily](../showroom/daily-msdos.html) keeps selectors outside the reading screen.
+On a wide screen [The Daily](../showroom/daily-msdos.html) gives the search field a narrow column of its own. Search for “journal” and open the story. The word stays beside the text as you read.
 
-In the [Design System](../showroom/system-msdos.html), sort by year and read the status line before checking the new row order.
+In [Pulse](../showroom/pulse-msdos.html) three numbered links sit under the temperature. **03 Systems** takes you to the top of the opposite panel on a desktop and back up the page on a phone.
 
 ## Strengths & limitations {#strengths-limitations-6}
 
-Text density must reflow instead of preserving an obsolete fixed character width.
+In the [Design System](../showroom/system-msdos.html) table the status line tells you which way the years run. The line above the results in Archive is easier to misread. “The” occurs in both the title and the description of **The domestic machine**. That’s one record in Archive and two stops for the editor.
 
 ## Do & do not {#practice-guidance}
 
@@ -39,9 +41,9 @@ Text density must reflow instead of preserving an obsolete fixed character width
 
 ## References & further reading {#references-amp-further-reading-10}
 
-- [Computer History Museum — 1983 · MS-DOS 2.0](https://computerhistory.org/press-releases/ms-source-code/)
-- [Microsoft — MS-DOS source archive, versions 1.25, 2.0 and 4.0](https://github.com/microsoft/MS-DOS/blob/main/README.md)
-- [The MS-DOS Encyclopedia — User Commands, archived by PCjs](https://msarchive.pcjs.org/mspl13/msdos/encyclopedia/section3/)
-- [Wikipedia — MS-DOS (reference context)](https://en.wikipedia.org/wiki/MS-DOS)
+- [Computer History Museum — Release of the MS-DOS source code, versions 1.1 and 2.0](https://computerhistory.org/press-releases/ms-source-code/)
+- [PCjs — Microsoft MS-DOS 5.00, 360K disk 4 directory](https://www.pcjs.org/software/pcx86/sys/dos/microsoft/5.00/)
+- [Microsoft Knowledge Base — MS-DOS EDIT and QBASIC Command Line Switches, Q81360, archived copy](https://jeffpar.github.io/kbarchive/kb/081/Q81360/)
+- [Noel Kantaris — A Concise User’s Guide to MS-DOS 5, Bernard Babani, 1992, pp. 55 and 61](https://www.worldradiohistory.com/UK/Bernards-And-Babani/Babani/Babani-318-A-Concise-Users-Guide-To-MS-Dos-5.pdf)
 
-<p class="note">The references document context and influences. The software, graphics and Visual DNA are original editorial interpretations. No screenshots, trademarks or historical interface assets are reproduced.</p>
+<p class="note">The screenshots in the guide show the DOS editor. The browser specimens use ordinary form fields and buttons. F3 belongs to the historical example.</p>

@@ -1,32 +1,32 @@
-Cover the photograph on the left of [Beauties of Our Time](https://www.phillips.com/detail/richard-avedon/UK040213/36) and you can still make out Marella Agnelli’s silhouette. It follows the changing line lengths on the facing page.
+A single photograph, wide margins and a few words in elegant type can make a page look like a luxury advert. The harder part is making it look like a Balmain advert.
 
 ## Origins & context {#origins-context-1}
 
-Richard Avedon made the [portrait of Agnelli](https://www.metmuseum.org/art/collection/search/265032) in 1953. For the April 1954 issue of Harper’s Bazaar the photograph ran right out to the edges of the left page.
+At Harper’s Bazaar, art director Alexey Brodovitch often left [wide margins around type set in Didot](https://www.eyemagazine.com/feature/article/through-thick-and-think-fashion-and-type). During his time at the magazine, from 1934 to 1958, Didot became part of its identity. Like Bodoni, it combines thick strokes with very fine lines in the same letter.
 
-[Alexey Brodovitch](https://www.metmuseum.org/research-centers/leonard-a-lauder-research-center/research-resources/modern-art-index-project/brodovitch) was art director of Harper’s Bazaar from 1934 to 1958. The Met describes how he varied the scale of the pictures from one spread to the next. A small photograph after a page like this one would look smaller still.
+In 2018 [Balmain switched to bold capitals](https://blog.29lt.com/2023/03/22/balmain-arabic-logo/) for its logo. The letters have an even weight and no serifs, the little feet you see on a capital I in Bodoni. Balenciaga had already made a similar change. [Peter Saville’s new logo for Burberry](https://www.vogue.com/article/peter-saville-fashion-logo-design-burberry) also used bold, plain capitals. The three logos began to look remarkably alike. Critics called the trend “[blanding](https://www.monotype.com/resources/expertise/brand-talks-paris-2019)”.
 
 ## Philosophy {#philosophy-2}
 
-There’s a small luxury in having the facing page at your disposal. You know which two things the reader will see together. On a continuous roll of paper, where would you put the portrait?
+A page showing twelve handbags looks like a catalogue. Give one of those bags a whole page and it looks like a luxury advert. The empty space suggests that this one bag deserves your full attention.
 
 ## Visual grammar {#visual-grammar-3}
 
-The public library in [The Daily](../showroom/daily-luxury-editorial.html) is a few brown lines on a field of beige. A triangle for the pediment, a row of rectangles for the openings. Below the drawing come a small number, a byline and a headline in a serif with very fine cross strokes.
+[Pulse](../showroom/pulse-luxury-editorial.html) uses the same minimalist layout for a weather report. The temperature, 12°C, has a whole row to itself. Look at the C in Bodoni Moda. The curve is thick on the left and almost disappears at the top and bottom.
 
 ## Interaction grammar {#interaction-grammar-4}
 
-At the top of the edition on a phone, the building comes into view well before its name. In our 390 × 844 phone window the bottom edge of the screen cut straight through the roof. Open the story and the drawing goes. Now the word “library” has a line to itself, with “An old civic building” just underneath.
+The **°C** button just below uses DM Sans. Its strokes are much more even, so the letter stays clear at a small size. Choose **°F** and the same contrast appears between the large F in 54°F and the small one on the button.
 
 ## Digital translation {#digital-translation-5}
 
-On [Pulse](../showroom/pulse-luxury-editorial.html), the two unit controls sit immediately below the enormous temperature reading. Press the little F and the 12 above it becomes 54.
+On a wide screen, [The Daily](../showroom/daily-luxury-editorial.html) gives the lead headline so much space that the last word, “library”, has a line to itself. Open the story and the headline shrinks to one line, leaving more room for the text.
 
-In [Archive](../showroom/archive-luxury-editorial.html) the editor has reserved a place above the list for a single record. Choose **The domestic machine** near the foot of the list and its description appears up there, ahead of the first title.
+In [Archive](../showroom/archive-luxury-editorial.html), Bodoni Moda draws attention to the book titles. DM Sans labels the **Save** buttons. Compare the heading **Data table** with the button **Sort by year** in the [Design System](../showroom/system-luxury-editorial.html).
 
 ## Strengths & limitations {#strengths-limitations-6}
 
-The years in the [Design System](../showroom/system-luxury-editorial.html) table sit close enough together to take in at a glance. Give each row as much space as the library and you’d have to remember one date while looking for the other.
+In 2023 [Burberry brought back its knight and its serif lettering](https://www.creativebloq.com/news/burberry-logo). Balmain had kept a clue to its identity all along. Its [2018 monogram](https://www.vogue.com/article/balmain-new-logo-launch) hides a P inside the B. The P stands for both Pierre Balmain and Paris.
 
 ## Do & do not {#practice-guidance}
 
@@ -39,8 +39,11 @@ The years in the [Design System](../showroom/system-luxury-editorial.html) table
 
 ## References & further reading {#references-amp-further-reading-10}
 
-- [The Metropolitan Museum of Art — Alexey Brodovitch, Modern Art Index Project](https://www.metmuseum.org/research-centers/leonard-a-lauder-research-center/research-resources/modern-art-index-project/brodovitch)
-- [The Metropolitan Museum of Art — Richard Avedon, Marella Agnelli, 1953, printed 1981](https://www.metmuseum.org/art/collection/search/265032)
-- [Phillips — Richard Avedon, Marella Agnelli, lot 36, catalogue essay on Beauties of Our Time](https://www.phillips.com/detail/richard-avedon/UK040213/36)
+- [Abbott Miller — Through thick and thin, fashion and type, Eye](https://www.eyemagazine.com/feature/article/through-thick-and-think-fashion-and-type)
+- [Pascal Zoghbi — Balmain Arabic Logo, 29LT, 2023](https://blog.29lt.com/2023/03/22/balmain-arabic-logo/)
+- [Monotype — Brand Talks Paris 2019, Keeping up with change](https://www.monotype.com/resources/expertise/brand-talks-paris-2019)
+- [Adam Wray interviews Peter Saville — How to rebrand a fashion label, Vogue Business, 2019](https://www.vogue.com/article/peter-saville-fashion-logo-design-burberry)
+- [Amy Verner — Notice Anything Different? Balmain Has a Brand-New Logo, Vogue, 2018](https://www.vogue.com/article/balmain-new-logo-launch)
+- [Creative Bloq — Is the new Burberry logo the start of an exciting design trend? 2023](https://www.creativebloq.com/news/burberry-logo)
 
-<p class="note">The April 1954 layout is described in the Phillips catalogue essay. The Met’s print of Avedon’s photograph dates from 1981. The accompanying specimens use original artwork.</p>
+<p class="note">Bodoni Moda and DM Sans are the fonts used in these specimens. The fashion houses’ logos have similar letter shapes.</p>
