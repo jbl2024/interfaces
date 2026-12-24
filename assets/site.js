@@ -20,10 +20,29 @@ const msg = (frame, data) => frame?.contentWindow?.postMessage(data, origin);
 const q = pairs => new URLSearchParams(pairs).toString();
 const setURL = (pairs, replace = false) => {
   try {
-    const url = '?' + q(pairs);
-    if (url !== location.search) history[replace ? 'replaceState' : 'pushState'](null, '', url);
+    const query = q(pairs);
+    if (query !== P().toString()) history[replace ? 'replaceState' : 'pushState'](null, '', query ? '?' + query : location.pathname);
   } catch {}
 };
+// At entry, validate only the supplied fields. Keep omitted defaults, parameter
+// order and equivalent encodings (e.g. %20 and +) as the visitor received them.
+function normaliseBrowseURL(values) {
+  const clean = new URLSearchParams();
+  for (const key of P().keys()) {
+    if (Object.hasOwn(values, key)) clean.set(key, values[key]);
+  }
+  setURL(clean, true);
+}
+// Navigating a live iframe adds a second Back step for the same selection.
+// Change its source while detached, keeping its position and listeners.
+function mountPreview(frame, url) {
+  if (frame.getAttribute('src') === url) return false;
+  const { parentNode, nextSibling } = frame;
+  frame.remove();
+  frame.src = url;
+  parentNode.insertBefore(frame, nextSibling);
+  return true;
+}
 const retVal = () => R ? R.sanitizeReturn(P().get('return')) : null;
 
 /* Return context is stamped onto a link only when the visitor actually uses
@@ -45,7 +64,6 @@ function armReturnContext(root, selector, retBase) {
 
 /* ---------- Collection (styles.html) ---------- */
 if ($('style-grid')) {
-  let collBooted = false;
   const cards = [...$('style-grid').querySelectorAll(':scope > article[data-style]')];
   const groupHeadings = [...$('style-grid').querySelectorAll(':scope > [data-collection-heading]')];
   const dnaKeys = ['structure', 'ornament', 'density', 'material', 'expression', 'geometry', 'colour'];
@@ -58,7 +76,17 @@ if ($('style-grid')) {
   const defaults = { 'style-search': '', family: 'All', kind: 'All', density: 'All', collection: 'All', 'style-sort': 'curated' };
   dnaKeys.forEach(k => defaults['dna-' + k] = 'all');
   const urlKey = id => id === 'style-search' ? 'q' : id === 'style-sort' ? 'sort' : id;
-  const readParams = () => { const p = P(); const v = {}; ids.forEach(id => { const el = $(id); if (!el) return; const raw = p.get(urlKey(id)); if (el.tagName === 'SELECT') pick(id, raw, defaults[id]); else el.value = raw || ''; }); return v; };
+  const readParams = () => {
+    const p = P(), values = {};
+    for (const id of ids) {
+      const el = $(id); if (!el) continue;
+      const key = urlKey(id), raw = p.get(key);
+      if (el.tagName === 'SELECT') pick(id, raw, defaults[id]);
+      else el.value = raw || '';
+      values[key] = el.value;
+    }
+    return values;
+  };
   const inBand = (value, band) => band === 'all' || (band === 'low' ? value <= 33 : band === 'medium' ? value >= 34 && value <= 66 : value >= 67);
   function filter({ replace = false, writeURL = true } = {}) {
     let n = 0;
@@ -76,8 +104,10 @@ if ($('style-grid')) {
     });
     $('style-count').textContent = `${n} style${n === 1 ? '' : 's'}`;
     $('random-style').disabled = n === 0;
-    const pairs = {}; ids.forEach(id => { if ($(id) && $(id).value !== defaults[id]) pairs[urlKey(id)] = $(id).value; });
-    if (writeURL) setURL(pairs, replace || !collBooted);
+    if (writeURL) {
+      const pairs = {}; ids.forEach(id => { if ($(id) && $(id).value !== defaults[id]) pairs[urlKey(id)] = $(id).value; });
+      setURL(pairs, replace);
+    }
     advancedSummary();
     syncPresetButtons();
     applySort();
@@ -135,18 +165,19 @@ if ($('style-grid')) {
     const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'interfaces-visual-dna.csv'; a.click(); URL.revokeObjectURL(a.href);
   });
   window.addEventListener('popstate', () => { readParams(); filter({ writeURL: false }); });
-  readParams(); filter(); collBooted = true;
+  normaliseBrowseURL(readParams());
+  filter({ writeURL: false });
   armReturnContext($('style-grid'), 'a[href^="styles/"]', () => 'styles.html' + location.search);
 }
 
 /* ---------- Showroom (showroom.html): contact sheet + live stage ---------- */
 if ($('show-frame')) {
-  let f = $('show-frame'), actionLog = [], showBooted = false;
+  let f = $('show-frame'), actionLog = [];
   const sheets = [...document.querySelectorAll('[data-app-section]')];
   sheets.forEach(sec => armReturnContext(sec, '.sheet-thumb', () => 'showroom.html' + location.search));
   const tabs = [...document.querySelectorAll('[data-app-tab]')];
   const rail = $('rail-track');
-  const viewBtns = [...document.querySelectorAll('[data-view]')];
+  const viewBtns = [...document.querySelectorAll('button[data-view]')];
   const collections = [...new Set(styles.flatMap(s => s.collections || [s.collection]))].sort();
   const sel = $('sheet-collection');
   if (sel && sel.options.length <= 1) collections.forEach(c => { const o = document.createElement('option'); o.textContent = c; sel.append(o); });
@@ -215,12 +246,15 @@ if ($('show-frame')) {
     body.append(links);
   }
   function show() {
+    setURL(urlPairs());
+    renderPreview();
+  }
+  function renderPreview() {
     const a = $('app-select').value, s = $('style-select').value, u = specimenSrc(a, s);
-    if (f.getAttribute('src') !== u) { f.src = u; pendingReplay = true; }
+    if (mountPreview(f, u)) pendingReplay = true;
     f.style.width = $('viewport').value;
     $('full-preview').href = u;
     $('compare-link').href = 'laboratory.html?' + q({ app: a, left: s });
-    setURL(urlPairs(), !showBooted);
     sheet(); buildRail(); inspect();
   }
   function urlPairs() {
@@ -259,8 +293,10 @@ if ($('show-frame')) {
     if (e.data.type === 'interfaces:action') { if (e.data.action === 'reset') actionLog = []; else actionLog.push([e.data.action, e.data.value]); }
     if (e.data.type === 'interfaces:ready' && pendingReplay) { pendingReplay = false; actionLog.forEach(([a, v]) => msg(f, { type: 'interfaces:action', action: a, value: v === undefined ? null : v })); }
   });
-  window.addEventListener('popstate', () => { readParams(); show(); });
-  readParams(); show(); showBooted = true;
+  window.addEventListener('popstate', () => { readParams(); renderPreview(); });
+  readParams();
+  normaliseBrowseURL({ collection: 'All', q: '', view: 'contact', ...urlPairs() });
+  renderPreview();
 }
 
 /* ---------- Preview frames resize to specimen height ---------- */
@@ -285,8 +321,7 @@ document.querySelectorAll('.preview iframe').forEach(fr => {
 
 /* ---------- Laboratory (laboratory.html) ---------- */
 if ($('left-frame')) {
-  let labBooted = false;
-  let l = $('left-frame'), r = $('right-frame'), token = null, ready = { left: false, right: false }, pendingScenario = P().get('scenario');
+  let l = $('left-frame'), r = $('right-frame'), token = null, ready = { left: false, right: false }, pendingScenario = null;
   const scenarioActions = {
     morning: [['reset'], ['alerts']], disruption: [['reset']], week: [['reset'], ['range', 'week']], fahrenheit: [['reset'], ['units', 'f']],
     front: [['reset']], story: [['reset'], ['select', 'a']], saved: [['reset'], ['save', 'a'], ['savedOnly']],
@@ -297,10 +332,6 @@ if ($('left-frame')) {
     daily: { front: 'Front page', story: 'Read the lead story', saved: 'Saved stories only' },
     archive: { find: 'Find a record (“domestic”)', empty: 'No results', savedRecords: 'Saved records only' }
   };
-  pick('lab-app', P().get('app'), 'pulse');
-  pick('left-style', P().get('left'), 'swiss');
-  pick('right-style', P().get('right'), 'brutal');
-  pick('lab-width', P().get('width'), '100%');
   function fillScenarios() {
     const a = $('lab-app').value, sel = $('lab-scenario'); if (!sel) return;
     sel.replaceChildren();
@@ -352,15 +383,15 @@ if ($('left-frame')) {
     const previous = $('lab-scenario').value;
     [[l, ls, 'left'], [r, rs, 'right']].forEach(([fr, s, side]) => {
       const u = specimenSrc(a, s, true);
-      if (fr.getAttribute('src') !== u) { ready[side] = false; fr.src = u; msg(side === 'left' ? r : l, { type: 'interfaces:action', action: 'reset' }); }
+      if (mountPreview(fr, u)) { ready[side] = false; msg(side === 'left' ? r : l, { type: 'interfaces:action', action: 'reset' }); }
       fr.style.width = $('lab-width').value;
       $(side + '-label').textContent = name(s);
       const open = $(side + '-open'); if (open) open.href = specimenSrc(a, s);
     });
     fillScenarios();
     const scenario = restoring ? pendingScenario : previous;
-    $('lab-scenario').value = scenario || '';
-    if (!restoring || !labBooted) setURL(labURL(), !labBooted);
+    pick('lab-scenario', scenario, '');
+    if (!restoring) setURL(labURL());
     resetToken();
     status();
     applyScenario($('lab-scenario').value);
@@ -414,43 +445,57 @@ if ($('left-frame')) {
     }
     if (e.data.type === 'interfaces:action' && $('sync').checked) msg(to, e.data);
   });
-  window.addEventListener('popstate', () => {
+  function restoreComparison() {
     const p = P();
     pick('lab-app', p.get('app'), 'pulse'); pick('left-style', p.get('left'), 'swiss');
     pick('right-style', p.get('right'), 'brutal'); pick('lab-width', p.get('width'), '100%');
     pendingScenario = p.get('scenario');
     applyDisplay(p.get('display') === 'left' ? 'view-left' : p.get('display') === 'right' ? 'view-right' : 'view-both');
     compare(true);
-  });
-  const bootDisplay = P().get('display');
-  if (bootDisplay === 'left' || bootDisplay === 'right') applyDisplay(bootDisplay === 'left' ? 'view-left' : 'view-right');
-  compare(true); labBooted = true;
+  }
+  window.addEventListener('popstate', restoreComparison);
+  restoreComparison();
+  normaliseBrowseURL({ display: 'both', ...labURL() });
 }
 
 /* ---------- Component specimens (specimens.html) ---------- */
 if ($('component-grid')) {
-  let specBooted = false;
-  pick('component-select', P().get('component'), 'button');
-  pick('component-style', P().get('style'), 'all');
-  function mount(el, url) { const f = el.querySelector('iframe'); if (f && f.getAttribute('src') !== url) f.src = url; }
+  const selection = () => ({ component: $('component-select').value, style: $('component-style').value });
   let io = null;
   function update() {
-    const c = $('component-select').value, s = $('component-style').value;
+    const { component: c, style: s } = selection();
     [...$('component-grid').children].forEach(el => {
       el.hidden = s !== 'all' && s !== el.dataset.style;
       const url = `showroom/component-${el.dataset.style}.html?component=${c}`;
       el.dataset.url = url;
       el.querySelector('.component-link').href = url;
-      const f = el.querySelector('iframe'); if (f) f.dataset.src = url;
-      if (s !== 'all' || !io || el.querySelector('iframe').getAttribute('src')) mount(el, url);
+      const f = el.querySelector('iframe');
+      f.dataset.src = url;
+      if (el.hidden) { io?.unobserve(el); return; }
+      if (s === 'all' && io && !f.hasAttribute('src')) io.observe(el);
+      else mountPreview(f, url);
     });
-    if (s === 'all' && io) [...$('component-grid').children].forEach(el => { if (!el.hidden && !el.querySelector('iframe').getAttribute('src')) io.observe(el); });
-    setURL({ component: c, style: s }, !specBooted);
   }
-  if ('IntersectionObserver' in window) io = new IntersectionObserver(es => { es.forEach(e => { if (e.isIntersecting) { mount(e.target, e.target.dataset.url); io.unobserve(e.target); } }); }, { rootMargin: '600px' });
-  ['component-select', 'component-style'].forEach(id => $(id).onchange = update);
-  window.addEventListener('popstate', update);
-  update(); specBooted = true;
+  function restoreComponents() {
+    const p = P();
+    pick('component-select', p.get('component'), 'button');
+    pick('component-style', p.get('style'), 'all');
+    update();
+  }
+  if ('IntersectionObserver' in window) io = new IntersectionObserver(entries => {
+    for (const { target, isIntersecting } of entries) {
+      if (!isIntersecting || target.hidden) continue;
+      mountPreview(target.querySelector('iframe'), target.dataset.url);
+      io.unobserve(target);
+    }
+  }, { rootMargin: '600px' });
+  ['component-select', 'component-style'].forEach(id => $(id).onchange = () => {
+    setURL(selection());
+    update();
+  });
+  window.addEventListener('popstate', restoreComponents);
+  restoreComponents();
+  normaliseBrowseURL(selection());
 }
 
 /* ---------- Monograph back link from a validated return context ---------- */

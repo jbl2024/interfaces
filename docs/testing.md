@@ -942,3 +942,17 @@ The earlier Archive findings for Anti-Design, Typographic Computing and Palm OS 
 In Chrome, all 84 Archive layouts with a Close record button returned focus to B within the viewport at both sizes. Reviewed the screenshots and checked HyperCard’s separate stack index and reset. In the four regression styles, also checked the first, fifth and last titles in standalone pages. In Compare, closing B in Anti-Design closed the matching record in Typographic Computing and kept focus in the initiating pane.
 
 All 88 unit tests, browser journeys A–E and the four-style inline smoke run passed. These checks cover keyboard return after closing a record. They do not assess screen reader output.
+
+### Collection and Showroom entry URLs — 24 December 2026
+
+The public site returned HTTP 200 for the four `showroom.html?app=` links and the Systems of Order filter. Chrome then appended style and viewport defaults to each Showroom link and changed the filter’s `%20` spaces to `+`. The canonical tags and public sitemap already used the two unfiltered pages. These observations cannot establish how Google classified the URLs.
+
+On the local build, Chrome preserved both spellings of the filter, all four application links and both bare URLs. At 390 and 1440 px under a subdirectory, checked screenshots, horizontal fit, the 12 matching styles, all four active application tabs, keyboard entry and exit, and the canonical links with and without JavaScript. The browser journey also checks clearing the filter, invalid app fallback, fragment retention, and Back and Forward across views and live previews. Changing a mounted frame’s source previously took an extra Back step.
+
+All 88 unit tests, journeys A–E and the 85-style smoke suite passed, including 3,095 local references and laboratory synchronisation. An immediate scripted switch from Swiss to Memphis once missed a Pulse unit change. After checking that Fahrenheit was selected before switching, replay, Back and reset passed at both widths. The local HTTP server logged broken pipes during rapid navigation. Other browser engines and Search Console revalidation remain untested.
+
+### Compare and Components entry URLs — 24 December 2026
+
+The public Compare and Components pages also appended default parameters on load. After the local fix, Chrome retained all 440 sitemap URLs under a subdirectory with no page exceptions. This URL sweep skipped images, fonts and stylesheets.
+
+With assets enabled at 390 and 1440 px, reviewed screenshots of both pages with and without selections. Verified canonical links, horizontal fit, invalid values, a shared Fahrenheit scenario, keyboard swap and dialog activation, and Back and Forward after swaps, component changes and style filtering. A direct Swiss link mounted one component preview. The unfiltered view deferred off-screen previews. Journeys A–E passed, including comparison synchronisation and reset. Production deployment and Google’s classification remain unverified.

@@ -56,6 +56,90 @@ def archive_focus_return(page, base):
             expect(page.locator('[data-action=save][data-value=b]')).to_be_focused()
 
 
+def browse_urls(page, base):
+    # The static links use both spellings of a space. Loading a valid link
+    # must not rewrite its query, append defaults or discard its fragment.
+    for route in ('styles.html', 'showroom.html', 'laboratory.html', 'specimens.html'):
+        page.goto(f'{base}/{route}')
+        assert page.url == f'{base}/{route}', page.url
+    for collection in ('Systems%20of%20Order', 'Systems+of+Order'):
+        url = f'{base}/styles.html?collection={collection}'
+        page.goto(url)
+        assert page.url == url, page.url
+        assert page.locator('#collection').input_value() == 'Systems of Order'
+        page.locator('#clear-filters').press('Enter')
+        assert page.url == base + '/styles.html', page.url
+        page.go_back()
+        assert page.url == url, page.url
+        assert page.locator('#collection').input_value() == 'Systems of Order'
+    for app in ('pulse', 'daily', 'archive', 'system'):
+        url = f'{base}/showroom.html?app={app}'
+        page.goto(url)
+        assert page.url == url, page.url
+        assert page.locator('#app-select').input_value() == app
+        assert page.locator(f'[data-app-section="{app}"]').is_visible()
+    url = base + '/showroom.html?view=gallery&app=archive#main'
+    page.goto(url)
+    assert page.url == url, page.url
+    page.locator('button[data-view=contact]').press('Enter')
+    contact = page.url
+    assert 'view=gallery' not in contact
+    page.go_back()
+    assert page.url == url, page.url
+    expect(page.locator('button[data-view=gallery]')).to_have_attribute('aria-pressed', 'true')
+    page.go_forward()
+    assert page.url == contact, page.url
+    # Changing the live frame must not add another history entry.
+    page.locator('[data-app-tab=daily]').press('Enter')
+    preview = page.frame_locator('#show-frame').locator('body')
+    expect(preview).to_have_attribute('data-app', 'daily')
+    daily = page.url
+    page.go_back()
+    assert page.url == contact, page.url
+    expect(preview).to_have_attribute('data-app', 'archive')
+    page.go_forward()
+    assert page.url == daily, page.url
+    expect(preview).to_have_attribute('data-app', 'daily')
+
+
+def comparison_and_component_urls(page, base):
+    comparison = base + '/laboratory.html?right=isotype&left=memphis&app=pulse#main'
+    page.goto(comparison)
+    assert page.url == comparison, page.url
+    left = page.frame_locator('#left-frame').locator('body')
+    expect(left).to_have_attribute('data-style', 'memphis')
+    page.locator('#lab-swap').press('Enter')
+    expect(left).to_have_attribute('data-style', 'isotype')
+    swapped = page.url
+    page.go_back()
+    assert page.url == comparison, page.url
+    expect(left).to_have_attribute('data-style', 'memphis')
+    page.go_forward()
+    assert page.url == swapped, page.url
+    expect(left).to_have_attribute('data-style', 'isotype')
+
+    components = base + '/specimens.html?style=swiss'
+    page.goto(components)
+    assert page.url == components, page.url
+    assert page.locator('#component-grid iframe[src]').count() == 1
+    card = page.locator('.spec-card[data-style=swiss]')
+    frame = card.frame_locator('iframe')
+    frame.locator('.component-demo [data-demo=action]').wait_for()
+    page.locator('#component-select').select_option('dialog')
+    modal = page.url
+    assert 'component=dialog' in modal and 'style=swiss' in modal
+    frame.get_by_role('button', name='Open dialog').wait_for()
+    page.go_back()
+    assert page.url == components, page.url
+    assert page.locator('#component-select').input_value() == 'button'
+    frame.locator('.component-demo [data-demo=action]').wait_for()
+    page.go_forward()
+    assert page.url == modal, page.url
+    frame.get_by_role('button', name='Open dialog').press('Enter')
+    expect(frame.locator('dialog')).to_be_visible()
+    assert card.locator('.component-link').get_attribute('href').endswith('?component=dialog')
+
+
 def main():
     # Publication journeys run against the built dist/ (generated styles/ and
     # journal/ pages exist only there); fall back to the checkout for file-mode.
@@ -80,6 +164,8 @@ def main():
                     assert (box['x'], box['width']) == (nav['x'], nav['width']), (route, width, selector)
                 assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), (route, width)
         page.set_viewport_size({'width': 1440, 'height': 900})
+        browse_urls(page, base)
+        comparison_and_component_urls(page, base)
 
         # Journey A — discover by style: monograph -> specimens -> compare keeps style/app.
         page.goto(base + '/styles/memphis.html')
@@ -157,6 +243,7 @@ def main():
         assert page.locator('#left-frame').get_attribute('src').endswith('pulse-swiss.html?embed=1')
         page.goto(base + '/showroom.html?app=bogus')
         assert page.locator('#app-select').input_value() == 'pulse'
+        assert 'bogus' not in page.url, page.url
         assert '85 of 85 styles' in page.locator('#sheet-count').inner_text()
         page.goto(base + '/showroom.html?app=archive&q=zzzz-no-match')
         assert not page.locator('#sheet-empty').is_hidden()
