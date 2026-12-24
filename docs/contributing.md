@@ -61,6 +61,8 @@ Only `key: value` lines are accepted (no inline comments); `legacy`, `aliases`, 
 
 The body is Markdown prose (headings, paragraphs, lists, links); figures, comparison/collection blocks and the editorial note stay as raw HTML blocks. Reference article images as `../assets/journal/YYYY-MM-DD-slug/...`. The publication date is fixed when published and fixes the URL `journal/YYYY-MM-DD-slug.html`; editing an article does not change its date or URL.
 
+For interactive figures, an optional `article.css` in the dated asset folder loads only on that essay. Scope its rules to the figures and keep the text meaningful without the stylesheet in feed readers.
+
 After adding or editing an essay, run `make homepage`. It runs `make generate` to rebuild `dist/index.html`, the essay pages, Journal index and search catalogue. The homepage shows the two most recent essays by `published` date, with slugs in alphabetical order for ties. Essays without a hero image get a text link and summary. While `make serve` is running, the preview updates automatically.
 
 Run `make generate` to rebuild the sitemap with the publication. Commit the source, `assets/catalog.js` and sitemap changes. Generated pages stay in `dist/`.

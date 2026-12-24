@@ -956,3 +956,11 @@ All 88 unit tests, journeys A–E and the 85-style smoke suite passed, including
 The public Compare and Components pages also appended default parameters on load. After the local fix, Chrome retained all 440 sitemap URLs under a subdirectory with no page exceptions. This URL sweep skipped images, fonts and stylesheets.
 
 With assets enabled at 390 and 1440 px, reviewed screenshots of both pages with and without selections. Verified canonical links, horizontal fit, invalid values, a shared Fahrenheit scenario, keyboard swap and dialog activation, and Back and Forward after swaps, component changes and style filtering. A direct Swiss link mounted one component preview. The unfiltered view deferred off-screen previews. Journeys A–E passed, including comparison synchronisation and reset. Production deployment and Google’s classification remain unverified.
+
+### All I Wanted Was a Rectangle — 24 December 2026
+
+Chrome 159 loaded the dated Journal page directly from disk and under an HTTP subdirectory. At 320, 390, 768 and 1440 px, with JavaScript both on and off, checked the uncropped 1774 × 887 illustration, ten figures, working local links and horizontal fit. Keyboard checks covered enlarging and restoring the text, toggling the travel notice with visible focus, and moving and resetting the shadow. The notice animation was absent with reduced motion. The last rectangle is deliberately nine pixels to the right of centre.
+
+Reviewed mobile and desktop screenshots of the article, homepage and Journal listings. Checked search, the Pulse travel notice link and return, the canonical and social image URLs, sitemap and first entry in both site and Journal RSS and Atom feeds. The local HTTP test server logged a broken pipe during navigation on a repeat journey run, which passed. No other browser engine, screen reader or feed reader was tested.
+
+All 89 unit tests, journeys A–E and the 85-style browser suite passed, including 3,100 local references and laboratory synchronisation.

@@ -92,6 +92,13 @@ class JournalPublicationTests(unittest.TestCase):
                 self.assertTrue(asset.startswith(f"{entry['published']}-{entry['slug']}/"), asset)
                 self.assertTrue((ROOT / 'assets/journal' / asset).is_file())
 
+    def test_figure_stylesheet_is_local_to_its_essay(self):
+        for entry in ENTRIES:
+            asset = f'assets/journal/{entry["published"]}-{entry["slug"]}/article.css'
+            head = OUTPUTS[entry['url']].split('</head>', 1)[0]
+            styles = re.findall(r'<link rel="stylesheet" href="\.\./(assets/journal/[^"]+)"', head)
+            self.assertEqual(styles, [asset] if (ROOT / asset).is_file() else [])
+
     def test_every_entry_has_a_markdown_source(self):
         for entry in ENTRIES:
             source = ROOT / 'content/journal' / entry['slug'] / 'article.md'

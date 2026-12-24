@@ -10,6 +10,7 @@ from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
 from threading import Thread
 from functools import partial
 import os
+import re
 import shutil
 import sys
 from pathlib import Path
@@ -140,6 +141,38 @@ def comparison_and_component_urls(page, base):
     assert card.locator('.component-link').get_attribute('href').endswith('?component=dialog')
 
 
+def rectangle_essay(browser, base):
+    """The three interactive illustrations must work without JavaScript."""
+    page = browser.new_page(java_script_enabled=False, reduced_motion='reduce')
+    for width in (390, 1440):
+        page.set_viewport_size({'width': width, 'height': 900})
+        page.goto(base + '/journal/2026-12-24-all-i-wanted-was-a-rectangle.html')
+        expect(page.locator('.article-hero img')).to_have_js_property('naturalWidth', 1774)
+        expect(page.locator('figure.rect')).to_have_count(10)
+
+        text = page.locator('#large ~ .box')
+        size = text.bounding_box()['height']
+        toggle = page.get_by_label('Enlarge the type')
+        toggle.press('Space')
+        assert text.bounding_box()['height'] > size
+        assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
+        toggle.press('Space')
+
+        summary = page.locator('.rect summary')
+        notice = page.locator('.rect details .box')
+        summary.press('Enter')
+        expect(notice).to_be_hidden()
+        summary.press('Space')
+        expect(notice).to_be_visible()
+        expect(notice).to_have_css('animation-name', 'none')
+
+        offset = page.get_by_label('Move the shadow down six pixels')
+        for pixels in (6, 0):
+            offset.press('Space')
+            expect(page.locator('.shadow .box')).to_have_css('box-shadow', re.compile(f'0px {pixels}px 12px'))
+    page.close()
+
+
 def main():
     # Publication journeys run against the built dist/ (generated styles/ and
     # journal/ pages exist only there); fall back to the checkout for file-mode.
@@ -150,6 +183,7 @@ def main():
     errors = []
     with sync_playwright() as p:
         browser = p.chromium.launch(executable_path=find_chrome(), args=['--no-sandbox'])
+        rectangle_essay(browser, base)
         page = browser.new_page(viewport={'width': 1440, 'height': 900})
         page.on('pageerror', lambda e: errors.append(str(e)))
 

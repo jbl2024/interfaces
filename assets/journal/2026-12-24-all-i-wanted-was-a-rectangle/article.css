@@ -1,0 +1,112 @@
+/* All I Wanted Was a Rectangle — the same notice throughout the essay. */
+.rect {
+  --blue: #1549af;
+  margin: 1.8em auto 2em;
+  break-inside: avoid;
+}
+.rect .stage {
+  display: grid;
+  place-items: center;
+  min-height: 188px;
+  padding: 26px 12px;
+  background: #edede9;
+  font: 17px/1.35 var(--sans);
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+.rect figcaption {
+  font: 400 16px/1.4 'Source Sans 3', var(--sans);
+  color: #51514b;
+  margin-top: 8px;
+}
+.rect :is(.box, .pieces, .sample, details) { width: min(100%, 288px); }
+.rect .box, .rect .pieces i { background: var(--blue); color: white; }
+.rect .box {
+  min-height: 60px;
+  padding: 14px 18px;
+  display: grid;
+  place-items: center;
+}
+.rect .old { font: 700 19px 'Times New Roman', serif; }
+.rect .rounded { border-radius: 12px; }
+
+/* Leave the nine pieces apart so the seams remain visible. */
+.rect .pieces {
+  display: grid;
+  grid-template-columns: 16px 1fr 16px;
+  grid-template-rows: 16px 1fr 16px;
+  gap: 5px;
+}
+.rect .pieces i { font-style: normal; }
+.rect .pieces i:first-child { border-top-left-radius: 12px; }
+.rect .pieces i:nth-child(3) { border-top-right-radius: 12px; }
+.rect .pieces i:nth-child(7) { border-bottom-left-radius: 12px; }
+.rect .pieces i:last-child { border-bottom-right-radius: 12px; }
+
+.rect input {
+  width: 18px;
+  height: 18px;
+  padding: 0;
+  vertical-align: middle;
+  accent-color: var(--blue);
+  cursor: pointer;
+  margin: 0 13px 0 0;
+}
+.rect label {
+  display: inline-block;
+  max-width: calc(100% - 32px);
+  line-height: 1.25;
+  vertical-align: middle;
+  padding: .75em 0;
+  cursor: pointer;
+}
+.rect :focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+.rect #large:checked ~ .box { font-size: 2em; }
+.rect .shadow { width: min(100%, 330px); }
+.rect .shadow .box {
+  margin: 8px auto 16px;
+  box-shadow: 0 0 12px rgb(9 26 63 / 38%);
+}
+.rect #offset:checked ~ .box { box-shadow: 0 6px 12px rgb(9 26 63 / 38%); }
+.rect .night { background: #141c2b; color: white; min-height: 218px; }
+.rect .night .box { background: #a7c7ff; color: #0f203d; }
+.rect details { border: 0; padding: 0; }
+.rect summary { width: fit-content; margin: 0 auto 10px; line-height: 44px; }
+@media (prefers-reduced-motion: no-preference) {
+  .rect details[open] .box { animation: rectangle-arrival .45s ease-out; }
+  @keyframes rectangle-arrival { from { transform: translateX(-10px); opacity: .2; } }
+}
+
+.rect .departures {
+  width: min(100%, 25em);
+  border-collapse: collapse;
+  font: 500 clamp(15px, 2.1vw, 19px)/1.3 'Source Sans 3', var(--sans);
+  font-variant-numeric: tabular-nums;
+}
+.rect .departures caption {
+  text-align: left;
+  font-size: 1.28em;
+  font-weight: 650;
+  padding-bottom: .4em;
+  border-bottom: 2px solid;
+}
+.rect .departures :is(th, td) { padding: .35em .6em; }
+.rect .departures tr { border-bottom: 1px solid #b2b3b0; }
+.rect .departures thead th { font-weight: 500; font-size: .86em; }
+.rect .departures th:first-child { text-align: left; }
+.rect .departures :is(td, th):last-child { text-align: right; }
+.rect .departures .late { background: var(--blue); color: white; font-weight: 650; }
+
+/* The final rectangle is deliberately off-centre. */
+.rect .finish { position: relative; }
+.rect .finish::before {
+  content: '';
+  position: absolute;
+  inset: 0 auto 0 50%;
+  border-left: 1px dashed #737370;
+}
+.rect .finish .box { transform: translateX(9px); }
+.rect .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+@media print {
+  .rect .stage { print-color-adjust: exact; }
+}

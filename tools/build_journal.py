@@ -94,6 +94,10 @@ def render_page(root, template, slug, props, body):
     published = props['published']
     url = f'journal/{published}-{slug}.html'
     asset_prefix = f'../assets/journal/{published}-{slug}/'
+    assets = root / 'assets/journal' / f'{published}-{slug}'
+    stylesheet = ''
+    if (assets / 'article.css').is_file():
+        stylesheet = f'<link rel="stylesheet" href="{asset_prefix}article.css">\n'
     hero = ''
     dimensions = None
     if props.get('hero'):
@@ -101,7 +105,7 @@ def render_page(root, template, slug, props, body):
                 f'{slug}: invalid hero file name')
         for key in ('heroAlt', 'heroCaption'):
             require(props.get(key), f'{slug}: hero needs {key}')
-        asset = root / 'assets/journal' / f'{published}-{slug}' / props['hero']
+        asset = assets / props['hero']
         require(asset.is_file(), f'{slug}: missing hero asset assets/journal/{published}-{slug}/{props["hero"]}')
         dimensions = image_size(asset)
         width, height = dimensions
@@ -123,7 +127,7 @@ def render_page(root, template, slug, props, body):
         category=escape(props['category']),
         published=published,
         date_label=f'{date.day} {MONTHS[date.month-1]} {date.year}',
-        slug=slug,
+        slug=slug, stylesheet=stylesheet,
         hero=hero, body=body_html)
     # Only the rendered essay body, without template navigation or link targets.
     # Keep punctuation adjacent to linked and emphasised words in excerpts.
