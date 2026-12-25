@@ -23,12 +23,15 @@ dependency or fetch.
 """
 import datetime
 from collections import Counter
+from hashlib import sha256
 from itertools import groupby
 from html import escape, unescape
 import json
 from pathlib import Path
 import re
 import struct
+import subprocess
+from tempfile import TemporaryDirectory
 
 import markdown
 
@@ -70,7 +73,8 @@ def parse_frontmatter(text):
 
 
 def image_size(path):
-    data = path.read_bytes()[:32]
+    with path.open('rb') as image:
+        data = image.read(32)
     if data[:8] == b'\x89PNG\r\n\x1a\n':
         return struct.unpack('>II', data[16:24])
     if data[:4] == b'RIFF' and data[8:12] == b'WEBP':
@@ -87,7 +91,47 @@ def image_size(path):
     raise ValueError(f'unsupported image format: {path.name}')
 
 
-def render_page(root, template, slug, props, body):
+def encode_hero(asset, target, size):
+    """Run the local encoder only when preparing a missing authoring asset."""
+    with TemporaryDirectory(dir=target.parent) as folder:
+        output = Path(folder) / target.name
+        try:
+            subprocess.run(['cwebp', '-quiet', '-q', '80', '-m', '5', '-resize', str(size),
+                            '0', str(asset), '-o', str(output)], check=True)
+        except FileNotFoundError as exc:
+            raise ValueError(f'{target.name}: install cwebp (libwebp) and rerun make homepage') from exc
+        require(image_size(output)[0] == size, f'incorrect width for {target.name}')
+        output.replace(target)
+        print(f'Created {target.name}')
+
+
+def hero_sources(asset, width, mode):
+    """Only use smaller copies made from this exact illustration."""
+    digest = sha256(asset.read_bytes()).hexdigest()[:12]
+    sources = []
+    for size in (480, 800):
+        if size >= width:
+            continue
+        copy = asset.with_name(f'{asset.stem}-{digest}-{size}.webp')
+        if not copy.is_file():
+            require(mode != 'check', f'Missing {copy.name}. Run make homepage and commit the image.')
+            if mode != 'update':
+                continue
+            encode_hero(asset, copy, size)
+        require(image_size(copy)[0] == size, f'incorrect width for {copy.name}')
+        sources.append((copy.name, size))
+    return sources
+
+
+def srcset(src, sources, sizes):
+    if not sources:
+        return ''
+    folder = src.rsplit('/', 1)[0]
+    candidates = ', '.join(f'{folder}/{name} {width}w' for name, width in sources)
+    return f' srcset="{candidates}" sizes="{sizes}"'
+
+
+def render_page(root, template, slug, props, body, hero_mode):
     for key in ('title', 'description', 'category', 'published'):
         require(props.get(key), f'{slug}: missing {key}')
     date = datetime.date.fromisoformat(props['published'])
@@ -98,7 +142,8 @@ def render_page(root, template, slug, props, body):
     stylesheet = ''
     if (assets / 'article.css').is_file():
         stylesheet = f'<link rel="stylesheet" href="{asset_prefix}article.css">\n'
-    hero = ''
+    hero = page_hero = ''
+    sources = []
     dimensions = None
     if props.get('hero'):
         require(re.fullmatch(r'[a-z0-9][a-z0-9.-]*', props['hero']),
@@ -109,9 +154,15 @@ def render_page(root, template, slug, props, body):
         require(asset.is_file(), f'{slug}: missing hero asset assets/journal/{published}-{slug}/{props["hero"]}')
         dimensions = image_size(asset)
         width, height = dimensions
-        hero = (f'<figure class="article-hero"><img src="{asset_prefix}{props["hero"]}" '
-                f'width="{width}" height="{height}" alt="{escape(props["heroAlt"], quote=True)}" '
-                f'fetchpriority="high"><figcaption>{escape(props["heroCaption"])}</figcaption></figure>')
+        sources = hero_sources(asset, width, hero_mode)
+        start = (f'<figure class="article-hero"><img src="{asset_prefix}{asset.name}" '
+                 f'width="{width}" height="{height}" alt="{escape(props["heroAlt"], quote=True)}"')
+        end = f' fetchpriority="high"><figcaption>{escape(props["heroCaption"])}</figcaption></figure>'
+        # Feed readers get the original alone, without relative srcset URLs.
+        hero = start + end
+        candidates = sources + [(asset.name, width)] if sources else []
+        attrs = srcset(asset_prefix + asset.name, candidates, 'min(1080px, 84vw)')
+        page_hero = start + attrs + end
     body_html = markdown.markdown(body, extensions=['attr_list'])
     require('<h1' not in body_html, f'{slug}: body must not contain an h1')
     for ref in re.findall(r'(?:src|href)="([^"]+)"', body_html):
@@ -128,22 +179,26 @@ def render_page(root, template, slug, props, body):
         published=published,
         date_label=f'{date.day} {MONTHS[date.month-1]} {date.year}',
         slug=slug, stylesheet=stylesheet,
-        hero=hero, body=body_html)
+        hero=page_hero, body=body_html)
     # Only the rendered essay body, without template navigation or link targets.
     # Keep punctuation adjacent to linked and emphasised words in excerpts.
     text = re.sub(r'</?(?:a|em|strong|code|span|i|b)\b[^>]*>', '', body_html)
     text = unescape(re.sub(r'<[^>]+>', ' ', text))
     feed_html = f'<p>{escape(props.get("lede") or props["description"])}</p>{hero}{body_html}'
-    return url, page, ' '.join(text.split()), dimensions, feed_html
+    return url, page, ' '.join(text.split()), dimensions, sources, feed_html
 
 
-def home_card(item):
+def home_card(item, first):
     props, entry, url = item['props'], item['entry'], item['url']
     image = ''
     if props.get('hero'):
-        src = f'assets/journal/{entry["published"]}-{entry["slug"]}/{props["hero"]}'
+        src = entry['thumbnail']
+        width, height = item['dimensions']
+        attrs = srcset(src, item['sources'], '(max-width: 560px) calc(100vw - 36px), min(46vw, 659px)')
+        priority = 'fetchpriority="high"' if first else 'loading="lazy"'
         image = (f'<a class="hero-image" href="{url}"><img src="{src}" '
-                 f'alt="{escape(props["heroAlt"], quote=True)}"></a>')
+                 f'alt="{escape(props["heroAlt"], quote=True)}" width="{width}" height="{height}"'
+                 f'{attrs} {priority}></a>')
     return (f'<article class="journal-card">{image}'
             f'<p class="eyebrow">{escape(props["category"])} · {time_tag(entry["published"])}</p>'
             f'<h3><a href="{url}">{escape(entry["title"])}</a></h3>'
@@ -158,12 +213,13 @@ def index_entry(entry, eager):
     image = ''
     if entry.get('thumbnail'):
         width, height = entry['dimensions']
-        loading = 'eager' if eager else 'lazy'
+        priority = 'fetchpriority="high"' if eager else 'loading="lazy" fetchpriority="low"'
+        attrs = srcset(entry['thumbnail'], entry['sources'],
+                       '(max-width: 767px) calc(100vw - 36px), (max-width: 1199px) 280px, 400px')
         image = (f'<img src="{entry["thumbnail"]}" alt="{escape(entry["heroAlt"], quote=True)}" '
-                 f'width="{width}" '
-                 f'height="{height}" loading="{loading}">')
+                 f'width="{width}" height="{height}"{attrs} {priority}>')
     return f'''<article class="journal-entry">
-  <a href="{entry['url']}" aria-labelledby="essay-{entry['slug']}">
+  <a href="{entry['url']}">
     {image}
     <div>
       <p class="journal-meta"><time datetime="{day}">{day.day} {MONTHS[day.month - 1]}</time> · {escape(entry['category'])}</p>
@@ -224,7 +280,7 @@ def index_pages(shell, entries):
         yield index_url(number), page
 
 
-def generate(root, template, *, feed_bodies=None):
+def generate(root, template, *, feed_bodies=None, hero_mode='read'):
     """Return (outputs, search entries) for every essay in content/journal/."""
     folders = root / 'content/journal'
     if not folders.is_dir():
@@ -241,7 +297,8 @@ def generate(root, template, *, feed_bodies=None):
         source = folder / 'article.md'
         require(source.is_file(), f'{slug}: missing article.md')
         props, body = parse_frontmatter(source.read_text())
-        url, page, text, dimensions, feed_html = render_page(root, template, slug, props, body)
+        url, page, text, dimensions, sources, feed_html = render_page(
+            root, template, slug, props, body, hero_mode)
         if feed_bodies is not None:
             feed_bodies[url] = feed_html
         require(url not in used_urls, f'{slug}: duplicate page URL {url}')
@@ -268,7 +325,7 @@ def generate(root, template, *, feed_bodies=None):
             entry['legacyUrl'] = alias_url
         if props.get('aliases'):
             entry['aliases'] = props['aliases']
-        pages.append(dict(props=props, url=url, page=page, dimensions=dimensions,
+        pages.append(dict(props=props, url=url, page=page, dimensions=dimensions, sources=sources,
                           alias_url=alias_url, alias=alias, entry=entry))
     require(pages, 'content/journal/ has no essays')
     # Newest first; stable slug order within one date.
@@ -281,7 +338,7 @@ def generate(root, template, *, feed_bodies=None):
         if item['alias_url']:
             outputs[item['alias_url']] = item['alias']
         entries.append(item['entry'])
-    index_entries = [dict(item['entry'], dimensions=item['dimensions'],
+    index_entries = [dict(item['entry'], dimensions=item['dimensions'], sources=item['sources'],
                           heroAlt=item['props'].get('heroAlt')) for item in pages]
     outputs.update(index_pages((root / 'journal.html').read_text(), index_entries))
     home = root / 'index.html'
@@ -289,6 +346,6 @@ def generate(root, template, *, feed_bodies=None):
     require('<div class="home-journal">' in src, 'index.html is missing the <div class="home-journal"> promotion region')
     start = src.index('<div class="home-journal">') + len('<div class="home-journal">')
     end = src.index('</div>', start)
-    promoted = '\n'.join(home_card(item) for item in pages[:2])
+    promoted = '\n'.join(home_card(item, i == 0) for i, item in enumerate(pages[:2]))
     outputs['index.html'] = src[:start] + '\n' + promoted + '\n' + src[end:]
     return outputs, entries

@@ -209,6 +209,9 @@ if ($('show-frame')) {
   function buildRail() {
     if (!rail) return;
     const a = $('app-select').value;
+    const sheet = sheets.find(sec => sec.dataset.appSection === a);
+    const thumbs = new Map([...sheet.querySelectorAll('.sheet-card')].map(card =>
+      [card.dataset.style, card.querySelector('img')]));
     rail.replaceChildren();
     styles.forEach(s => {
       const b = document.createElement('button');
@@ -216,7 +219,12 @@ if ($('show-frame')) {
       b.setAttribute('aria-label', s.name);
       b.setAttribute('aria-pressed', String(s.id === $('style-select').value));
       const img = document.createElement('img');
-      img.src = 'assets/previews/' + a + '-' + s.id + '.png'; img.alt = ''; img.width = 96; img.height = 60; img.loading = 'lazy';
+      // Setting src on a detached image can start a request immediately.
+      img.loading = 'lazy';
+      img.alt = ''; img.width = 96; img.height = 60;
+      const thumb = thumbs.get(s.id);
+      if (thumb.srcset) img.srcset = thumb.srcset;
+      img.src = thumb.src;
       b.append(img);
       b.addEventListener('click', () => { $('style-select').value = s.id; show(); });
       rail.append(b);

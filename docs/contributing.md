@@ -63,11 +63,28 @@ The body is Markdown prose (headings, paragraphs, lists, links); figures, compar
 
 For interactive figures, an optional `article.css` in the dated asset folder loads only on that essay. Scope its rules to the figures and keep the text meaningful without the stylesheet in feed readers.
 
-After adding or editing an essay, run `make homepage`. It runs `make generate` to rebuild `dist/index.html`, the essay pages, Journal index and search catalogue. The homepage shows the two most recent essays by `published` date, with slugs in alphabetical order for ties. Essays without a hero image get a text link and summary. While `make serve` is running, the preview updates automatically.
+### Prepare the illustration and publish on Home
 
-Run `make generate` to rebuild the sitemap with the publication. Commit the source, `assets/catalog.js` and sitemap changes. Generated pages stay in `dist/`.
+1. Supply a 2:1 landscape WebP or PNG original. The existing illustrations measure 1774 × 887px. Use a lowercase filename such as `hero.webp` and set `hero` to that filename. The homepage frame is 2:1, so check that the composition fits. Describe the image in `heroAlt`, write a credit in `heroCaption` and record the source and reuse terms in `assets/journal/README.md`. For a text-only essay omit all three fields.
+2. Run `make homepage` from the repository root. This runs `make generate`, which uses the local `cwebp` executable from libwebp to create missing 480px and 800px WebPs beside the original. It only generates widths smaller than the source and preserves its proportions. For a 1774 × 887px illustration the copies measure 480 × 240 and 800 × 400px. The filenames include a digest of the original. Replacing it creates a fresh set. Review and remove obsolete copies before committing.
+3. Open `dist/index.html`, `dist/journal.html` and the dated article at 390px and 1440px. The homepage automatically shows the two newest essays by `published` date, breaking ties by slug in alphabetical order. Older essays stay in the Journal. No separate homepage edit is needed. The article can use the full-size image on large screens. Social metadata and feeds retain the original. Check the illustration, title link, keyboard focus, date and summary with JavaScript enabled and disabled.
+4. Run `make test`. Its read-only check reports missing copies. Commit the Markdown, original, both generated sizes when applicable, credits, `assets/catalog.js` and any sitemap changes. Generated HTML stays in `dist/`.
 
 `legacy` creates a refresh alias with a complete static article fallback, `noindex,follow` and an absolute canonical link to the dated page. Aliases are excluded from the sitemap and catalogue. Keep old route files so bookmarks continue to open the article on the hosted site. Keep image provenance beside the article assets, and record licences. The two newest essays are promoted on the homepage automatically. Keep the editorial shell unchanged.
+
+## Smaller Pulse images for discovery
+
+Home, Collection and Showroom can use a compressed WebP copy of a Pulse capture at its original dimensions. Keep each original in place. The build looks for copies beside it using the first 12 hexadecimal digits of the original file's SHA-256 digest. If the original changes, the build ignores the old copies. Nginx caches these versioned images for 30 days.
+
+These optional commands reproduce a Pulse copy with `cwebp` 1.6.0. Set `image` to the original capture.
+
+```sh
+image=assets/previews/pulse-her.png
+digest=$(shasum -a 256 "$image" | cut -c1-12)
+cwebp -q 88 -sharp_yuv -m 5 "$image" -o "${image%.png}-$digest.webp"
+```
+
+Run `make generate`, compare the output with the original at phone and desktop sizes and commit the copies with the source. Remove obsolete copies when replacing an illustration or refreshing a capture.
 
 ## Export an essay for Substack (dev-only, local files only)
 

@@ -46,5 +46,8 @@ Article-specific files now live under the same `YYYY-MM-DD-slug` as their canoni
 - `2026-12-12-dark-mode/`: supplied Dark Mode hero, two palette comparisons and their provenance record.
 - `2026-12-12-built-with-ai/`: supplied hero, moved from `ai-website-hero.webp` and renamed `built-with-ai-hero.webp`.
 - `2026-12-19-interfaces-still-a-thing/the-war-nobody-won.webp`: author-supplied hero, unchanged (1774 × 887). SHA-256 `824a3922245cd525c25eaa3c65bb4f9d1514508e8aa9570054576a27de1ba538`.
+- `2026-12-24-all-i-wanted-was-a-rectangle/rectangle-hero.webp` is the original 1774 × 887 illustration credited to OpenAI ImageGen in the essay.
+
+The 480 × 240 and 800 × 400 WebP files are resized copies of the corresponding illustrations. They share the original credits. Run `make homepage` after adding or replacing a hero to prepare both sizes.
 
 Files were moved without altering image bytes. New articles place assets in their own dated folder; articles without assets need no empty directory.

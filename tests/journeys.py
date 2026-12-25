@@ -147,7 +147,11 @@ def rectangle_essay(browser, base):
     for width in (390, 1440):
         page.set_viewport_size({'width': width, 'height': 900})
         page.goto(base + '/journal/2026-12-24-all-i-wanted-was-a-rectangle.html')
-        expect(page.locator('.article-hero img')).to_have_js_property('naturalWidth', 1774)
+        hero = page.locator('.article-hero img')
+        expect(hero).to_have_attribute('width', '1774')
+        hero.evaluate('img => img.decode()')
+        selected = hero.evaluate('img => img.currentSrc')
+        assert selected.endswith('-480.webp' if width == 390 else '/rectangle-hero.webp'), selected
         expect(page.locator('figure.rect')).to_have_count(10)
 
         text = page.locator('#large ~ .box')

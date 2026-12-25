@@ -14,6 +14,32 @@ SWISS = ROOT / 'content/styles/swiss'
 
 
 class PublicationTests(unittest.TestCase):
+    def test_discovery_images(self):
+        pages = build_site.generate()
+        home = pages['index.html']
+        self.assertNotIn('assets/catalog.js', home)
+        for image in re.findall(r'<img [^>]+>', home):
+            self.assertRegex(image, r'width="\d+" height="\d+"')
+        for route in ('index.html', 'styles.html', 'showroom.html'):
+            copies = re.findall(r'srcset="(assets/previews/pulse-[^"]+\.webp)"', pages[route])
+            self.assertTrue(copies)
+            for copy in copies:
+                self.assertTrue((ROOT / copy).is_file(), copy)
+                self.assertIn(copy.rsplit('-', 1)[0] + '.png', pages[route])
+
+    def test_recapture_ignores_stale_webp(self):
+        with TemporaryDirectory() as folder:
+            root = Path(folder)
+            previews = root / 'assets/previews'
+            previews.mkdir(parents=True)
+            png = previews / 'pulse-swiss.png'
+            png.write_bytes((ROOT / 'assets/previews/pulse-swiss.png').read_bytes())
+            (previews / 'pulse-swiss-000000000000.webp').touch()
+            pages = {'index.html': '<img src="assets/previews/pulse-swiss.png" alt="Pulse">'}
+            build_site.pulse_thumbnails(root, pages)
+            self.assertNotIn('srcset', pages['index.html'])
+            self.assertIn('width="800"', pages['index.html'])
+
     def test_swiss_order_and_metadata(self):
         outputs = build_site.generate()
         catalog = json.loads(outputs['assets/catalog.js'].split(' = ', 1)[1].rstrip(';\n'))

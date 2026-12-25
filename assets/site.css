@@ -97,6 +97,8 @@ body.workspace .intro .action{margin-left:auto}
 }
 
 /* Stage 05/06 specimen shell + monograph plates (scoped, publication only). */
+/* Reserve space for the collection names before the catalogue script runs. */
+.showroom #sheet-collection{width:18em}
 .showroom .sheet-grid[data-view="gallery"]{grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:24px 16px}
 .showroom .sheet-grid[data-view="contact"]{grid-template-columns:repeat(auto-fill,minmax(min(100%,215px),1fr));gap:16px 12px}
 .showroom .sheet-grid[data-view="gallery"] .sheet-thumb img{height:auto;aspect-ratio:16/25;object-fit:contain;background:#eeeeeb}

@@ -15,8 +15,8 @@ help:
 	@echo "make build     Build the production image ($(IMAGE)) from source"
 	@echo "make down      Remove the Compose containers and network"
 	@echo "make dist      Generate the static publication in dist/ using uv"
-	@echo "make homepage  Rebuild dist/ with the two newest Journal essays and refresh the catalogue"
-	@echo "make generate  Refresh dist/ and the committed snapshots (assets/catalog.js + assets/ assembled from src/)"
+	@echo "make homepage  Prepare missing Journal WebPs with cwebp and rebuild with the two newest essays"
+	@echo "make generate  Refresh Journal images, dist/ and the committed catalogue and specimen snapshots"
 	@echo "make check     Validate sources and the committed catalogue and specimen snapshots"
 	@echo "make test      Run checks and the regression suite"
 	@echo 'make indexnow ARGS="--previous ../before/dist"  Preview changed URLs (add --send after deployment)'

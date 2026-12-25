@@ -1,6 +1,7 @@
 """Publish the static site. Only the Markdown sources require a build dependency."""
 import argparse
 from datetime import date
+from hashlib import sha256
 from html import escape, unescape
 import json
 from pathlib import Path
@@ -228,7 +229,36 @@ def timeline(styles):
                      for title, rows in groups.items() if rows)
 
 
-def generate(root=ROOT):
+def pulse_thumbnails(root, outputs):
+    """Share WebP copies of large captures across the three discovery grids."""
+    attributes = {}
+
+    def thumbnail(match):
+        src = match['src']
+        if src in attributes:
+            return match['tag'] + attributes[src]
+        path = root / src
+        if not path.is_file():
+            return match[0]  # The link checker reports missing captures.
+        digest = sha256(path.read_bytes()).hexdigest()[:12]
+        copy = path.with_name(f'{path.stem}-{digest}.webp')
+        width, height = build_journal.image_size(path)
+        attrs = f' width="{width}" height="{height}"'
+        if copy.is_file():
+            require(build_journal.image_size(copy) == (width, height),
+                    f'incorrect preview dimensions for {copy.name}')
+            attrs += f' srcset="assets/previews/{copy.name}"'
+        attributes[src] = attrs
+        return match['tag'] + attrs
+
+    pattern = (r'(?P<tag><img src="(?P<src>assets/previews/pulse-[a-z0-9-]+\.png)" alt="[^"]*")'
+               r'(?: width="\d+" height="\d+")?')
+    for route in ('index.html', 'styles.html', 'showroom.html'):
+        if route in outputs:
+            outputs[route] = re.sub(pattern, thumbnail, outputs[route])
+
+
+def generate(root=ROOT, *, hero_mode='read'):
     templates = {p.name.split('.')[0]: Template(p.read_text())
                  for p in (root / 'templates').glob('*.html.tmpl')}
     data = json.loads((root / 'content/catalog.json').read_text())
@@ -270,7 +300,7 @@ def generate(root=ROOT):
             raise ValueError(f'{key}: {exc}') from exc
     feed_bodies = {}
     journal_outputs, journal_search = build_journal.generate(
-        root, templates['journal'], feed_bodies=feed_bodies)
+        root, templates['journal'], feed_bodies=feed_bodies, hero_mode=hero_mode)
     journal_items = [build_feeds.journal_entry(row, feed_bodies[row['url']]) for row in journal_search]
     feeds = build_feeds.generate(journal_items, style_items)
     outputs.update(journal_outputs)
@@ -278,6 +308,7 @@ def generate(root=ROOT):
     for path in root.glob('*.html'):
         if path.name not in outputs:
             outputs[path.name] = path.read_text()
+    pulse_thumbnails(root, outputs)
     for route in ('index.html', 'styles.html'):
         if route in outputs:
             outputs[route] = outputs[route].replace('{{style_count}}', str(len(order)))
@@ -375,7 +406,8 @@ def write(path, content):
 
 def build(root=ROOT, *, check=False, update=False):
     root = root.resolve()
-    outputs = generate(root)
+    hero_mode = 'check' if check else 'update' if update else 'read'
+    outputs = generate(root, hero_mode=hero_mode)
     build_metadata.add_verification(outputs)
     committed = COMMITTED_OUTPUTS + tuple(sorted(
         name for name in outputs if build_specimens.is_snapshot(root, name)))

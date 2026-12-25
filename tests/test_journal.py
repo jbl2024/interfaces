@@ -2,7 +2,9 @@ import datetime
 import json
 from pathlib import Path
 import re
+import shutil
 import unittest
+from unittest.mock import patch
 from string import Template
 from tempfile import TemporaryDirectory
 
@@ -16,6 +18,62 @@ OUTPUTS = build_site.generate(ROOT)
 
 
 class JournalPublicationTests(unittest.TestCase):
+    def test_missing_hero_copies_are_reported_without_writes(self):
+        with TemporaryDirectory() as folder:
+            asset = Path(folder) / 'hero.webp'
+            asset.write_bytes(b'original')
+            self.assertEqual(build_journal.hero_sources(asset, 1774, 'read'), [])
+            with self.assertRaisesRegex(ValueError, 'make homepage'):
+                build_journal.hero_sources(asset, 1774, 'check')
+            self.assertEqual(build_journal.hero_sources(asset, 480, 'update'), [])
+            self.assertEqual(list(asset.parent.iterdir()), [asset])
+
+    @unittest.skipUnless(shutil.which('cwebp'), 'local Journal authoring needs cwebp')
+    def test_new_illustrated_article_on_homepage(self):
+        template = Template((ROOT / 'templates/journal.html.tmpl').read_text())
+        with TemporaryDirectory() as folder:
+            root = Path(folder)
+            for name in ('index.html', 'journal.html'):
+                shutil.copyfile(ROOT / name, root / name)
+            article = root / 'content/journal/new-essay/article.md'
+            article.parent.mkdir(parents=True)
+            article.write_text(
+                '---\ntitle: New essay\ndescription: Summary\ncategory: Review\n'
+                'published: 2026-01-03\nhero: hero.webp\nheroAlt: A blue rectangle\n'
+                'heroCaption: Illustration credit\n---\nBody.\n')
+            asset = root / 'assets/journal/2026-01-03-new-essay/hero.webp'
+            asset.parent.mkdir(parents=True)
+            original = ROOT / 'assets/journal/2026-12-24-all-i-wanted-was-a-rectangle/rectangle-hero.webp'
+            shutil.copyfile(original, asset)
+            pages, entries = build_journal.generate(root, template, hero_mode='update')
+            self.assertEqual(asset.read_bytes(), original.read_bytes())
+            for size in (480, 800):
+                copy, = asset.parent.glob(f'hero-*-{size}.webp')
+                self.assertEqual(build_journal.image_size(copy), (size, size // 2))
+                for route in ('index.html', 'journal.html', entries[0]['url']):
+                    self.assertIn(f'{copy.name} {size}w', pages[route])
+                    self.assertIn('alt="A blue rectangle"', pages[route])
+            self.assertIn(f'href="{entries[0]["url"]}"', pages['index.html'])
+            with patch.object(build_journal, 'encode_hero', side_effect=AssertionError):
+                self.assertEqual(build_journal.generate(root, template, hero_mode='update')[0], pages)
+                self.assertEqual(build_journal.generate(root, template, hero_mode='check')[0], pages)
+
+    def test_responsive_illustrations(self):
+        for route in ('index.html', 'journal.html', *(entry['url'] for entry in ENTRIES)):
+            for image in re.findall(r'<img [^>]+>', OUTPUTS[route]):
+                sources = re.search(r'srcset="([^"]*assets/journal/[^"]+)"', image)
+                if not sources:
+                    continue
+                self.assertIn('sizes="', image)
+                for candidate in sources[1].split(', '):
+                    src, width = candidate.split()
+                    path = ((ROOT / route).parent / src).resolve()
+                    self.assertEqual(build_journal.image_size(path)[0], int(width[:-1]))
+        rectangle = next(e for e in ENTRIES if e['slug'] == 'all-i-wanted-was-a-rectangle')
+        self.assertIn('480w, ', OUTPUTS[rectangle['url']])
+        self.assertIn('800w, ', OUTPUTS[rectangle['url']])
+        self.assertNotIn('srcset=', OUTPUTS['journal/feed.xml'])
+
     def test_dates_routes_and_aliases(self):
         sitemap = (ROOT / 'sitemap.xml').read_text()
         for entry in ENTRIES:

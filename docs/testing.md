@@ -978,3 +978,32 @@ All 100 unit tests passed. A clean checkout built without `.env`. Rebuilding wit
 Built the production image and served it with and without both variables. Checked the homepage, sitemap, a monograph, a 404 for `.env`, the exact key response and the missing-key response. Neither verification value appeared in the image configuration or build history. The key was absent from Nginx logs for both 200 and 404 requests. Running the startup script twice left the homepage unchanged.
 
 Reviewed Chrome screenshots of the Compose development homepage at 390 and 1440 px with JavaScript disabled. Verified the Google tag, keyboard focus and horizontal fit. Chrome journeys A–E passed despite local server connection resets during navigation. The browser suite passed for all 85 styles, including 3,095 local references and laboratory synchronisation. The notification command was tested locally with a dry run and simulated HTTP responses. No production rollout, proxy log inspection or live submission was performed.
+
+### Lighthouse and image delivery — 25 December 2026
+
+Lighthouse 13.9.1 ran in headless Chrome 159 against `make generate` output served by local nginx with the production configuration. Each run started with an empty browser cache. The default mobile simulation applies except for the desktop preset. These are individual lab measurements. Repeating Journal and the article gave the same scores. Showroom scored 99 and 100.
+
+| Page | Performance before → after | Largest Contentful Paint | Transfer in KiB |
+| --- | --- | --- | --- |
+| Home | 100 → 100 | 0.9 → 0.9 s | 5,602 → 561 |
+| Home, desktop | 98 → 100 | 1.2 → 0.5 s | 5,602 → 561 |
+| Journal | 75 → 98 | 11.6 → 2.4 s | 3,517 → 402 |
+| All I Wanted Was a Rectangle | 85 → 100 | 4.4 → 1.7 s | 732 → 247 |
+| Showroom | 95 → 99–100 | 1.2 → 1.2 s | 16,459 → 2,103 |
+| Collection | 100 → 100 | 1.1 → 1.1 s | 1,673 → 767 |
+| Compare | 100 → 100 | 1.1 → 1.0 s | 375 → 375 |
+| Swiss Style | 100 → 100 | 1.3 → 1.3 s | 660 → 660 |
+
+All eight checks scored 100 for accessibility, best practices and SEO before and after. Showroom requested 24 of 85 Pulse previews on entry, down from 85. Its layout shift score fell from 0.056 to zero. The Collection selector previously grew as the script added options. The section below it moved down 77px at 412px. With space reserved, the section started at the same position with scripting on and off.
+
+Checked Home, Journal, the article, Collection and Showroom at 320, 390, 412, 768 and 1440px with JavaScript enabled and disabled. No horizontal overflow, failed responses or page exceptions. Reviewed phone and desktop screenshots, activated skip links and followed the homepage comparison. At 390 and 1440px, checked all 340 rail image sources against the contact sheets, selected Atompunk by keyboard in each application, advanced to the next style and invoked reset. The article loaded the 480px image at 390px and the original at 1440px with scripting disabled.
+
+Verified the 30-day cache lifetime for fingerprinted WebP copies, one hour for an original PNG and revalidation for HTML and JavaScript. The local nginx syntax check passed with the existing duplicate text/html warning. Other engines, field data, production hosting and assistive technologies were outside this check. Lighthouse scores do not establish accessibility conformance.
+
+All 103 unit tests and Chrome journeys A–E passed. The browser suite passed across 85 styles, including 3,094 source references, comparison synchronisation and embedded components. The journey server logged broken pipes during navigation. All 41 distinct image candidates resolved under `dist/`. Chrome decoded the responsive images on the five pages above when opened directly from disk at 390 and 1440px.
+
+### Illustrated Journal article workflow — 25 December 2026
+
+Added a temporary seventh article in an isolated copy using a 1774 × 887px original. The first `make homepage` produced 480 × 240 and 800 × 400 WebPs. `make check` passed and a second run reused both images. Verified the new entry in the catalogue, sitemap and both Journal and combined feeds. Chrome with and without JavaScript placed it first on Home and in the Journal. At 390px both listings chose the 480px file. At 1440px Home chose 800px and the Journal chose 480px. Following the links by keyboard opened the 480px or full-size article illustration as appropriate. Reviewed screenshots at both widths. The sample article stayed outside the repository.
+
+All 105 tests passed, including missing-copy detection, unchanged originals, repeat generation and text-only articles.

@@ -10,6 +10,14 @@
 - `docs/testing.md`: acceptance and regression checks.
 - `docs/styles/<id>.md`: the design language relevant to your task.
 
+## Adding or editing a Journal article
+
+1. Follow `docs/contributing.md` and write the English essay in `content/journal/<slug>/article.md`. Set `title`, `description`, `category` and `published` (YYYY-MM-DD). Keep the date and slug stable once published.
+2. For an illustrated essay, prepare a landscape 2:1 original (the current WebP illustrations are 1774 × 887). Save it in `assets/journal/YYYY-MM-DD-<slug>/`. Set `hero` to the original filename, describe the image in `heroAlt`, credit it in `heroCaption` and record provenance in `assets/journal/README.md`. Omit all three fields for text-only essays.
+3. Run `make homepage`. It uses local `cwebp` to create missing 480px and 800px WebP copies from larger originals, then rebuilds the article, Journal, homepage, search catalogue, feeds and sitemap. The two newest essays appear automatically by publication date, with ties sorted by slug. Never edit the homepage cards by hand.
+4. Check the article, Journal and homepage at phone and desktop widths with and without JavaScript. Verify the selected image, proportions, alt text, keyboard links, ordering, search and feed URLs. Run `make test` and record the results in `docs/testing.md`.
+5. Commit the Markdown, original, generated WebPs, credits and any changed catalogue and sitemap snapshots. Leave `dist/` out of Git.
+
 ## Adding a design
 
 Use the repository Makefile. Run `make help` for the command list. A design uses one stable lowercase, hyphenated `STYLE` ID across all applications. The examples below use an illustrative ID. Substitute the actual ID and name.

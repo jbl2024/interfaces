@@ -26,7 +26,7 @@ The published site needs no database, network API or backend. Editorial pages ar
 | `make add-style STYLE=paper-clock` | Register a finished draft locally after staging and testing it. |
 | `make dist` | Generate the standalone site in `dist/` using local uv. |
 | `make generate` | Rebuild `dist/` and refresh the tracked sitemap, catalogue and specimen bundles. |
-| `make homepage` | Alias for `make generate`, including the two newest Journal essays on the homepage. |
+| `make homepage` | Generate missing Journal image sizes and rebuild the site with the two newest essays on Home. |
 | `make check` | Validate publication sources and check that the tracked catalogue and specimen files match their sources. |
 | `make test` | Run `make check` and the Python regression suite. |
 | `make test-browser` | Build and check the site, then run browser journeys and specimen smoke tests. |
@@ -45,6 +45,10 @@ uv run --locked --with playwright python tools/capture_previews.py --force
 ```
 
 Run `make dist` again to copy the updated previews into the publication.
+
+### Publish an illustrated Journal essay
+
+Follow the [article instructions](docs/contributing.md#add-an-article). Supply one original illustration and its metadata. Run `make homepage` to produce the 480px and 800px WebP copies, refresh the Journal and update Home. Commit the copies with the article. The local `cwebp` encoder is only needed when a copy is missing. Docker and the static site use the committed images.
 
 ### Export a Journal essay
 
