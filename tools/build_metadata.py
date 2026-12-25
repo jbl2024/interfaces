@@ -1,6 +1,7 @@
 """Static discovery metadata shared by publication and specimen pages."""
 from html import escape, unescape
 import json
+import os
 import re
 from xml.sax.saxutils import escape as xml_escape
 
@@ -9,8 +10,25 @@ if __package__:
 else:
     from build_feeds import AUTHOR, BASE
 
-# Public proof of ownership. Keep the same filename across deployments.
-INDEXNOW_KEY = 'b4ea8fd0f59b422e837fdf9b99c7903b'
+
+def indexnow_key():
+    key = os.environ.get('INDEXNOW_KEY', '')
+    if key and not re.fullmatch('[a-f0-9]{32}', key):
+        raise ValueError('INDEXNOW_KEY must contain 32 lowercase hexadecimal characters')
+    return key
+
+
+def add_verification(outputs):
+    """Apply deployment settings only to the local publication, never to snapshots."""
+    google = os.environ.get('GOOGLE_SITE_VERIFICATION', '')
+    if google:
+        if not re.fullmatch('[a-zA-Z0-9_-]+', google):
+            raise ValueError('Invalid GOOGLE_SITE_VERIFICATION')
+        charset = '<meta charset="utf-8">'
+        tag = f'<meta name="google-site-verification" content="{google}" />'
+        outputs['index.html'] = outputs['index.html'].replace(charset, charset + '\n' + tag, 1)
+    if key := indexnow_key():
+        outputs[key + '.txt'] = key
 
 
 def canonical_path(route):

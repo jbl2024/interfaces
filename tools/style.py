@@ -257,7 +257,7 @@ def apply_changes(root, stage, original, inputs=None):
 def stage_checkout(root, stage):
     for folder in ('assets', 'content', 'templates', 'showroom', 'docs', 'tools', 'tests', 'src'):
         shutil.copytree(root / folder, stage / folder, ignore=shutil.ignore_patterns('__pycache__', '.DS_Store'))
-    for path in (p for p in root.iterdir() if p.is_file()):
+    for path in (p for p in root.iterdir() if p.is_file() and not p.name.startswith('.env')):
         shutil.copy2(path, stage / path.name)
 
 

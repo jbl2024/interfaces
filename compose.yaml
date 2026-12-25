@@ -2,6 +2,9 @@ services:
   site:
     build: .
     image: ${IMAGE:-interfaces:local}
+    environment:
+      GOOGLE_SITE_VERIFICATION: ${GOOGLE_SITE_VERIFICATION:-}
+      INDEXNOW_KEY: ${INDEXNOW_KEY:-}
     ports:
       - "127.0.0.1:${PORT:-8000}:80"
     restart: "no"

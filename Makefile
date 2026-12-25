@@ -3,6 +3,7 @@
 PORT ?= 8000
 IMAGE ?= interfaces:local
 PYTHON := uv run --locked python
+PUBLISH := uv run --locked $(if $(wildcard .env),--env-file .env) python
 export PORT IMAGE STYLE NAME
 
 .PHONY: help serve build run down dist generate homepage check test test-browser new-style add-style style-previews style-docs list-styles substack indexnow
@@ -41,12 +42,12 @@ down:
 	docker compose down
 
 dist:
-	$(PYTHON) tools/build_site.py
+	$(PUBLISH) tools/build_site.py
 
 homepage: generate
 
 generate:
-	$(PYTHON) tools/build_site.py --update
+	$(PUBLISH) tools/build_site.py --update
 
 check:
 	$(PYTHON) tools/build_site.py --check
@@ -70,7 +71,7 @@ substack:
 	$(PYTHON) -m tools.substack_export $(ARGS)
 
 indexnow: dist
-	$(PYTHON) -m tools.indexnow $(ARGS)
+	$(PUBLISH) -m tools.indexnow $(ARGS)
 
 style-previews add-style:
 	uv run --locked --with playwright python -m tools.style $@

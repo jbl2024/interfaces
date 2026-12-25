@@ -63,6 +63,10 @@ def reload_script(current):
 
 
 class Handler(SimpleHTTPRequestHandler):
+    def log_request(self, *args, **kwargs):
+        if not re.fullmatch(r'/[a-f0-9]{32}\.txt', urlsplit(self.path).path):
+            super().log_request(*args, **kwargs)
+
     def guess_type(self, path):
         # SimpleHTTPRequestHandler sends no charset for text/* (markdown
         # included), so browsers decode UTF-8 files as Latin-1 and show

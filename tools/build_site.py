@@ -310,7 +310,6 @@ def generate(root=ROOT):
             outputs[route] = page.replace('</span></footer>', subscriptions + '</span></footer>')
     outputs.update(build_metadata.specimen_pages(root, data['styles'], data['apps']))
     outputs['sitemap.xml'] = build_metadata.sitemap(outputs)
-    outputs[build_metadata.INDEXNOW_KEY + '.txt'] = build_metadata.INDEXNOW_KEY
     outputs.update(feeds)
     data['search'] = search + journal_search + data['search']
     require(len({row['url'] for row in data['search']}) == len(data['search']),
@@ -377,6 +376,7 @@ def write(path, content):
 def build(root=ROOT, *, check=False, update=False):
     root = root.resolve()
     outputs = generate(root)
+    build_metadata.add_verification(outputs)
     committed = COMMITTED_OUTPUTS + tuple(sorted(
         name for name in outputs if build_specimens.is_snapshot(root, name)))
     files = public_files(root, exclude=set(outputs))

@@ -13,4 +13,5 @@ FROM nginx:stable-alpine
 RUN rm -rf /usr/share/nginx/html/*
 COPY --from=publication /site/dist/ /usr/share/nginx/html/
 COPY nginx/ /etc/nginx/conf.d/
+COPY --chmod=755 tools/verification.sh /docker-entrypoint.d/40-verification.sh
 EXPOSE 80

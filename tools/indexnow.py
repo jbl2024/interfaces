@@ -8,10 +8,9 @@ from urllib.parse import urlsplit
 from urllib.request import Request, urlopen
 from xml.etree import ElementTree
 
-from .build_metadata import BASE, INDEXNOW_KEY
+from .build_metadata import BASE, indexnow_key
 
 DIST = Path(__file__).resolve().parents[1] / 'dist'
-KEY_URL = BASE + INDEXNOW_KEY + '.txt'
 ENDPOINT = 'https://api.indexnow.org/indexnow'
 
 
@@ -35,7 +34,7 @@ def changes(previous, current):
                   if previous.get(url) != current.get(url))
 
 
-def verify(url, expected, deadline):
+def verify(url, expected, deadline, *, label=None):
     """Dokploy and the notification job can start at the same time."""
     while True:
         try:
@@ -45,16 +44,20 @@ def verify(url, expected, deadline):
                     return
             reason = 'unexpected response or content'
         except OSError as exc:
-            reason = str(exc)
+            reason = type(exc).__name__ if label else str(exc)
         if time.monotonic() >= deadline:
-            raise ValueError(f'Cannot verify {url} ({reason}). Check the deployment.')
+            raise ValueError(f'Cannot verify {label or url} ({reason}). Check the deployment.') from None
         time.sleep(10)
 
 
 def notify(urls, current, wait):
+    key = indexnow_key()
+    if not key:
+        raise ValueError('Set INDEXNOW_KEY before using --send.')
+    key_url = BASE + key + '.txt'
     deadline = time.monotonic() + wait
-    verify(KEY_URL, INDEXNOW_KEY.encode(), deadline)
-    print(f'Verified {KEY_URL}')
+    verify(key_url, key.encode(), deadline, label='IndexNow key')
+    print('Verified IndexNow key.')
     if not urls:
         return
     # The sitemap detects additions and removals. A changed page also detects
@@ -65,8 +68,8 @@ def notify(urls, current, wait):
         verify(sample, current[sample], deadline)
     for start in range(0, len(urls), 10000):
         batch = urls[start:start + 10000]
-        payload = {'host': urlsplit(BASE).hostname, 'key': INDEXNOW_KEY,
-                   'keyLocation': KEY_URL, 'urlList': batch}
+        payload = {'host': urlsplit(BASE).hostname, 'key': key,
+                   'keyLocation': key_url, 'urlList': batch}
         request = Request(ENDPOINT, data=json.dumps(payload).encode(),
                           headers={'Content-Type': 'application/json; charset=utf-8'})
         with urlopen(request, timeout=30) as response:

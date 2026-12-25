@@ -1,8 +1,10 @@
 """Search and social metadata must be available in the initial HTML."""
 import json
+import os
 from html.parser import HTMLParser
 import re
 import unittest
+from unittest.mock import patch
 from xml.etree import ElementTree
 
 from tools import build_metadata, build_site
@@ -31,11 +33,28 @@ class MetadataTests(unittest.TestCase):
         cls.outputs = build_site.generate()
         cls.pages = {k: Head(v).tags for k, v in cls.outputs.items() if k.endswith('.html')}
 
-    def test_indexnow_key_is_a_public_root_file(self):
-        key = build_metadata.INDEXNOW_KEY
-        self.assertRegex(key, r'^[a-f0-9]{32}$')
-        self.assertEqual(self.outputs[key + '.txt'], key)
-        self.assertNotIn(key, self.outputs['sitemap.xml'])
+    def test_verification_only_in_configured_publication(self):
+        self.assertNotIn('google-site-verification', self.pages['index.html'])
+        self.assertFalse(any(re.fullmatch(r'[a-f0-9]{32}\.txt', name) for name in self.outputs))
+        outputs = self.outputs.copy()
+        with patch.dict(os.environ, GOOGLE_SITE_VERIFICATION='', INDEXNOW_KEY=''):
+            build_metadata.add_verification(outputs)
+        self.assertEqual(self.outputs, outputs)
+        key = 'b' * 32
+        with patch.dict(os.environ, GOOGLE_SITE_VERIFICATION='example_tag-1', INDEXNOW_KEY=key):
+            build_metadata.add_verification(outputs)
+        self.assertEqual(Head(outputs['index.html']).tags['google-site-verification'], ['example_tag-1'])
+        self.assertEqual(outputs[key + '.txt'], key)
+        self.assertNotIn(key, outputs['sitemap.xml'])
+        self.assertNotIn(key, outputs['index.html'])
+        self.assertEqual(outputs['assets/catalog.js'], self.outputs['assets/catalog.js'])
+
+    def test_invalid_verification_values_are_rejected_without_disclosure(self):
+        for name, value in [('INDEXNOW_KEY', '../bad/path'), ('GOOGLE_SITE_VERIFICATION', '"><script>')]:
+            with self.subTest(name=name), patch.dict(os.environ, {name: value}):
+                with self.assertRaisesRegex(ValueError, name) as failure:
+                    build_metadata.add_verification(self.outputs.copy())
+                self.assertNotIn(value, str(failure.exception))
 
     def test_sitemap_matches_indexable_pages(self):
         xml = ElementTree.fromstring(self.outputs['sitemap.xml'])
@@ -77,7 +96,6 @@ class MetadataTests(unittest.TestCase):
                          [f'{len(titles)} UI Design Styles and Movements — Interfaces'])
 
     def test_structured_data(self):
-        self.assertEqual(len(self.pages['index.html']['google-site-verification']), 1)
         for route, tags in self.pages.items():
             if route != 'index.html' and not route.startswith(('styles/', 'journal/')):
                 continue

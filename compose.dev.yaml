@@ -3,6 +3,9 @@ services:
     build:
       context: .
       target: builder
+    environment:
+      GOOGLE_SITE_VERIFICATION: ${GOOGLE_SITE_VERIFICATION:-}
+      INDEXNOW_KEY: ${INDEXNOW_KEY:-}
     command: ["python", "-u", "tools/dev_server.py", "--host", "0.0.0.0", "--port", "8000"]
     volumes:
       - .:/site:ro

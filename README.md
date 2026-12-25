@@ -25,18 +25,18 @@ The published site needs no database, network API or backend. Editorial pages ar
 | `make style-previews STYLE=paper-clock` | Capture the four applications for a draft or registered design. |
 | `make add-style STYLE=paper-clock` | Register a finished draft locally after staging and testing it. |
 | `make dist` | Generate the standalone site in `dist/` using local uv. |
-| `make generate` | Rebuild `dist/` and refresh the tracked catalogue, specimen JavaScript and CSS in `assets/`. |
+| `make generate` | Rebuild `dist/` and refresh the tracked sitemap, catalogue and specimen bundles. |
 | `make homepage` | Alias for `make generate`, including the two newest Journal essays on the homepage. |
 | `make check` | Validate publication sources and check that the tracked catalogue and specimen files match their sources. |
 | `make test` | Run `make check` and the Python regression suite. |
 | `make test-browser` | Build and check the site, then run browser journeys and specimen smoke tests. |
 | `make test-release` | Build and check the site, audit the rendered pages and save screenshots, contact sheets and reports in `release-qa/`. |
 | `make substack` | List Journal essays available for local export. |
-| `make indexnow ARGS="--previous ../before/dist"` | Preview the canonical pages that changed since an earlier build. |
+| `make indexnow ARGS="--previous ../before/dist"` | Preview changed canonical URLs. See [SEO and indexing](#seo-and-indexing) for setup and retries. |
 
 Run `make help` for the command list. The design, generation, test and export commands use local uv. Preview capture, design registration and `make test-browser` need Chrome or Chromium. Set `CHROME` to the executable if needed. Canonical preview sizing also requires macOS `sips`. For `make test-release`, install Playwright Chromium or select another supported engine as described in the [testing guide](docs/testing.md).
 
-### Refresh previews and the sitemap
+### Refresh previews
 
 Run `make generate` first so that the standalone specimens use the current code. Use `make style-previews STYLE=swiss` for one registered design. To replace all 340 previews, run the following command. Omitting `--force` captures only missing files. Pulse uses Playwright to capture the full page.
 
@@ -44,13 +44,7 @@ Run `make generate` first so that the standalone specimens use the current code.
 uv run --locked --with playwright python tools/capture_previews.py --force
 ```
 
-When published routes change, run `uv run --locked python tools/make_sitemap.py` after building the site. Run `make dist` again to copy the updated sitemap and previews into the publication.
-
-### Notify search engines
-
-On pushes to `main`, [IndexNow](https://github.com/jbl2024/interfaces/actions/workflows/indexnow.yml) compares the two builds and waits for production before sending new, changed and removed canonical URLs. The [sitemap](https://interfaces.apps.jbl2024.com/sitemap.xml) remains the full inventory. Check the workflow log for receipt and [Bing Webmaster Tools](https://www.bing.com/webmasters/) for indexing status.
-
-To preview a specific selection, run `make indexnow ARGS="/ /journal.html"`. Add `--send` inside the quotes only for changes already live that the workflow missed. For deletions, use `--previous` with the previous build’s `dist/` directory. See [deployment checks](docs/architecture.md#indexnow).
+Run `make dist` again to copy the updated previews into the publication.
 
 ### Export a Journal essay
 
@@ -60,9 +54,51 @@ Run `make substack ARGS="dark-mode"` to write Markdown, metadata and images to t
 
 With Docker running and Compose installed, use `make run` to build the Nginx image and serve it at `http://localhost:8000/`. Compose runs in the foreground with automatic restart disabled. Ctrl+C stops the container; `make down` removes the containers and network. Use `make run PORT=8080` to choose another local port, or `make build` to build only. Rerun `make run` after local edits to rebuild the production image.
 
-In Dokploy, create an application connected to this repository, select **Dockerfile** as the build type, use the repository root as the build context and `Dockerfile` as the Dockerfile path, then deploy. Add your domain with path `/` and container port **80**. Dokploy handles HTTPS through its proxy; no host port mapping or environment variables are required. See the [Dokploy build settings](https://docs.dokploy.com/docs/core/applications/build-type) and [domain settings](https://docs.dokploy.com/docs/core/domains).
+In Dokploy, create an application connected to this repository, select **Dockerfile** as the build type, use the repository root as the build context and `Dockerfile` as the Dockerfile path. Add your domain with path `/` and container port **80**. Dokploy handles HTTPS through its proxy. See the [Dokploy build settings](https://docs.dokploy.com/docs/core/applications/build-type) and [domain settings](https://docs.dokploy.com/docs/core/domains).
 
 The Dockerfile builds the publication from source with the locked Python dependencies. The final image copies only the contents of `dist/` into the Nginx document root. There is no host build or committed `dist/` prerequisite.
+
+## SEO and indexing
+
+The [production sitemap](https://interfaces.apps.jbl2024.com/sitemap.xml) lists canonical URLs without query strings. [robots.txt](https://interfaces.apps.jbl2024.com/robots.txt) points crawlers to it. The build marks internal search results, standalone component pages, legacy Journal aliases and the 404 page as `noindex` and excludes them from the sitemap.
+
+The generated HTML includes canonical links, descriptions and social preview tags. The homepage carries `WebSite` structured data. Monographs and Journal essays carry `Article` data. Their sitemap `lastmod` dates come from publication and revision dates.
+
+After changing routes or editorial dates, run `make generate` and `make test`. Review and commit any changes to `sitemap.xml` with the source edits. The build makes no indexing requests.
+
+### Search verification settings
+
+The site builds and runs without verification. For production, set these two values under **Environment → Environment Variables** in the [Dokploy application](https://docs.dokploy.com/docs/core/applications), save and redeploy. Leave build arguments and build secrets empty for these settings. Nginx applies them at container start.
+
+| Variable | Value |
+| --- | --- |
+| `GOOGLE_SITE_VERIFICATION` | Copy only the `content` value from the [Search Console HTML tag](https://support.google.com/webmasters/answer/9008080?hl=en). Keep the existing value for a verified site. The tag is visible in the homepage source. |
+| `INDEXNOW_KEY` | Use the same 32 lowercase hexadecimal characters across deployments. For initial setup or rotation, generate a fresh value with `openssl rand -hex 16`. |
+
+Set the same values in **GitHub → Settings → Secrets and variables → Actions → Repository secrets**. The notification workflow needs the Google tag to reproduce the homepage and the IndexNow key to submit URLs. It fails before sending if the key is missing.
+
+For local use, copy `.env.example` to `.env` if it does not already exist. Fill in the same values. `make dist`, `make generate`, `make indexnow` and Compose read this file. Recreate the container after changing it. Keep `.env` and `dist/` out of Git.
+
+The [IndexNow verification file](https://www.indexnow.org/documentation) must be reachable at its exact URL. Serve only `dist/`, disable directory listings and keep the key and its URL out of logs, including proxy logs. If exposed, replace the key locally, in Dokploy and in GitHub Actions. Redeploy and confirm that the old URL returns HTTP 404.
+
+### Google Search Console
+
+1. Select the URL-prefix property for `https://interfaces.apps.jbl2024.com/` in [Search Console](https://search.google.com/search-console/).
+2. After deployment, check the homepage source for one `google-site-verification` tag. Complete HTML tag verification for a new property and leave the tag in place.
+3. Submit `https://interfaces.apps.jbl2024.com/sitemap.xml` in the [Sitemaps report](https://support.google.com/webmasters/answer/7451001?hl=en) and check for read errors. Use URL Inspection to check individual pages.
+
+### IndexNow notifications
+
+On each push to `main`, the [GitHub Actions workflow](https://github.com/jbl2024/interfaces/actions/workflows/indexnow.yml) compares the previous and current builds. It selects added, edited and removed canonical pages. Asset-only changes trigger no submission. The job waits up to ten minutes for Dokploy and checks the live key, sitemap and a sample changed page when available before sending.
+
+To recover a missed deployment, compare against the last successful build. This also catches deletions. Review the dry run first, then send only after the new site is live.
+
+```sh
+make indexnow ARGS="--previous ../before/dist"
+make indexnow ARGS="--previous ../before/dist --send"
+```
+
+For a few current pages, preview with `make indexnow ARGS="/ /journal.html"`. In the workflow log, HTTP 200 confirms receipt and HTTP 202 means key validation is pending. Neither guarantees indexing. Check [Bing Webmaster Tools](https://www.bing.com/webmasters/) for indexing status and see the [deployment checks](docs/architecture.md#indexnow) for troubleshooting.
 
 ## What is included
 

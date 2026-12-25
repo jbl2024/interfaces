@@ -2,6 +2,7 @@
 from contextlib import redirect_stdout
 from io import BytesIO, StringIO
 import json
+import os
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
@@ -9,7 +10,10 @@ from unittest.mock import patch
 from urllib.error import HTTPError
 
 from tools import indexnow
-from tools.build_metadata import BASE, INDEXNOW_KEY, sitemap
+from tools.build_metadata import BASE, sitemap
+
+INDEXNOW_KEY = 'a' * 32
+KEY_URL = BASE + INDEXNOW_KEY + '.txt'
 
 
 def publish(directory, pages):
@@ -21,6 +25,7 @@ def publish(directory, pages):
 
 class IndexNowTests(unittest.TestCase):
     def setUp(self):
+        self.enterContext(patch.dict(os.environ, INDEXNOW_KEY=INDEXNOW_KEY))
         temp = TemporaryDirectory()
         self.addCleanup(temp.cleanup)
         self.old = Path(temp.name) / 'old'
@@ -36,7 +41,7 @@ class IndexNowTests(unittest.TestCase):
     def response(self, request, timeout):
         if isinstance(request, str):
             url = request
-            body = (INDEXNOW_KEY.encode() if url == indexnow.KEY_URL else
+            body = (INDEXNOW_KEY.encode() if url == KEY_URL else
                     (self.dist / (url.removeprefix(BASE) or 'index.html')).read_bytes())
         else:
             url, body = request.full_url, b''
@@ -55,23 +60,37 @@ class IndexNowTests(unittest.TestCase):
         self.assertEqual(self.output.getvalue().splitlines()[1:-1],
                          [BASE, BASE + 'new.html', BASE + 'removed.html'])
 
+    def test_missing_key_allows_preview_but_prevents_sending(self):
+        os.environ.pop('INDEXNOW_KEY')
+        self.run_cli('/')
+        with self.assertRaisesRegex(ValueError, 'INDEXNOW_KEY'):
+            indexnow.notify([BASE], indexnow.pages(self.dist), 0)
+        self.open.assert_not_called()
+
+    def test_failed_key_check_does_not_log_the_url(self):
+        self.open.side_effect = OSError('Cannot fetch ' + KEY_URL)
+        with self.assertRaisesRegex(ValueError, 'Cannot verify IndexNow key') as failure:
+            indexnow.notify([BASE], indexnow.pages(self.dist), 0)
+        self.assertNotIn(INDEXNOW_KEY, str(failure.exception) + self.output.getvalue())
+
     def test_empty_diff_only_verifies_key(self):
         self.run_cli('--previous', str(self.dist), '--send')
-        self.open.assert_called_once_with(indexnow.KEY_URL, timeout=15)
+        self.open.assert_called_once_with(KEY_URL, timeout=15)
 
     def test_submission_verifies_deployment_and_reports_pending_validation(self):
         self.run_cli('--send', '/', '/new.html', 'new.html')
         key, xml, sample, post = [call.args[0] for call in self.open.call_args_list]
-        self.assertEqual([key, xml, sample], [indexnow.KEY_URL, BASE + 'sitemap.xml', BASE])
+        self.assertEqual([key, xml, sample], [KEY_URL, BASE + 'sitemap.xml', BASE])
         self.assertEqual(post.get_method(), 'POST')
         self.assertEqual(post.full_url, 'https://api.indexnow.org/indexnow')
         self.assertEqual(json.loads(post.data), {
             'host': BASE.split('/')[2], 'key': INDEXNOW_KEY,
             'keyLocation': BASE + INDEXNOW_KEY + '.txt', 'urlList': [BASE, BASE + 'new.html']})
         self.assertIn('key validation pending', self.output.getvalue())
+        self.assertNotIn(INDEXNOW_KEY, self.output.getvalue())
 
     def test_wrong_key_or_stale_html_blocks_submission(self):
-        for url in (indexnow.KEY_URL, BASE + 'sitemap.xml', BASE):
+        for url in (KEY_URL, BASE + 'sitemap.xml', BASE):
             with self.subTest(url=url):
                 def stale(request, timeout):
                     self.assertIsInstance(request, str)

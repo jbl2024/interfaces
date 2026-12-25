@@ -121,7 +121,9 @@ For other static hosting, copy the contents of `dist/` after `make dist`. Preser
 
 ### IndexNow
 
-The build writes the public verification token in `tools/build_metadata.py` to `dist/<key>.txt`. The site and Docker build never contact IndexNow. Only the separate publishing command with `--send` makes network requests.
+The [verification settings](../README.md#search-verification-settings) are optional for a static build. Local publication uses uv to read the ignored `.env` when present. Compose passes the same two variables to the running container. The Python publisher adds the Google tag to the homepage and writes the IndexNow key to `dist/<key>.txt`. Neither value belongs in tracked snapshots. The Docker build excludes environment files. Its Nginx entrypoint runs `tools/verification.sh` to produce the same files at startup. The site and Docker build never contact IndexNow. Only the separate publishing command with `--send` makes network requests.
+
+The Google tag is visible in the homepage source. The [IndexNow verification file](https://www.indexnow.org/documentation) must be reachable by its exact URL. Keep that URL out of links, directory listings and logs, including proxy logs. After an exposure, replace the key in both services, redeploy a fresh container and verify that the previous URL returns 404. For other static hosts, delete stale files when synchronising `dist/`.
 
 On a push to `main`, GitHub Actions builds both ends of the push. The command compares canonical sitemap membership and HTML bytes, so it detects edits even when editorial dates stay the same. Asset-only changes do not trigger notifications. The job checks the live key and, before posting, the sitemap and one changed page if one remains. It waits up to ten minutes for Dokploy. An unchanged build only verifies the key.
 

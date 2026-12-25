@@ -26,5 +26,10 @@ jobs:
           version: "0.11.6"
           enable-cache: false
       - run: make -C before dist
+        env:
+          GOOGLE_SITE_VERIFICATION: ${{ secrets.GOOGLE_SITE_VERIFICATION }}
       - name: Wait for production and submit changed canonical pages
+        env:
+          GOOGLE_SITE_VERIFICATION: ${{ secrets.GOOGLE_SITE_VERIFICATION }}
+          INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
         run: make indexnow ARGS="--previous before/dist --wait 600 --send"

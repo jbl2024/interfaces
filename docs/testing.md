@@ -970,3 +970,11 @@ All 89 unit tests, journeys A–E and the 85-style browser suite passed, includi
 Compared the generated site with a clean build of `6924361`. All 441 canonical pages were unchanged and the dry run selected zero URLs. The new root key file contains exactly the public token. The production sitemap and homepage matched the baseline byte for byte before deployment.
 
 `make test` passed 96 tests, including offline checks for additions, edits, removals, ignored aliases, invalid hosts, stale responses, HTTP 202 and rate limiting. Chrome journeys A–E passed at 390 and 1440 px, including comparison synchronisation and keyboard navigation. The local server logged broken pipes during navigation. Offline checks cannot establish receipt or indexing by a search engine.
+
+### Search verification settings — 25 December 2026
+
+All 100 unit tests passed. A clean checkout built without `.env`. Rebuilding with environment variables reproduced the local homepage byte for byte. Rotation and removal cleared stale key files from `dist/`. The Git working tree scan found neither configured value nor the previous IndexNow key in tracked or unignored files.
+
+Built the production image and served it with and without both variables. Checked the homepage, sitemap, a monograph, a 404 for `.env`, the exact key response and the missing-key response. Neither verification value appeared in the image configuration or build history. The key was absent from Nginx logs for both 200 and 404 requests. Running the startup script twice left the homepage unchanged.
+
+Reviewed Chrome screenshots of the Compose development homepage at 390 and 1440 px with JavaScript disabled. Verified the Google tag, keyboard focus and horizontal fit. Chrome journeys A–E passed despite local server connection resets during navigation. The browser suite passed for all 85 styles, including 3,095 local references and laboratory synchronisation. The notification command was tested locally with a dry run and simulated HTTP responses. No production rollout, proxy log inspection or live submission was performed.

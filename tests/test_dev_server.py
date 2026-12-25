@@ -1,6 +1,7 @@
 """Development HTTP responses, tested without opening a network port."""
 
 import io
+from contextlib import redirect_stderr
 import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -79,6 +80,16 @@ class DevServerTests(unittest.TestCase):
         self.assertEqual(body, b"")
         headers, _ = self.request("/missing.html")
         self.assertIn("404", headers)
+
+    def test_verification_path_omitted_from_access_log(self):
+        key = 'b' * 32
+        with redirect_stderr(io.StringIO()) as log:
+            for exists in (False, True):
+                if exists:
+                    (self.root / (key + '.txt')).write_text(key)
+                Handler(Request('/' + key + '.txt'), ('127.0.0.1', 1234), object(),
+                        directory=str(self.root))
+        self.assertNotIn(key, log.getvalue())
 
     def test_text_assets_declare_utf8(self):
         # Markdown guides are UTF-8; without a declared charset browsers
