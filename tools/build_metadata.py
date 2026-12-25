@@ -9,6 +9,9 @@ if __package__:
 else:
     from build_feeds import AUTHOR, BASE
 
+# Public proof of ownership. Keep the same filename across deployments.
+INDEXNOW_KEY = 'b4ea8fd0f59b422e837fdf9b99c7903b'
+
 
 def canonical_path(route):
     return '' if route == 'index.html' else route

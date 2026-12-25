@@ -310,6 +310,7 @@ def generate(root=ROOT):
             outputs[route] = page.replace('</span></footer>', subscriptions + '</span></footer>')
     outputs.update(build_metadata.specimen_pages(root, data['styles'], data['apps']))
     outputs['sitemap.xml'] = build_metadata.sitemap(outputs)
+    outputs[build_metadata.INDEXNOW_KEY + '.txt'] = build_metadata.INDEXNOW_KEY
     outputs.update(feeds)
     data['search'] = search + journal_search + data['search']
     require(len({row['url'] for row in data['search']}) == len(data['search']),

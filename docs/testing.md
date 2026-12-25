@@ -964,3 +964,9 @@ Chrome 159 loaded the dated Journal page directly from disk and under an HTTP su
 Reviewed mobile and desktop screenshots of the article, homepage and Journal listings. Checked search, the Pulse travel notice link and return, the canonical and social image URLs, sitemap and first entry in both site and Journal RSS and Atom feeds. The local HTTP test server logged a broken pipe during navigation on a repeat journey run, which passed. No other browser engine, screen reader or feed reader was tested.
 
 All 89 unit tests, journeys A–E and the 85-style browser suite passed, including 3,100 local references and laboratory synchronisation.
+
+### IndexNow publication checks — 25 December 2026
+
+Compared the generated site with a clean build of `6924361`. All 441 canonical pages were unchanged and the dry run selected zero URLs. The new root key file contains exactly the public token. The production sitemap and homepage matched the baseline byte for byte before deployment.
+
+`make test` passed 96 tests, including offline checks for additions, edits, removals, ignored aliases, invalid hosts, stale responses, HTTP 202 and rate limiting. Chrome journeys A–E passed at 390 and 1440 px, including comparison synchronisation and keyboard navigation. The local server logged broken pipes during navigation. Offline checks cannot establish receipt or indexing by a search engine.

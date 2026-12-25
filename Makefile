@@ -5,7 +5,7 @@ IMAGE ?= interfaces:local
 PYTHON := uv run --locked python
 export PORT IMAGE STYLE NAME
 
-.PHONY: help serve build run down dist generate homepage check test test-browser new-style add-style style-previews style-docs list-styles substack
+.PHONY: help serve build run down dist generate homepage check test test-browser new-style add-style style-previews style-docs list-styles substack indexnow
 
 help:
 	@echo "make test-release                            Audit dist and capture contact sheets (ARGS='--engine firefox')"
@@ -18,6 +18,7 @@ help:
 	@echo "make generate  Refresh dist/ and the committed snapshots (assets/catalog.js + assets/ assembled from src/)"
 	@echo "make check     Validate sources and the committed catalogue and specimen snapshots"
 	@echo "make test      Run checks and the regression suite"
+	@echo 'make indexnow ARGS="--previous ../before/dist"  Preview changed URLs (add --send after deployment)'
 	@echo 'make substack ARGS="dark-mode"               Export a journal essay as Substack-ready Markdown (dev-only, no API)'
 	@echo 'make new-style STYLE=my-style NAME="My Style"  Create an unpublished design draft'
 	@echo 'make style-previews STYLE=my-style             Capture the four app previews'
@@ -67,6 +68,9 @@ new-style list-styles:
 
 substack:
 	$(PYTHON) -m tools.substack_export $(ARGS)
+
+indexnow: dist
+	$(PYTHON) -m tools.indexnow $(ARGS)
 
 style-previews add-style:
 	uv run --locked --with playwright python -m tools.style $@

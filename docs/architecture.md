@@ -117,7 +117,15 @@ Both Compose configurations use the Dockerfile’s uv builder. `make serve` moun
 
 The production build generates a fresh `dist/` without reading checked-in monographs or the generated catalogue. The Nginx stage copies its document root from this directory. `make run` starts this image locally. The production image enables gzip for HTML, CSS, JS, JSON, XML and SVG responses via `nginx/gzip.conf`, serves `sitemap.xml` and `robots.txt` from the site root, and sends hardening headers via `nginx/headers.conf`: a CSP (`default-src 'self'`, script hashes for the inline blocks in `showroom/pulse-atompunk.html`, `frame-ancestors 'self'` for the laboratory's same-origin iframes), `X-Frame-Options: SAMEORIGIN`, `X-Content-Type-Options: nosniff` and HSTS. The development server serves files uncompressed and without these headers.
 
-For other static hosting, copy the contents of `dist/` after `make dist`. Preserve paths. HTTP hosting makes clipboard and history behaviour more predictable; direct file mode is supported with graceful fallbacks. No server-side configuration beyond serving static files is needed. Deployment-dependent absolute canonical URLs, RSS and sitemap can be added when a public domain is selected.
+For other static hosting, copy the contents of `dist/` after `make dist`. Preserve paths. HTTP hosting makes clipboard and history behaviour more predictable. The canonical URLs, feeds, sitemap and IndexNow notifications refer to the production origin in `tools/build_feeds.py`.
+
+### IndexNow
+
+The build writes the public verification token in `tools/build_metadata.py` to `dist/<key>.txt`. The site and Docker build never contact IndexNow. Only the separate publishing command with `--send` makes network requests.
+
+On a push to `main`, GitHub Actions builds both ends of the push. The command compares canonical sitemap membership and HTML bytes, so it detects edits even when editorial dates stay the same. Asset-only changes do not trigger notifications. The job checks the live key and, before posting, the sitemap and one changed page if one remains. It waits up to ten minutes for Dokploy. An unchanged build only verifies the key.
+
+The command sends batches of up to 10,000 URLs to the [IndexNow endpoint](https://www.bing.com/indexnow/getstarted). HTTP 200 confirms receipt and 202 means key validation is pending. Neither guarantees indexing. If a job fails, check deployment and the HTTP status before retrying. Each run compares only its own push. To recover missed changes across pushes, use `make indexnow ARGS="--previous ../last-successful/dist"` with a build of the last successful revision, review the list and repeat with `--send`.
 
 ## Giscardpunk service screen
 

@@ -31,6 +31,12 @@ class MetadataTests(unittest.TestCase):
         cls.outputs = build_site.generate()
         cls.pages = {k: Head(v).tags for k, v in cls.outputs.items() if k.endswith('.html')}
 
+    def test_indexnow_key_is_a_public_root_file(self):
+        key = build_metadata.INDEXNOW_KEY
+        self.assertRegex(key, r'^[a-f0-9]{32}$')
+        self.assertEqual(self.outputs[key + '.txt'], key)
+        self.assertNotIn(key, self.outputs['sitemap.xml'])
+
     def test_sitemap_matches_indexable_pages(self):
         xml = ElementTree.fromstring(self.outputs['sitemap.xml'])
         urls = [node.text for node in xml.findall('.//{*}loc')]

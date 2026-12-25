@@ -32,6 +32,7 @@ The published site needs no database, network API or backend. Editorial pages ar
 | `make test-browser` | Build and check the site, then run browser journeys and specimen smoke tests. |
 | `make test-release` | Build and check the site, audit the rendered pages and save screenshots, contact sheets and reports in `release-qa/`. |
 | `make substack` | List Journal essays available for local export. |
+| `make indexnow ARGS="--previous ../before/dist"` | Preview the canonical pages that changed since an earlier build. |
 
 Run `make help` for the command list. The design, generation, test and export commands use local uv. Preview capture, design registration and `make test-browser` need Chrome or Chromium. Set `CHROME` to the executable if needed. Canonical preview sizing also requires macOS `sips`. For `make test-release`, install Playwright Chromium or select another supported engine as described in the [testing guide](docs/testing.md).
 
@@ -44,6 +45,12 @@ uv run --locked --with playwright python tools/capture_previews.py --force
 ```
 
 When published routes change, run `uv run --locked python tools/make_sitemap.py` after building the site. Run `make dist` again to copy the updated sitemap and previews into the publication.
+
+### Notify search engines
+
+On pushes to `main`, [IndexNow](https://github.com/jbl2024/interfaces/actions/workflows/indexnow.yml) compares the two builds and waits for production before sending new, changed and removed canonical URLs. The [sitemap](https://interfaces.apps.jbl2024.com/sitemap.xml) remains the full inventory. Check the workflow log for receipt and [Bing Webmaster Tools](https://www.bing.com/webmasters/) for indexing status.
+
+To preview a specific selection, run `make indexnow ARGS="/ /journal.html"`. Add `--send` inside the quotes only for changes already live that the workflow missed. For deletions, use `--previous` with the previous build’s `dist/` directory. See [deployment checks](docs/architecture.md#indexnow).
 
 ### Export a Journal essay
 
